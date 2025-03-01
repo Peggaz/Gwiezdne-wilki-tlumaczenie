@@ -1,0 +1,15 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D2_msg00=Nie nam siê po³ó¿ siesta po po³udniu.
+#L_D2_ans00=(Nastêpnie)
+#L_D2_msg10=Znalez³em Ÿród³o emisji hiperrzeczywistej. Pojaw siê!
+#L_D2_ans10=(Nastêpnie)
+#L_D2_msg20=Teraz musimy chroniæ tego nieumiarkowanego szmatla? Ejch...
+#L_D2_ans20=Bêdziemy nie otrzymali ¿adnych artefaktów bez niego, wiêc trzymaj swoje oczy otwarte. Sierœæ jest praw¹, nie bêdzie dla nas po³udniowego snu.
+#L_D2_msg30=Sedemna rzecz jest czêsto s³uszna, lecz rzadko s³yszana...
+#L_D2_ans30=(Nastêpnie)

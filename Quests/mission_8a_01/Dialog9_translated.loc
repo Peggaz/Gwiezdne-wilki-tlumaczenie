@@ -1,0 +1,12 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D9_msg00			= Partnerze, grube czaszki nie pozwol¹ nam po prostu odejœæ. Uciekajmy!
+#L_D9_ans00			= Dok¹d?
+#L_D9_msg10			= Do samego piek³a lub coœ takiego, tylko z dala od systemow imperium.
+#L_D9_ans10			= Siwy, wspomnia³eœ o Rynku Najemnikow w Cassily. Pojedziemy tam. Mo¿na te¿ coœ znaleŸæ something out about those fighter remains we've found.
+#L_D9_ans11			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.

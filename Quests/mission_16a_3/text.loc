@@ -8,36 +8,36 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_16aS_01a=Approach the station.
-#L_Quest_16aS_01b=You must break through to the hyper catapult station.
-#L_Quest_16aS_02a=Get back to the station.
-#L_Quest_16aS_02b=The hyper catapult has limited range, so you need to get closer to the station.
+#L_Quest_16aS_01a			= Zbli¿ siê do stacji.
+#L_Quest_16aS_01b			= Musisz przebiæ siê do stacji hiperkatapulty.
+#L_Quest_16aS_02a			= Wróæ do stacji.
+#L_Quest_16aS_02b			= Hiperkatapulta ma ograniczony zasiêg, wiêc musisz zbli¿yæ siê do stacji.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Viper_01=All right, boys and girls, listen close. Flower lovers laid a whole load of mines around here, so keep your eyes open. If at least one of those explodes - for any reason - we'll be in deep trouble and no changed ID will help us. All clear?
+#L_Viper_01			= Dobra, ch³opcy i dziewczyny, s³uchajcie uwa¿nie. Mi³oœnicy kwiatów roz³o¿yli tu mnóstwo min, wiêc trzymajcie oczy otwarte. Jeœli choæ jedna z nich wybuchnie – z jakiegokolwiek powodu – wpadniemy w powa¿ne k³opoty i ¿aden zmieniony ID nie pomo¿e nam. Wszystko jasne?
 
-#L_Viper_02=Damn, now they'll alert everyone for sure! Retreat to the Simeiz portal! Quickly!
+#L_Viper_02			= Do diab³a, teraz na pewno wszystkich ostrze¿¹! Wycofaæ siê do portalu w Simeiz! Szybko!
 
-#L_Kalem_01=I think I found the mine control frequency.
-#L_Viper_03=Can you detonate them?
-#L_Kalem_02=Why would I mention it otherwise? Close your ears, it's going to boom.
+#L_Kalem_01			= Myœlê, ¿e znalaz³em czêstotliwoœæ sterowania minami.
+#L_Viper_03			= Czy mo¿esz je detonowaæ?
+#L_Kalem_02			= Po co by o tym wspomina³ inaczej? Zatkajcie uszy, bêdzie bum.
 
-#L_Hero_01=That's strange. It's like they are hiding or something.
-#L_Viper_04=Perhaps, they wanted to surprise us nicely and be off, huh?
+#L_Hero_01			= To dziwne. Jakby siê chowali albo coœ.
+#L_Viper_04			= Mo¿e chcieli nas mi³o zaskoczyæ i uciec, co?
 
-#L_Kalem_03=The station is barely emitting anything. It's abandoned.
-#L_Sedoy_01=I knew it would be like this. Too easy.
-#L_Kalem_04=Give me a few minutes, I'll try to activate the station in the automatic mode.
+#L_Kalem_03			= Stacja ledwie coœ emituje. Jest opuszczona.
+#L_Sedoy_01			= Wiedzia³em, ¿e tak bêdzie. Zbyt ³atwe.
+#L_Kalem_04			= Dajcie mi kilka minut, spróbujê uruchomiæ stacjê w trybie automatycznym.
 
-#L_Viper_05=Ah, there they are. Do the job, smart guy, we'll keep the visitors at bay.
+#L_Viper_05			= Ach, tam s¹. Zrób robotê, m¹dralo, my powstrzymamy goœci.
 
-#L_Kalem_05=Wow, that piece of junk has gone live! The warehouse at least.
+#L_Kalem_05			= Wow, ten gratz o¿y³! Przynajmniej magazyn.
 
-#L_Kalem_06=Done! The catapult is working! How nice of them was to leave the batteries charged. Now we won't have to wait.
-#L_Viper_06=But we'll have to break through to the station again.
-#L_Viper_07=Then start is up and let's hit it!
-#L_Kalem_07=Initiating jump.
+#L_Kalem_06			= Koniec! Katapulta dzia³a! Mi³o z ich strony, ¿e zostawili na³adowane baterie. Teraz nie bêdziemy musieæ czekaæ.
+#L_Viper_06			= Ale bêdziemy musieli znowu przebiæ siê do stacji.
+#L_Viper_07			= No to uruchom j¹ i walmy!
+#L_Kalem_07			= Inicjowanie skoku.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twój najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz tego czêœci¹.

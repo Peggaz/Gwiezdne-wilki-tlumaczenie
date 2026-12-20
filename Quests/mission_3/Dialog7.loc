@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;PirateTough
-#L_D7_msg00=Whoa, the ball comes to the player!
-#L_D7_ans00=Some ball I am with an empty cargo bay and pockets. But I do have a mutually beneficial offer to make.
-#L_D7_msg10=Hmm, I'm intrigued... I won't shoot you for now, so talk!
-#L_D7_ans10=I can help you get rid of the Wild Dogs.
-#L_D7_msg20=By cursing them with hardcore sniffles? We've tried to wipe them out, but their alarms are too good. Besides, they're always spread in small teams.
-#L_D7_ans20=I can solve both problems - gather the entire clan and render their recon harmless. You will just have to set up an ambush.
-#L_D7_msg30=Damn, I'd rather whack you, but let the boss decide. Switching you to him.
-#L_D7_ans30=(Dalej)
-#L_D7_msg40=You sure are brave. To fly here alone and make an offer like this... Why do you want the Dogs dead?
-#L_D7_ans40=Revenge.
-#L_D7_msg50=Revenge is good, but not free. Our help will cost you 5,000 credits. 3,000 now, 2,000 - on mission completion.
-#L_D7_ans50=I don't have that much. But you can have all trophies and my transport.
-#L_D7_msg60=Transport, you say? All right, I'll trust you this time. But do anything stupid and you will beg me to end your life.
-#L_D7_ans60=Deal. I'll contact you and send the rendezvous spot coordinates.
+#L_D7_msg00=Oho, pi³ka wpada do gracza!
+#L_D7_ans00=Jestem jak¹œ pi³k¹ z pust¹ ³adowni¹ i pustymi kieszeniami. Ale mam do zaoferowania korzystn¹ dla obu stron propozycjê.
+#L_D7_msg10=Hmm, jesteœmy zaintrygowani... Nie wystrzelê ciê na razie, wiêc mów!
+#L_D7_ans10=Mogê pomóc wam pozbyæ siê Dzika Psa.
+#L_D7_msg20=Przeklinaæ ich twardym katarem? Próbowaliœmy ich wy³apaæ, ale ich alarmy s¹ zbyt dobre. Poza tym, zawsze dzia³aj¹ w ma³ych grupach.
+#L_D7_ans20=Mogê rozwi¹zaæ oba problemy - zgromadziæ ca³y klan i unieruchomiæ ich zwiad. Wy bêdziecie musieli tylko przygotowaæ zasadzkê.
+#L_D7_msg30=Do licha, wola³bym ciê zabiæ, ale niech szef zdecyduje. £¹czê ciê z nim.
+#L_D7_ans30=Nastêpnie
+#L_D7_msg40=Jesteœ naprawdê odwa¿ny. Polecieæ tutaj samemu i z³o¿yæ tak¹ ofertê... Dlaczego chcesz, ¿eby Psy nie ¿y³y?
+#L_D7_ans40=(Nastêpne)
+#L_D7_msg50=Zemsta jest dobra, ale nie darmowa. Nasza pomoc bêdzie kosztowaæ 5000 kredytów. 3000 teraz, 2000 - po ukoñczeniu misji.
+#L_D7_ans50=Nie mam tyle. Ale mo¿ecie mieæ wszystkie trofea i mój transport.
+#L_D7_msg60=Transport, mówisz? Dobra, tym razem ci ufam. Ale zrób cokolwiek g³upiego, a bêdziesz prosi³ mnie, abym ciê zabi³.
+#L_D7_ans60=Umowa. Skontaktujê siê z tob¹ i przeœlê wspó³rzêdne miejsca zbiórki.

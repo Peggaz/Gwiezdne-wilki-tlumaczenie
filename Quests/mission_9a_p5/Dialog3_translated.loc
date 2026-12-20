@@ -1,0 +1,20 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;KfniAce
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Jaki to ³adunek?
+#L_D3_ans20			= Nastêpnie
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= Nastêpnie
+#L_D3_ans31			= OK, masz umowê. Ale pamiêtaj, ¿e znam wasz gatunek zbyt dobrze. Jeœli odprê¿acz bêdzie sfa³szowany, a stra¿nicy nie dadz¹ siê nabraæ, nie dostaniecie zap³aty.
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg41			= Hej, jesteœmy uczciwymi biznesmenami!
+#L_D3_ans41			= (Nastêpne)

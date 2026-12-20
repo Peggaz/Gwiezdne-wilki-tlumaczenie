@@ -5,16 +5,16 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Dispetcher
-#L_D27_msg00=Finally, you're here. What took you so long?! We're nervious because of those thick skulls, sniffing out and lurking around here. Load the cargo quickly and scram. We don't need trouble.
-#L_D27_ans00=What's he talking about?
-#L_D27_msg10=Nevermind, they are afraid of their own shadows here.
-#L_D27_ans10=(Dalej)
-#L_D27_msg20=I have a feeling there's more to it.
-#L_D27_ans20=(Dalej)
+#L_D27_msg00=Doskona³y, obywatelu. Twój ³adunek zosta³ przyjêty zgodnie z inwentarzem. Dziêkujemy za wspó³pracê. Pomoc si³om prawa i porz¹dku zas³u¿y³a ciê na nagrodê w wysokoœci 1250 kredytów.
+#L_D27_ans00=Cieszê siê, ¿e mog³em pomóc, ale wasi ludzie powinni byæ bardziej grzeczni wobec cywili.
+#L_D27_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D27_ans10=Nastêpnie
+#L_D27_msg20=Co ciê powstrzyma³o przed wynajêciem najemników? Jest tu wiele godnych dru¿yn, gotowych pracowaæ za umiarkowan¹ op³at¹. W ka¿dym razie, teraz bêdziemy musieli siêgn¹æ po paragraf karny. Twoja nagroda to 40000 kredytów. Szkoda, ¿e Ray nie móg³ tu przyjechaæ. On jest naprawdê punktualny. Koñczê ³¹cznoœæ.
+#L_D27_ans20=Nastêpnie
 #L_D27_msg30=Should I tell you where to shove that feeling? You've been hired to transport a cargo, so do that. If you want to break off, pay a penalty of 5 G's and get out.
-#L_D27_ans30=Hey, wait, we're loading it.
+#L_D27_ans30=(Nastêpne)
 #L_D27_ans31=Then penalty is it. Our deal is cancelled. There's something fishy about that cargo.
-#L_D27_msg40=That's better. There's an intrasystem portal nearby, we'll make up for the time we've lost because of you. Catch the coordinates. And move it, move it!
-#L_D27_ans40=(Dalej)
-#L_D27_msg41=You shouldn't have done it, huckster. We can't let anyone outside this station find out about the cargo. Attack!
-#L_D27_ans41=(Dalej)
+#L_D27_msg40=That's better. There's an intrasystem portal nearby, we'll make up for the time we've lost poniewa¿ of you. Catch the coordinates. And move it, move it!
+#L_D27_ans40=Nastêpnie
+#L_D27_msg41=Nie powinieneœ tego zrobiæ, oszustu. Nie mo¿emy dopuœciæ, aby ktoœ spoza tej stacji dowiedzia³ siê o ³adunku. Atakuj!
+#L_D27_ans41=Nastêpnie

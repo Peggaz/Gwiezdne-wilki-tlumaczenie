@@ -1,0 +1,35 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m6c_GuardVKS
+#L_D3_msg00			= Wszystkie statki, stój!
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Co siê sta³o, panie oficerze?
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Wydaje siê, ¿e nasz handlarz mia³ racjê. Mo¿e tu byæ zasadzka. Ktoœ w³aœnie wy³¹czy³ portal.
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Z³e wiadomoœci... Ostrzega³em Was ws. wsparcia.
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Nie móg³bym zrobiæ tego maj¹c tylko niepotwierdzone plotki. To by³o sprzeczne z ka¿dym przepisem.
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= (Nastêpne)
+#L_D3_msg60			= Mo¿emy przeprowadziæ rozpoznanie, by oceniæ si³y wroga i przygotowaæ siê do odparcia ataku. Ale ka¿dy z moich statków siê liczy i nie mogê przydzieliæ ¿adnych myœliwców do tej misji.
+#L_D3_ans60			= Nie spogl¹dajcie na nas! Ostrzega³em Was, ale woleliœcie pilnowaæ swoich naramienników. Te transporty s¹ moim g³ównym zmartwieniem. I nie jestem pewien, czy jesteœcie w stanie je ochroniæ. Wiêc jesteœcie sami.
+#L_D3_ans61			= Powinniœcie by³y przetkaæ uszy i s³uchaæ, co mówi¹ inni! Dobrze, przeprowadzimy rozpoznanie, ale obiecujcie, ¿e zadbacie o nasze transporty.
+#L_D3_ans62			= Jeœli siê rozdzielimy, tylko os³abimy obronê konwoju. Myœlê, ¿e powinniœmy przesun¹æ statki bojowe na czele. I mo¿ecie liczyæ na nasze dzia³a.
+#L_D3_msg70			= Nie spodziewa³em siê innego od pieniê¿nego najemnika.
+#L_D3_ans70			= (Nastêpne)
+#L_D3_msg80			= Szkoda, ¿e nie chcecie zrozumieæ kluczowej zasady tworzenia konwoju - wzajemnego wsparcia. Obawiam siê, ¿e ju¿ nie jesteœcie tu mile widziani. I co teraz, panie oficerze?
+#L_D3_ans80			= (Nastêpne)
+#L_D3_msg90			= Jesteœmy zbyt daleko od najbli¿szych stacji patrolowych i dalekiej ³¹cznoœæ jest zag³uszona. Co oznacza, ¿e nie wiemy, kiedy nadejd¹ posi³ki. Ale nie mo¿emy siê te¿ wycofaæ, wiêc zostaje tylko jedno: zaatakowaæ tym, co mamy.|A ty nie wtr¹caj siê.
+#L_D3_ans90			= (Nastêpne)
+#L_D3_msg71			= Jakby to by³y Wasze w³asne dzieci! Nie spodziewa³em siê od Was takiej odwagi. Pamiêtajcie, potrzebujemy tylko rozpoznania. Nie anga¿ujcie siê w pe³nowymiarow¹ wojnê. Bêdziemy trochê za Wami i do³¹czymy, jak tylko dostaniemy raport o wrogu.
+#L_D3_ans71			= (Nastêpne)
+#L_D3_msg81			= Jesteœmy w tarapatach.
+#L_D3_ans81			= I tak byœmy w nich byli, ale teraz przynajmniej mamy niewielk¹ przewagê.
+#L_D3_msg72			= No dobra, jest w tym jakaœ logika. Uwaga, konwoju, kontynuujcie ruch. Statki bojowe na czele.
+#L_D3_ans72			= (Nastêpne)

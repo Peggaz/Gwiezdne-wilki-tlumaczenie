@@ -1,0 +1,10 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D9_msg00			= Ona jest tak¹ g³upk¹. Prawdopodobnie dosta³a trucizny do mózgu lub coœ. Co dalej, partnerze?
+#L_D9_ans00			= Siwy, wspomnia³eœ o Rynku Najemnikow w Cassily. Pojedziemy tam. Mo¿na te¿ coœ znaleŸæ something out about those fighter remains we've found.
+#L_D9_ans01			= To ten. Wróæmy do Muscovy i poczekamy po tamtej stronie portalu.

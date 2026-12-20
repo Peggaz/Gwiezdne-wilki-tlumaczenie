@@ -8,55 +8,55 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_12b_01a=Meet with Aja Shumova.
-#L_Quest_12b_01b=Aja Shumova leads special security department in Triada, and this corporation well-known for its connection to the underworld. Perhaps, Aja has information on a gang with grey ships. You can find Aja at the Changchun Station in XT-52.
-#L_Quest_12b_02a=Neutralize station guards.
-#L_Quest_12b_02b=Aja will deal with Lee Imu by herself. You just need to neutralize guards of the Kuru Station in XT-45.
-#L_Quest_12b_03a=Wait for pirates to attack.
-#L_Quest_12b_03b=Let pirates launch a distracting attack.
-#L_Quest_12b_04a=Protect Aja.
-#L_Quest_12b_04b=Aja is the key person now. If she dies, your search will reach a deadlock.
-#L_Quest_12b_05a=Eliminate Imu.
-#L_Quest_12b_05b=Eliminate all the ships of Lee Imu.
+#L_Quest_12b_01a			= Spotkaj siê z Aj¹ Schumow¹.
+#L_Quest_12b_01b			= Aja Shumova kieruje specjalnym dzia³em bezpieczeñstwa w Triadzie, a ta korporacja jest znana z po³¹czeñ z pó³œwiatkiem. Prawdopodobnie Aja ma informacje o bandzie ze szarymi statkami. Znajdziesz Ajê na stacji Changchun w XT-52.
+#L_Quest_12b_02a			= Zneutralizuj stra¿ników stacji.
+#L_Quest_12b_02b			= Aja sama zajmie siê Lee Imu. Musisz tylko zneutralizowaæ stra¿ników stacji Kuru w XT-45.
+#L_Quest_12b_03a			= Poczekaj, a¿ piraci zaatakuj¹.
+#L_Quest_12b_03b			= Pozwól piratom przeprowadziæ atak odprê¿aj¹cy.
+#L_Quest_12b_04a			= Ochroniaj Ajê.
+#L_Quest_12b_04b			= Aja jest teraz kluczow¹ osob¹. Jeœli umrze, twoje poszukiwania dotr¹ do martwego punktu.
+#L_Quest_12b_05a			= Wyeliminuj Imu.
+#L_Quest_12b_05b			= Wyeliminuj wszystkie statki Lee Imu.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Alisa_01=I marked the base where we can find Aja on the map.
-#L_Aia_01=No need to find anyone. So, Alice, what are you doing here?
+#L_Alisa_01			= Oznaczy³em bazê, w której mo¿emy znaleŸæ Ajê, na mapie.
+#L_Aia_01			= Nie trzeba nikogo szukaæ. Wiêc Alice, co robisz tutaj?
 
-#L_Sedoy_01=Quite a riddle, boss. What should we do?
-#L_Hero_01=As the case may be. Let's get to XT-45 and then see.
+#L_Sedoy_01			= Có¿ za zagadka, szefie. Co powinniœmy zrobiæ?
+#L_Hero_01			= Jak siê z³o¿y. Udajmy siê do XT-45 i wtedy zobaczymy.
 
-#L_pirate_01=Watch out! Let's get the hell out!
+#L_pirate_01			= Uwa¿aæ! WychodŸmy st¹d jak najszybciej!
 
-#L_Hero_02=Now let's head for the station.
+#L_Hero_02			= Teraz udajmy siê do stacji.
 
-#L_Sedoy_02=We shouldn't have dealt with this riffraff, boss. Now there'll be trouble.
-#L_Hero_03=It was bound to happen anyway. Let's head for the station.
+#L_Sedoy_02			= Nie powinniœmy mieæ do czynienia z tym rzeŸwiem, szefie. Teraz bêd¹ k³opoty.
+#L_Hero_03			= I tak musia³o siê to staæ. Udajmy siê do stacji.
 
-#L_Sedoy_03=We shouldn't have dealt with this riffraff, boss. I'm afraid they'll sell us out to that Imu.
-#L_Hero_04=I've paid them.
-#L_Sedoy_04=Boss, it's just the way they are. So keep your eyes open.
+#L_Sedoy_03			= Nie powinniœmy mieæ do czynienia z tym rzeŸwiem, szefie. Obawiam siê, ¿e zdadz¹ nas temu Imu.
+#L_Hero_04			= Zap³aci³em im.
+#L_Sedoy_04			= Szefie, tak s¹. Trzymaj oczy otwarte.
 
-#L_Sedoy_05=Boss, we have visitors!
+#L_Sedoy_05			= Szefie, mamy goœci!
 
-#L_pirate_02=For Imu! Let's help our brothers!
-#L_Alisa_02=Like we hadn't enough!
+#L_pirate_02			= Za Imu! Pomó¿my naszym braciom!
+#L_Alisa_02			= Jakby nam brakuowa³o!
 
-#L_Sedoy_06=Boss, couldn't you think of anything smarter? You could say we came from that Roghem guy! Now there'll be trouble.
+#L_Sedoy_06			= Szefie, nie móg³eœ wymyœliæ czegoœ m¹drzejszego? Mog³eœ powiedzieæ, ¿e przyszliœmy od tego typa, Roghema! Teraz bêd¹ k³opoty.
 
-#L_triada_01=General alert! Reactor critical! Evac immediately!
-#L_Sedoy_07=Oh, the party's in full swing, as I can see.
-#L_Aia_02=Now let's wait for the handsome one.
+#L_triada_01			= Alarm ogólny! Reaktor krytyczny! Ewakuujcie siê natychmiast!
+#L_Sedoy_07			= O, impreza w pe³nym rozkwicie, jak widzê.
+#L_Aia_02			= Savay, Tan próbuje uciec. Przechwyæ j¹!
 
-#L_Sedoy_08=I'm afraid he won't be alone.
-#L_Aia_03=Attack! Don't let anyone escape!
-#L_Imu_01=I knew it was you beyond all this, half-breed.
-#L_Aia_04=You shouldn't have said that, bastard! Imu is mine!
+#L_Sedoy_08			= Obawiam siê, ¿e nie bêdzie sam.
+#L_Aia_03			= Damy radê! Tylko niech ten ³ajdak nie ucieknie!
+#L_Imu_01			= Wiedzia³em, ¿e to ty stoisz za tym wszystkim, pó³krwi.
+#L_Aia_04			= Nie powinieneœ tego mówiæ, bastardzie! Imu jest mój!
 
-#L_Alisa_03=Kim would be disappointed to see her like that...
-#L_Sedoy_09=She's right. Now is not the time to be kind.
-#L_Hero_05=Now is not the time for heart-to-heart talks! To XT-24. Today someone will regret touching Ternie!
+#L_Alisa_03			= Kim by³aby rozczarowana, widz¹c j¹ tak...
+#L_Sedoy_09			= Masz racjê. Teraz nie czas na ¿yczliwoœæ.
+#L_Hero_05			= Teraz nie czas na poufne rozmowy! Do XT-24. Dziœ ktoœ po¿a³uje, ¿e dotkn¹³ Ternie!
 
-#L_sys_01=Mission failed. Game over.
+#L_sys_01			= G³ówny bohater nie ¿yje.

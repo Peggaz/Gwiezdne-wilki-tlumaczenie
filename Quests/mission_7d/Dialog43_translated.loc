@@ -1,0 +1,9 @@
+;*****************************
+;Dialog43.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D43_msg00			= Dok¹d teraz, szefu?
+#L_D43_ans00			= Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.

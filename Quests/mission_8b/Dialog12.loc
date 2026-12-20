@@ -5,8 +5,8 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;PirateTough
-#L_D12_msg00=Why did you vanish, you dolt? They asked us to watch you, but you... Wait! Who's that? InoCo?! Brothers, attack!
-#L_D12_ans00=(Dalej)
-#L_D12_msg10=Partner, what should we do?
-#L_D12_ans10=Whack the pirates!
-#L_D12_ans11=InoCo ships are our target.
+#L_D12_msg00=Dok¹d teraz, partnerze?
+#L_D12_ans00=Nastêpnie
+#L_D12_msg10=Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D12_ans10=O, to jeszcze lepiej. Eskorta mog³aby siê przydaæ.
+#L_D12_ans11=(Nastêpne)

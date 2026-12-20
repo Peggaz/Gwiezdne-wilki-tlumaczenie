@@ -8,76 +8,76 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_11_2_01a=Inspect the points.
-#L_Quest_11_2_01b=Check emission sources found by Heretic.
-#L_Quest_11_2_02a=Return to the portal.
-#L_Quest_11_2_02b=Things are getting hotter in this system. We'd better return to the portal.
-#L_Quest_11_2_03a=Protect Heretic.
-#L_Quest_11_2_03b=Protect Heretic. He is the only one who knows how to use the hyperspace node scanner and how to get out of this system.
-#L_Quest_11_2_04a=Jump through the portal.
-#L_Quest_11_2_04b=You need to jump through the portal to leave the system.
-#L_Quest_11_2_05a=Return to X220.
-#L_Quest_11_2_05b=Aliens are showing patience, but you'd better return to the border systems.
-#L_Quest_11_2_06a=Escort Heretic.
-#L_Quest_11_2_06b=Take Heretic to inhabited systems.
-#L_Quest_11_2_07a=Leave for Al-Ariash.
-#L_Quest_11_2_07b=Zurab promises to ransack the entire systems in search of the grey ships, but they doesn't seem to be planning to stay here. We'd better leave far borders and find an ally who can help you track Ternie's kidnappers down.
+#L_Quest_11_2_01a			= Zbadaj punkty.
+#L_Quest_11_2_01b			= SprawdŸ Ÿród³a emisji znalezione przez Heretyka.
+#L_Quest_11_2_02a			= Wróæ do portalu.
+#L_Quest_11_2_02b			= W tym systemie robi siê coraz gorêcej. Lepiej wróæ do portalu.
+#L_Quest_11_2_03a			= Ochroniaj Heretyka.
+#L_Quest_11_2_03b			= Ochroniaj Heretyka. On jest jedynym, który wie, jak u¿ywaæ skanera wêz³ów hiperspatialnych i jak wyjœæ z tego systemu.
+#L_Quest_11_2_04a			= Skocz przez portal.
+#L_Quest_11_2_04b			= Musisz skoczyæ przez portal, by opuœciæ system.
+#L_Quest_11_2_05a			= Wróæ do X220.
+#L_Quest_11_2_05b			= Obcy wykazuj¹ cierpliwoœæ, ale lepiej wróæ do systemów granicznych.
+#L_Quest_11_2_06a			= Esortuj Heretyka.
+#L_Quest_11_2_06b			= Zabierz Heretyka do zamieszkanych systemów.
+#L_Quest_11_2_07a			= Wyrusz do Al-Ariash.
+#L_Quest_11_2_07b			= Zurab obiecuje, ¿e przetrz¹œnie ca³e systemy w poszukiwaniu szarych statków, ale nie wydaj¹ siê planowaæ tu zostaæ. Lepiej opuœciæ dalekie granice i znaleŸæ sojusznika, który pomo¿e ci namierzyæ porywaczy Ternie.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=My god...
-#L_Heretic_01=Here it is, our artifact.
-#L_Hero_01=Putting this on board will be problematic.
-#L_Heretic_02=All right, I have to admit it's a bit bigger than I thought.
-#L_Lastochka_02=But what's this? Seems like a huge vessel.
-#L_Heretic_03=Let's cudgel our brains later. The preliminary scan indicated three emission sources. I suggest that we split: I'll visit the strongest, you examine the remaining two. Contact me immediately, if you find anything interesting. Put smaller things on board right away.
-#L_Hero_02=All right.
+#L_Lastochka_01			= Mój Bo¿e...
+#L_Heretic_01			= Dobra. Nadchodz¹ artefakty!
+#L_Hero_01			= W³o¿enie tego na pok³ad bêdzie problematyczne.
+#L_Heretic_02			= Dobra, muszê przyznaæ, ¿e jest nieco wiêkszy, ni¿ myœla³em.
+#L_Lastochka_02			= Ale co to jest? Wygl¹da na ogromny statek.
+#L_Heretic_03			= Pot³uczemy sobie g³owy póŸniej. Wstêpne skanowanie wskaza³o trzy Ÿród³a emisji. Sugerujê, byœmy siê rozdzielili: ja odwiedzê najsilniejsze, ty zbadasz pozosta³e dwa. Skontaktuj siê ze mn¹ natychmiast, jeœli znajdziesz coœ interesuj¹cego. WsadŸ mniejsze rzeczy na pok³ad od razu.
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
 
-#L_Hero_03=Let's collect everything we can. Auctioneer will sort them out.
-#L_Hero_04=Great, we're done here. Let's head for the second point.
+#L_Hero_03			= Zbierzmy wszystko, co mo¿emy. Aukcyjnik to pouk³ada.
+#L_Hero_04			= Œwietnie, skoñczyliœmy tutaj. Udajmy siê do drugiego punktu.
 
-#L_Sedoy_01=Hey, where did these come from?
-#L_Lastochka_03=I have no idea, but it seems we're not their first contact. Partner, let's scram out of harm's way. We have so many artifacts - enough for our grandchildren to be rich.
-#L_Hero_05=I'm afraid we can't. I've got weird radar readings.
-#L_Sedoy_02=Curses! Aliens!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Lastochka_03			= Nie mam pojêcia, ale wygl¹da na to, ¿e nie jesteœmy ich pierwszym kontaktem. Partnerze, wyrywajmy st¹d. Mamy tyle artefaktów, ¿e wystarczy, by nasze wnuki by³y bogate.
+#L_Hero_05			= Obawiam siê, ¿e nie mo¿emy. Mam dziwne odczyty radaru.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Heretic_04=...hear me? Aliens are attacking me.
-#L_Hero_06=We can hear you. And we're also under attack.
-#L_Heretic_05=I see where you are. Stay there, I'll try to break through to you.
+#L_Heretic_04			= ...mnie s³ychaæ? Obcy atakuj¹ mnie.
+#L_Hero_06			= S³yszymy ciê. I nas te¿ atakuj¹.
+#L_Heretic_05			= Widzê, gdzie jesteœcie. Zostañcie tam, spróbujê przebiæ siê do was.
 
-#L_Heretic_06=It's good I've loaded a few MIRVs on board before the flight. Today is not our day. We need to get back to the portal while we're alive.
+#L_Heretic_06			= Dobra, ¿e za³adowa³em kilka MIRV na pok³ad przed lotem. Dziœ nie nasz dzieñ. Musimy wróciæ do portalu, dopóki ¿yjemy.
 
-#L_Heretic_07=These bastards are surely aggressive! Hey, we've just snatched a bit for some pocket money! Come on!
+#L_Heretic_07			= Te bastardy na pewno s¹ agresywne! Hej, zaledwie trochê wykradliœmy na drobiazgi! ChodŸmy!
 
-#L_Sedoy_03=We shouldn't stay here. Where was that signal you mentioned?
-#L_Heretic_08=Look at your map. It's all there.
-#L_Hero_07=Let's check it. It won't do us any harm.
+#L_Sedoy_03			= Nie powinniœmy tu zostaæ. Gdzie by³ ten sygna³, o którym wspomina³eœ?
+#L_Heretic_08			= Popatrz na swoj¹ mapê. Wszystko tam jest.
+#L_Hero_07			= SprawdŸmy to. Nie zaszkodzi nam.
 
-#L_Sedoy_04=So? Where is it?
-#L_Heretic_09=I said these were the probable coordinates. Let me scan it again. Aha! Got it.
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
+#L_Heretic_09			= Powiedzia³em, ¿e to prawdopodobne wspó³rzêdne. Pozwól, ¿e zeskanujê to jeszcze raz. Aha! Z³apa³em.
 
-#L_Sedoy_05=That's all we need. Get torpedoes ready. If we don't wreck the frigate quickly, we're doomed!
-#L_Heretic_10=Move it, move it!
+#L_Sedoy_05			= To wszystko, czego nam potrzeba. Przygotuj torpedy. Jeœli szybko nie zniszczymy fregaty, jesteœmy skazani!
+#L_Heretic_10			= Ruszaj, ruszaj!
 
-#L_Heretic_11=That's it. Let's scram!
+#L_Heretic_11			= To koniec. Wyruszajmy!
 
-#L_Sedoy_06=I wouldn't bluff these guys, boss.
-#L_Hero_08=And I won't. Let's scram.
+#L_Sedoy_06			= Nie blefowa³bym z tymi facetami, szefie.
+#L_Hero_08			= I nie bêdê. Wyrywajmy st¹d.
 
-#L_alien_01=You have what's not yours. Give our legacy back.
-#L_Lastochka_04=How I hate you, bastards...
+#L_alien_01			= Masz to, co nie twoje. Oddaj nasze dziedzictwo.
+#L_Lastochka_04			= Jak nienawidzê was, bastardy...
 
-#L_alien_02=The gates will close. Leave.
-#L_Lastochka_05=A fortune! They cost me a freaking fortune!
-#L_Sedoy_07=Be glad you're still alive.
-#L_Hero_09=Greyhair's right. Let's get out of here before someone else arrives to snatch us.
+#L_alien_02			= Bramy siê zamkn¹. WychodŸcie.
+#L_Lastochka_05			= Fortunê! Kosztowa³y mnie cholern¹ fortunê!
+#L_Sedoy_07			= B¹dŸ rád, ¿e wci¹¿ ¿yjesz.
+#L_Hero_09			= Siwow³ose ma racjê. WychodŸmy st¹d, zanim ktoœ inny przyjdzie nas z³apaæ.
 
-#L_grey_01=It's them.
-#L_hunter_01=Need help?
-#L_Hero_10=You bet!
+#L_grey_01			= Jesteœmy zaatakowani!
+#L_hunter_01			= Potrzebujecie pomocy?
+#L_Hero_10			= Oczywiœcie!
 
-#L_sys_01=This game is obviously not for you. Try playing Doom, Quake or Lineage. You might like them better.
-#L_sys_02=Land one of your team members at the base to unload the artifacts.
-#L_sys_03=The portal is open.
-#L_sys_04=Heretic is dead, you failed to protect him. That was a fatal mistake.
+#L_sys_01			= Ta gra oczywiœcie nie jest dla ciebie. Spróbuj zagraæ w Doom, Quake lub Lineage. Mo¿e ci siê bardziej spodobaæ.
+#L_sys_02			= Wyl¹duj jednego ze swoich cz³onków za³ogi na bazie, by roz³adowaæ artefakty.
+#L_sys_03			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
+#L_sys_04			= Heretyk nie ¿yje, nie uda³o ci siê go ochroniæ. To by³ b³¹d krytyczny.

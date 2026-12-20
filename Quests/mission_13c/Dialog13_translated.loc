@@ -1,0 +1,13 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Che
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10			= Jasne. Hmm... Chwilkê... No, mogê coœ zrobiæ, ale bêdê potrzebowa³ mnóstwa czêœci zapasowych i sporo czasu. Wszystka elektronika spali³a siê. Nie ryzykowa³bym te¿ uruchamiania reaktora, bior¹c pod uwagê wyniki.
+#L_D13_ans10			= Kurwa! Wygl¹da na to, ¿e bêdziemy musieli polecieæ twoim transportem.
+#L_D13_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D13_ans20			= (Nastêpne)

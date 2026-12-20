@@ -1,0 +1,58 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Aia
+#L_D1_msg00			= Minie, ³ajdaku, nadszed³ czas zap³aciæ za œmieræ Kim Shumova! Atakujcie, equipes! Walczmy o chwa³ê Triada!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Aja? Ajo, poczekaj! Nie strzelaj, mój ojciec nie jest tutaj!
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Do diab³a! Przestañ strzelaæ! Co masz na myœli, ¿e go nie ma?
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Ojciec opuœci³ stacjê kilka chwil przed odlotem konwoju. Powiedzia³, ¿e musi za³atwiæ pewne sprawy i ¿e nadgoni nas na myœliwcu.
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= Do diab³a! Ten podstêpny ³ajdak znowu mnie oszuka³!
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Muszê pomyœleæ. Hej, Tan, dok¹d polecia³ twój zgni³y rodzic?
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Nie powiedzia³.
+#L_D1_ans70			= (Nastêpne)
+#L_D1_msg80			= Nie wierzê jej. K³amie, jak wszystkie Imu. No có¿, Tan, pora, ¿ebyœ poszed³ œladem swojego brata. Ale obiecujê, ¿e twój tata bardzo szybko do³¹czy do ciebie w piekle.
+#L_D1_ans80			= Przestañ! Ajo, to nie by³ uk³ad. Wyeliminowanie Min Imu to jedna rzecz, ale zamordowanie jego córki to zupe³nie co innego. W czym jest jej wina?
+#L_D1_msg90			= Wci¹¿ zapominam, ¿e nie jesteœ korporatyst¹. Tan Imu jest dyrektorem finansowym. Zajmuje siê ca³ym ich praniem pieniêdzy, ustala i wyp³aca nagrody za misje piratom.
+#L_D1_ans90			= (Nastêpne)
+#L_D1_msg100			= Przyznajê, ¿e by³am odpowiedzialna za finanse korporacji. Co mia³am robiæ innego? Wiesz, jestem adoptowan¹ córk¹ Min i siostra przyrodnia Lee. Min mawia³, ¿e jeœli rodzina nie kontroluje ka¿dego aspektu ¿ycia korporacji, to nie kontroluje jej w ca³oœci. A skoro by³am dobra z liczbami, Min mianowa³ mnie swoim osobistym ksiêgowym. Ajo, pewnie mi nie uwierzyš, ale by³am bardzo szczêœliwa, gdy mój brat przyrodni zosta³ zabity. By³ ³ajdakiem i mam nadziejê, ¿e umar³ w bólach. I przysiêgam, jeœli zabijesz mojego ojca chrzestnego, nie uroniê ³zy!
+#L_D1_ans100			= (Nastêpne)
+#L_D1_msg110			= Obiecasz wszystko, by ocaliæ skórê. ¯aden z Imu nigdy nie zas³uguje na zaufanie.
+#L_D1_ans110			= (Nastêpne)
+#L_D1_msg120			= Dobra, a co powiesz na tê umowê? Dam wam wszystkie dane finansowe korporacji, wszystkie has³a do kont. W zamian zostawicie mnie i moj¹ matkê w spokoju. Po prostu znikniemy. Co o tym s¹dzicie?
+#L_D1_ans120			= (Nastêpne)
+#L_D1_msg130			= To nic nie zmieni. Nie spocznê, dopóki choæ jeden Imu ¿yje.
+#L_D1_ans130			= Wymówki, ³apówki, k³amstwa... Ajo, mia³aœ racjê co do tych Imu, wszyscy s¹ z tego samego drewna. Equipes, atakuj!
+#L_D1_ans131			= Nie, Ajo, to zmienia wszystko. Pomyœl sama, twój drogi Min Imu zostanie sam, bez rodziny, bez wsparcia. Otrzymasz dostêp do jego kont, co oznacza, ¿e twoja zemsta bêdzie silniejsza ni¿ sama œmieræ. Pozbawisz go w³adzy i pieniêdzy. Co wolisz? Po prostu umrzeæ, czy zostaæ wyrzucony na œmietnik ¿ycia i cierpieæ, wiedz¹c, kto to zrobi³?
+#L_D1_msg140			= Partnersze, wys³ali sygna³ alarmowy na ca³y system.
+#L_D1_ans140			= (Nastêpne)
+#L_D1_msg150			= No to walmy! Blade, po³¹cz mnie z Savay.
+#L_D1_ans150			= (Nastêpne)
+#L_D1_msg161			= Czy mo¿esz to sprawdziæ, Alicjo?
+#L_D1_ans161			= (Nastêpne)
+#L_D1_msg171			= Jasne, chwilkê... Wydaje mi siê OK.
+#L_D1_ans171			= (Nastêpne)
+#L_D1_msg181			= Dobra, przelej wszystkie pieni¹dze na konto, które podam. No có¿, Min, ¿yczê mi³ych odkryæ. Gdzie teraz pójdziesz, Tan?
+#L_D1_ans181			= (Nastêpne)
+#L_D1_msg191			= Od dawna znudzi³a mi siê praca dla korporacji, ale mój ojciec i brat nie chcieli mnie puœciæ. Mam... przyjaciela. On te¿ jest zmêczony tym wszystkim. Mam nadziejê, ¿e osiedlimy siê na jakiejœ spokojnej planecie, gdzie nikt nie bêdzie wiedzia³ o nas nic, i bêdziemy szczêœliwie ¿yæ jako rolnicy. Bêdziemy mieli dzieci.
+#L_D1_ans191			= (Nastêpne)
+#L_D1_msg201			= Przez Wielkiego Smoka! Ryzykujê wpadkê cukrow¹. Nie uwierzy³abym, ¿e us³yszê takie sielankowe g³upoty od Imu. Dobra, Tan, znoœ nogi. ¯yj szczêœliwie, itd., itd. Mamy inne rzeczy do roboty.
+#L_D1_ans201			= (Nastêpne)
+#L_D1_msg211			= Dziêkujê! Dziêkujê, Ajo! Bêdê ci winna na zawsze!
+#L_D1_ans211			= (Nastêpne)
+#L_D1_msg221			= Tylko nie próbuj niczego g³upiego, albo zmia¿d¿ê ciê jak robaka.
+#L_D1_ans221			= (Nastêpne)
+#L_D1_msg141			= Kiedy to tak mówisz, naprawdê zaczynam w¹tpiæ, czy œmieræ jest wystarczaj¹ca dla Mina. Kto by pomyœla³, ¿e pod fasad¹ handlarza kryje siê Machiavelli. Dobra, Tan, jesteœ wolny, by lataæ. Ale te konta i has³a lepiej by³y poprawne, albo bêdê bardzo zdenerwowana. I nie chcesz tego.
+#L_D1_ans141			= (Nastêpne)
+#L_D1_msg151			= Dziêki, Ajo. Pobieram teraz.
+#L_D1_ans151			= (Nastêpne)

@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m12_CaptainVKSgraft
-#L_D4_msg00=Well, we found your pretty guy.
-#L_D4_ans00=So where is he?
-#L_D4_msg10=Not so fast. You owe us a reward.
-#L_D4_ans10=Sure thing, I stick to my word.
-#L_D4_msg20=Great. Here are the coordinates we noticed him at.
-#L_D4_ans20=Wait! Wait! You mean you didn't wreck his ship?
-#L_D4_msg30=Do we look like hired butchers? Of course we didn't.
-#L_D4_ans30=But I said "eliminate"!
-#L_D4_msg40=Can't remember that. Anyway, you'd have to cough up 100 grands more for that kind of job.
-#L_D4_ans40=(Dalej)
-#L_D4_msg50=Boss, they're obviously conning us out of another 100 G's.
-#L_D4_ans50=I couldn't agree more. No deal!
-#L_D4_msg60=Well, it's your call. Team, let's move out to our former spot. As for you, good luck in catching that guy. You'll need tons of it, believe me.
-#L_D4_ans60=(Dalej)
-#L_D4_msg70=I wonder what the thick-skulled rat meant.
-#L_D4_ans70=I'm afraid we'll find out soon enough.
+#L_D4_msg00=Dok¹d teraz, partnerze?
+#L_D4_ans00=Nie mogê siê bardziej zgodziæ. Turn back.
+#L_D4_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10=(Nastêpne)
+#L_D4_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20=(Nastêpne)
+#L_D4_msg30=Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30=(Nastêpne)
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=Nastêpnie
+#L_D4_msg50=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50=Nie mogê siê bardziej zgodziæ. No deal!
+#L_D4_msg60=Well, it's your call. Zespó³, let's move out to our former spot. As for you, good luck in catching that guy. You'll need tons of it, believe me.
+#L_D4_ans60=Nastêpnie
+#L_D4_msg70=Niestety, mu uciek³.
+#L_D4_ans70=(Nastêpne)

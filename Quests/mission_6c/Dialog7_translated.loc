@@ -1,0 +1,12 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D7_msg00			= Och, czy¿ pracownicy USS nie s¹ lojalni.
+#L_D7_ans00			= Heh, tak. Dobrze, musimy podnieœæ kapsu³ê i pozostawiæ korporatorom zajmowanie siê ni¹.
+#L_D7_msg10			= Dok¹d teraz?
+#L_D7_ans10			= Prosto do Al-Ariash. Jestem zmêczony wszystkimi tymi przygodami.
+#L_D7_ans11			= Powinniœmy ostrzec konwój. Zw³aszcza, jeœli nasz ³adunek jest naprawdê tak cenny, mo¿e byæ ca³y szereg innych roszczeniowców szukaj¹cych go.

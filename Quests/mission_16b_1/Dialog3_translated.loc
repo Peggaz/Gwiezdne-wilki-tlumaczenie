@@ -1,0 +1,21 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m17b_Medish
+#L_D3_msg00			= Ajo, zostaw Tan w spokoju! Nie chcê z tob¹ k³óciæ siê, ale nie pozwolê ci jej skrzywdziæ!
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Medishu! Najpierw œmiesz pokazaæ twarz uczciwym ludziom, a potem œmiesz im groziæ! Na jakich narkotykach jesteœ dzisiaj, niestworzenie?
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Mo¿esz mnie obra¿aæ, ile wlezie. Ale zostaw Tan w spokoju.
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Zastanawiam siê, dlaczego nagle zdecydowa³eœ siê j¹ chroniæ. Obawiasz siê o swój ¿a³osny interes?
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Kocham j¹!
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Przez Wielkiego Smoka, to dobre! Ksiêgowy pirat i handlarz niewolnikami - taka ³adna para! No dobrze, pomogê wam. Jak wszyscy wiemy, ma³¿eñstwa s¹ zawarte w niebie, prawda? Dobra! Jesteœcie tam razem teraz!
+#L_D3_ans50			= (Nastêpne)
+#L_D3_msg60			= Szkoda, ¿e jesteœ taka g³upia, Ajo. W ka¿dym razie, nie jestem tu sam.
+#L_D3_ans60			= (Nastêpne)

@@ -1,0 +1,42 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;GreenRecruitBiuror
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= Nastêpnie
+#L_D3_ans11			= Sprobujmy siê czegoœ dowiedzieæ o tych szcz¹tkach myœliwcow, ktore znaleŸliœmy. Siwy, wspomnia³eœ o Mercenary Market. Is it in Cassily? We're going there.
+#L_D3_ans14			= Oh, don't bother already. We've been looking for you. Lieutenant Ternie, call in the reinforcements. Corporal Greyhair, get the handcuffs ready. Gentlemen, you are under arrest in the name of the Empire. And don't try to resist.
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg21			= Brzmi logicznie. Dam znaæ Savay.
+#L_D3_ans21			= Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.
+#L_D3_msg31			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D3_ans31			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D3_msg41			= Hej, jesteœmy uczciwymi biznesmenami!
+#L_D3_ans41			= (Nastêpne)
+#L_D3_msg52			= Dobra, do roboty.
+#L_D3_ans52			= Powinniœmy ich omin¹æ.
+#L_D3_msg62			= Dlaczego? Jesteœmy lepsi ni¿ oni! Ale to twoja decyzja. Oto koordynaty punktu odwrotu. Miejsce powinno byæ puste, s¹dzê.
+#L_D3_ans62			= (Nastêpne)
+#L_D3_msg24			= Tak panie, tak panie!
+#L_D3_ans24			= (Nastêpne)
+#L_D3_msg34			= Too bad, skipper!
+#L_D3_ans34			= (Nastêpne)
+#L_D3_msg44			= What the hell?! Who are you?
+#L_D3_ans44			= Wywiad Wojskowy, Specjalna Jednostka. Nie powinniœcie ukraœæ czegoœ tak widocznego jak eksperymentalny statek-matka z MSF. You've trapped yourselves. Lieutenant, what's the reinforcements status?
+#L_D3_msg54			= Tak panie! Piêæ grup uderzeniowych i transport kosmicznej piechoty morskiej! Tak panie!
+#L_D3_ans54			= Dobrze. Wiêc panowie? Jesteœmy wszyscy pokojowymi ludŸmi, prawda? Powinniœmy tak zostaæ?
+#L_D3_msg64			= Peace would be better for sure... But you threw this ship out by yourselves and then lost the junkyard along with the whole system. From the legal angle, the base is our trophy. You can't just arrive and claim it back.
+#L_D3_ans64			= But we're here, claiming it, as you can see.
+#L_D3_msg74			= I see, but I generally don't care. And don't try to threaten me with your goons that side of the portal. We don't want any trouble with the MSF, but we won't give you the base just like that as well.
+#L_D3_ans74			= What do you want, may I wonder?
+#L_D3_msg84			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D3_ans84			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D3_ans86			= Pal, your assessment of the tactical situation is wrong. For a mercenary this is equal to suicide. Beyond the portal I have a team of veterans ready to get in here on my call. But I really want to settle this peacefully. I offer you 150,000 and my old base. Not poniewa¿ I'm that generous, but poniewa¿ I'll have to report about spent ammo.
+#L_D3_msg96			= Sir!
+#L_D3_ans96			= Quiet, lieutenant. So, what do you say?

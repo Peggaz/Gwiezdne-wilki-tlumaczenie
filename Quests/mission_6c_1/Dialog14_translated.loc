@@ -1,0 +1,15 @@
+;*****************************
+;Dialog14.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSOperative
+#L_D14_msg00			= W imieniu naszej korporacji pozwolê sobie podziêkowaæ Wam za skuteczn¹ ochronê ³adunku. S³ysza³em ju¿ o zasadzce. Mam nadziejê, ¿e wszyscy jesteœcie cali i zdrowi.
+#L_D14_ans00			= Mog³o byæ gorzej. Zasadzka by³a tylko jednym z incydentów. Wasz w³asny agent próbowa³ ukraœæ ³adunek.
+#L_D14_msg10			= Czy tak? Bardzo interesuj¹ce. Macie go?
+#L_D14_ans10			= Tak. Zastanawiam siê, dlaczego partia standardowego wyposa¿enia stacyjnego sk³oni³a go do takiego ryzyka?
+#L_D14_msg20			= Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D14_ans20			= Ale Wasz agent powiedzia³, ¿e-
+#L_D14_msg30			= To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy wdziêczni za dostawê. I, bior¹c pod uwagê Wasze decyzyjne dzia³anie w obronie konwoju, chêtnie oferujê Wam 1 250 000 kredytów. Mam nadziejê, ¿e zdajecie sobie sprawê, ¿e to te¿ pieni¹dze za milczenie, by upewniæ siê, ¿e nikomu nie powiecie. Absolutnie nikomu. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D14_ans30			= (Nastêpne)

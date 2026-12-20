@@ -8,55 +8,55 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_15c_01a=Jump into any portal.
-#L_Quest_15c_01b=To heighten the hyper spring effect, you have to jump into any portal.
-#L_Quest_15c_02a=Destroy dockyards and warehouses.
-#L_Quest_15c_02b=You have been detected, and all system defenders have been alerted. All you can do now is destroy dockyards and warehouses.
-#L_Quest_15c_03a=Wait for Trump.
-#L_Quest_15c_03b=Wait for Trump to join you.
-#L_Quest_15c_04a=Check up NESF intelligence data.
-#L_Quest_15c_04b=Taking advantage of being unnoticed, recon the system to check up the NESF intelligence data.
-#L_Quest_15c_05a=Get to Trump rendezvous point.
-#L_Quest_15c_05b=Get to the rendezvous point and wait for a chance to contact Admiral Trump.
-#L_Quest_15c_06a=Destroy MSF ships.
-#L_Quest_15c_06b=Make the most of the situation and help Hader and Trump eliminate each other. Then the system will be yours to take.
-#L_Quest_15c_07a=Head for the habitat.
-#L_Quest_15c_07b=Approach the habitat to use the hyper catapult.
+#L_Quest_15c_01a			= Wskocz w dowolny portal.
+#L_Quest_15c_01b			= Aby wzmocniæ efekt hiper sprê¿yny, musisz wskoczyæ w dowolny portal.
+#L_Quest_15c_02a			= Zniszcz stocznie i magazyny.
+#L_Quest_15c_02b			= Zosta³eœ wykryty, a wszyscy obroñcy systemu zostali ostrze¿eni. Wszystko, co mo¿esz teraz zrobiæ, to zniszczyæ stocznie i magazyny.
+#L_Quest_15c_03a			= Poczekaj na Trumpa.
+#L_Quest_15c_03b			= Poczekaj, a¿ Trump do³¹czy do Ciebie.
+#L_Quest_15c_04a			= SprawdŸ dane wywiadowcze NESF.
+#L_Quest_15c_04b			= Wykorzystuj¹c niezauwa¿enie, zwiadowczo zbadaj system, aby sprawdziæ dane wywiadowcze NESF.
+#L_Quest_15c_05a			= Dotrzyj do punktu zbiórki Trumpa.
+#L_Quest_15c_05b			= Dotrzyj do punktu zbiórki i poczekaj na okazjê, by skontaktowaæ siê z admira³em Trumpem.
+#L_Quest_15c_06a			= Zniszcz statki MSF.
+#L_Quest_15c_06b			= Make the most of the situation and help Hader and Trump eliminate each other. Then the system will be yours to take.
+#L_Quest_15c_07a			= Udaj siê do siedliska.
+#L_Quest_15c_07b			= Zbli¿ siê do siedliska, aby u¿yæ hiperkatapulty.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Alexandra_01=I've enabled cloaking. We should get all fighters without cloaking devices into the hangar.
-#L_Sedoy_01=Hey, but that will leave us uncovered!
-#L_Kalem_01=What use is cover, if we're shown on every scanner?
+#L_Alexandra_01			= Ba³wany, ufa³em Wam!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Kalem_01			= To bêdzie trudne do ogarniêcia.
 
-#L_vks_01=Central, we're on the spot. Nothing here, could be another ghost.
-#L_disp_01=Got you. Return to your patrol route.
+#L_vks_01			= Uwaga, konwoju handlowym, stañ i przygotuj siê do sprawdzenia.
+#L_disp_01			= Wys³ano wsparcie, utrzymuj pozycjê.
 
-#L_Alexandra_02=Scanning.
+#L_Alexandra_02			= Postaram siê nam zapewniæ posi³ki, ale nie liczy³bym na nic powa¿nego.
 
-#L_Heder_01=It is done. Proceed to the second stage of the operation.
-#L_Heder_02=Great! Proceed to the second stage of the operation.
-#L_Heder_03=Damn, it's not what we need, but it will do. Proceed to the second stage of the operation.
-#L_Heder_04=Curses! Worthless dolts, you couldn't perform a simple task! Just you wait, Trump, we'll meet again, I swear.
-#L_Heder_05=Curses! Worthless dolts, you couldn't perform a simple task!
+#L_Heder_01			= Indziej razie, major. Uwaga wszystkim, robota skoñczona. Wycofaæ siê.
+#L_Heder_02			= Œwietnie! Proceed to the second stage of the operation.
+#L_Heder_03			= Do diab³a z tym! Wycofaæ siê, mówiê!
+#L_Heder_04			= Przeklêcie! Beznadziejni duracze, nie zdo³aliœcie wykonaæ prostego zadania! Przystêpujemy do Planu Zulu!
+#L_Heder_05			= Wycofaæ siê! Natychmiast wycofaæ siê! Nie ciesz siê za wczeœnie, major. Wygra³aœ bitwê, ale przegra³eœ wojnê.
 
-#L_Heder_06=I'm under attack! Retreat!
-#L_vks_02=But admiral, what about our mission?
-#L_Heder_07=To hell with it! Proceed to the second stage of the operation.
+#L_Heder_06			= Oto ci, ³ajdaku! Cesarz ¿yczy mi³ego czasu w piekle!
+#L_vks_02			= Jesteœmy w przestrzeni neutralnej, wiêc powinieneœ zaj¹æ siê swoimi sprawami gdzie indziej. Ci handlarze podlegaj¹ sprawdzeniu.
+#L_Heder_07			= Doskonale! Uwaga wszystkim, robota skoñczona. Wycofaæ siê.
 
-#L_Tramp_01=I decided to change my ride. I hope no one objects.
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
 
-#L_Tramp_02=Defected to the enemy, Hader, huh?
-#L_Heder_08=This is a provocation! Kill them all!
+#L_Tramp_02			= Zespo³y do aborda¿u, zabezpieczyæ kluczowe punkty stacji, wyl¹dowaæ i zatrzymaæ wrogie statki.
+#L_Heder_08			= This is a provocation! Kill them all!
 
-#L_Heder_09=There you go, traitor! The emperor wishes you a great time in hell!
+#L_Heder_09			= Oto i jesteœ, zdrajco! Cesarz ¿yczy Ci mi³ego pobytu w piekle!
 
-#L_Alexandra_03=Let's get back to Eridan. There's nothing else we can do here.
-#L_Alexandra_04=Let's get back to Eridan. I'll try to summon a strike team to capture those ships.
-#L_Alexandra_05=We should get back to Eridan. Let's head for the station. I think after this massacre they won't object much to firing up the hyper catapult and sending us to whatever place we need. Naturally, I'll see to it that they input the right coordinates.
-#L_Lastochka_01=By Space, it'll take us half a year to get to Eridan from here.
-#L_Alexandra_06=I can't help you, the device is discharged.
-#L_Alexandra_07=Let's head for the station. I think after this massacre they won't object much to firing up the hyper catapult and sending us to whatever place we need. Naturally, I'll see to it that they input the right coordinates.
+#L_Alexandra_03			= Let's get back to Eridan. There's nothing else we can do here.
+#L_Alexandra_04			= Nie mogê siê bardziej zgodziæ. We don't have enough forces to fight Greys non-stop.
+#L_Alexandra_05			= Powinniœmy wróciæ do Eridan. Udaæmy siê do stacji. Myœlê, ¿e po tej rzezi nie bêd¹ zbyt sprzeciwiaæ siê uruchomieniu hiperkatapulty i wys³aniu nas w jakieœ miejsce, którego potrzebujemy. Naturalnie, zadbam o to, by wprowadzili w³aœciwe wspó³rzêdne.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Alexandra_06			= Nie mogê Ci pomóc, urz¹dzenie jest roz³adowane.
+#L_Alexandra_07			= Udajmy siê do stacji. Myœlê, ¿e po tej rzezi nie bêd¹ zbyt sprzeciwiaæ siê uruchomieniu hiperkatapulty i wys³aniu nas w jakieœ miejsce, którego potrzebujemy. Naturalnie, zadbam o to, by wprowadzili w³aœciwe wspó³rzêdne.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

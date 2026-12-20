@@ -1,0 +1,24 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20			= Nastêpnie
+#L_D1_msg30			= Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30			= Nastêpnie
+#L_D1_msg40			= W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40			= Nastêpnie
+#L_D1_ans41			= Nastêpnie
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg51			= It's stupid! To lose such an opportunity! Why, if you have a better offer...
+#L_D1_ans51			= Nastêpnie
+#L_D1_msg61			= Teraz potrzebujemy pieniêdzy, które chyba lubisz marnowaæ! Ach, do diab³a. PojedŸmy do Beta Lethera. Odwiedzê te¿  an old friend of mine in New Jerusalem 3.
+#L_D1_ans61			= (Nastêpne)

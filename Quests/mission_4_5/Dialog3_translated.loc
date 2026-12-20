@@ -1,0 +1,11 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= (Nastêpne)

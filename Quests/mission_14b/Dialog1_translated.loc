@@ -1,0 +1,23 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m14a_Kair
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?
+#L_D1_msg20			= Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20			= Nastêpnie
+#L_D1_msg30			= Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= O naprawdê? It seems Lee Imu was right after all. You're just an aggressive, but dumb half-breed. Is that what he calls you? A half-breed? Very accurate! Did you think I would come here alone? Men, attack! Take them apart!
+#L_D1_ans70			= (Nastêpne)

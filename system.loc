@@ -8,13 +8,13 @@ FILETYPE SYSTEM
 ; message boxes titles
 ;***********************************
 MBT_APPLY			= Prośba
-MBT_CONFIRMATION		= Potwierdzenie
-MBT_EXIT			= Exit
+MBT_CONFIRMATION			= Potwierdzenie
+MBT_EXIT			= Wyj¶cie
 MBT_ERROR			= Błąd
-MBT_INFORMATION 		= Informacje
+MBT_INFORMATION			= Informacje
 
 ;***********************************
 ; money format
 ;***********************************
-GAME_MONEY_FORMAT	= %d
+GAME_MONEY_FORMAT			= %d
 

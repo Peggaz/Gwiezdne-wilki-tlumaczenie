@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka2
-#L_D1_msg00=Triada without black markets and pirates? Well, I don't know! You can't imagine how much effort I needed not to burst out laughing! Partner, you owe me one!
-#L_D1_ans00=That we have rescued you from the clutches of Greys, doesn't that count anymore?
-#L_D1_msg10=Rescued, hah! You just arrived too early! Kalem and me were going to smash their clunkers and station into smithereens!
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=I highly doubt that.
-#L_D1_ans20=Nevermind, Kalem. Ternie likes to exaggerate. You'll get used to it.
-#L_D1_msg30=I'm so undervalued and not appreciated... See now, Kalem, what I have to endure among these unbridled chauvinists?
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=Joking aside, I can say that Aja was right about the problem - the new kind of pirates. She was also right about the solution - removing the organizational element and quickly. But I'm afraid the girl might get involved in another suicidal adventure.
-#L_D1_ans40=(Dalej)
-#L_D1_msg50=What has she got to lose? I doubt that Imu's father will forgive Aja for killing his son. By the way, boss, we need to replenish. Our missile room is bare as a bone.
-#L_D1_ans50=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie

@@ -8,60 +8,60 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_19c_01a=Get close to the FTU headquarters.
-#L_Quest_19c_01b=Try to get as close to the FTU headquarters as possible.
-#L_Quest_19c_02a=Get under the shelter of the station.
-#L_Quest_19c_02b=Get into the defensive perimeter, surrounding the FTU headquarters.
-#L_Quest_19c_03a=Destroy SAM.
-#L_Quest_19c_03b=The Berserks won't stop attacking, and you're not going to hold the FTU headquarters until SAM is destroyed.
-#L_Quest_19c_04a=Destroy the station.
-#L_Quest_19c_04b=Protect SAM from the grey fighters. Destroy the FTU headquarters.
-#L_Quest_19c_05a=Finish off the Berserks.
-#L_Quest_19c_05b=Kill all the remaining Berserks.
-#L_Quest_19c_06a=Destroy SAM.
-#L_Quest_19c_06b=SAM is allies' ideological leader, and you won't be able to protect the FTU headquarters until SAM has been destroyed.
+#L_Quest_19c_01a			= Zbli¿ siê do kwatery g³ównej FTU.
+#L_Quest_19c_01b			= Spróbuj zbli¿yæ siê tak blisko kwatery g³ównej FTU, jak to mo¿liwe.
+#L_Quest_19c_02a			= Get under the shelter of the station.
+#L_Quest_19c_02b			= Wdró¿ siê w perimeter obronny, otaczaj¹cy kwaterê g³ówn¹ FTU.
+#L_Quest_19c_03a			= Zniszcz SAM.
+#L_Quest_19c_03b			= Berserki nie przestan¹ atakowaæ, a ty nie bêdziesz w stanie utrzymaæ kwatery g³ównej FTU, dopóki SAM nie zostanie zniszczony.
+#L_Quest_19c_04a			= Zniszcz stacjê.
+#L_Quest_19c_04b			= Chroniæ SAM przed szarymi myœliwcami. Zniszczyæ kwaterê g³ówn¹ FTU.
+#L_Quest_19c_05a			= Wykoñcz Berserków.
+#L_Quest_19c_05b			= Zabij wszystkich pozosta³ych Berserków.
+#L_Quest_19c_06a			= Zniszcz SAM.
+#L_Quest_19c_06b			= SAM jest ideologicznym przywódc¹ sojuszników, i nie bêdziesz w stanie chroniæ kwatery g³ównej FTU, dopóki SAM nie zostanie zniszczony.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Corsair_01=Cleric? So that petty bastard is here?!
+#L_Corsair_01			= Wygl¹da na to, ¿e tego nie bêdziemy potrzebowaæ. Uwaga, wszystkie zespo³y! Ogólny alarm! Aktywowaæ zag³uszacze!
 
-#L_Alex_01=General alert!
-#L_Lastochka_01=Partner, we've lost the mothership!
-#L_Alex_02=Retreat to the station, you'll have a new one there!
-#L_Sedoy_01=What about our things?
-#L_Alex_03=You'll pick something up at the station. Now get back and fast!
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...
 
-#L_Corsair_02=Everyone remain at your positions, I'm calling for backup. If we are to fight those Greys, we might as well hit them with all we can!
+#L_Corsair_02			= Co to... Alexandra, twój przyjaciel jest szalony?
 
-#L_Alex_04=I guess it will be an unpleasant surprise for them.
-#L_Sedoy_02=Yeah, and this is an unpleasant surprise for us.
-#L_Alex_05=Attention, Constables. Your turn, guys.
+#L_Alex_04			= Przyjaciele, bardzo dziêkujê za esortê, nigdy byœmy nie dali rady bez Was. By³o dziwne, ¿e nie poczekaliœcie na mnie przy portalu. A by³em jeszcze bardziej zaskoczony, ¿e nie by³o Was w XT-41. Dok¹d poszliœcie? No, pewnie mieliœcie jakieœ sprawy do za³atwienia. W ka¿dym razie, spe³niliœcie kontrakt w pe³ni, i przelejê pieni¹dze. Mam teraz inne interesy, ale skontaktujê siê z Wami wkrótce. Powodzenia.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
+#L_Alex_05			= Co tu siê dzieje? Statki MSF, natychmiast przestañcie ognia. Dostarczamy imperialny ³adunek i to nasza esorta! Przesy³amy identyfikatory.
 
-#L_Sedoy_03=Damn, boss. Now we have to fight the whole gang!
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
 
-#L_Alex_06=No! No, dammit! Cleric, I told you to disable it!
-#L_Cleric_01=Sorry, Alex, but sometimes even I can't do anything. Sometimes.
-#L_Alex_07=This is bad, very bad... I haven't provided for it.
-#L_Lastochka_02=Nevermind, that will disperse with time.
-#L_Alex_08=Do we have that time?
+#L_Alex_06			= Czy wszystko w porz¹dku?
+#L_Cleric_01			= Przepraszam, Alex, ale czasami nawet ja nic nie mogê zrobiæ. Czasami.
+#L_Alex_07			= Dobra. Wtedy udajmy siê do docelowego celu - XT-41.
+#L_Lastochka_02			= Wiêc, ruszamy?
+#L_Alex_08			= Statki MSF, dostarczamy imperialny ³adunek i to nasza esorta! Przesy³amy identyfikatory.
 
-#L_Corsair_03=They've re-equipped warehouses into hangars. So cunning.
-#L_Uel_01=The station is our top priority.
-#L_Sedoy_04=Yeah, and meanwhile the Greys will set our tails on fire. No, boss, we need to deal with them first. Then we'll focus on the station!
+#L_Corsair_03			= Œwietnie! Come on, let's give them hell!
+#L_Uel_01			= The station is our top priority.
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
 
-#L_Corsair_04=Damn, that fleet has made it here! Attention, to everyone, protect SAM!
+#L_Corsair_04			= Damn, that fleet has made it here! Attention, to everyone, protect SAM!
 
-#L_Hero_01=This is more like it.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_Uel_02=The cargo has been reclaimed. We can proceed to the final stage of the humanity evolution plan.
-#L_Corsair_05=What the hell? What plan?!
+#L_Uel_02			= £adunek zosta³ odzyskany. Mo¿emy przejœæ do koñcowego etapu planu ewolucji ludzkoœci.
+#L_Corsair_05			= What the hell? What plan?!
 
-#L_Aia_01=By Space, where are they hiding?
-#L_Alex_09=We'll find out later. Now we need to defend the station!
+#L_Aia_01			= Nie trzeba nikogo szukaæ. Wiêc Alice, co robisz tutaj?
+#L_Alex_09			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Esorta, gdzie jesteœcie, do licha?! Szybko tutaj, nie wytrzymamy d³ugo...
 
-#L_Sedoy_05=Boss, the conductor is off the stage and the orchestra has shut up. Time to put an end to this!
+#L_Sedoy_05			= To wszystko, czego nam potrzeba. Przygotuj torpedy. Jeœli szybko nie zniszczymy fregaty, jesteœmy skazani!
 
-#L_sys_01=You fled from combat. Mission failed.
-#L_sys_02=Your main character was killed.
-#L_sys_03=Game over.
+#L_sys_01			= Uciek³eœ z walki. Misja nieudana.
+#L_sys_02			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
+#L_sys_03			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

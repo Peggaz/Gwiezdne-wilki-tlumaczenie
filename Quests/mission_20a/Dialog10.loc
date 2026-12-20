@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Corsair
-#L_D10_msg00=What the hell? What plan?!
-#L_D10_ans00=(Dalej)
-#L_D10_msg10=The plan of humanity evolution created by the Future Projects department will allow to reorganize the human society, maximize its structure efficiency, end the ongoing civil war, eliminate reasons for future wars, eradicate crime and start a new era. Thanks to the technology created before the war, the humanity will be able to live in a unified society based on collective consciousness. Each part it will be constantly connected with the rest, but will have enough personal freedom for the ability to create, the independence of thought and the desire for self-actualization.
-#L_D10_ans10=(Dalej)
-#L_D10_msg20=I knew we'd be in trouble!
-#L_D10_ans20=(Dalej)
-#L_D10_msg30=You should realize the obvious. Your disconnection prevented you from protecting a single system. How are you going to protect the entire humanity?
-#L_D10_ans30=You're quite a philosopher, aren't you?
-#L_D10_msg40=And you're hopeless in your obstinacy. I'm sorry, but personal flaws prevent you from joining the society of the future.
-#L_D10_ans40=(Dalej)
+#L_D10_msg00=Dok¹d teraz, partnerze?
+#L_D10_ans00=Nastêpnie
+#L_D10_msg10=Ach, wiêc nie masz absolutnie nic. Wyt³umaczê to tak, ¿e i kamieñ zrozumie: twoja misja to dotrzeæ do stacji handlowej, gdzie przebywa emisariusz Triady. Jego nieszczêsny ty³ek jest chroniony immunitetem dyplomatycznym, wiêc nie mo¿emy go ruszyæ. Ale! Powiesz mu o dryfuj¹cym tutaj ³adunku i obiecasz go odebraæ, jeœli zapewni ci eskortê.
+#L_D10_ans10=Nastêpnie
+#L_D10_msg20=Nie masz myœleæ, masz wykonywaæ rozkazy! Wiêc zamknij siê i weŸ siê do roboty. Zabierz eskortê z powrotem tutaj, nie kontaktuj siê z nikim, zebrañ ³adunek. Potem zlikwidujemy Triadê i wrócimy do siedziby MSF. Myœlê, ¿e jest teraz jasne. Jeœli boisz siê s³abych korporatów próbuj¹cych zemsty, nie wspomnê o tobie w raporcie, jakbyœ nigdy nie by³ w Corrino. Ale zapamiêtam, kim jesteœ i co zrobi³eœ. Rozumiesz? Wiêc jeœli zrobisz coœ g³upiego, ciê znajdê. Lepiej pod¹¿aj za planem. Teraz ruszaj.
+#L_D10_ans20=Nastêpnie
+#L_D10_msg30=Dok¹d, partnerze?
+#L_D10_ans30=(Nastêpne)
+#L_D10_msg40=OdpowiedŸ nie rozpoznana. Stacja Hapha nie odpowiada na nasze wezwania. Nie mogê zlokalizowaæ mobilnych si³ bezpieczeñstwa korporacji. ¯¹dam wiêcej danych.
+#L_D10_ans40=Nastêpnie

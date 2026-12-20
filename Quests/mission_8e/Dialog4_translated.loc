@@ -1,0 +1,12 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m7f_Dikkens
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_ans11			= Zatrzymajmy œledztwo na chwilê i poprawmy nasz status finansowy. Moj przyjaciel Alex oferuje jedno-time well-paid mission. Let's go to XT-54.

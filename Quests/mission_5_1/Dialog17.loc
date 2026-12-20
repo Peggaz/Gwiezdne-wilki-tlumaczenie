@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;USSOfficer
-#L_D17_msg00=You seem to be the ones we're expecting. I hope the cargo is safe and sound.
-#L_D17_ans00=I don't have it. I got into trouble on the way here.
-#L_D17_msg10=May I wonder what's happened to our convoy? It would also be nice to explain why the cargo is missing.
-#L_D17_ans10=Your convoy was the source of trouble. First, your people were seriously past the deadline. Then they left us unprotected. Finally, it turned out they had been working along with pirates.
-#L_D17_msg20=All our employees are carefully selected and thoroughly trained. Cooperation with pirates is out of the question. Thus, I have to ask you once again: what's happened to our convoy?
-#L_D17_ans20=They forced us to follow them to a pirate base, where they remained. So I have no idea what happened to them next. As for "out of the question", here's a recording of a conversation with your employees. I'm sure you'll find it very informative.
+;USSBiuror
+#L_D17_msg00=Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00=O, nic cennego, panie oficerze. Tylko artyku³y piœmiennicze i inne biurowe œmieci. Mam to dostarczyæ na stacjê Taihon.
+#L_D17_msg10=No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10=(Nastêpne)
+#L_D17_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20=(Nastêpne)

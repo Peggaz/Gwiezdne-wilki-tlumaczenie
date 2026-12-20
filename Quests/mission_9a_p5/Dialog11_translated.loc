@@ -1,0 +1,25 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D11_msg00			= Dok¹d teraz, partnerze?
+#L_D11_ans00			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D11_msg10			= Proszê chwileczkê.
+#L_D11_ans10			= Nastêpnie
+#L_D11_msg20			= Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20			= Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D11_msg30			= S³ucham.
+#L_D11_ans30			= Jakbym mia³ wybór. Oczywiœcie, zgadzam siê...
+#L_D11_msg40			= Masz wybór, nie zmuszê ciê. Ale twoja odmowa uczyni³aby nasz¹ dalsz¹ wspó³pracê niemo¿liw¹. Zadanie nie jest ³atwe, ale uznasz je za akceptowalne od strony moralnej, jeœli ci zale¿y. Wszystkie szczegó³y otrzymasz w wiadomoœci, a taktyka nale¿y do ciebie. Teraz proszê mnie wymówiæ, jestem bardzo zajêty.
+#L_D11_ans40			= (Nastêpne)
+#L_D11_msg50			= Partnerze, zmieniamy strony polityczne jak rêkawiczki.
+#L_D11_ans50			= O, oszczêdŸ mój jad. Zostalibyœmy tutaj zabici. Albo, bardziej prawdopodobne, zostalibyœmy zabici w nastêpnej misji Vipra.
+#L_D11_msg60			= Gdyby moja ciotka by³a facetem, by³aby moim wujkiem. Co chc¹ od nas kochacze kwiatów?
+#L_D11_ans60			= Etykietujesz ka¿dego, kogo spotykasz?
+#L_D11_msg70			= Ja nie, inni tak. MSF to grube czaszki, NESF to kochacze kwiatów, USS to kuglarze. Tylko InoCo i Triada nie maj¹ jeszcze etykiet.
+#L_D11_ans70			= Œwietnie...
+#L_D11_msg80			= Ale to wygodne. Wiêc czego chc¹, partnerze? Albo czy mnie wyprowadzasz w pole?
+#L_D11_ans80			= (Nastêpne)

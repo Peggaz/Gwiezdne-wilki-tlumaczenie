@@ -8,86 +8,86 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_12c_01a=Meet with Alexandra Sukhova.
-#L_Quest_12c_01b=Alexandra's department has been searching for grey ships for some time. Perhaps, she managed to locate the gang's base. Alexandra will await you in the Cadi system.
-#L_Quest_12c_02a=Get to Al-Trabon.
-#L_Quest_12c_02b=You need to get to Al-Trabon to lead the refugee convoy.
-#L_Quest_12c_03a=Get to Al-Zed.
-#L_Quest_12c_03b=You need to get to Al-Zed.
-#L_Quest_12c_04a=Get to the portal in Al-Zed.
-#L_Quest_12c_04b=Get to the portal in Al-Zed. The patrol promised to help you enter the system without too much noise.
-#L_Quest_12c_05a=Rendezvous with the transports.
-#L_Quest_12c_05b=Rendezvous with the refugee transports by the Jordan Warehouses.
-#L_Quest_12c_06a=Escort the transports.
-#L_Quest_12c_06b=Escort the transports to XT-93. You can't afford to lose a single ship!
-#L_Quest_12c_07a=Wait until Aja Shumova arrives.
-#L_Quest_12c_07b=The mission is accomplished and the refugees are safe. Wait until Aja Shumova arrives to hand them over to her.
+#L_Quest_12c_01a			= Spotkaj siê z Alexandr¹ Sukhov¹.
+#L_Quest_12c_01b			= Dzia³ Alexandra poszukuje szarych statków od jakiegoœ czasu. Mo¿e jej siê uda³o zlokalizowaæ bazê gangu. Alexandra bêdzie na Ciebie czekaæ w systemie Cadi.
+#L_Quest_12c_02a			= Dotrzyj do Al-Trabon.
+#L_Quest_12c_02b			= Musisz dotrzeæ do Al-Trabon, aby poprowadziæ konwój uchodŸców.
+#L_Quest_12c_03a			= Dotrzyj do Al-Zed.
+#L_Quest_12c_03b			= Musisz dotrzeæ do Al-Zed.
+#L_Quest_12c_04a			= Dotrzyj do portala w Al-Zed.
+#L_Quest_12c_04b			= Dotrzyj do portala w Al-Zed. Patrol obieca³ pomóc Ci wejœæ do systemu bez wiêkszego ha³asu.
+#L_Quest_12c_05a			= Rendezvous z transporterami.
+#L_Quest_12c_05b			= Randezvous z transporterami uchodŸców przy Magazynach Jordan.
+#L_Quest_12c_06a			= Esortuj transportery.
+#L_Quest_12c_06b			= Esortuj transportery do XT-93. Nie mo¿esz sobie pozwoliæ na utratê ani jednego statku!
+#L_Quest_12c_07a			= Poczekaj, a¿ Aja Shumova przybêdzie.
+#L_Quest_12c_07b			= Misja zakoñczona i uchodŸcy s¹ bezpieczni. Poczekaj, a¿ Aja Shumova przybêdzie, aby przekazaæ jej ich opiekê.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=Boss, I looked through the news and contacted a few guys from the mercenary brotherhood. I'd like to say we have a difficult mission to accomplish. Not only Al-Trabon is full of thick skulls that have the Al-Zed portal under control, but they even got a cruiser and a couple MSF special units. It will be one hell of a fight.
-#L_Hero_01=Greyhair, remember at least one day when it was easy for us. We'll improvise. If the worst comes to the worst, we have torpedoes.
-#L_Sedoy_02=Those toys are only good against large targets. Besides, one will have to get close to hit one. Fighters are much more dangerous.
-#L_Che_01=Torpedoes, hah! Amigos, you won't even get as close as a line of sight to a large target. This requires a more subtle approach.
-#L_Hero_02=Let's see how it turns out on the spot. There's such thing as luck.
-#L_Sedoy_03=There probably is, boss, there probably is... All right, I'm out.
+#L_Sedoy_01			= Szefu, przejrza³em wiadomoœci i skontaktowa³em siê z kilkoma facetami z braterstwa najemników. Chcia³bym powiedzieæ, ¿e mamy trudn¹ misjê do wykonania. Nie tylko Al-Trabon jest pe³en grubych czaszek, które maj¹ kontrolê nad porta³em Al-Zed, ale zdobyli nawet kr¹¿ownik i kilka jednostek specjalnych MSF. To bêdzie piekielna walka.
+#L_Hero_01			= Siwy, pamiêtaj choæ jeden dzieñ, kiedy by³o nam ³atwo. Zimprowizujemy. Jeœli najgorsze nadejdzie, mamy torpedy.
+#L_Sedoy_02			= Te zabawki s¹ dobre tylko przeciwko du¿ym celom. Poza tym, trzeba siê zbli¿yæ, aby trafiæ. Myœliwce s¹ znacznie niebezpieczniejsze.
+#L_Che_01			= Torpedy, ha! Przyjaciele, nie zbli¿ycie siê nawet na liniê wzroku do du¿ego celu. To wymaga bardziej subtelnego podejœcia.
+#L_Hero_02			= Zobaczymy, jak to siê potoczy na miejscu. Jest coœ takiego jak szczêœcie.
+#L_Sedoy_03			= Prawdopodobnie jest, szefu, prawdopodobnie jest... Dobra, wychodzê.
 
-#L_patrol_01=General alert! Intruders!
+#L_patrol_01			= Ogólny alarm! Intruzi!
 
-#L_Sedoy_04=Aren't you a subtle one, boss!
-#L_Hero_03=They wouldn't let us pass through the portal anyway. It makes no difference to fight now or later. We need to reach Al-Zed, so let's focus on that.
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
+#L_Hero_03			= Nieprawda, nie wpuœciliby nas przez portal. Nie ma ró¿nicy, czy walczymy teraz, czy póŸniej. Musimy dotrzeæ do Al-Zed, wiêc skupmy siê na tym.
 
-#L_Hero_04=We'll jump first to recon. You jump in half a minute.
-#L_liner_01=Got you. Good luck to you!
-#L_Hero_05=Good luck to all of us. Otherwise we might not survive this scrape.
+#L_Hero_04			= Skoczymy pierwszy na rozpoznanie. Ty skoczysz za pó³ minuty.
+#L_liner_01			= Mieliœmy umowê, by zabraæ wszystkich!
+#L_Hero_05			= Powodzenia dla nas wszystkich. W przeciwnym razie mo¿emy nie prze¿yæ tej œciemy.
 
-#L_Hero_06=Attention, transports, start moving to the XT-81 portal! We'll clear the way!
+#L_Hero_06			= Uwaga, transportery, zaczynajcie siê przesuwaæ do portala XT-81! My wyczyœcimy drogê!
 
-#L_liner_02=We're at the portal, awaiting orders.
-#L_Hero_07=Jump, we'll catch up!
+#L_liner_02			= Jesteœmy przy portalu, czekamy na rozkazy.
+#L_Hero_07			= Skacz, my nad¹¿ymy!
 
-#L_Sedoy_05=Boss, we should stay away from them!
+#L_Sedoy_05			= Szefu, powinniœmy trzymaæ siê z dala od nich!
 
-#L_Sedoy_06=That was quite a fight!
-#L_Che_02=Amigos, you're scaring me. I don't have enough paint to draw a mark of such a leviathan on my ship!
-#L_Hero_08=That's more like it! Now let's leave for XT-81.
+#L_Sedoy_06			= To by³a doœæ walka!
+#L_Che_02			= Przyjaciele, straszacie mnie. Nie mam wystarczaj¹co farby, aby narysowaæ znak takiego lewiatana na swoim statku!
+#L_Hero_08			= £adunek jest bezpieczny, ale wpad³em w k³opoty w drodze tutaj.
 
-#L_patrol_02=Moscow, we're in deep trouble. Mayday!
-#L_vks_01=Affirmative, moving on to your location.
-#L_Sedoy_07=Now that is truly bad.
-#L_Hero_09=Stay focused and cover the transports!
+#L_patrol_02			= Moskwa, jesteœmy w g³êbokiej szale. Mayday!
+#L_vks_01			= Potwierdzone, ruszamy na Twoj¹ lokalizacjê.
+#L_Sedoy_07			= To jest naprawdê Ÿle.
+#L_Hero_09			= Trzymajcie siê i przykrywajcie transportery!
 
-#L_patrol_03=General alert! We have visitors!
+#L_patrol_03			= Ogólny alarm! Mamy goœci!
 
-#L_patrol_04=That's it, I've kept my word. Get lost and don't let me notice you. If you return, I'll put everyone on alert. I hope I've made myself clear. Over and out.
+#L_patrol_04			= To ju¿, dotrzyma³em s³owa. Wypadzaj i niech mnie nie zauwa¿ycie. Jeœli wrócicie, postawiê wszystkich w alertcie. Mam nadziejê, ¿e da³em siê zrozumieæ. Koniec ³¹cznoœci.
 
-#L_Hero_10=Head for the next portal, we'll cover you.
+#L_Hero_10			= Udajcie siê do nastêpnego portala, my Was przykryjemy.
 
-#L_Sedoy_08=Boss, we have a problem. There's a team of fighters approaching from XT-86.
-#L_Hero_11=Have we time to leave?
-#L_Sedoy_09=We can try.
-#L_Hero_12=Then let's hit it.
+#L_Sedoy_08			= Szefu, mamy problem. Zbli¿a siê zespó³ myœliwców z XT-86.
+#L_Hero_11			= Mamy czas, aby wyjechaæ?
+#L_Sedoy_09			= Mo¿emy spróbowaæ.
+#L_Hero_12			= Nie wiem. Stacja powinna byæ w pobli¿u. Piraci nie wlecieliby z nami przez ca³y system, ryzykuj¹c spotkanie z patrolem.
 
-#L_Hero_13=Everyone all right? Fine! A change of tactics: follow us closely after you've passed the portal. Got it? Ok, let's jump to XT-41.
+#L_Hero_13			= Wszyscy w porz¹dku? Dobra! Zmiana taktyki: pod¹¿ajcie za nami blisko po przejœciu przez portal. Rozumiecie? Dobra, skaczemy do XT-41.
 
-#L_Sedoy_10=So far so good, boss. Let's try to keep it this way.
+#L_Sedoy_10			= Na razie dobrze, szefu. Spróbujmy tak pozostaæ.
 
-#L_patrol_05=General alert! Refugees!
+#L_patrol_05			= Ogólny alarm! UchodŸcy!
 
-#L_patrol_06=I have a visual of refugees! General alert!
+#L_patrol_06			= Mam wzrokowy kontakt z uchodŸcami! Ogólny alarm!
 
-#L_Hero_14=Damn, it's bad. They had time to put the whole system on alert.
-#L_Alexandra_02=I'll try to get us a reinforcement, but I wouldn't hope for anything serious.
-#L_Hero_15=We can use any help now.
+#L_Hero_14			= Kurwa, to Ÿle. Mieli czas, aby postawiæ ca³y system w alertcie.
+#L_Alexandra_02			= Postaram siê nam zapewniæ posi³ki, ale nie liczy³bym na nic powa¿nego.
+#L_Hero_15			= Mo¿emy teraz u¿yæ jakiejkolwiek pomocy.
 
-#L_triada_01=Aja sent us. Hurry up!
-#L_Hero_16=Transports, get into the portal.
+#L_triada_01			= Aja nas wys³a³a. Spieszcie siê!
+#L_Hero_16			= Transportery, wejdŸcie do portala.
 
-#L_Che_03=Yahoo! One hell of a flight that was, amigos!
+#L_Che_03			= Yahoo! Piekielny lot to by³, przyjaciele!
 
-#L_liner_03=We're under attack! Mayday! Where's our escort?! No!
-#L_Alexandra_01=You bastards, I trusted you!
-#L_sys_01=You can't accomplish this mission with a negative standing with Triada.
+#L_liner_03			= Jesteœmy zaatakowani! Mayday! Gdzie nasza esorta?! Nie!
+#L_Alexandra_01			= Ba³wany, ufa³em Wam!
+#L_sys_01			= Nie mo¿esz spe³niæ tej misji z negatywn¹ pozycj¹ z Triad¹.
 
-#L_sys_02=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_02			= To by³ Twój najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

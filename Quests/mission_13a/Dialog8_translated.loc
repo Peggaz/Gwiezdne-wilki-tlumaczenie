@@ -1,0 +1,13 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D8_msg00			= Koniec, szefu. Nie mamy ju¿ bazy, co oznacza, ¿e nie mo¿emy przykryæ ty³ów. Sugerujê, ¿ebyœmy wrócili do XT-23 i poszukali pomocy.
+#L_D8_ans00			= Nie mamy czasu na gadanie. Spróbujemy podejœæ bli¿ej do najskuteczniejszego zasiêgu ognia niezauwa¿eni.
+#L_D8_msg10			= Uwaga, wykryto statki wroga! Przesy³am dane!
+#L_D8_ans10			= (Nastêpne)
+#L_D8_msg20			= To wszystko. Nie mamy ju¿ wyboru.
+#L_D8_ans20			= (Nastêpne)

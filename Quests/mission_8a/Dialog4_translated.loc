@@ -1,0 +1,10 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D4_msg00			= Ona jest tak¹ g³upk¹. Prawdopodobnie dosta³a trucizny do mózgu lub coœ. Co dalej, partnerze?
+#L_D4_ans00			= Siwy, wspomnia³eœ o Rynku Najemnikow w Cassily. Pojedziemy tam. Mo¿na te¿ coœ znaleŸæ something out about those fighter remains we've found.
+#L_D4_ans01			= Zatrzymajmy œledztwo na chwilê i poprawmy nasz status finansowy. Moj przyjaciel Alex oferuje jedno-time well-paid mission. Let's go to XT-54.

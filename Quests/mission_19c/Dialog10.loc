@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Uel
-#L_D10_msg00=You're making a mistake. My imperatives imply the top-priority desire for the wellbeing of the human race in general and the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
-#L_D10_ans00=I think I've heard this before.
-#L_D10_msg10=It's a pity that you prefer to remain deaf to reason. But you can't stop the progress.
-#L_D10_ans10=(Dalej)
+#L_D10_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D10_ans00=Nie mieliœmy szczêœcia z MSF, wiêc spróbujemy Triady. Musimy dostaæ siê do Candeli.
+#L_D10_msg10=Ach, wiêc nie masz absolutnie nic. Wyt³umaczê to tak, ¿e i kamieñ zrozumie: twoja misja to dotrzeæ do stacji handlowej, gdzie przebywa emisariusz Triady. Jego nieszczêsny ty³ek jest chroniony immunitetem dyplomatycznym, wiêc nie mo¿emy go ruszyæ. Ale! Powiesz mu o dryfuj¹cym tutaj ³adunku i obiecasz go odebraæ, jeœli zapewni ci eskortê.
+#L_D10_ans10=Nastêpnie

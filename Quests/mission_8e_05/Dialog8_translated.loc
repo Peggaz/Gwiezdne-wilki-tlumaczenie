@@ -1,0 +1,9 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D8_msg00			= Oho! That was quite impressive! It's a pity we can't buy at InoCo stations anymore. Dok¹d teraz, szefu?
+#L_D8_ans00			= Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.

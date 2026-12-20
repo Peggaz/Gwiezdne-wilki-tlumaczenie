@@ -1,0 +1,19 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksAce
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_ans02			= To daleka droga, a nasz sprzêt to prawdziwy œmieæ. Lepiej go zmienimy zanim trouble zapuka do drzwi.t the cockpit. As I've already mentioned, my friend Alex is offering a good one-time contract. Let's visit him in XT-54. Besides, it's not far from here.
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg12			= Why do you even care about those rebels?
+#L_D5_ans12			= Just business, officer. You've scanned by cargo bay and can see what I'm carrying. They are willing to pay for it, and I'm willing to share.
+#L_D5_msg22			= Podzia³?.. No dobra, przyda³aby siê kasa... Dobrze, zabiorê ciê do portalu Al-Zed za 50 000 kredytów.
+#L_D5_ans22			= How much?! Miejcie you all cracked here? This price is not reasonable. Do I make myself clear?
+#L_D5_ans23			= I can see you are not to be trifled with. All right, I agree.
+#L_D5_msg33			= Zostañ prosto za mn¹ i trzymaj zamkniête pyszczki. Ja sam porozmawiam ze stra¿nikami portalu.
+#L_D5_ans33			= Jasne, panie oficerze.

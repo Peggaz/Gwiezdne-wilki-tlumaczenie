@@ -1,0 +1,11 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D11_msg00			= Staje siê coraz lepiej, partnerze! Co teraz?
+#L_D11_ans00			= Dowiedzmy siê, co sta³o siê z moimi statkami w Beta Lethera 1.
+#L_D11_msg10			= Dobrze. Ale najpierw powinniœmy odwiedziæ mojego przyjaciela w New Jerusalem 3. Jest po drodze.
+#L_D11_ans10			= (Nastêpne)

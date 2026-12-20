@@ -8,48 +8,48 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_15e_01a=Get neurochips back.
-#L_Quest_15e_01b=Get neurochip containers back from the FTU headquarters. The latter will probably have to be destroyed or you won't be able to reach the containers.
-#L_Quest_15e_02a=Eliminate Berserks.
-#L_Quest_15e_02b=Eliminate all Berserks and protect the FTU headquarters. If Berserks destroy the station, SAM will get neurochip containers and you won't be able to destroy it.
-#L_Quest_15e_03a=Destroy the hangar station.
-#L_Quest_15e_03b=One of the hangar stations is jamming SAM's communications. You need to locate and destroy it.
+#L_Quest_15e_01a			= Get neurochips back.
+#L_Quest_15e_01b			= Odbuduj kontenery neurochipów z siedziby FTU. Prawdopodobnie bêdzie trzeba j¹ zniszczyæ, inaczej nie bêdziesz móg³ dotrzeæ do kontenerów.
+#L_Quest_15e_02a			= Wyeliminuj Berserków.
+#L_Quest_15e_02b			= Wyeliminuj wszystkich Berserków i chroniæ siedzibê FTU. Jeœli Berserki zniszcz¹ stacjê, SAM dostaæ neurochip kontenery i nie bêdziesz móg³ zniszczyæ go.
+#L_Quest_15e_03a			= Zniszcz stacjê hangarow¹.
+#L_Quest_15e_03b			= Jedna ze stacji hangarowych zak³óca ³¹cznoœæ SAM. Musisz j¹ zlokalizowaæ i zniszczyæ.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Yana_01=So what will it be?!
+#L_Yana_01			= Nie mam sygna³ów z kapsu³y ratunkowej transportera.
 
-#L_Yana_02=Why did they do it? Why?!
-#L_Hero_01=They had principles of their own. What's on the scanner?
-#L_Yana_03=Many fighters are closing in on us! So many!
+#L_Yana_02			= Dok¹d powinniœmy iœæ teraz?
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Yana_03			= A my nic nie zrobiliœmy!
 
-#L_Yana_04=I think I know where they are departing from! I'll mark it on the map! It seems there are hangars of sort, camouflaged as warehouses.
-#L_Hero_02=More trouble. SAM, can you provide backup?
-#L_UelD_01=Negative. One of the hangar stations is jamming my communications.
-#L_Yana_05=Too bad. I'm detecting a multitude of ships by the FTU HQ, including large units. We can't handle them on our own!
+#L_Yana_04			= Myœlê, ¿e wiem, sk¹d odlatuj¹! Zaznaczê to na mapie! Wydaje siê, ¿e tam s¹ rodzaj hangarów, kamufliowanych jako magazyny.
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_UelD_01			= Negatyw. Jedna ze stacji hangarowych zak³óca moj¹ ³¹cznoœæ.
+#L_Yana_05			= Szkoda. Wykrywam mnóstwo statków przy kwaterze g³ównej FTU, w tym du¿e jednostki. Nie damy rady sami!
 
-#L_Hero_03=SAM, what's the status? Is you comm channel all right?
-#L_UelD_02=Negative. The signal is still getting jammed.
-#L_Hero_04=Damn! Charge the target!
+#L_Hero_03			= O, ju¿.
+#L_UelD_02			= Negatyw. Sygna³ jest nadal zak³ócany.
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
 
-#L_Hero_05=SAM, communications?
-#L_UelD_03=Affirmative. Backup sent.
-#L_Hero_06=Right on time. So, Jana, shall we finish the job?
+#L_Hero_05			= Dlaczego nie pomog³eœ, gdy grozili mi? Myœla³em, ¿e pracujemy razem.
+#L_UelD_03			= Twierdz¹ce. Posi³ki wys³ane.
+#L_Hero_06			= Uwa¿aæ! Za tob¹!
 
-#L_UelD_04=Primary goal accomplished. Initiating hyper jump.
+#L_UelD_04			= G³ówny cel osi¹gniêty. Inicjowanie skoku hiper.
 
-#L_Sedoy_01=This should answer your question, boss.
-#L_Alex_01=Let's retreat to the station! Now!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
 
-#L_Alex_02=We can't let them have neurochips!
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
 
-#L_Alex_03=Here are the control codes of one of the cruisers. Come on, friend, let's give the tincans hell!
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...
 
-#L_Alex_04=Why you bastards! They have just destroyed the camouflaged hangar! Our forces have been reduced!
-#L_Alex_05=Damn! The second hangar was launched into eternity!
-#L_Alex_06=That's it, buddy. No more backups for us.
+#L_Alex_04			= Przyjaciele, bardzo dziêkujê za esortê, nigdy byœmy nie dali rady bez Was. By³o dziwne, ¿e nie poczekaliœcie na mnie przy portalu. A by³em jeszcze bardziej zaskoczony, ¿e nie by³o Was w XT-41. Dok¹d poszliœcie? No, pewnie mieliœcie jakieœ sprawy do za³atwienia. W ka¿dym razie, spe³niliœcie kontrakt w pe³ni, i przelejê pieni¹dze. Mam teraz inne interesy, ale skontaktujê siê z Wami wkrótce. Powodzenia.
+#L_Alex_05			= Co tu siê dzieje? Statki MSF, natychmiast przestañcie ognia. Dostarczamy imperialny ³adunek i to nasza esorta! Przesy³amy identyfikatory.
+#L_Alex_06			= Czy wszystko w porz¹dku?
 
-#L_sys_01=Main character died.
-#L_sys_02=Game over.
-#L_sys_03=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= G³ówny bohater nie ¿yje.
+#L_sys_02			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
+#L_sys_03			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

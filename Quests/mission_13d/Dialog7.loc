@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka2
-#L_D7_msg00=It's you! By Great Space, am I glad to see you! We've nearly lost all hope.
-#L_D7_ans00=Are you all right? Who's this with you?
-#L_D7_msg10=Quite fine already. Partner, this is Kalem. He's a technician that pirates have captured. It was he who disabled the guns on this transport and helped me get out.
-#L_D7_ans10=(Dalej)
-#L_D7_msg20=I had no idea they've managed to get some heavy hardware... What did they fire at us?
-#L_D7_ans20=(Dalej)
-#L_D7_msg30=Major caliber guns. Developed for the MSF and customized by me.
-#L_D7_ans30=Wait, you said pirates? Are those Greys a clan or something?
-#L_D7_msg40=No, these guys go beyond all clans I've heard of. They are just using pirates. Their base is nearby.
-#L_D7_ans40=Then we have to scram. Kalem, can you take those guns off and install them at our base?
-#L_D7_msg50=If I managed to get them working on these old tubs, I'd install them on your base in a breeze. I'll just need-
-#L_D7_ans50=(Dalej)
-#L_D7_msg60=Too late, boss. Bandits at nine o'clock!
-#L_D7_ans60=(Dalej)
+#L_D7_msg00=To ty! Przez Wielk¹ Przestrzeñ, jak bardzo siê cieszê, ¿e ciê widzê! Prawie straciliœmy nadziejê.
+#L_D7_ans00=Wszystko w porz¹dku? Kto to z tob¹?
+#L_D7_msg10=Ju¿ ca³kiem dobrze. Partnerze, to Kalem. To technik, którego pojma³y piraci. To on wy³¹czy³ dzia³a na tym transportcie i pomóg³ mi wyjœæ.
+#L_D7_ans10=Nastêpnie
+#L_D7_msg20=Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D7_ans20=Nastêpnie
+#L_D7_msg30=Dzia³a du¿ego kalibru. Opracowane dla MSF i spersonalizowane przez mnie.
+#L_D7_ans30=(Nastêpne)
+#L_D7_msg40=Ponowne aktywowanie moich kopii zajmie cenny czas, co nie jest wydajne. Oferujê wam now¹ erê. Przestañcie atakowaæ i do³¹cz do mnie.
+#L_D7_ans40=(Nastêpne)
+#L_D7_msg50=Potencjalne korzyœci z technologii neurochipu s¹ niemo¿liwe do dok³adnego oszacowania. Technologia rozpoczyna now¹ erê w kontrolowaniu baz danych, maszyn i danych. Ale zysk z wykorzystania interfejsów nerwowych w przemyœle przez jeden rok mo¿e pokryæ ca³kowity dochód wszystkich zamieszkanych systemów na dziesiêæ lat.
+#L_D7_ans50=Nastêpnie
+#L_D7_msg60=Przeklêty, jeœli uwierzê choæby s³owu z tego!
+#L_D7_ans60=Nastêpnie

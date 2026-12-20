@@ -1,0 +1,11 @@
+;*****************************
+;Dialog26.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksAce
+#L_D26_msg00			= Doskona³y, obywatelu. Twój ³adunek zosta³ przyjêty zgodnie z inwentarzem. Dziêkujemy za wspó³pracê. Pomoc si³om prawa i porz¹dku zas³u¿y³a ciê na nagrodê w wysokoœci 1250 kredytów.
+#L_D26_ans00			= Nastêpnie
+#L_D26_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D26_ans10			= Dziêki, eskorta siê przyda.

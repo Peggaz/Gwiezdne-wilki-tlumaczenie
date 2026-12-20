@@ -1,0 +1,25 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alex
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= I'm the same Alex Koshevoy you had traveled around the Outer Worlds with before you decided to change a cockpit to an office on some ball of dust. But I'm not into trade anymore. Prowadzê organizacjê, która chroni handlarzy zarówno prawnie, jak i fizycznie. Pierwsze zapewnia FTU, drugie realizuje nasza flota bojowa - szare myœliwce, które ju¿ spotkaliœcie. Zanim mnie zapytacie, nie, nie mam nic wspólnego z uprowadzeniem Ternie ani incydentem z waszym konwojem.
+#L_D3_ans10			= A co masz do tego? Dlaczego dowiadujê siê o twoim hobby sk³adania floty bojowej tylko teraz?
+#L_D3_msg20			= Nie próbuj byæ sarkastyczny, nie wychodzi ci to zbyt dobrze. Co do naszej organizacji i floty... Ile czasu nie by³eœ w kosmosie? Oko³o trzech lat, zgadza siê? Wiele siê zmieni³o. Berserki i obcy dawali w koœæ Œwiatom Zewnêtrznym, ale prawdziwe k³opoty começaram siê wraz z przeklêt¹ wojn¹ domow¹. Okaza³o siê, ¿e jest zbyt du¿o broni wokó³ i wystarczaj¹co ludzi chêtnych jej u¿yæ. Maklerzy w³adzy nie mieli zasobów, aby zapewniæ bezpieczeñstwo handlarzy. Mêczyliœmy cesarskich biurokratów, dyrektorów korporacji. Mówiliœmy im, ¿e Œwiaty Zewnêtrzne przestan¹ istnieæ, jeœli nie ustanowimy niezawodnych szlaków handlowych. Wiele systemów by³o ju¿ na skraju, bez niezbêdnych zasobów i sprzêtu. Biurkraci zgadzali siê, ale trzymali rêce do góry, jakby ju¿ robili co mogli. Myœlê, ¿e tylko dyrektor generalny InoCo Oliver Reynolds i patrollanci obieca³y nam rzeczywiœcie pomóc. Ale Reynolds by³ zwi¹zany przez zarz¹d dyrektorów, a wiêkszoœæ patrollantów by³a biedna jak szczury z ³adowni. Wiêc musieliœmy wyposa¿yæ flotê maj¹c¹ chroniæ handlarzy i walczyæ z piratami ca³kiem sami.
+#L_D3_ans20			= Ale dlaczego taka tajemnica? Nie robi³eœ niczego z³ego, prawda?
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= Nastêpnie
+#L_D3_msg60			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60			= Nastêpnie
+#L_D3_msg70			= Bardzo mi przykro, ale twoi piloci nie ¿yj¹... Zostali zestrzeleni przez stronników Min Imu, którzy zamordowali te¿ moich œledczych. Musieliœmy zmuszyæ niemal wszystkich agentów do pracy jak szaleni, ale znaleŸliœmy ³adunek. Jest przechowywany w centrali FTU w New Kyoto. But I have no idea what that is exactly. I only know that the emperor, Imu, Kane and someone from InoCo will kill anyone for those containers.
+#L_D3_ans70			= (Nastêpne)
+#L_D3_msg80			= Szkoda, ¿e nie chcecie zrozumieæ kluczowej zasady tworzenia konwoju - wzajemnego wsparcia. Obawiam siê, ¿e ju¿ nie jesteœcie tu mile widziani. I co teraz, panie oficerze?
+#L_D3_ans80			= (Nastêpne)

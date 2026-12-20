@@ -4,7 +4,7 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_begstvo=Niedostêpny punkt
-#L_nav_enter=Mg³awica wejœciowa
-#L_nav_04=Stacja NESF
-#L_nav_06=Baza przemytnika
+#L_nav_begstvo			= Niedostêpny punkt
+#L_nav_enter			= Mg³awica wejœciowa
+#L_nav_04			= Mg³awica
+#L_nav_06			= Magazyn piratów

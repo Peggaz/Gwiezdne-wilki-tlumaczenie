@@ -1,0 +1,23 @@
+;*****************************
+;Dialog18.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;DispetcherKFNI
+#L_D18_msg00			= Statku transportowym, natychmiast wy³¹cz silniki i leñ do bocie. Zostajesz aresztowany.
+#L_D18_ans00			= Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D18_msg10			= Próba przemytu.
+#L_D18_ans10			= Jaki przemyt? Mój ³adowniczek jest pusty!
+#L_D18_msg20			= Widzia³em, jak próbowa³eœ wyrzuciæ ³adunek! Cokolwiek to by³o, by³o to bardzo, bardzo nielegalne. Mog³y to byæ narkotyki! Wiesz, kiedy szefowie wstrzymuj¹ trzy-miesiêczne wyp³aty, wzrok patrolantów staje siê naprawdê ostry! Wiêc umiarkowana kara, powiedzmy 500 kredytów, pozwoli nam utrzymaæ prawo i zrekompensuje szkody, jakie wyrz¹dzi³eœ spo³eczeñstwu. I unikniesz k³opotów. Rozumiesz moje znaczenie?
+#L_D18_ans20			= Hmm, tak. Oto 500 kredytów. Cieszê siê, ¿e mog³em byæ, eee, pomocny i tym podobne.
+#L_D18_ans21			= Niech siê skar¿y do swojego dzia³u ksiêgowoœci. Ju¿ zap³aci³em podatki, z których siê ¿ywicie. Jeœli chodzi o narkotyki, nie b¹dŸcie œmieszni. Zosta³em zeskanowany przy wejœciu, mo¿ecie sprawdziæ logi. Wasze oskar¿enia nie s¹ warte wyczerpanej asteroidy!
+#L_D18_ans22			= Well, the reward could be better, but we need every credit now, so it's a deal.
+#L_D18_msg30			= Dobra. I mam nadziejê, ¿e szczerze skruchowa³eœ siê za swój czyn i nie spróbujesz ju¿ wiêcej przemytu. Powodzenia.
+#L_D18_ans30			= (Nastêpne)
+#L_D18_msg31			= Jeje, kolejny ociê¿aleñ. Dziœ na pewno nie mój dzieñ szczêœcia.
+#L_D18_ans31			= (Nastêpne)
+#L_D18_msg41			= To by³o nie m¹dre, szefie. Uciekajmy!
+#L_D18_ans41			= (Nastêpne)
+#L_D18_msg32			= Excellent! The parcel for Bratsk is in your cargo bay. Oh, and I hope you won't try to escape the system with it. Not that we don't trust you, but the portal guards have been warned. Good luck.
+#L_D18_ans32			= (Nastêpne)

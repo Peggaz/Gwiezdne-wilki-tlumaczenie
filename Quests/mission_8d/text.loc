@@ -8,39 +8,39 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_8d_02a=Talk to the chief of staff.
-#L_Quest_8d_02b=You must talk to the chief of staff of the MSF and persuade him into letting you into Charon.
-#L_Quest_8d_03a=Deliver the package.
-#L_Quest_8d_03b=You must deliver the package to smugglers at the Cherub Station in Charon as quickly as possible. It would be unwise to visit other stations before the package is delivered.
-#L_Quest_8d_04a=Meet with Alex.
-#L_Quest_8d_04b=Alex is staying at the Knight Templar Cathedral.
-#L_Quest_8d_05a=Deliver the pod.
-#L_Quest_8d_05b=Deliver the pod with the sleeping Cleric inside to the Placid Docks Station in Aurora.
+#L_Quest_8d_02a			= Talk to the chief of staff.
+#L_Quest_8d_02b			= You must talk to the chief of staff of the MSF and persuade him into letting you into Charon.
+#L_Quest_8d_03a			= Deliver the package.
+#L_Quest_8d_03b			= You must deliver the package to smugglers at the Cherub Station in Charon as quickly as possible. It would be unwise to visit other stations before the package is delivered.
+#L_Quest_8d_04a			= Spotkaj siê z Alexem.
+#L_Quest_8d_04b			= Alex przebywa w Katedrze Rycerzy Templariuszy.
+#L_Quest_8d_05a			= Deliver the pod.
+#L_Quest_8d_05b			= Deliver the pod with the sleeping Cleric inside to the Placid Docks Station in Aurora.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=Boss, there's only one way now: to fight our way into Charon!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_vks_01=Attention, ships, you're trespassing. Stop your engines now!
-#L_patrol_01=Easy, officer, we're in the middle of a military operation. Here's the order.
-#L_vks_02=You may pass. Good hunting, guys!
+#L_vks_01			= Uwaga, konwoju handlowym, stañ i przygotuj siê do sprawdzenia.
+#L_patrol_01			= Ogólny alarm! Intruzi!
+#L_vks_02			= Jesteœmy w przestrzeni neutralnej, wiêc powinieneœ zaj¹æ siê swoimi sprawami gdzie indziej. Ci handlarze podlegaj¹ sprawdzeniu.
 
-#L_patrol_02=All right, here we shall part. Remember about the package. It'll blow up, if you don't deliver it as soon as possible.
+#L_patrol_02			= Moskwa, jesteœmy w g³êbokiej szale. Mayday!
 
-#L_Lastochka_01=Partner, I've got an idea. Let's wait for those cherubim to dock out and tickle them with our guns.
-#L_Hero_01=Don't we have anything better to do?
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_templar_01=The trickery! The crafty designs of the unfaithful!
+#L_templar_01			= The trickery! The crafty designs of the unfaithful!
 
-#L_Alex_01=I have a feeling the MSF is going to launch an assault very soon. We must leave.
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
 
-#L_patrol_03=Stop your engines and heave aback! Now! I'll open fire without a warning!
-#L_Sedoy_02=Here it goes.
+#L_patrol_03			= Ogólny alarm! Mamy goœci!
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_templar_02=Empires will fall, chaos will fill people's hearts! Blood will be shed instead of tears, suffering will become food and drink! In that year of terrible ordeals the Knight of Light will come and show the way for the suffering. Woe betide all who oppose them!
-#L_patrol_04=Templars! Templars! We're all dead! Dead!
-#L_vks_03=Teams Alpha and Gamma, defend the station. Beta and Delta, block the Debris portal. Call in backup from Calypso. Oh, and find and shoot that panicking bastard!
-#L_Alex_02=Let's hit it, friend, while they are busy.
+#L_templar_02			= Imperia upadn¹, chaos wype³ni serca ludzi! Krew bêdzie przelewana zamiast ³ez, cierpienie stanie siê po¿ywieniem i drink! In that year of terrible ordeals the Knight of Light will come and show the way for the suffering. Woe betide all who oppose them!
+#L_patrol_04			= To ju¿, dotrzyma³em s³owa. Wypadzaj i niech mnie nie zauwa¿ycie. Jeœli wrócicie, postawiê wszystkich w alertcie. Mam nadziejê, ¿e da³em siê zrozumieæ. Koniec ³¹cznoœci.
+#L_vks_03			= Zespó³s Alpha and Gamma, defend the station. Beta and Delta, block the Debris portal. Call in backup from Calypso. Oh, and find and shoot that panicking bastard!
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
 
-#L_Alex_03=We're nearly done. Let just take Cleric to my place in Aurora and then we can rest.
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...

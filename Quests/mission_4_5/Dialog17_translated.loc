@@ -1,0 +1,26 @@
+;*****************************
+;Dialog17.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Matt
+#L_D17_msg00			= Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00			= O, nic cennego, panie oficerze. Tylko artyku³y piœmiennicze i inne biurowe œmieci. Mam to dostarczyæ na stacjê Taihon.
+#L_D17_msg10			= No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10			= (Nastêpne)
+#L_D17_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20			= (Nastêpne)
+#L_D17_msg30			= Do licha, zastanów siê nad moimi s³owami na chwilê! Twoi klienci to lokalny klan bandytów gotowy zacz¹æ produkowaæ ciê¿k¹ broñ. Aby sprzedaæ j¹ piratom! Kogo wed³ug ciebie zaatakuj¹ Ð¿ÐµÑ€Ð²Ñ‹Ð¼Ð¸? Handlarzy!
+#L_D17_ans30			= (Nastêpne)
+#L_D17_ans31			= (Nastêpne)
+#L_D17_msg40			= Do licha! Mia³em nadziejê, ¿e wys³uchasz logicznych argumentów. Mo¿esz mnie nazywaæ Heretyk. Jestem tutaj, aby dopilnowaæ, ¿e piraci nie dostan¹ ¿adnej potê¿nej broni. S³uchaj, mój bud¿et jest ograniczony, ale jestem gotów zap³aciæ ci 12500 kredytów za twój ³adunek.
+#L_D17_ans40			= (Nastêpne)
+#L_D17_msg50			= Gdybym by³ piratem, dawno by ciê rozp³ata³. Albo s¹dzisz, ¿e silniki to wszystko, co mogê wy³¹czyæ? Jeœli chodzi o cenê, twoja s³uszna decyzja uratuje tysi¹ce istnieñ i przywróci prawo i porz¹dek w systemach zagruntowanych piratami i innymi odpadkami.
+#L_D17_ans50			= (Nastêpne)
+#L_D17_msg60			= Mam transport w pobli¿u, zaznaczê jego wspó³rzêdne na mapie.
+#L_D17_ans60			= (Nastêpne)
+#L_D17_msg70			= Nie wiele, ale wystarczaj¹co, by zaskoczyæ ca³e Bezpieczeñstwo Nowego Imperium. Wydaje siê, ¿e MSF i korporacje nie s¹ najgorszymi wrogami we're going to zaanga¿owa³ siê. I described the investigation results in a message. Read it in your spare time. Now please excuse me, but I need to make sure the InoCo's cargo makes it to the destination. See you soon. Good luck.
+#L_D17_ans70			= (Nastêpne)
+#L_D17_msg41			= Do licha, szkoda. Trzymaj siê.
+#L_D17_ans41			= (Nastêpne)

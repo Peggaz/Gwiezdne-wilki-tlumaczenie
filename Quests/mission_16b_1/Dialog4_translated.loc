@@ -1,0 +1,37 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Aia
+#L_D4_msg00			= No wiêc, jeden Imu mniej. Mam nadziejê, ¿e stary ³ajdak pocierpi.
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Z jakiegoœ powodu nie czujê satysfakcji.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= No, powinnaœ. Medish by³ handlarzem niewolników, i jestem pewien, ¿e Tan wysy³a³ swoich morderców na statki cywilne. Ta córka Imu, mimo tutto narzekania, sama by³a niepokojona. Wyciska³a ostatnie soki z klanów, które jeszcze mia³y trochê uczciwoœci - krad³a ich pracê i nie pozwala³a im podnieœæ siê z biedy. Wiêc Alicja, s³usznie zrobiliœmy, ¿e uratowaliœmy ludzi przed t¹ par¹.
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg30			= Nie wiem. Myœlê, ¿e powinniœmy opuœciæ ten system, ju¿ nas tu nie chc¹. Potem powinniœmy szukaæ Imu. Ale najpierw musimy odwiedziæ Ethana w Al-Ariash. Chcia³bym zadaæ mu kilka pytañ. Przygotujcie siê do skoku.
+#L_D4_ans30			= (Nastêpne)
+#L_D4_msg40			= Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40			= (Nastêpne)
+#L_D4_msg50			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50			= (Nastêpne)
+#L_D4_msg60			= Myœlê, ¿e przechwyciliœmy pok³adowy komputer Medisha. Przeszuka³em go w poszukiwaniu ciekawych informacji i patrz, co znalaz³em: plik o nazwie "Alice Grant".
+#L_D4_ans60			= (Nastêpne)
+#L_D4_msg70			= Mów!
+#L_D4_ans70			= (Nastêpne)
+#L_D4_msg80			= Wspomina pewne imiona, system Pandora i stacjê. Znasz Felixa i Virginiê Clark? Mo¿e Marikê?
+#L_D4_ans80			= (Nastêpne)
+#L_D4_msg90			= O mój Bo¿e, Marika! Skopiuj to natychmiast na mój komputer!
+#L_D4_ans90			= (Nastêpne)
+#L_D4_msg100			= Jasne, jasne. Proszê bardzo. By³em po prostu ciekaw...
+#L_D4_ans100			= (Nastêpne)
+#L_D4_msg110			= Marika ¿yje! Wiêc ten ³ajdak j¹ uprowadzi³ i wys³a³ do jakiejœ rodziny, by mnie szanta¿owaæ. Ajo, przyjaciele! Przepraszam, ale muszê was opuœciæ. Muszê odzyskaæ moj¹ córkê. Po wszystkich tych latach, po wszystkich tych poszukiwaniach w koñcu j¹ znalaz³em. Kalem, bêdê ci winny na zawsze!
+#L_D4_ans110			= (Nastêpne)
+#L_D4_msg120			= O, to w porz¹dku, ja tylko...
+#L_D4_ans120			= (Nastêpne)
+#L_D4_msg130			= Jasne, Alicja, idŸ. Czy potrzebujesz eskorty przy okazji? Trasa do Pandora jest d³uga i niebezpieczna.
+#L_D4_ans130			= (Nastêpne)
+#L_D4_msg140			= Ajo, moja droga, czy naprawdê myœlisz, ¿e jest coœ we Wszechœwiecie, co mog³oby mnie teraz powstrzymaæ? Znowu przepraszam, ¿e was opuszczam. Do zobaczenia póŸniej!
+#L_D4_ans140			= (Nastêpne)

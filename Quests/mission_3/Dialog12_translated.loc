@@ -1,0 +1,15 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m3_Recruit
+#L_D12_msg00			= Jesteœmy Dashing Riders, najlepszym zespo³em najemników w tym sektorze. Witaj. Czego potrzebujesz? Uzbrojonej eskorty, wsparcia ogniowego?
+#L_D12_ans00			= Potrzebujê pomocy w delikatnej misji antypirackiej. Oto umowa: wystawiam siê jako przynêta i wykañczamy tych, którzy siê zainteresuj¹. I bêd¹, wierz mi. (Nastêpne) udajemy siê do statku macierzystego piratów i zabijamy resztê. Mój sojusznik bêdzie czeka³ na pok³adzie statku macierzystego.
+#L_D12_msg10			= To na pewno ryzykowne. Wyeliminowaæ klan piratów, eh? No có¿, to dobry pomys³. Dobra, pomogliœmy ci, ale bêdzie to kosztowaæ 10000 kredytów.
+#L_D12_ans10			= Hm, jest problem... Nie mam przy sobie pieniêdzy teraz.
+#L_D12_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D12_ans20			= Poczekaj, wys³uchaj mnie. Jeœli pójdzie bez zak³óceñ, twoje koszty bêd¹ minimalne. Potrojê twoj¹ nagrodê w postaci jakiegokolwiek sprzêtu znalezionego na przechwyconym statku macierzystym. Co ty na to?
+#L_D12_msg30			= No, moglibyœmy u¿yæ nowego sprzêtu. Dajcie nam trochê czasu na wyposa¿enie statków i bêdzie mo¿na ruszaæ.
+#L_D12_ans30			= Œwietnie! Spotkajmy siê w wyznaczonym miejscu, przeœlê ci wspó³rzêdne.

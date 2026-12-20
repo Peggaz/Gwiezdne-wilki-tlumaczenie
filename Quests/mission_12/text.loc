@@ -8,16 +8,16 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_12a_01a=Meet with Admiral Trump.
-#L_Quest_12a_01b=Admiral Trump might know something that will help us locate Ternie's kidnappers. Right now the admiral is in Al-Trabon.
-#L_Quest_12b_01a=Meet with Aja Shumova.
-#L_Quest_12b_01b=Aja Shumova is the head of Triada's special security department, and this corporation is well known for connections with the underworld. Aja might know about a gang on grey ships. She is currently at the Changchun Station in XT-52.
-#L_Quest_12c_01a=Meet with Alexandra Sukhova.
-#L_Quest_12c_01b=Alexandra's department has been searching for grey ships for some time now and she might know the location of that gang's base. Alexandra awaits in Cadi.
-#L_Quest_12d_01a=Meet with Cleric.
-#L_Quest_12d_01b=Alex says that InoCo has a system to determine which portals were visited by ships with known engine signatures. The corporation will hardly want to share this information, but Cleric, a hacker, can break into InoCo's server and steal the needed data. He's currently in XK-10, most likely, in trouble once again.
-#L_Quest_12e_01a=Reach XK-10.
-#L_Quest_12e_01b=InoCo has a system to determine which portals were visited by ships with known engine signatures. Considering that we have helped the corporation a lot, their Chief Administrator Whell might agree to help us locate Ternie's kidnappers. We need to reach XK-10 and contact InoCo's bosses.
+#L_Quest_12a_01a			= Spotkaj siê z admira³em Trumpem.
+#L_Quest_12a_01b			= Admira³ Trump mo¿e wiedzieæ coœ, co pomo¿e nam namierzyæ porywaczy Ternie. Aktualnie admira³ jest w Al-Trabon.
+#L_Quest_12b_01a			= Spotkaj siê z Aj¹ Schumow¹.
+#L_Quest_12b_01b			= Aja Shumova jest szefem specjalnego dzia³u bezpieczeñstwa Triady, a ta korporacja jest znana z po³¹czeñ z pó³œwiatkiem. Aja mo¿e wiedzieæ o bandzie na szarych statkach. Obecnie znajduje siê na stacji Changchun w XT-52.
+#L_Quest_12c_01a			= Spotkaj siê z Aleksandr¹ Suchow¹.
+#L_Quest_12c_01b			= Dzia³ Aleksandry poszukuje szarych statków od jakiegoœ czasu i mo¿e znaæ lokalizacjê bazy tej bandy. Aleksandra czeka w Cadi.
+#L_Quest_12d_01a			= Spotkaj siê z Klerykiem.
+#L_Quest_12d_01b			= Alex mówi, ¿e InoCo ma system do ustalania, przez jakie portale przeskoczy³y statki o znanych sygnaturach silników. Korporacja raczej nie bêdzie chcia³a udostêpniæ tych informacji, ale Kleryk, haker, mo¿e w³amaæ siê na serwer InoCo i ukraœæ potrzebne dane. Jest obecnie w XK-10, najprawdopodobniej znów w tarapatach.
+#L_Quest_12e_01a			= Dotrzyj do XK-10.
+#L_Quest_12e_01b			= InoCo ma system do ustalania, przez jakie portale przeskoczy³y statki o znanych sygnaturach silników. Bior¹c pod uwagê, ¿e pomogliœmy korporacji bardzo wiele, ich G³ówny Administrator Whell mo¿e zgodziæ siê pomóc nam namierzyæ porywaczy Ternie. Musimy dotrzeæ do XK-10 i skontaktowaæ siê z szefami InoCo.
 
 ;*****************************
 ;Speeches

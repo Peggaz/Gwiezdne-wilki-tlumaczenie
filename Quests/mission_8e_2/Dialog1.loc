@@ -5,20 +5,20 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Noise_Station
-#L_D1_msg00=Whatcha need?
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=Slippy, is that you? That's surely your style of welcoming people.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Oh, wow! I thought you, like, kicked the bucket.
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=Not on your life. Slippy, we need license plates cleared up.
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=Oh, that's easy as pie. Pay me 850 grands and become sinless like lambs again. And no haggling.
-#L_D1_ans40=All right, here you are.
-#L_D1_ans41=How much?! 850 thousand?! You're insane.
-#L_D1_msg50=So there, the roads are open to us again. Where shall we go, partner?
-#L_D1_ans50=No idea. Let's get out of this dead end for now and then see.
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_ans41=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie
 #L_D1_msg51=You're the boss. I'm here, if you change you mind.
-#L_D1_ans51=(Dalej)
+#L_D1_ans51=Nastêpnie
 #L_D1_msg61=Where shall we go now, given our license plates have been spotted?
-#L_D1_ans61=No idea. But I'll come up with something.
+#L_D1_ans61=O, to inna para butów, dziêkujê! Nie martw siê o ma³¹ nagrodê - grosz do grosza a bêdzie ³apka.

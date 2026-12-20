@@ -1,0 +1,13 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSBiuror
+#L_D16_msg00			= Stacja Taihon. Mogê ci pomóc?
+#L_D16_ans00			= Muszê skontaktowaæ siê z przedstawicielem Triady.
+#L_D16_msg10			= Proszê chwileczkê.
+#L_D16_ans10			= (Nastêpne)
+#L_D16_msg20			= Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D16_ans20			= Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.

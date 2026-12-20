@@ -1,0 +1,14 @@
+;*****************************
+;Dialog17.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D17_msg00			= Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00			= O, nic cennego, panie oficerze. Tylko artyku³y piœmiennicze i inne biurowe œmieci. Mam to dostarczyæ na stacjê Taihon.
+#L_D17_ans01			= Do licha, nie chcê k³opotów z MSF! Poddajê siê! Mam dokumenty, które Triada próbuje ukryæ przed autoridades. Zmuszono mnie do oszukiwania imperialnych stra¿ników! To nie moja wina, przysiêgam!
+#L_D17_msg10			= No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10			= (Nastêpne)
+#L_D17_msg11			= Dokumenty? To bardzo interesuj¹ce. IdŸ z nami, eskortujemy ciê do siedziby g³ównej.
+#L_D17_ans11			= (Nastêpne)

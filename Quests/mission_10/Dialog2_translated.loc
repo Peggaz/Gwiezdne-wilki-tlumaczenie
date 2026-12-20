@@ -1,0 +1,15 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D2_msg00			= Dok¹d teraz, partnerze?
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Na serio? A ja, szkoda mi tego, chcia³em siê zdrzemn¹æ. S³uchaj, szefie, nie wiem jak wy, ale od tej potyczki z Bersekami k¹piê siê w adrynalinie. Przez Wielk¹ Przestrzeñ, wziêliœmy siê tak naprzyk³ad, straciliœmy tak wielu dobrych ch³opów - wszystko po to, by wyeliminowaæ te przeklête blachy. A tu s¹ znowu, w najgorszym mo¿liwym momencie. Jeœli ta zaraza wybuchnie, ludzkoœæ mo¿na uznaæ za wymar³¹.
+#L_D2_ans10			= Takie rzeczy zdarza³y siê wiele razy, a my wci¹¿ ¿yjemy i mamy siê dobrze.
+#L_D2_msg20			= Nie rozumiesz! Kiedy my z ch³opakami wycinaliœmy te szkodniki, my-
+#L_D2_ans20			= Proszê, Siwow³osy, zajmijmy siê tym póŸniej. Nie powstrzymamy wszystkich Berseków. Ale mo¿emy ostrzec ludzi.
+#L_D2_msg30			= Nikt nie uwierzy. Dobra, szefie, rozumiem: ¿adna wielka polowanie nie bêdzie. Ach, co tam, i ja by³bym pierwszym, by ciê zniechêciæ. Jeœli czas pozwoli, póŸniej podam opis tych kie³bas.
+#L_D2_ans30			= Proszê bardzo. A teraz skupmy siê na naszych celach.

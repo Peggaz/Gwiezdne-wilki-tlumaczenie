@@ -1,0 +1,10 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D8_msg00			= Dok¹d teraz, partnerze?
+#L_D8_ans00			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D8_ans01			= No có¿, na pewno nic nie uzyskaliœmy od MSF. Myœlê, ¿e musimy siê dowiedzieæ o tych szcz¹tkach, na które trafiliœmy. Udajmy siê na Rynek Najemników w Cassily.

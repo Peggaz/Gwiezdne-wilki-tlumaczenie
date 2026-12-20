@@ -1,0 +1,15 @@
+;*****************************
+;Dialog15.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D15_msg00			= Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00			= (Nastêpne)
+#L_D15_msg10			= Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10			= Hmm, pomyœlê...
+#L_D15_msg20			= Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20			= Rozumiem twoje zdanie, ale wci¹¿ muszê odmówiæ.
+#L_D15_msg30			= No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D15_ans30			= Nastêpnie

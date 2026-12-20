@@ -1,0 +1,9 @@
+;*****************************
+;Dialog21.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D21_msg00			= Dok¹d teraz, partnerze?
+#L_D21_ans00			= Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.

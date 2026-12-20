@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Tramp
-#L_D2_msg00=So you're the man the major has told me about.
-#L_D2_ans00=Told you what?
-#L_D2_msg10=That you have a problem, but also certain potential. That's a praise to be heard from Viper. As for your problem, I know but a few rumors about Greys, and those are discrepant.
-#L_D2_ans10=(Dalej)
-#L_D2_msg20=Not much...
-#L_D2_ans20=(Dalej)
-#L_D2_msg30=True enough. But while all my scouts have to stick around here, I can't assign another ship to check the collected data. I think that if you help me with a certain problem of mine, I'll be able to help you with yours.
-#L_D2_ans30=What do you need exactly?
-#L_D2_msg40=The neighboring system, which is strategically important for the Empire, went out of control and stopped shipping us osmium-190. We had conflicts with those miners before, but they never dared stop osmium-190 shipments. This made the emperor overlook their local political intrigues.
-#L_D2_ans40=Until miners carried those intrigues too far and the Empire decided to put an end to them.
-#L_D2_msg50=Correct. These are not mere intrigues now. The newly established government of Al-Zed is negotiating with Triada about exclusive osmium trading rights. Now force is the only way get these strategically important resource deposits back. And I badly need to know the size of enemy forces and their locations. Otherwise there will be collateral damage. You, a full member of the FTU, will success where my scouts have failed.
-#L_D2_ans50=All right, we'll play spies, but please find my partner.
-#L_D2_msg60=I'm going to send out two search parties. I have an idea where to look... Oh, and here's another request, by the way. Our men in other systems reported about passenger vessels coming from Al-Trabon. But we have registered none here, which means those ships are coming from Al-Zed.
-#L_D2_ans60=Refugees?
-#L_D2_msg70=Could be. Or saboteurs. Whatever they are, they get help from someone this side of the portal. It would be great if you find out who this is. If you manage to capture such a ship, it would be even better. If all passengers turn out to be civilians, they will be released, you have my word on that. But I wouldn't like to suddenly find a few well-armed strike teams nearby. The briefing is over, get moving. A special forces detachment of Captain Kishimov will escort you to the Al-Zed portal. I'll order to load your cargo bay with supplies and medicines. A humanitarian cargo is the best cover for such operations. Besides, you'll get all the necessary papers. Those are authentic -- obtained from a trader who tried to smuggle weapons among supplies.
-#L_D2_ans70=(Dalej)
+#L_D2_msg00=Wiêc to ty jesteœ tym cz³owiekiem, o którym major mi mówi³.
+#L_D2_ans00=Powiedzia³ ci co?
+#L_D2_msg10=¯e masz problem, ale te¿ pewien potencja³. To pochwa³a, jak¹ mo¿na us³yszeæ od Vipera. Co do twojego problemu, znam tylko kilka plotek o Szarych, i te s¹ sprzeczne.
+#L_D2_ans10=Nastêpnie
+#L_D2_msg20=Nie du¿o...
+#L_D2_ans20=Nastêpnie
+#L_D2_msg30=Racja. Ale skoro wszyscy moi zwiadowcy musz¹ zostaæ tutaj, nie mogê przydzieliæ innego statku do sprawdzenia zebranych danych. S¹dzê, ¿e jeœli pomog¹ mi z pewnym moim problemem, bêdê móg³ pomóc wam z waszym.
+#L_D2_ans30=Czego dok³adnie potrzebujesz?
+#L_D2_msg40=S¹siedni system, który jest strategicznie wa¿ny dla Imperium, straci³ kontrolê i przesta³ dostarczaæ nam osmu-190. Mieliœmy konflikty z tymi górnikami wczeœniej, ale nigdy nie odwa¿yli siê wstrzymaæ dostaw osmu-190. To sprawi³o, ¿e cesarz przymkn¹³ oko na ich lokalne intrygi polityczne.
+#L_D2_ans40=A¿ górnicy posunêli siê zbyt daleko z tymi intrygami i Imperium zdecyd³o po³o¿yæ im kres.
+#L_D2_msg50=Dok³adnie. To nie s¹ ju¿ tylko intrygi. Nowo ustanowiony rz¹d Al-Zed negocjuje z Triad¹ o wy³¹czne prawa do handlu osmem. Teraz si³a jest jedynym sposobem, by odzyskaæ te strategicznie wa¿ne z³o¿a surowców. I bardzo muszê wiedzieæ, jak¹ liczbê si³ wroga i ich lokalizacje. W przeciwnym razie bêd¹ szkody wtórne. Wy, pe³ny cz³onek FTU, odniecie sukces tam, gdzie moi zwiadowcy zawiedli.
+#L_D2_ans50=Dobra, pobawimy siê w szpiegów, ale proszê, znajdŸ mojego partnera.
+#L_D2_msg60=Wyœlê dwie grupy poszukiwawcze. Mam pomys³, gdzie szukaæ... O, i jeszcze jedna proœba, przy okazji. Nasi ludzie w innych systemach donieœli o statkach pasa¿erskich przybywaj¹cych z Al-Trabon. Ale nie zarejestrowaliœmy ich tutaj, co oznacza, ¿e statki pochodz¹ z Al-Zed.
+#L_D2_ans60=UchodŸcy?
+#L_D2_msg70=Mo¿e. Albo sabota¿yœci. Kimkolwiek s¹, otrzymuj¹ pomoc od kogoœ po tej stronie portalu. By³oby œwietnie, gdybyœcie dowiedzieli siê, kim to jest. Jeœli uda wam siê przechwyciæ taki statek, bêdzie jeszcze lepiej. Jeœli wszyscy pasa¿erowie oka¿¹ siê cywilami, zostan¹ uwolnieni, macie na to moje s³owo. Ale nie chcia³bym nagle odkryæ kilku dobrze uzbrojonych grup uderzeniowych w pobli¿u. Briefing siê skoñczy³, ruszajcie. Oddzia³ specjalny kapitana Kishimowa odprowadzi was do portalu Al-Zed. Zlecê za³adowanie waszej ³adowni zapasami i lekami. £adunek humanitarny to najlepsze przykrycie dla takich operacji. Poza tym, otrzymacie wszystkie niezbêdne dokumenty. S¹ autentyczne — uzyskane od handlarza, który próbowa³ przemyt broñ wœród zapasów.
+#L_D2_ans70=Nastêpnie

@@ -1,0 +1,20 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;?????
+#L_D11_msg00			= Szefie, to nie moja sprawa, ale dlaczego musisz odwiedziæ ten kwadrant? Nie ma tam nic cennego, ¿adnej stacji, ale mnóstwo piratów.
+#L_D11_ans00			= Poproszono mnie o dostarczenie paczki. Ten facet wygl¹da³ zaufanie, jakiœ b³êkitna krew z rodziny Donelly.
+#L_D11_ans01			= Obawiam siê, ¿e nie mogê odpowiedzieæ na twoje pytanie. Przeszedem ju¿ poza zasady umowy, zatrudniaj¹c ciê.
+#L_D11_msg10			= Donelly? Malcolm Donelly? Ha! Szefie, zaoszczêdzê ci i kredytów, i nerwów. Wróæmy na stacjê.
+#L_D11_ans10			= Co? Dlaczego mielibyœmy to zrobiæ?
+#L_D11_msg20			= Malcolm Donelly urodzi³ siê w arystokratycznej rodzinie, choæ zrujnowanej, ale uczciwi ludzie nazywaj¹ go tylko "Sêpem". Z³apuje pilotów w pu³apkê, prosz¹c o dostarczenie jakiegoœ ³adunku, a potem jego banda piratów okrada ich do suchego lub nawet gorzej.
+#L_D11_ans20			= Taki ³ajdak! Myœlê, ¿e powinniœmy go nieco wyprowadziæ z równowagi.
+#L_D11_msg30			= To ptaszek, szefie. Po pierwsze, nie znajdziesz go pod tymi wspó³rzêdnymi, tylko jego szpile. Po drugie, Donelly ma jakieœ koneksje z MSF, wiêc ich patrolle go nie molestuj¹.
+#L_D11_ans30			= Wtedy naprawdê powinniœmy zawróciæ.
+#L_D11_msg40			= To, co mnie martwi, to ¿e Sêp zazwyczaj pojawia siê przy powa¿nym zamieszaniu, aby zakryæ œlady swojego brudnego interesu. Mam przeczucie, ¿e wkrótce tutaj zrobi siê gor¹co.
+#L_D11_ans40			= (Nastêpne)
+#L_D11_msg11			= Jak chcesz. Ale, szefie, lepiej bêdzie, jeœli nasz zespó³ eskortuje ciê w ukryciu.
+#L_D11_ans11			= (Nastêpne)

@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;DispetcherKFNI
-#L_D19_msg00=Welcome to the Angarsk Station.
-#L_D19_ans00=Hello there. I'd like in inquire about freelance job offers. Business has been going downhill recently. This way I won't have any cash for repairs and such before long.
-#L_D19_msg10=Sorry to hear that. There's one offer: to deliver some cargo to the Bratsk Station. They're paying only 10,000 credits, but the way the safe. We'd deliver it ourselves, if we had any unassigned transports.
-#L_D19_ans10=What kind of cargo? It won't explode or inflame, will it? I wouldn't like to risk it for just 10 grands.
-#L_D19_msg20=The cargo is completely safe. It's certain electronics.
-#L_D19_ans20=Well, it may be safe, but given the reward, it's only a waste of time.
+#L_D19_msg00=SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_D19_ans00=Dojazd by³ tak¹ frajd¹, ¿e jeszcze nie doœæ doszed³em do siebie.
+#L_D19_msg10=W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_D19_ans10=Nastêpnie
+#L_D19_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D19_ans20=Nie chcesz poznaæ prawdy?
 #L_D19_ans21=The reward is still meager. Listen, friend, I know about your situation. Rumor has it that you need an independent transport to risk delivering a certain cargo to Muscovy. Getting my drift?
 #L_D19_ans22=Well, the reward could be better, but we need every credit now, so it's a deal.
-#L_D19_msg30=It's your call. Angarsk out.
-#L_D19_ans30=(Dalej)
+#L_D19_msg30=Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D19_ans30=Nastêpnie
 #L_D19_msg31=I sure do. Attention, security! We have a spy!
-#L_D19_ans31=(Dalej)
-#L_D19_msg41=That was unwise, boss. Let's scram!
-#L_D19_ans41=(Dalej)
+#L_D19_ans31=Nastêpnie
+#L_D19_msg41=To by³o nie m¹dre, szefie. Uciekajmy!
+#L_D19_ans41=Nastêpnie
 #L_D19_msg32=Excellent! The parcel for Bratsk is in your cargo bay. Oh, and I hope you won't try to escape the system with it. Not that we don't trust you, but the portal guards have been warned. Good luck.
-#L_D19_ans32=(Dalej)
+#L_D19_ans32=Nastêpnie

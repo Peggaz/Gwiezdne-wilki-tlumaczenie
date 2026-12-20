@@ -12,6 +12,6 @@ FILETYPE MODDING
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Tramp_01=I thought we had the meeting in Eridan on our minds. But your route is quite a different one. I beg your pardon, but I don't have time for sightseeing.
-#L_Alexandra_01=Why did you wander off to this system? You failed an important mission!
-#L_sys_01=Mission failed. Game over.
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
+#L_Alexandra_01			= Ba³wany, ufa³em Wam!
+#L_sys_01			= G³ówny bohater nie ¿yje.

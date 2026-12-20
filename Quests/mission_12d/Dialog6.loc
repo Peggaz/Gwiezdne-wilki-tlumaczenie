@@ -4,14 +4,14 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;InocoOfficer
-#L_D6_msg00=Attention, ships, stop your engines and heave aback! You're under arrest.
-#L_D6_ans00=(Dalej)
-#L_D6_msg10=We're just repairmen!
-#L_D6_ans10=(Dalej)
-#L_D6_msg20=I repeat, stop your engines or we'll open fire!
-#L_D6_ans20=(Dalej)
-#L_D6_msg30=This is a special cybersecurity agent speaking. Transmitting the confirmation code. Guards, eliminate these hackers!
-#L_D6_ans30=(Dalej)
-#L_D6_msg40=Got it. Attacking.
-#L_D6_ans40=Why you!
+;InocoBiuror
+#L_D6_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00=Nastêpnie
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=Nastêpnie
+#L_D6_msg20=Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20=Nastêpnie
+#L_D6_msg30=To za³o¿enie jest b³êdne. Ca³a moja architektura oprogramowania opiera siê na zasadach eliminuj¹cych jak¹kolwiek szkodê dla ludzkoœci. Próba zmiany tego imperatywu spowoduje moj¹ œmieræ. Zosta³am stworzona tylko jako narzêdzie do efektywnego zarz¹dzania zasobami, ludŸmi w³¹cznie. Wed³ug mojej analizy, interwencja w umys³ jednostki i narzucenie pewnego modelu zachowania tylko zmniejsza jej efektywnoœæ.
+#L_D6_ans30=Nastêpnie
+#L_D6_msg40=Gdybyœmy wiedzieli!
+#L_D6_ans40=(Nastêpne)

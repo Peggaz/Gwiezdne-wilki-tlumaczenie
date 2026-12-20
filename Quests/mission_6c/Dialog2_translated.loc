@@ -1,0 +1,22 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m6c_USSAgent
+#L_D2_msg00			= Czeka³em na Was. PrzejdŸmy do rzeczy. Jestem z departamentu wywiadu i ostrzegania USS. Przeka¿ê kod identyfikacyjny, powinni go znaæ piloci transportów.
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Tak, jest OK. Kod jest wa¿ny.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Œwietnie. Ale mam dla Was z³¹ wiadomoœæ, ch³opaki. W Prien czeka na Was powa¿na zasadzka. Dobrze, ¿e siê o tym dowiedzia³em, a jeszcze lepiej, ¿e nie do³¹czyliœcie najpierw do konwoju. Teraz utkn¹³ w New Jerusalem 2 i wydobycie Was by³oby problematyczne.
+#L_D2_ans20			= Powinniœmy ich ostrzec!
+#L_D2_msg30			= No, jak nie. Po pierwsze, esorta konwoju nie uwierzy Wam, dopóki nie bêdzie za póŸno. Po drugie, nie przejdziemy niezauwa¿eni obok piratów. Czekaj¹ na du¿¹ grupê statków, nie na dwa nêdzne transporty z esort¹. By³oby g³upio straciæ tê szansê! Dostaniecie pieni¹dze za uratowanie transportów, ja dostanê nagrodê za terminowe ostrze¿enie i wszyscy bêd¹ zadowoleni!
+#L_D2_ans30			= (Nastêpne)
+#L_D2_msg40			= Brzmi przekonuj¹co.
+#L_D2_ans40			= Nie jestem przekonany. Co jeœli nie przejdziemy obok piratów? Zabij¹ nas w u³amku sekundy. Nie, myœlê, ¿e bêdziemy mieli wiêcej szans jako czêœæ konwoju. Ruszajmy do New Jerusalem 2.
+#L_D2_ans41			= Powinniœmy ostrzec konwój, ale agent ma racjê: nie mamy szans przebiæ siê razem. Dobrze, spróbujemy przejœæ niezauwa¿eni obok zasadzki.
+#L_D2_msg50			= W takim razie bawcie siê bez mnie. Wykona³em swoj¹ pracê i ratowanie ludzi za darmo nie jest w moim stylu.
+#L_D2_ans50			= (Nastêpne)
+#L_D2_msg51			= Podjêliœcie w³aœciw¹ decyzjê! Dobrze, nie ma czasu do stracenia. Musimy dotrzeæ do portalu przed konwojem.
+#L_D2_ans51			= (Nastêpne)

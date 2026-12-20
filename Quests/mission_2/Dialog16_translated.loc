@@ -1,0 +1,13 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D16_msg00			= Wzywam Stacjê Copernicus. Dostarczy³em ³adunek, kto go odbierze?
+#L_D16_ans00			= (Nastêpne)
+#L_D16_msg10			= O, œwietnie! Przyby³eœ w sam czas. Roz³adunkujemy go od razu. Co sta³o siê z Rayem? To jego transport, prawda?
+#L_D16_ans10			= Ray ma problemy ze zdrowiem i nie mo¿e pracowaæ.
+#L_D16_msg20			= O, to na pewno szkoda. Przeka¿ mu nasze najlepsze uk³ony. Jeœli potrzebujesz pracy, do nas wpadnij.
+#L_D16_ans20			= Zrobiê to. Powodzenia.

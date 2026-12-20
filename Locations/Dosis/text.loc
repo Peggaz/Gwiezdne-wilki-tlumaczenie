@@ -4,5 +4,5 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#M_pirate=Stacja Piratów
-#L_triada=Stacja Triady "Thais"
+#M_pirate			= Stacja Piratów
+#L_triada			= Stacja Triady "Thais"

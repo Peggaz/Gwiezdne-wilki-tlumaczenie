@@ -1,0 +1,11 @@
+;*****************************
+;Dialog24.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateOutpost
+#L_D24_msg00			= Dziêkujemy za podarunki, handlarzu.
+#L_D24_ans00			= Jakie podarunki? Hej, gdzie jest mój ³adunek?
+#L_D24_msg10			= B¹dŸ wdziêczny Triadzie, ¿e w ogóle masz swój stary statek. Teraz znikaj, zanim nam cierpliwoœæ siê wyczerpie.
+#L_D24_ans10			= (Nastêpne)

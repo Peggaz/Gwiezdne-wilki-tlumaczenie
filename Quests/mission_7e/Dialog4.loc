@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m7e_KfniAce
-#L_D4_msg00=Attention, civilian ships. Stop the broadcast immediately!
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=No pizza for us...
-#L_D4_ans10=Hey, I just wanted to talk to-
-#L_D4_msg20=I repeat, stop the broadcast now or we're opening fire! How did you get the secret frequency? Answer quickly and clearly!
-#L_D4_ans20=Listen, I just wanted to talk to Alexandra Sukhova, Special Operations.
-#L_D4_msg30=How do you know about the Special Operations? You're a trader, according to the database, so what are you doing here? Why are you using the military frequency? Answer or I'll open fire!
-#L_D4_ans30=Dammit, officer, stop putting muscle on me! I just want a few words with Alexandra Sukhova. If I need to answer questions, fine! But do contact her. I have information that might interest your higher-ups.
-#L_D4_msg40=Stay put until further orders.
-#L_D4_ans40=(Dalej)
+#L_D4_msg00=Dok¹d teraz, partnerze?
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10=(Nastêpne)
+#L_D4_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20=(Nastêpne)
+#L_D4_msg30=Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30=(Nastêpne)
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=Nastêpnie

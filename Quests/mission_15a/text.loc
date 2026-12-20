@@ -8,31 +8,31 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_14a_01a=Meet with Trump.
-#L_Quest_14a_01b=Meet with Admiral Trump by the Light Trade Station.
-#L_Quest_15a_01a=Eliminate Trump.
-#L_Quest_15a_01b=Eliminate Admiral Trump and his escort.
-#L_Quest_15a_02a=Eliminate Viper.
-#L_Quest_15a_02b=Eliminate Major Viper and her Cruiser Lion.
-#L_Quest_15a_03a=Jump into any portal.
-#L_Quest_15a_03b=Jump into any portal to boost the hyper spring.
+#L_Quest_14a_01a			= Spotkaj siê z Trumpem.
+#L_Quest_14a_01b			= Spotkaj siê z admira³em Trumpem przy Stacji Handlowej Œwiat³a.
+#L_Quest_15a_01a			= Wyeliminuj Trumpa.
+#L_Quest_15a_01b			= Wyeliminuj admira³a Trumpa i jego eskortê.
+#L_Quest_15a_02a			= Wyeliminuj ¯mijê.
+#L_Quest_15a_02b			= Wyeliminuj major ¯mijê i jej kr¹¿ownik Lew.
+#L_Quest_15a_03a			= Wskocz w dowolny portal.
+#L_Quest_15a_03b			= Wskocz w dowolny portal, aby wzmocniæ hiper sprê¿ynê.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Kishimov_01=Admiral, this is urgent... What the hell?!
-#L_Tramp_01=Captain, your urgent matters will wait, take care of Viper!
-#L_Kishimov_02=Affirmative.
+#L_Kishimov_01			= Panowie, jestem kapitan Kishimov, oddzia³ specjalny Tigers. Mamy rozkazy admira³a, by zaprowadziæ was do portalu. Na wszelki wypadek, bêdziemy w maskowaniu. Gdy przejdziecie przez portal, bêdziemy patrolowaæ po tej stronie, by przykryæ wasz odwrót, jeœli coœ pójdzie nie tak.
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
+#L_Kishimov_02			= Dobra, ta luka zamkniêta. O, nie spodziewa³em siê, ¿e w³aœnie ta dru¿yna jest zepsuta. Mieli doskona³¹ reputacjê, wygrali kilka walk przy portalu.
 
-#L_Lastochka_01=Damn, the base is out of control!
-#L_Viper_01=Soiling your pants, boys and girls? Did you think I would leave my ship to you?
-#L_Viper_02=Attention, everyone. Detain Admiral Trump. And reduce these dolts to dust!
-#L_Tramp_02=Quick, to my ship! We'll try to fight back together. In the meantime, I'll call for backip.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Viper_01			= Statki Triady, poddajcie siê natychmiast. Opor jest bezcelowy.
+#L_Viper_02			= Wszystkie zespo³y, atakujcie myœliwce i niech transport nie ucieknie!
+#L_Tramp_02			= Zespo³y do aborda¿u, zabezpieczyæ kluczowe punkty stacji, wyl¹dowaæ i zatrzymaæ wrogie statki.
 
-#L_Viper_03=Surrender, admiral! You don't have to die!
-#L_Tramp_03=Let's try to retreat to any portal, so I can start up the hyper catapult and take us away.
+#L_Viper_03			= Korporackie myœliwce, poddajcie siê. Jesteœcie otoczeni!
+#L_Tramp_03			= Masz racjê, wróæ do portala, my przykryjemy. To najmniej, co mogê teraz zrobiæ, przepraszam.
 
-#L_Tramp_04=This is a long story.
-#L_Kishimov_03=I can see you've been quite busy, have you?
+#L_Tramp_04			= To d³uga historia.
+#L_Kishimov_03			= Zobaczymy. Musicie siê udaæ. Powodzenia.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

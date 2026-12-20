@@ -1,0 +1,10 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D13_msg00			= Dok¹d teraz, partnerze?
+#L_D13_ans00			= Jestem pewien, ¿e Triada musi mieæ informacje, których potrzebujemy. Pojedziemy do Candeli.
+#L_D13_ans01			= Moj przyjaciel poprosi³ mnie o pomoc w eskolcie konwoju. OdwiedŸmy go w XT-54 i zarobmy trochê gotowki.

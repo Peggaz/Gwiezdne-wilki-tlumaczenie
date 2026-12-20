@@ -4,8 +4,8 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;VksOfficer
-#L_D6_msg00=The Empire thanks you for your display of loyalty. We are to escort you to the headquarters.
-#L_D6_ans00=Why didn't they give me an escort before?
-#L_D6_msg10=I repeat, the Empire thanks you for your display of loyalty. We'll now escort you to the headquarters. Major's orders. As well as to keep radio silence. Let's move.
-#L_D6_ans10=(Dalej)
+;VksBiuror
+#L_D6_msg00=Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê do siedziby g³ównej.
+#L_D6_ans00=Dlaczego nie dostali eskorty wczeœniej?
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=Nastêpnie

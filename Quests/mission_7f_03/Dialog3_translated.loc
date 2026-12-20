@@ -1,0 +1,12 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D3_msg00			= Byæ mo¿e powinniœmy siê zgodziæ, partnerze. Spêdziliœmy tyle czasu na poszukiwaniu tego przeklêtego ³adunku. To's such a pity.
+#L_D3_ans00			= Zbyt wiele mglistoœci i zbyt wiele sekretow ze strony InoCo.
+#L_D3_msg10			= Zgadzam siê, szefu. Nie lubiê skakaæ w ciemno. Co teraz?
+#L_D3_ans10			= Nastêpnie
+#L_D3_ans11			= Ternie, masz racjê. Zatrzymajmy œledztwo na razie i sprobujmy zarobiæ trochê credits. We should visit my friend Alex in XT-54, I think he has a job for us.

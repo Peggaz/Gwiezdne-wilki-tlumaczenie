@@ -1,0 +1,10 @@
+;*****************************
+;Dialog17.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D17_msg00			= Dok¹d teraz, partnerze?
+#L_D17_ans00			= Sprobujmy uzyskaæ jakieœ informacje od MSF. Udajmy siê do Nowego Jerozolimy 2.
+#L_D17_ans01			= InoCo chce od nas czegoœ. Powinniœmy siê dowiedzieæ co dok³adnie. Pojedziemy do Lidau.

@@ -1,0 +1,30 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m8d_NachShtab
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= Nastêpnie
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= Nastêpnie
+#L_D3_ans21			= Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= Nastêpnie
+#L_D3_msg60			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60			= (Nastêpne)
+#L_D3_msg31			= Aj, kolego, nie jestem z³y, ale to jednak szkoda. OdwiedŸ mnie, jeœli chcesz, utknê tu na d³ugo. Ale pamiêtaj o karach za dostarczanie z opóŸnieniem.
+#L_D3_ans31			= OK, masz umowê. Ale pamiêtaj, ¿e znam wasz gatunek zbyt dobrze. Jeœli odprê¿acz bêdzie sfa³szowany, a stra¿nicy nie dadz¹ siê nabraæ, nie dostaniecie zap³aty.
+#L_D3_msg41			= Hej, jesteœmy uczciwymi biznesmenami!
+#L_D3_ans41			= Wtedy rozumiemy siê. Do roboty.
+#L_D3_msg51			= Chwila, kim w³aœciwi jesteœcie?
+#L_D3_ans51			= (Nastêpne)
+#L_D3_msg61			= For real? Œwietnie! I knew you were businessmen, not some penniless riffraf. Let me transfer you the scanner along with the manual. It's a great device I swear! You won't be disappointed!
+#L_D3_ans61			= Powinniœcie by³y przetkaæ uszy i s³uchaæ, co mówi¹ inni! Dobrze, przeprowadzimy rozpoznanie, ale obiecujcie, ¿e zadbacie o nasze transporty.

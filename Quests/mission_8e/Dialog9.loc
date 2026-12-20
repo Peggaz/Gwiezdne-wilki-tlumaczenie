@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m_LiImu
-#L_D9_msg00=What's going on here? Ah, the mongrel. Just as I thought.
-#L_D9_ans00=(Dalej)
-#L_D9_msg10=Don't you ever call me that again, you bastard.
-#L_D9_ans10=(Dalej)
-#L_D9_msg20=Oh, you don't like it? But you are a mongrel like your dad. But he at least had enough brains to respect the Original Dynasties. Pity, I can't say the same about you... mongrel.
-#L_D9_ans20=(Dalej)
-#L_D9_msg30=Why you... Whatever. The Triumvirate will have you on a plate after I deliver those guys. We'll see what you have to say, when they find out you've left the system nearly unguarded.
-#L_D9_ans30=(Dalej)
-#L_D9_msg40=Haven't you realized it yet, mongrel? But why should you, really. Who told you that you'd be the one to deliver those people to the Triumvirate? Why not me? Man, it's so hard to talk to genetically wretched.
-#L_D9_ans40=(Dalej)
-#L_D9_msg50=There's just one thing. To deliver Dickens to the InoCo HQ is my priority task. And I have a right to use any means to accomplish it.
-#L_D9_ans50=(Dalej)
-#L_D9_msg60=Die, you piece of metal!
-#L_D9_ans60=(Dalej)
+#L_D9_msg00=Dok¹d teraz, partnerze?
+#L_D9_ans00=Nastêpnie
+#L_D9_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10=Nastêpnie
+#L_D9_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D9_ans20=Nastêpnie
+#L_D9_msg30=U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D9_ans30=Nastêpnie
+#L_D9_msg40=Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D9_ans40=Nastêpnie
+#L_D9_msg50=Musimy zniszczyæ SAM. Ale nie mo¿emy zrobiæ tego sami. Obawiam siê, ¿e nasze szare bractwo bêdzie musia³o wyjœæ z cieni, bo bêdziemy potrzebowaæ ca³ej pomocy, jak¹ mo¿emy dostaæ. Do diab³a, nienawidzê wyjaœnieñ. Jak mówi mój przyjaciel Watchmaker, "O biada ".
+#L_D9_ans50=Nastêpnie
+#L_D9_msg60=Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D9_ans60=Nastêpnie

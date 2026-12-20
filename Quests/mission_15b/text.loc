@@ -8,19 +8,19 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_14b_01a=Meet with Savay Tanaka.
-#L_Quest_14b_01b=Savay Tanaka, Aja's companion-in-arms, will be expecting you in XT-05.
-#L_Quest_15b_01a=Reach the rendezvous point.
-#L_Quest_15b_01b=Reach the rendezvous point to meet with Alex and his team.
+#L_Quest_14b_01a			= Spotkaj siê z Savay Tanak¹.
+#L_Quest_14b_01b			= Savay Tanaka, towarzysz broni Aji, bêdzie na Ciebie czekaæ w XT-05.
+#L_Quest_15b_01a			= Dotrzyj do punktu zbiórki.
+#L_Quest_15b_01b			= Dotrzyj do punktu zbiórki, aby spotkaæ siê z Alexem i jego zespo³em.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Tanaka_01=I hope you've found our warehouse useful. Initiating jump to Uhle.
+#L_Tanaka_01			= Mam nadziejê, ¿e nasz magazyn okaza³ siê przydatny. Inicjowanie skoku do Uhle.
 
-#L_Lastochka_01=Hmm, our team gets smaller and ship gets worse... I can't say our business is flourishing!
-#L_Hero_01=Do you remember the last time we actually did business? Nevermind, we'll deal with this later. Right now we must meet with Alex at the coordinates he has given.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_Alex_01=All right, now we have discuss our plans. What the...
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

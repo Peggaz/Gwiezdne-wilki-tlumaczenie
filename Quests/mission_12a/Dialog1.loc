@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;VksAce
-#L_D1_msg00=Attention, civilian ships, this system is under martial law. A special pass is required for free navigation.
-#L_D1_ans00=Transmitting confirmation codes from MSF security. We'd like to meet with Admiral Trump.
-#L_D1_msg10=Codes accepted. Follow us, please.
-#L_D1_ans10=(Dalej)
+#L_D1_msg00=Uwaga, statki cywilne, ten system znajduje siê pod prawem wojennym. Do swobodnej nawigacji wymagana jest specjalna przepustka.
+#L_D1_ans00=Przesy³am kody potwierdzaj¹ce bezpieczeñstwa MSF. Chcielibyœmy spotkaæ siê z admira³em Trumpem.
+#L_D1_msg10=Kody przyjête. Proszê za nami.
+#L_D1_ans10=Nastêpnie

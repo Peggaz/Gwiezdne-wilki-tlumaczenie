@@ -1,0 +1,19 @@
+;*****************************
+;Dialog17.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Trader
+#L_D17_msg00			= Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00			= (Nastêpne)
+#L_D17_msg10			= No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10			= (Nastêpne)
+#L_D17_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20			= (Nastêpne)
+#L_D17_ans21			= (Nastêpne)
+#L_D17_msg30			= Do licha, zastanów siê nad moimi s³owami na chwilê! Twoi klienci to lokalny klan bandytów gotowy zacz¹æ produkowaæ ciê¿k¹ broñ. Aby sprzedaæ j¹ piratom! Kogo wed³ug ciebie zaatakuj¹ Ð¿ÐµÑ€Ð²Ñ‹Ð¼Ð¸? Handlarzy!
+#L_D17_ans30			= (Nastêpne)
+#L_D17_msg31			= Boss, my telepathy unit is off today. Them who?
+#L_D17_ans31			= (Nastêpne)
+#L_D17_ans32			= MSF, oczywiœcie! Zdob¹dŸmy jakieœ wsparcie prawne.

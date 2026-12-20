@@ -1,0 +1,17 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m51_USSAgent
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= Nastêpnie
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= Nastêpnie

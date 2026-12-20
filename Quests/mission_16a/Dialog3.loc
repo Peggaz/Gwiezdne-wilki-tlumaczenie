@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D3_msg00=I wonder what we meant by that.
-#L_D3_ans00=(Dalej)
-#L_D3_msg10=Who cares. Great work, team! Excellent work!
-#L_D3_ans10=Who is that Hader guy at all?
-#L_D3_msg20=Emperor's flag admiral. The man who advises to our suzerain on military tactics. And a traitor, as it has turned out. This is very, very bad - if the emperor is guarded by bastards like Hader, His Majesty is as good as dead. For this reason we're jumping to Earth immediately. Feel free to replenish ammo at the station, if there's anything left. In the meantime, I'll have them start up the catapult. All we shall need to do to jump is to pass through any portal, so let's not waste time, team.
-#L_D3_ans20=(Dalej)
-#L_D3_msg30=Damn, I'm fed up with all this team stuff. We have names, you know.
-#L_D3_ans30=(Dalej)
-#L_D3_msg40=Sorry, dear, but I never call companions-in-arms by names - this way it's easier to cope with their loss. But I never hush up enemies' names either, so they can shudder every time they hear own call signs! Now quit blabbering, we have lots of work to do.
-#L_D3_ans40=(Dalej)
+#L_D3_msg00=Zastanawiam siê, co tym mieliœmy na myœli.
+#L_D3_ans00=Nastêpnie
+#L_D3_msg10=Kto siê przejmuje. Œwietna robota, equipes! Doskona³a robota!
+#L_D3_ans10=Kim w ogóle jest ten Hader?
+#L_D3_msg20=Flagowy admiarz cesarza. Cz³owiek, który doradza naszemu suserenowi w sprawach taktyki wojskowej. I zdrajca, jak siê okaza³o. To bardzo, bardzo Ÿle — jeœli cesarza strasz¹ bastardy tacy jak Hader, Jego Moœæ jest po ptakach. Dlatego skaczemy na Ziemiê natychmiast. Œmia³o uzupe³niajcie amunicjê na stacji, jeœli zosta³o cokolwiek. W tym czasie ka¿ê uruchomiæ katapultê. Wystarczy, ¿e przejdziecie przez dowolny portal, wiêc nie traæmy czasu, equipes.
+#L_D3_ans20=Nastêpnie
+#L_D3_msg30=Do diab³a, jestem znudzony ca³ym tym teams stuff. Mamy imiona, wiesz.
+#L_D3_ans30=Nastêpnie
+#L_D3_msg40=Przepraszam, kochanie, ale nigdy nie nazywam towarzyszy broni po imionach — tym ³atwiej znosiæ ich stratê. Ale nie tuszê te¿ imion wrogów, by dr¿eli za ka¿dym razem, gdy s³ysz¹ w³asne wywo³awcze! Teraz przestañcie gadacie, mamy mnóstwo roboty do zrobienia.
+#L_D3_ans40=Nastêpnie

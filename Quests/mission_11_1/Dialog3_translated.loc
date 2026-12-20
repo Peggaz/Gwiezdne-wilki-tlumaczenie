@@ -1,0 +1,11 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D3_msg00			= Partnerze, czemu strzelaj¹ w nieuzbrojone transporty zamiast w nas?
+#L_D3_ans00			= Pomyœlimy o tym póŸniej.
+#L_D3_msg10			= Muszê przyznaæ, ¿e to dziwne.
+#L_D3_ans10			= Nastêpnie

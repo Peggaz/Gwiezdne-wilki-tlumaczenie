@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D9_msg00=That's it, boss. We don't have a base anymore, which means we can't cover our rear. I suggest we get back to XT-23 and look for help.
-#L_D9_ans00=I don't think we'll find any other teams. That's not the Cassilian Exchange. Let's hit them with what we have.
-#L_D9_msg10=Attention, enemy ships detected! Transmitting data!
-#L_D9_ans10=(Dalej)
-#L_D9_msg20=That's it. We're out of choices.
-#L_D9_ans20=(Dalej)
+#L_D9_msg00=Koniec, szefu. Nie mamy ju¿ bazy, co oznacza, ¿e nie mo¿emy przykryæ ty³ów. Sugerujê, ¿ebyœmy wrócili do XT-23 i poszukali pomocy.
+#L_D9_ans00=Nie myœlê, ¿e znajdziemy jakiekolwiek inne zespo³y. To nie Gie³da Kassilijska. Zaatakujmy ich tym, co mamy.
+#L_D9_msg10=Uwaga, wykryto statki wroga! Przesy³am dane!
+#L_D9_ans10=Nastêpnie
+#L_D9_msg20=To wszystko. Nie mamy ju¿ wyboru.
+#L_D9_ans20=Nastêpnie

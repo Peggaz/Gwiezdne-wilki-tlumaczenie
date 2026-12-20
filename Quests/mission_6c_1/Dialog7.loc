@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;USSOperative
-#L_D7_msg00=On behalf of our corporation allow me to thank you for effective cargo protection. I've heard about the ambush already. I hope you're all right.
-#L_D7_ans00=Could be worse. An ambush was just one of the incidents. Your own agent tried to steal the cargo.
-#L_D7_msg10=Is that so? Very interesting. Do you have him?
-#L_D7_ans10=Yes. I wonder why a batch of standard station equipment made him take such a risk?
-#L_D7_msg20=Excellent. Our security service needs to ask him a few questions. As for the cargo, there's a war going on, and some devices have become quite expensive. Especially those needed by enemies. So should you be surprised that thirst for money makes one forget about loyalty?
-#L_D7_ans20=But your agent said that-
-#L_D7_msg30=It was all a lie to put you off your guard, I'm sure. We are grateful for the delivery. And, considering your decisive actions in convoy defense, I'm glad to offer you 500,000 credits. Now please excuse me, I have other business to attend to. Thanks again, over and out.
-#L_D7_ans30=(Dalej)
+#L_D7_msg00=W imieniu naszej korporacji pozwolê sobie podziêkowaæ Wam za skuteczn¹ ochronê ³adunku. S³ysza³em ju¿ o zasadzce. Mam nadziejê, ¿e wszyscy jesteœcie cali i zdrowi.
+#L_D7_ans00=Mog³o byæ gorzej. Zasadzka by³a tylko jednym z incydentów. Wasz w³asny agent próbowa³ ukraœæ ³adunek.
+#L_D7_msg10=Czy tak? Bardzo interesuj¹ce. Macie go?
+#L_D7_ans10=Tak. Zastanawiam siê, dlaczego partia standardowego wyposa¿enia stacyjnego sk³oni³a go do takiego ryzyka?
+#L_D7_msg20=Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D7_ans20=Ale Wasz agent powiedzia³, ¿e-
+#L_D7_msg30=To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy wdziêczni za dostawê. I, bior¹c pod uwagê Wasze decyzyjne dzia³anie w obronie konwoju, chêtnie oferujê Wam 500 000 kredytów. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D7_ans30=Nastêpnie

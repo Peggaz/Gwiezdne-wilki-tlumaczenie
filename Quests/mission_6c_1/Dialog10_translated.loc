@@ -1,0 +1,13 @@
+;*****************************
+;Dialog10.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSOperative
+#L_D10_msg00			= W imieniu naszej korporacji pozwolê sobie podziêkowaæ Wam za skuteczn¹ ochronê ³adunku. S³ysza³em ju¿ o zasadzce. Mam nadziejê, ¿e wszyscy jesteœcie cali i zdrowi.
+#L_D10_ans00			= Mog³o byæ gorzej.
+#L_D10_msg10			= Wykonalibyœcie bezb³êdn¹ robotê! Szczególnie cieszê siê, mog¹c Wam wrêczyæ nagrodê oraz premiê, która spod Wam siê najbardziej.
+#L_D10_ans10			= Œwietnie!
+#L_D10_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D10_ans20			= (Nastêpne)

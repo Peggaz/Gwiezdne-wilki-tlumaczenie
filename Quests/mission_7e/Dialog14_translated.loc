@@ -1,0 +1,10 @@
+;*****************************
+;Dialog14.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D14_msg00			= Dok¹d teraz, partnerze?
+#L_D14_ans00			= InoCo chce od nas czegoœ. Powinniœmy siê dowiedzieæ co dok³adnie. Pojedziemy do Lidau.
+#L_D14_ans01			= Moj przyjaciel poprosi³ mnie o pomoc w eskolcie konwoju. OdwiedŸmy go w XT-54 i zarobmy trochê gotowki.

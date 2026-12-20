@@ -4,14 +4,14 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;VksOfficer
-#L_D24_msg00=Thanks for helping us. But we'd have managed on our own.
-#L_D24_ans00=Every gun counts in a fight.
-#L_D24_msg10=True enough! If only all civilians were helping authorities, we'd put space to rights in no time.
-#L_D24_ans10=(Dalej)
-#L_D24_msg20=What did those guys do to you?
-#L_D24_ans20=(Dalej)
-#L_D24_msg30=They were smugglers. While we're at war, they are living at rack and manger. But this bunch got what they deserved. And don't you worry, we'll get the rest sooner or later.
-#L_D24_ans30=Excuse us, officer, but we're in a hurry.
-#L_D24_msg40=Just a second. You earned a reward of 150,000 credtis for helping authorities. I have already reported to my higher-ups about your deed, you have their gratitude. Now you may leave. Good luck.
-#L_D24_ans40=Thanks! Have a peaceful time.
+;VksBiuror
+#L_D24_msg00=Dziêkujemy za podarunki, handlarzu.
+#L_D24_ans00=Jakie podarunki? Hej, gdzie jest mój ³adunek?
+#L_D24_msg10=B¹dŸ wdziêczny Triadzie, ¿e w ogóle masz swój stary statek. Teraz znikaj, zanim nam cierpliwoœæ siê wyczerpie.
+#L_D24_ans10=Nastêpnie
+#L_D24_msg20=Dobrze, mi³o ciê poznaæ! Mówi³a o tobie dobrze. Otó¿, zaoferowali mi piln¹ umowê, ale mia³em ten wypadek zaledwie kilka dni temu. Nie zabezpieczy³em niektórych skrzyñ w ³adowni i jedna spad³a mi prosto na kark. Lekarz za³o¿y³ mi gorset i powiedzia³, ¿e muszê spêdziæ miesi¹c w niewa¿koœci, aby nie przeci¹¿aæ pleców. Zlekciewa³em jego receptê, ale mogê poruszaæ tylko rêkami i nogami, nie wspominaj¹c o lataniu statkiem. Mo¿esz mi pomóc? Zabierz mój statek na Stacjê Copernicus, to nie daleko. Zap³acê ci 12500 teraz i kolejne 12.5 tysi¹ca, gdy oddasz statek.
+#L_D24_ans20=Nastêpnie
+#L_D24_msg30=Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Czas gra tu rolê, jeœli siê spóŸnisz, nie zapomn¹ o karach.
+#L_D24_ans30=Nastêpnie
+#L_D24_msg40=Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D24_ans40=Tylko z ciekawoœci, jestem tego pewien.

@@ -1,0 +1,12 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D5_msg00			= Byæ mo¿e powinniœmy siê zgodziæ, partnerze. Spêdziliœmy tyle czasu na poszukiwaniu tego przeklêtego ³adunku. To's such a pity.
+#L_D5_ans00			= Zbyt wiele mglistoœci i zbyt wiele sekretow ze strony InoCo.
+#L_D5_msg10			= Zgadzam siê, szefu. Nie lubiê skakaæ w ciemno. Co teraz?
+#L_D5_ans10			= Zastanawiam siê, dlaczego MSF zaatakowa³o stacjê, do ktorej moje transporty dostawa³y przeklêty ³adunek. Niech's visit the MSF HQ in New Jerusalem 2 and try to find something out there.
+#L_D5_ans11			= Ternie, masz racjê. Zatrzymajmy œledztwo na razie i sprobujmy zarobiæ trochê credits. We should visit my friend Alex in XT-54, I think he has a job for us.

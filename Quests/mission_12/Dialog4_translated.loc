@@ -1,0 +1,25 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= Bêdziemy szukaæ Ternie.
+#L_D4_msg10			= Jasne, ale dok³adnie gdzie?
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= Mam pomys³. Pamiêtasz tego ch³opaka, Kleryka, którego wyci¹gnêliœmy z Charonu?
+#L_D4_ans20			= Oczywiœcie, ¿e pamiêtam!
+#L_D4_msg30			= W¹tpiê, ¿ebyœmy ci¹gle mieli wbiwaæ mu do g³owy rozum, skoro nie okazuje du¿o wdziêcznoœci. Ale pod wzglêdem szukania informacji, jest najlepszy z najlepszych.
+#L_D4_ans30			= Zastanawiam siê, jak mo¿e pomóc.
+#L_D4_msg40			= Jeœli porywacze przeskoczyli choæ przez jeden portal, musz¹ byæ dzienniki z tego. Musimy tylko przefiltrowaæ odpowiednie sygnatury silników. I, dziwne jak to mo¿e siê wydawaæ, znam je.
+#L_D4_ans40			= Alex, mogê siê myliæ, ale wydaje mi siê, ¿e wiesz du¿o o tych Szarych. Nie s¹dzisz, ¿e pora podzieliæ siê swoj¹ wiedz¹?
+#L_D4_msg50			= Nie teraz. Obiecujê, ¿e powiem ci wszystko, ale teraz to tylko ciê wprowadzi w b³¹d i utrudni osi¹gniêcie naszego wspólnego celu. Uwa¿aj, chcê uratowaæ Ternie tak samo jak ty.
+#L_D4_ans50			= Dobrze, tym razem przyjmê twoj¹ wymówkê. Wiêc czy powinniœmy odwiedziæ Kleryka? Na ile pamiêtam, zostawi³eœ go w Aurora.
+#L_D4_msg60			= Zrobi³em to, ale uciek³. Jest teraz w XK-10 - g³êboko w tarapatach, jak zwykle. Poprosi³ nas o pomoc.
+#L_D4_ans60			= (Nastêpne)
+#L_D4_msg70			= Huh? Nikt nie dostaje siê do systemów InoCo tak po prostu.
+#L_D4_ans70			= (Nastêpne)
+#L_D4_msg80			= Kleryk do³¹czy³ wa¿ne przepustki do systemu do swojego wo³ania o pomoc, wiêc to nie problem.
+#L_D4_ans80			= Wiêc nie traæmy czasu i udajmy siê do XK-10.

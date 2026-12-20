@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Trader
-#L_D17_msg00=Stop firing, damn you! We surrender!
-#L_D17_ans00=(Dalej)
-#L_D17_msg10=You should've thought before, when you were ordered to heave aback. We don't need your clunkers now, and you're going to the station in escape pods, peaceful and tractable.
-#L_D17_ans10=(Dalej)
-#L_D17_msg20=It seems those guys are in trouble. Should we join in, boss?
-#L_D17_ans20=Why? That's not our problem. Let's go our way and not attract attention.
-#L_D17_ans21=Let's help them!
-#L_D17_msg30=As you say. But we could whack those thick skulls easily.
-#L_D17_ans30=And get a bounty on our heads in all imperial systems? No thanks, we have another goal right now - to reach Aurora without getting into trouble.
+#L_D17_msg00=Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00=Nastêpnie
+#L_D17_msg10=No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10=Nastêpnie
+#L_D17_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20=(Nastêpne)
+#L_D17_ans21=(Nastêpne)
+#L_D17_msg30=Do licha, zastanów siê nad moimi s³owami na chwilê! Twoi klienci to lokalny klan bandytów gotowy zacz¹æ produkowaæ ciê¿k¹ broñ. Aby sprzedaæ j¹ piratom! Kogo wed³ug ciebie zaatakuj¹ Ð¿ÐµÑ€Ð²Ñ‹Ð¼Ð¸? Handlarzy!
+#L_D17_ans30=(Nastêpne)
 #L_D17_msg31=Boss, my telepathy unit is off today. Them who?
-#L_D17_ans31=Traders, who else?!
-#L_D17_ans32=The MSF, naturally! Let's get us some legal support.
+#L_D17_ans31=(Nastêpne)
+#L_D17_ans32=MSF, oczywiœcie! Zdob¹dŸmy jakieœ wsparcie prawne.

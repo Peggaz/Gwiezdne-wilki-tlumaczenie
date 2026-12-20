@@ -1,0 +1,28 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;UFTTrader
+#L_D2_msg00			= Uf, blisko by³o. Dziêkujemy, myœleliœmy, ¿e ju¿ nas rozebrali na czêœci.
+#L_D2_ans00			= Cieszymy siê, ¿e mo¿emy pomóc. Jeœli chcesz, mo¿emy esortowaæ Ciê do najbli¿szej stacji.
+#L_D2_msg10			= Przyda³aby nam siê ochrona a¿ do celu, stacja USS w Al-Ariash.
+#L_D2_ans10			= Najmij najemników, to nic trudnego.
+#L_D2_msg20			= Zabronione przez umowê. USS nie przepada za najemnikami. Ale nie wspomnieli o wynajêciu innych handlarzy jako ochrony. Masz wystarczaj¹co uzbrojenia, by odstraszyæ piratów. I mieliœmy okazjê zobaczyæ, na co Ciê staæ. Mo¿emy zaoferowaæ Ci 100 000 kredytów, co o tym s¹dzisz? Mimochodem, wkrótce z Corrino ma wyruszyæ du¿y konwój handlowy. Bêdzie strze¿ony przez myœliwce MSF. Ich trasa jest bliska naszej i bêdziemy mogli siê do³¹czyæ. ChodŸ, to bêdzie bu³ka z mas³em.
+#L_D2_ans20			= Nie wierzê w te tutte bu³ki z mas³em. Jaki jest haczyk?
+#L_D2_msg30			= Oj, to ma byæ szybka i anonimowa podró¿. Nie zatrzymuj siê, nie rozmawiaj z nikim poza konwojem. Jak tylko klient bêdzie mia³ ³adunek, odpoczniemy.
+#L_D2_ans30			= Co o tym s¹dzisz, Ternie?
+#L_D2_msg40			= Partnerze, 100 tysiêcy to ca³kiem nieŸle! Co mam powiedzieæ? Dziêkujê za tê hojnoœæ. Poza tym, to niemal po naszej drodze!
+#L_D2_ans40			= Nie wiem, to wszystko coœ pachnie. Przepraszam, ale musimy odmówiæ.
+#L_D2_ans41			= Masz zupe³n¹ racjê. Zgadzamy siê.
+#L_D2_msg50			= No, to ca³kiem szkoda. Bêdziemy musieli znaleŸæ pomoc gdzie indziej. Koñczymy.
+#L_D2_ans50			= (Nastêpne)
+#L_D2_msg60			= Stracisz rozum?! "Pachnie..." Jeœli nie zauwa¿y³eœ, wojna to same "pachn¹ce" interesy. I rozrzucanie pieniêdzy, jak ty robisz, jest niesamowicie g³upie. Ach, nie wa¿ne. OdwiedŸmy mojego przyjaciela w New Jerusalem 3. Mo¿e ma dla nas jakieœ ³atwe zlecenia, by zrekompensowaæ utracone 100 tysiêcy. Pos³uchaj tylko tego, "Sto tysiêcy kredytów!"
+#L_D2_ans60			= (Nastêpne)
+#L_D2_msg51			= Œwietnie! Wtedy wyruszamy natychmiast. Ale proszê nie zapomnij, ¿e choæ mamy dzia³a, transporty nie s¹ przeznaczone do powa¿nych walk. Wiêc nie oddalaj siê od nas.
+#L_D2_ans51			= (Nastêpne)
+#L_D2_msg61			= £atwe pieni¹dze! Uwielbiam ³atwe pieni¹dze!
+#L_D2_ans61			= Nie licz na to, czego nie masz. Jeszcze nie jesteœmy na miejscu. I jak w³aœciwie tam dotrzemy?
+#L_D2_msg71			= O, to proste. Jest zasadniczo tylko jedna trasa: Aurora, Corrino, Tira, New Jerusalem 1 i 3, Prien, Cadi, Hanoi. Jest te¿ objazdowa, ale nie ryzykowa³bym - te systemy s¹ albo pod kontrol¹ Triady, albo po prostu zbyt niebezpieczne. Poczekaj, wyœlê Ci wiadomoœæ.
+#L_D2_ans71			= (Nastêpne)

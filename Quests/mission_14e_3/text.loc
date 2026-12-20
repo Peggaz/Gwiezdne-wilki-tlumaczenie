@@ -8,14 +8,14 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_14e_05a=Reach New Kyoto.
-#L_Quest_14e_05b=Leave the InoCo's space as soon as possible and head for New Kyoto.
-#L_Quest_14e_06a=Reach New Kyoto.
-#L_Quest_14e_06b=Alex Koshevoy is expecting you in New Kyoto. Try not to delay.
-#L_Quest_14e_07a=Proceed to the Kyoto Trade Station.
-#L_Quest_14e_07b=Proceed to the Kyoto Trade Station.
+#L_Quest_14e_05a			= Dotrzyj do Nowego Kioto.
+#L_Quest_14e_05b			= Opuœæ przestrzeñ InoCo tak szybko, jak to mo¿liwe i udaj siê do Nowego Kioto.
+#L_Quest_14e_06a			= Dotrzyj do Nowego Kioto.
+#L_Quest_14e_06b			= Alex Koshevoy czeka na Ciebie w Nowym Kioto. Staraj siê nie zwlekaæ.
+#L_Quest_14e_07a			= Udaj siê do Stacji Handlowej Kioto.
+#L_Quest_14e_07b			= Udaj siê do Stacji Handlowej Kioto.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

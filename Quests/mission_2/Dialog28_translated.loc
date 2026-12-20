@@ -1,0 +1,13 @@
+;*****************************
+;Dialog28.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D28_msg00			= Wzywam Stacjê Copernicus. Dostarczy³em ³adunek, kto go odbierze?
+#L_D28_ans00			= (Nastêpne)
+#L_D28_msg10			= Wreszcie! Dlaczego tak d³ugo? Ka¿da minuta przestoju sprzêtu naukowego, czêœci którego dostarczy³eœ, spowalnia pracê ca³ej stacji!
+#L_D28_ans10			= Mia³em problemy z piratami po drodze.
+#L_D28_msg20			= Ka¿dy ma problemy z piratami. Ale to nie oznacza, ¿e ca³y Wszechœwiat musi na ciebie czekaæ. W ka¿dym razie, teraz bêdziemy musieli siêgn¹æ po paragraf karny. Twoja nagroda to 15000 kredytów. Szkoda, ¿e Ray nie móg³ tu przyjechaæ. On jest naprawdê punktualny. Koñczê ³¹cznoœæ.
+#L_D28_ans20			= To nie dobre... To w ogóle nie dobre. W ka¿dym razie muszê oddaæ statek.

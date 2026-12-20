@@ -1,0 +1,11 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;UFTTrader
+#L_D2_msg00			= Panie oficerze, na radzie mam kilka statków piratów, które maj¹ wyjœæ przez portal. Mo¿e powinniœmy wzi¹æ ostrze¿enie pod uwagê i wezwaæ posi³ki?
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Kilka statków? Ha! Jaka to zasadzka! Spokojnie, handlarze, damy sobie z tym radê w mgnieniu oka.
+#L_D2_ans10			= (Nastêpne)

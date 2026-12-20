@@ -1,0 +1,14 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D6_msg00			= Jestem w Twoim d³ugu na ca³e ¿ycie! Ale teraz lepiej siê ruszamy, bo wkrótce przybêdzie patrol MSF. A oni wol¹ strzelaæ ni¿ rozmawiaæ.
+#L_D6_ans00			= Patrol MSF to w³aœnie to, czego potrzebujê. Musi byæ sposób, ¿eby wyci¹gn¹æ od nich informacjê bez wiêkszego problemu.
+#L_D6_ans01			= Masz racjê. S¹dzê po tym, co s³ysza³em o sytuacji w tym systemie, ¿adne dobre nie mo¿e wynikn¹æ z spotkania z MSF. Powiedzia³eœ, ¿e znasz koordynaty celu mojego konwoju? OdwiedŸmy to miejsce.
+#L_D6_msg10			= Jesteœ szefem, ale to naprawdê szalone. Patrol nadejdzie z minuty na minutê. Mimochodem, masz fajny automatyczny system naprawczy. Mój myœliwiec jest teraz jak nowy. Jeœli potrzebujesz najemnika, mo¿esz mnie wzi¹æ.
+#L_D6_ans10			= (Nastêpne)
+#L_D6_msg11			= Tak, ale moje obliczenia s¹ przybli¿one. Mimochodem, masz fajny automatyczny system naprawczy. Mój myœliwiec jest teraz jak nowy. Jeœli potrzebujesz najemnika, mo¿esz mnie wzi¹æ.
+#L_D6_ans11			= (Nastêpne)

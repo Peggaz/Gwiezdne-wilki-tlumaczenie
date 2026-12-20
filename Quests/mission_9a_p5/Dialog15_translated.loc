@@ -1,0 +1,63 @@
+;*****************************
+;Dialog15.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Viper
+#L_D15_msg00			= Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00			= (Nastêpne)
+#L_D15_msg10			= Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10			= (Nastêpne)
+#L_D15_msg20			= Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20			= (Nastêpne)
+#L_D15_msg30			= No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D15_ans30			= (Nastêpne)
+#L_D15_msg40			= I'll tell you when this is over. Tell me one thing, Bykov. I looked through your file, your career was flawless. You clearly liked your job. Why did you retire when the Empire needed people like you most?
+#L_D15_ans40			= (Nastêpne)
+#L_D15_msg50			= I wanted to become a singer.
+#L_D15_ans50			= (Nastêpne)
+#L_D15_msg60			= Dok¹d?! It was like hell: missiles, lasers, screams, swarms of Berserks. Besides, I had no ship. People... were dying there... Dying for real. I heard it all on the radio... Instead of saving their lives and families, they dispatched a team to pick me up from the asteroid I had the workshop on.
+#L_D15_ans60			= (Nastêpne)
+#L_D15_msg70			= O, jesteœcie? Dobra, zróbmy to powa¿nie wtedy. Gdy odwa¿ni ¿o³nierze Imperium dokonuj¹ rzezi ca³ej stacji, to sprawia, ¿e look at your values in a new way. Clear enough for you?
+#L_D15_ans70			= (Nastêpne)
+#L_D15_msg80			= Masz na myœli Operacjê P³on¹ce Wydr¹¿enia...
+#L_D15_ans80			= (Nastêpne)
+#L_D15_msg90			= Myslê o stacji. Pe³nej cywili, którzy zostali zabici do ostatniego. Mówiê o rzezi. Wierzê, ¿e u¿ywacie the word "operation".
+#L_D15_ans90			= (Nastêpne)
+#L_D15_msg100			= Cut it out, Bykov, you don't know all the details of that incident. No one gave an order to eliminate the civilians. Moreover, no lethal force whatsoever should have been applied to them.
+#L_D15_ans100			= (Nastêpne)
+#L_D15_msg110			= O, rozumiem teraz. Dziêkujê za wyjaœnienie. Nikt nie chcia³, aby coœ z³ego siê sta³o.
+#L_D15_ans110			= (Nastêpne)
+#L_D15_msg120			= I haven't finished. It was a mistake of the personnel officer who assigned that operation to a team that had just arrived from a war zone. It started as planned, but then one of the miners fired from a gravitation drill. That idiotic prank wouldn't harm an armored soldier, just knock him back a few meters. But there wasn't time to ponder on it, and soldiers fired for effect. Then the nearby miners attacked.
+#L_D15_ans120			= (Nastêpne)
+#L_D15_msg130			= Even so?! Oh, let me imagine it in detail...
+#L_D15_ans130			= (Nastêpne)
+#L_D15_msg140			= Pozwól mi skoñczyæ, chcesz! Tak, ¿o³nierze zabili górników, którzy siê sprzeciwili. Niektórzy potem stracili panowanie i zaczêli rzeŸ everyone around. Other soldiers tried to stop them, but it was too late. They just went haywire.
+#L_D15_ans140			= (Nastêpne)
+#L_D15_msg150			= Bardzo wygodnie zrzuciæ winê na namiêtnoœæ.
+#L_D15_ans150			= (Nastêpne)
+#L_D15_msg160			= No one blamed it on anything. All guilty were punished. The officers of that squard were executed. That was a mistake, a horrible mistake. One that could ruin the reputation of the whole Empire.
+#L_D15_ans160			= (Nastêpne)
+#L_D15_msg170			= You want me to believe this nonsense?
+#L_D15_ans170			= (Nastêpne)
+#L_D15_msg180			= Œwietnie! Let's have fun. So, should we proceed to the stations to welcome the pirates?
+#L_D15_ans180			= (Nastêpne)
+#L_D15_msg190			= Dlaczego?
+#L_D15_ans190			= (Nastêpne)
+#L_D15_msg200			= I repeat, the Empire needs people like you right now. It is in my power to do everything to get you - and every other worthy man - back into action.
+#L_D15_ans200			= (Nastêpne)
+#L_D15_msg210			= Don't waste your time on me. It'd be in vain.
+#L_D15_ans210			= (Nastêpne)
+#L_D15_msg220			= It wouldn't. You already have doubts, I just need to appeal to reason. And send you investigation reports for that operation, so you, Bykov, can examine them and make conclusions. I'm sure you'll decide to resume service. And I'll help you get your former rank back.
+#L_D15_ans220			= So what should we do?
+#L_D15_msg230			= Oh, you... I have no more work for you right now. You've complained about the lack of funds. Well, I can give you 500,000 credits for the delivery. Now get down to something useful. And I'm busy. Bykov, I'll talk to you later. Over and out.
+#L_D15_ans230			= Validol, was it the sin you had mentioned?
+#L_D15_msg240			= It was.
+#L_D15_ans240			= Did you take part in the massacre?
+#L_D15_msg250			= By gods, no. We were guarding assault bots. Never poked our noses out of the hangar.
+#L_D15_ans250			= What's your sin then? I don't get it.
+#L_D15_msg260			= Nie przerywa³em. Czasami to gorsze ni¿ samo przestêpstwo. Teraz przepraszam, przyjacielu, wola³bym ju¿ o tym nie rozmawiaæ. A ty mo¿esz thou me, it's easier this way.
+#L_D15_ans260			= As you say. What will you do now?
+#L_D15_msg270			= There are no particular plans. I guess I'll just tag along for some more time, if you don't mind. I can probably be of more help. Right now I'll look through the papers she's sent me. I should give that woman her due, she did hook me on.
+#L_D15_ans270			= Zgadujê, ¿e nikt siê sprzeciwi, wiêc witaj w zespole. Teraz opuœæmy system i zadecydujmy o naszym nastêpnym ruchu.

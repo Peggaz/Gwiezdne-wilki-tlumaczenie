@@ -1,0 +1,41 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Viper
+#L_D4_msg00			= Dlaczego ten cholerny genetyczny odrzut! Equipes, to nie dobre. Nie mo¿emy dotrzeæ na Ziemiê bez hiperkatapulty, a bardzo musimy tam byæ.
+#L_D4_ans00			= Kim w ogóle jest ten Hader?
+#L_D4_msg10			= Flagowy admiarz cesarza. Cz³owiek, który doradza naszemu suserenowi w sprawach taktyki wojskowej. I zdrajca, jak siê okaza³o. To bardzo, bardzo Ÿle — jeœli cesarza strasz¹ bastardy tacy jak Hader, Jego Moœæ jest po ptakach.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= A co zrobimy? Pójdziemy pieszo na Ziemiê?
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg30			= Nie, powiedzia³em wam, ¿e nie dotrzemy tam bez hiperkatapulty. Wszystkie portale do Uk³adu S³onecznego zosta³y wy³¹czone jako œrodek bezpieczeñstwa, a standardowy punkt wyjœcia zosta³ przeniesiony. Kto móg³by wiedzieæ, ¿e cesarz otoczony jest przez bezwzglêdnych bastardów, którzy wykorzystali wojnê jako przykrywkê do w³asnych roszczeñ do w³adzy. Ale nie martwcie siê, damy radê.
+#L_D4_ans30			= (Nastêpne)
+#L_D4_msg40			= Jak? Przecie¿ w³aœnie powiedzia³eœ, ¿e nie mo¿emy dotrzeæ na Ziemiê zwyk³¹ drog¹? A cholerna hiperkatapulta jest tu¿ obok.
+#L_D4_ans40			= (Nastêpne)
+#L_D4_msg50			= Nie b¹dŸcie œmieszni, to nie jedyna we wszechœwiecie. Jest inna, zdolna wys³aæ nas do Uk³adu S³onecznego, ale znajduje siê w Simeiz.
+#L_D4_ans50			= (Nastêpne)
+#L_D4_msg60			= Simeiz, hmm... Bêdziesz j¹ wynajmowaæ? A mo¿e nawet kupiæ?
+#L_D4_ans60			= (Nastêpne)
+#L_D4_msg70			= Przez Przestrzeñ, Bykov, mam zmieniacz ID statku, ¿aden kochaj¹cy kwiaty bastard nie zwróci na nas uwagi. Zdalne uruchomienie hiperkatapulty nie jest problemem. Wszystkie maj¹ to samo oprogramowanie i czêstotliwoœci sterowania, wiêc wystarczy, ¿e siê do niej zbli¿ymy.
+#L_D4_ans70			= (Nastêpne)
+#L_D4_msg80			= Puste wiadomoœci nic nie znacz¹ dla mnie, nawet jeœli s¹ oznaczone ró¿nymi kodami bezpieczeñstwa. Ka¿êby moim ludziom otworzyæ ogieñ dawno temu, gdyby nie dziwne wydarzenia maj¹ce tu miejsce w Vulcanie. Niestety, wasze informacje doskonale je wyjaœniaj¹, wiêc nie mogê ich zignorowaæ.
+#L_D4_ans80			= (Nastêpne)
+#L_D4_msg90			= Wcale nie. Hiperkatapulty zosta³y pocz¹tkowo opracowane na zamówienie MSF. Powsta³ bunt, NESF ukrad³ technologiê i dopracowa³ j¹. Nie zostawiliœmy tego bez odpowiedzi i "po¿yczyliœmy" ich wyniki testów. Wiêc z punktu widzenia technicznego wszystkie te urz¹dzenia s¹ identyczne.
+#L_D4_ans90			= To wci¹¿ daleka droga.
+#L_D4_msg100			= U¿yjemy skrótu. Jest jeszcze jedna katapulta w Al-Trabon. Choæ nie jest tak mocna, wiêc mo¿e rzuciæ nas tylko do Endoria. Ale jest blisko Simeiz.
+#L_D4_ans100			= (Nastêpne)
+#L_D4_msg110			= Tak, bardzo wygodnie, ¿eby podskoczyæ. Wszyscy zapominacie o czymœ. Ten facet Hader ma znacznie lepszy statek ni¿ my. Co jeœli jest ich wiêcej? Zginniemy w mgnieniu oka.
+#L_D4_ans110			= (Nastêpne)
+#L_D4_msg120			= Statek Hader to jednostka, której trzeba szanowaæ. By³o by œwietnie, gdybyœ, major, mia³ taki.
+#L_D4_ans120			= (Nastêpne)
+#L_D4_msg130			= Jest sposób... Nowy Projekt Restauracji. Ale bêdziemy musieli odwiedziæ XT-86, straciæ czas i ryzykowaæ ¿ycie cesarza.
+#L_D4_ans130			= Zgadzam siê, czas ucieka. Simeiz to bêdzie. Spróbujemy daæ radê.
+#L_D4_msg140			= Ludzie, pope³niacie b³¹d!
+#L_D4_ans140			= (Nastêpne)
+#L_D4_msg150			= Do diab³a, jestem znudzony ca³ym tym teams stuff. Mamy imiona, wiesz.
+#L_D4_ans150			= (Nastêpne)
+#L_D4_msg160			= Przepraszam, kochanie, ale nigdy nie nazywam towarzyszy broni po imionach — tym ³atwiej znosiæ ich stratê. Ale nie tuszê te¿ imion wrogów, by dr¿eli za ka¿dym razem, gdy s³ysz¹ w³asne wywo³awcze! Teraz przestañcie gadacie, mamy mnóstwo roboty do zrobienia.
+#L_D4_ans160			= (Nastêpne)

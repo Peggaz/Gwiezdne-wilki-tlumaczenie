@@ -1,0 +1,11 @@
+;*****************************
+;Dialog19.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Heretic
+#L_D19_msg00			= Hej, gdzie jesteœ? Jedziemy w drug¹ stronê!
+#L_D19_ans00			= W³aœnie pomyœla³em... Masz mo¿e racjê co do tych facetów z Laszlo, ale mój przyjaciel obieca³, ¿e dostarczê ³adunek. Nie chcê wystawiæ Alexa, przepraszam.
+#L_D19_msg10			= G³upcze, nie masz Bladego pojêcia, co to spowoduje! Ach, do diab³a z tob¹. IdŸ k³aniaæ siê tym swoim piratom. Tylko nie mów, ¿e nie zosta³eœ ostrze¿ony.
+#L_D19_ans10			= (Nastêpne)

@@ -1,0 +1,11 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D2_msg00			= Dok¹d teraz, partnerze?
+#L_D2_ans00			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D2_ans01			= No có¿, na pewno nic nie uzyskaliœmy od MSF. Myœlê, ¿e musimy siê dowiedzieæ o tych szcz¹tkach, na które trafiliœmy. Udajmy siê na Rynek Najemników w Cassily.
+#L_D2_ans02			= Mia³eœ racjê, nie powinienem by³ odwiedzaæ tego miejsca. Dobra, od³ó¿my œledztwo na chwilê i poprawmy nasz status finansowy. Mój przyjaciel Alex oferuje dobrze p³atn¹ misjê. PojedŸmy do XT-54.

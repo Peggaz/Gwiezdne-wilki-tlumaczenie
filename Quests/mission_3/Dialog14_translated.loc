@@ -1,0 +1,15 @@
+;*****************************
+;Dialog14.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D14_msg00			= Œwietnie, czekaliœmy na ciebie. Przybli¿ siê, rozpoczniemy roz³adunek.
+#L_D14_ans00			= Rozumiem. Jakiego to jest ³adunku, przy okazji? Jeœli to nie sekret.
+#L_D14_msg10			= Nie mam pojêcia. Poza tym, jest tu w tranzicie. Jakiœ geometra z Nowego Imperium oczekuje na niego tutaj od dwóch tygodni.
+#L_D14_ans10			= Daj spokój, nie wiem! Widzia³em jakieœ dziesiêæ myœliwców albo tak, i coœ du¿ego, wyp³ywaj¹cego. Korporaci nie chcieli mi wyjaœniæ wszystkiego.
+#L_D14_msg20			= Nie wiem. Jakiœ profesor. Œmieszny dziadek, jeœli nie mówi o fizyce kosmicznej. Jeœli tak, to uwa¿aj siê za znudzonego. Denerwuje wszystkich od jakiegoœ czasu, wiêc w pewnym sensie jesteœmy ci winni. Dobra, roz³adunek zakoñczony. Proszê bardzo, 60000 kredytów, uczciwie i na piechotê.
+#L_D14_ans20			= Dziêki. S³uchaj, czy znasz jakieœ zespo³y najemników poza tymi stra¿nikami stacji?
+#L_D14_msg30			= Jasne. Przeœlê ci wspó³rzêdne statku macierzystego. Dobra dru¿yna, ale pobieraj¹ du¿o.
+#L_D14_ans30			= To logiczne: dobrzy najemnicy zawsze s¹ drodzy. Dziêki.

@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D4_msg00=Myœla³em, ¿e brama Przodków bêdzie wygl¹daæ bardziej... egzotycznie.
-#L_D4_ans00=(Nastêpnie)
-#L_D4_msg10=Nie rozumiem. Definitelly jest Ÿród³em emisji! Ale mo¿e jest odwzorowywane z s¹siednim systemem.
-#L_D4_ans10=(Nastêpnie)
-#L_D4_msg20=Nast¹pi³ wiêc idealny moment, aby wystrzeliæ. Mamy naprawdê du¿¹ grupê tarczek, które w³aœnie siê zbli¿aj¹.
-#L_D4_ans20=Nastêpnie
+#L_D4_msg00			= Myœla³em, ¿e brama Przodków bêdzie wygl¹daæ bardziej... egzotycznie.
+#L_D4_ans00			= ((Nastêpne))
+#L_D4_msg10			= Nie rozumiem. Definitelly jest Ÿród³em emisji! Ale mo¿e jest odwzorowywane z s¹siednim systemem.
+#L_D4_ans10			= ((Nastêpne))
+#L_D4_msg20			= Nast¹pi³ wiêc idealny moment, aby wystrzeliæ. Mamy naprawdê du¿¹ grupê tarczek, które w³aœnie siê zbli¿aj¹.
+#L_D4_ans20			= (Nastêpne)

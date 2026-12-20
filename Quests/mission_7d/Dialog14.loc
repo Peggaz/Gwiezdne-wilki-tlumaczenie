@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alex
-#L_D14_msg00=What goes?
-#L_D14_ans00=Nothing special.
-#L_D14_msg10=Oh really? That's fun. I received a black box transmission from the trader you've attacked. What, was the piracy more profitable? And I thought you were a friend.
-#L_D14_ans10=(Dalej)
+#L_D14_msg00=Zdarzy³y siê nieprzewidziane okolicznoœci. Korporaci nie mogli mi zapewniæ eskorty. Wszystkie ich statki wojskowe zosta³y przypisane do jakiegoœ grubego ryba, który wyp³yn¹³ ze stacji.
+#L_D14_ans00=(Nastêpne)
+#L_D14_msg10=Naprawdê? That's fun. I received a black box transmission from the trader you've attacked. What, was the piracy more profitable? And I thought you were a friend.
+#L_D14_ans10=Nastêpnie

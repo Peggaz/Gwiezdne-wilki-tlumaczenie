@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;UFTTrader
-#L_D2_msg00=Officer, I have a few pirate ships on the radar that are going to leave through the portal. Perhaps, we should pay heed to the warning and call reinforcements?
-#L_D2_ans00=(Dalej)
-#L_D2_msg10=A few ships? Hah! Some ambush that is! Calm down, traders, we'll deal with it in a second.
-#L_D2_ans10=(Dalej)
+#L_D2_msg00=Panie oficerze, na radzie mam kilka statków piratów, które maj¹ wyjœæ przez portal. Mo¿e powinniœmy wzi¹æ ostrze¿enie pod uwagê i wezwaæ posi³ki?
+#L_D2_ans00=Nastêpnie
+#L_D2_msg10=Kilka statków? Ha! Jaka to zasadzka! Spokojnie, handlarze, damy sobie z tym radê w mgnieniu oka.
+#L_D2_ans10=Nastêpnie

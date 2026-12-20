@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alex
-#L_D12_msg00=Admiral, cease fire, we have nothing to fight over anymore.
-#L_D12_ans00=(Dalej)
-#L_D12_msg10=You lynched the man and thus became criminals yourself. But I suggest that you surrender and be judged.
-#L_D12_ans10=(Dalej)
-#L_D12_msg20=Should we handcuff ourselves as well? I'll see you damned first, bucko!
-#L_D12_ans20=(Dalej)
-#L_D12_msg30=Then we're out of options for a compromise.
-#L_D12_ans30=(Dalej)
+#L_D12_msg00=Dok¹d teraz, partnerze?
+#L_D12_ans00=Nastêpnie
+#L_D12_msg10=Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D12_ans10=Nastêpnie
+#L_D12_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D12_ans20=Nastêpnie
+#L_D12_msg30=Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D12_ans30=Nastêpnie

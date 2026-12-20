@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Phantom
-#L_D7_msg00=I don't believe my eyes! Nice to meet you! I hope you still remember the old scientist that you saved from pirates and generously rewarded with a great ship?
-#L_D7_ans00=Professor?! My, what a surprise. We're glad you could get home safe and sound.
-#L_D7_msg10=Only with your help, young people, only with your help. Which reminds me about an old debt. No, I won't listen! I never delay paying my debts and I'm too old to change my principles. Let me transfer you 125,000 credits. As you can see, I've managed to get some dough from university rats, hah!|But let me ask you, friend, what are you doing in this system?
-#L_D7_ans10=We're on a little investigation.
-#L_D7_msg20=How interesting. Can I help you by any chance?
-#L_D7_ans20=We were referred to the special operations department, so if you could put in a word for us, that would be very nice.
-#L_D7_msg30=Unfortunately, I know nobody of that department. Let me think... Of course! What if you speak with Corsair? We used to fly together, and I must say he's a great guy. Besides, he's a high-ranking official in the New Empire government. He will get you in touch with the right people for sure. He's in the Gideon system now, I'll message him right away. Done. Now please excuse me, but my time is of the essence. I'm gathering a new expedition to border systems, and this is always a great fuss. It was nice to see you!
-#L_D7_ans30=Thank you, professor, and good luck.
+#L_D7_msg00=Zespó³, it is done.
+#L_D7_ans00=(Nastêpne)
+#L_D7_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D7_ans10=(Nastêpne)
+#L_D7_msg20=Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D7_ans20=(Nastêpne)
+#L_D7_msg30=To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy wdziêczni za dostawê. I, bior¹c pod uwagê Wasze decyzyjne dzia³anie w obronie konwoju, chêtnie oferujê Wam 500 000 kredytów. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D7_ans30=(Nastêpne)

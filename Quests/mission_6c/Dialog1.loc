@@ -4,8 +4,8 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;VksOfficer
-#L_D1_msg00=Have you lost your way?
-#L_D1_ans00=We were to meet up with the trade convoy.
-#L_D1_msg10=You're a bit late, they've gone through the Tira portal.
-#L_D1_ans10=Thanks, officer. Dammit. Let's hurry up, people!
+;VksBiuror
+#L_D1_msg00=Zgubi³eœ drogê?
+#L_D1_ans00=Mieliœmy siê spotkaæ z konwojem handlowym.
+#L_D1_msg10=Nieco siê spóŸniliœcie, przeszli przez portal Tira.
+#L_D1_ans10=Dziêkujê, panie oficerze. Do licha. Œpieszmy siê, ludzie!

@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m9b_Kane
-#L_D9_msg00=They broke through! If you, bastards, gave me your soldiers, we'd have crushed them by the portal!
-#L_D9_ans00=(Dalej)
-#L_D9_msg10=Who could have known that your own soldiers were that lame? And calling Mister Imu a bastard is bad manners.
-#L_D9_ans10=(Dalej)
-#L_D9_msg20=Why you! Nevermind, we'll talk later. Right now protecting the station is our top priority. I hope I shouldn't remind you what it means for all of us?
-#L_D9_ans20=(Dalej)
-#L_D9_msg30=You shouldn't. We're moving out to the station.
-#L_D9_ans30=(Dalej)
-#L_D9_msg40=I don't have enough men! We won't make it to the dockyards without help! Azar, go through the dockyards!
-#L_D9_ans40=(Dalej)
-#L_D9_msg50=Min, go to hell! You bragged about your soldiers' bravery. Let them show it in action!
-#L_D9_ans50=(Dalej)
+#L_D9_msg00=Dok¹d teraz, partnerze?
+#L_D9_ans00=Nastêpnie
+#L_D9_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10=Nastêpnie
+#L_D9_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D9_ans20=Nastêpnie
+#L_D9_msg30=U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D9_ans30=Nastêpnie
+#L_D9_msg40=Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D9_ans40=Nastêpnie
+#L_D9_msg50=Musimy zniszczyæ SAM. Ale nie mo¿emy zrobiæ tego sami. Obawiam siê, ¿e nasze szare bractwo bêdzie musia³o wyjœæ z cieni, bo bêdziemy potrzebowaæ ca³ej pomocy, jak¹ mo¿emy dostaæ. Do diab³a, nienawidzê wyjaœnieñ. Jak mówi mój przyjaciel Watchmaker, "O biada ".
+#L_D9_ans50=Nastêpnie

@@ -1,0 +1,9 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D7_msg00			= Ona jest tak¹ g³upk¹. Prawdopodobnie dosta³a trucizny do mózgu lub coœ. Co dalej, partnerze?
+#L_D7_ans00			= Zatrzymajmy œledztwo na chwilê i poprawmy nasz status finansowy. Moj przyjaciel Alex oferuje jedno-time well-paid mission. Let's go to XT-54.

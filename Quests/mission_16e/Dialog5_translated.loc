@@ -1,0 +1,16 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Noise_Station
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_ans01			= Mia³eœ racjê, nie powinienem by³ odwiedzaæ tego miejsca. Dobra, od³ó¿my œledztwo na chwilê i poprawmy nasz status finansowy. Mój przyjaciel Alex oferuje dobrze p³atn¹ misjê. PojedŸmy do XT-54.
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= Nastêpnie
+#L_D5_ans11			= No, czemu nie skorzystaæ z ³atwych pieniêdzy. Idê z wami.
+#L_D5_ans12			= Systems expert
+#L_D5_ans13			= Usuñ wszystkie kopie
+#L_D5_ans14			= Finish

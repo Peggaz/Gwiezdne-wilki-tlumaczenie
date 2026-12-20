@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D4_msg00=Your people are under attack there!
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=We know. Teams Alpha and Gamma, follow to the area of combat. And we'll deal with the traitor.
-#L_D4_ans10=Hey, what's going on?
-#L_D4_msg20=I've told you we know. We know everything.
-#L_D4_ans20=(Dalej)
+#L_D4_msg00=Twoi ludzie s¹ tam atakowani!
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Wiemy. Dru¿yny Alfa i Gamma, idŸcie w strefê walki. A my zajmiemy siê zdrajc¹.
+#L_D4_ans10=Hej, co siê dzieje?
+#L_D4_msg20=Powiedzia³em Wam, ¿e wiemy. Wiemy wszystko.
+#L_D4_ans20=Nastêpnie

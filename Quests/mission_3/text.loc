@@ -8,40 +8,40 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_3_Reta=Get back to Alex's station.
-#L_Quest_3_Retb=Right now I should return to the Placid Docks Station in Aurora, avoiding unnecessary adventures.
-#L_Quest_3_01a=Deliver Alex's cargo.
-#L_Quest_3_01b=The mission is quite simple: to deliver a cargo for the Laszlo clan to the Achilles station in the Achilles system. But the journey may not be the safest, so you should keep your eyes open all the way.
-#L_Quest_3_02a=Find mercenaries.
-#L_Quest_3_02b=Eliminating the Wild Dogs clan and capturing the pirate base requires serious fire support. Mercenaries are the best bet.
-#L_Quest_3_03a=Reach Heretic's transport.
-#L_Quest_3_03b=Heretic won't pay until the cargo is on board his ship, so you make sure you don't lose sight of him.
-#L_Quest_3_04a=Talk to the mercenaries.
-#L_Quest_3_04b=You still need fire support. Try talking to the mercenaries, whose mothership is adrift by the station.
-#L_Quest_3_05a=Talk to the pirates.
-#L_Quest_3_05b=You still need fire support. Try talking to the Wild Cats pirates, the enemies of the Wild Dogs.
-#L_Quest_3_06a=Meet with Ternie.
-#L_Quest_3_06b=Now that you have some backup, it's time to meet with Ternie.
+#L_Quest_3_Reta			= Wróæ na stacjê Alex'a.
+#L_Quest_3_Retb			= Teraz powinienem wróciæ do Stacji Placid Docks w systemie Aurora, unikaj¹c niepotrzebnych przygód.
+#L_Quest_3_01a			= Dostarcz ³adunek Alex'a.
+#L_Quest_3_01b			= Misja jest doœæ prosta: dostarczyæ ³adunek dla klanu Laszlo do stacji Achilles w systemie Achilles. Ale podró¿ mo¿e nie byæ najbezpieczniejsza, wiêc powinieneœ mieæ oczy otwarte przez ca³y czas.
+#L_Quest_3_02a			= ZnajdŸ najemników.
+#L_Quest_3_02b			= Wyeliminowanie klanu Dzika Psy i przechwycenie bazy piratów wymaga powa¿nego wsparcia ogniowego. Najemnicy to najlepszy wybór.
+#L_Quest_3_03a			= Dotrzyj do transportu Heretyka.
+#L_Quest_3_03b			= Heretyk nie zap³aci, dopóki ³adunek nie bêdzie na pok³adzie jego statku, wiêc upewnij siê, ¿e nie tracisz go z oczu.
+#L_Quest_3_04a			= Porozmawiaj z najemnikami.
+#L_Quest_3_04b			= Wci¹¿ potrzebujesz wsparcia ogniowego. Spróbuj porozmawiaæ z najemnikami, którego statek macierzysty dryfuje w pobli¿u stacji.
+#L_Quest_3_05a			= Porozmawiaj z piratami.
+#L_Quest_3_05b			= Wci¹¿ potrzebujesz wsparcia ogniowego. Spróbuj porozmawiaæ z piratami Dzika Kota, wrogami Dzika Psa.
+#L_Quest_3_06a			= Spotkaj siê z Ternie.
+#L_Quest_3_06b			= Skoro masz ju¿ wsparcie, czas spotkaæ siê z Ternie.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Pir_01=What the?.. Ternie, why you...
+#L_Pir_01			= Hej, mamy szczêœcie! Bierzmy go!
 
-#L_Hero_01=Hey, what the?..
-#L_Hero_02=I'll hardly forget this... Anyway, I have cargo to deliver.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Hero_02			= Trudno mi to zapomnieæ... W ka¿dym razie mam ³adunek do dostarczenia.
 
-#L_Pir_02=It's him! That bastard who has stolen Pablo's ship! Whack him!
+#L_Pir_02			= To on! Ten ³ajdak, który ukrad³ statek Pabla! Zabiæ go!
 
-#L_Pir_03=How dare you challenge the Machetes?!
-#L_Hero_03=Well, then station it is. I didn't like the idea of reselling the cargo to strangers anyway. At least I had some fun.
+#L_Pir_03			= Jak mo¿esz kwestionowaæ Machetes?!
+#L_Hero_03			= No dobra, to stacja. Nie podoba³ mi siê pomys³ odsprzeda¿y ³adunku obcym w ka¿dym razie. Przynajmniej trochê siê pobawi³em.
 
-#L_Heretik_01=You could help, you know.
-#L_Hero_04=Sorry, pal, that wasn't my fight. Besides, I don't know why they don't like you so much.
-#L_Heretik_02=Ah, forget it. Let's head for my transport.
+#L_Heretik_01			= Mog³eœ pomóc, wiesz.
+#L_Hero_04			= Przepraszam, kolego, to nie by³a moja walka. Poza tym, nie wiem, dlaczego tak ciê nie lubi¹.
+#L_Heretik_02			= Ah, zapomnij o tym. Uderzaj do mojego transportu.
 
-#L_merc_01=Why aren't you keeping to the terms of the contract, mister? You're upsetting people...
+#L_merc_01			= Dlaczego nie dotrzymujesz warunków umowy, panie? Denerwujesz ludzi...
 
-#L_merc_02=So you like jokes, huh, you clown? So let's joke then.
-#L_Heretik_03=That was the worst and the last choice in your life! 
-#L_Pir_04=Whoa, you're so inventive! But don't worry, we'll cure you of that!
+#L_merc_02			= Wiêc lubisz ¿arty, hej, b³azen? To ¿artujmy wtedy.
+#L_Heretik_03			= To by³ najgorszy i ostatni wybór w twoim ¿yciu!
+#L_Pir_04			= Oho, jesteœ tak wynalazczy! Ale nie martw siê, wyleczymy ciê z tego!

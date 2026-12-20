@@ -1,0 +1,22 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D2_msg00			= Czy ktoœ tu jest? Muszê porozmawiaæ z dyspozytork¹ Nataly w sprawie dostawy.
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= To musia³o byæ od mojej przyjació³ki Alicji. Dziêkujê. Ile panu winienem?
+#L_D2_ans10			= Nic. Szkoda by³oby pobieraæ op³atê za takie drobiazgi.
+#L_D2_ans12			= Alice powiedzia³a mi, ¿e to 100 kredytów.
+#L_D2_msg20			= Bardzo mi³e z pana strony, ale s¹dzê, ¿e i tak panu wynagrodzê. Alicja pisa³a do mnie, ¿e szuka pan pracy.
+#L_D2_ans20			= Mia³a racjê.
+#L_D2_msg30			= Œwietnie. Ten Ray utkn¹³ przy Stacji Falcon. Pilnie potrzebuje kogoœ, kto dostarczy jakiœ ³adunek. Ray to osoba o renomie. Jego zlecenie jest jednorazowe, ale pieni¹dze s¹ przyzwoite.
+#L_D2_ans30			= Nataly, pomog³a pani mi bardzo!
+#L_D2_msg40			= Cieszy mnie to s³yszeæ. Dziêkujê za dostawê i powodzenia.
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg22			= Dziwne, ona pisa³a mi o 50.
+#L_D2_ans22			= Piêædziesi¹t? O, tak, chyba, moja pomy³ka. Oczywiœcie, to 50!
+#L_D2_msg32			= Dok³adnie. Proszê bardzo. Powodzenia.
+#L_D2_ans32			= Hej, chwila, chcia³bym zapytaæ o pracê... Roz³¹czy³a siê ze mn¹. Co za wœciek³a kobieta. No có¿, muszê dalej szukaæ.

@@ -1,0 +1,9 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= Sprobujmy uzyskaæ jakieœ informacje od MSF. Udajmy siê do Nowego Jerozolimy 2.

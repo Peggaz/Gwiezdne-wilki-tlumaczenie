@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;USSOfficer
-#L_D15_msg00=This is really strange. But I have to check every detail out. Send me the coordinates of the skirmish. Perhaps, we'll find the black boxes. I'm afraid you will have to tag along.
-#L_D15_ans00=Do I really have to? What about the cargo?
-#L_D15_msg10=The cargo will remain in your cargo bay for some more time. I have to say your presence at the crime scene is compulsory, as you're one of the conflicting parties. So this is out of the question. Besides, you should really let your guards go. We can protect you ourselves.
-#L_D15_ans10=All right, just let me pay them. Thanks for your help, Daredevils. Here are your money, like I promised.
-#L_D15_msg20=Boss, are you sure you don't need us anymore? Formally, we haven't completed the contract, so we can cover you, if anything happens.
-#L_D15_ans20=Now I'm pretty sure I'm dealing with the real customer.
+;USSBiuror
+#L_D15_msg00=Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00=Cieszê siê, ¿e to s³yszê. To, co s³ysza³em dzisiaj, to g³ównie groŸby.
+#L_D15_msg10=Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10=Hmm, pomyœlê...
+#L_D15_msg20=Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20=Rozumiem twoje zdanie, ale wci¹¿ muszê odmówiæ.

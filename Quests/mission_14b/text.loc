@@ -8,30 +8,30 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_14b_01a=Meet with Savay Tanaka.
-#L_Quest_14b_01b=Meet with Savay Tanaka in XT-05.
+#L_Quest_14b_01a			= Spotkaj siê z Savay Tanak¹.
+#L_Quest_14b_01b			= Spotkaj siê z Savay Tanak¹ w XT-05.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Aia_01=Guys, I'll leave you for the moment to make sure our little revenge plan goes off without a hitch. You, in turn, will visit my friend Savay Tanaka. Let me send you the coordinates of his station in XT-05. He will explain the details and take you to the necessary system.
+#L_Aia_01			= Nie trzeba nikogo szukaæ. Wiêc Alice, co robisz tutaj?
 
-#L_Aia_02=Don't touch that grey bastard! He's mine!
-#L_Alice_01=There's plenty for everyone.
+#L_Aia_02			= Savay, Tan próbuje uciec. Przechwyæ j¹!
+#L_Alice_01			= Dla ka¿dego jest wystarczaj¹co.
 
-#L_Gray_01=Dammit! They've killed Cayer!
-#L_Aia_03=For you, father! Let's kill the rest!
+#L_Gray_01			= Do licha! Zabili Cayera!
+#L_Aia_03			= Damy radê! Tylko niech ten ³ajdak nie ucieknie!
 
-#L_Kair_01=Curses! Don't dawdle over that huckster, you lame dogs! Whack him already!
+#L_Kair_01			= Przeklêcia! Nie oci¹gaj siê z tym oszustem, chamy! Zbij go ju¿!
 
-#L_Kair_02=Idiots! Can't you handle a bunch of surface rats?! I'm calling in backup!
-#L_Sedoy_01=Now we're done for, boss.
+#L_Kair_02			= Idioci! Nie poradzicie sobie z garœci¹ szczurów powierzchni?! Wzywam posi³ki!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_unknown_01=Mission accomplished. Return to the HQ.
-#L_Sedoy_02=That's some ending. What was that?
-#L_Alice_02=It seems not everything is smooth in their nice family. But we'd better get away before new troubles arrive.
-#L_Sedoy_03=Boss, if I ever talk much before starting a fight, do stop me, all right? That's a typical cliche that always ends bad for the talker.
-#L_Lastochka_01=Another cliche is to hang around a battlefield, being a nice target for more grey lamebrains. It's high time to hit it, partner.
-#L_Aia_04=I agree. But I have to say I'd like to whack a few more grey scoundrels, just for the fun of it.
+#L_unknown_01			= Misja zakoñczona. Powrót do HQ.
+#L_Sedoy_02			= That's some ending. Co to by³o?
+#L_Alice_02			= Wygl¹da na to, ¿e nie wszystko g³adko idzie w ich mi³ej rodzinie. Ale lepiej st¹d uciec, zanim pojawi¹ siê nowe problemy.
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Aia_04			= Nie powinieneœ tego mówiæ, bastardzie! Imu jest mój!
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

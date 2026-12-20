@@ -1,0 +1,21 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Aia
+#L_D5_msg00			= Kalem, s³yszysz mnie?
+#L_D5_ans00			= (Nastêpne)
+#L_D5_msg10			= S³yszê.
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg20			= Wiesz, bardzo siê cieszê, ¿e znalaz³eœ córkê Alicji. Ale teraz brakuje nam jednego cz³onka equipes i chcia³bym ciê pochwaliæ.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= Jasne. Ale daj mi najpierw piwa. S³uchaj, jak mia³em wiedzieæ, ¿e tak siê stanie? W³aœnie zauwa¿y³em drobny szczegó³.
+#L_D5_ans30			= (Nastêpne)
+#L_D5_msg40			= Jeœli nie masz nic przeciwko, chcia³bym do³¹czyæ do wolnego miejsca w waszej equipes. Widzia³em was walcz¹cych. Latanie z wami by³oby... interesuj¹ce.
+#L_D5_ans40			= (Nastêpne)
+#L_D5_msg50			= Prawdopodobnie k³opotliwe.
+#L_D5_ans50			= Nie mam nic przeciwko przyjacio³om Aji. Tym bardziej, ¿e nigdy mnie nie zawiedli. W przeciwieñstwie do tych, których uwa¿a³em za swoich przyjació³.
+#L_D5_msg60			= Wiêc ustalone. Udamy siê do Al-Ariash, zmarnowaliœmy ju¿ du¿o czasu. Alice odnalaz³a swoj¹ Marikê, kto by pomyœla³... Mam nadziejê, ¿e bêd¹ dobrze.
+#L_D5_ans60			= (Nastêpne)

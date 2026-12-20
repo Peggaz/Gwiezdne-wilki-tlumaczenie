@@ -1,0 +1,30 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D3_msg00			= Hej! Ktoœ tam? Szukamy Josepha.
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= Zurab przesy³a pozdrowienia.
+#L_D3_msg20			= Przesy³am mu swoje. Jeszcze coœ?
+#L_D3_ans20			= Potrzebujemy kogoœ, kto poprowadzi nas przez ten sektor. Zurab powiedzia³, ¿e znasz go wzd³u¿ i wszerz.
+#L_D3_msg30			= No, tak. Ale przeszed³em na emeryturê. Mo¿ecie wyjœæ.
+#L_D3_ans30			= Poczekajcie, zap³acimy.
+#L_D3_msg40			= A co z tego? Na co mam wydawaæ pieni¹dze? Popatrz dooko³a, tu nikogo nie ma. To dlatego, ¿e wybra³em ciche miejsce do ¿ycia. Rozumiesz?
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Heh, nie chwal dnia przed zachodem s³oñca.
+#L_D3_ans50			= (Nastêpne)
+#L_D3_msg60			= Nie je¿d¿ê na mu³ach, dowcipkujeszu. Zostaw swoj¹ uprz¹¿ sobie.
+#L_D3_ans60			= Dobra, przerwa. S³uchaj, Joseph, potrzebujemy competenta, który zna te systemy.
+#L_D3_msg70			= Przez Wielk¹ Przestrzeñ, dlaczego? Tu nie ma nic ciekawego, tylko te blachy zaczynaj¹ ostatnio nadchodziæ. Jesteœcie ³owcami Berseków?
+#L_D3_ans70			= Nie szukamy Berseków, szukamy Portalu Precursorów.
+#L_D3_ans71			= Co to zmienia? Kimkolwiek jesteœmy, potrzebujemy przewodnika. Jestem gotów hojnie zap³aciæ.
+#L_D3_msg80			= Heh, dawno tego nie s³ysza³em - od Jakuba. Po co wam portal? I tak nie dzia³a.
+#L_D3_ans80			= Przyjaciel mówi, ¿e potrafi go naprawiæ.
+#L_D3_msg90			= Wiêc umowa! Dlaczego tego wczeœniej nie powiedzieliœcie? Dajcie mi chwilê, by rozgrzaæ swój klanc.
+#L_D3_ans90			= (Nastêpne)
+#L_D3_msg81			= Wtedy zap³aæ komuœ innemu. Jestem na emeryturze i to koniec.
+#L_D3_ans81			= (Nastêpne)

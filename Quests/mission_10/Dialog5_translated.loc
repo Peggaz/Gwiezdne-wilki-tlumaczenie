@@ -1,0 +1,35 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Heretic
+#L_D5_msg00			= W koñcu. Co tak d³ugo trwa³o?
+#L_D5_ans00			= Zrobiliœmy objazd, by zabraæ przewodnika. Poznajcie Josepha.
+#L_D5_msg10			= Przewodnik? Po co? Ja mam pamiêtnik samego Jakuba Cust.
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg20			= Pamiêtnik Jakuba?! Oj, on ¿yje?
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= Nie mam pojêcia!
+#L_D5_ans30			= (Nastêpne)
+#L_D5_msg50			= Mój ojciec przygotowa³ pu³apkê dla Imu, ale nie mia³ czasu go z³apaæ. Przysiêgam, ¿e jeœli pomog¹ ci uporaæ siê z tym ba³wanem, ka¿dy pirat Triady, którego zobaczysz, bêdzie jak martwy!
+#L_D5_ans50			= (Nastêpne)
+#L_D5_msg50			= Przeczytam wam to. "Nie mogê spaæ. Sprawdzam moje obliczenia w kó³ko. Joseph œmieje siê, ¿e..." Mówi o tobie?
+#L_D5_ans50			= (Nastêpne)
+#L_D5_msg60			= S³ysza³em o Kim Shumovie i celach, jakie stara³ siê osi¹gn¹æ. FTU nie ma nic przeciwko takiemu podejœciu Triady. Jeœli korporacja mo¿e tak postêpowaæ, oczywiœcie.
+#L_D5_ans60			= (Nastêpne)
+#L_D5_msg70			= Jak mówisz. Ale powinieneœ wzi¹æ siê w garœæ, cz³owieku. "...¿e dostanê zawa³u serca z tego powodu i nie bêdê musia³ nigdzie lecieæ. Ha, œnij dalej, Joseph! Jutro wyruszymy do X213, gdzie, moim zdaniem, znajduje siê Portal Precursorów."
+#L_D5_ans70			= (Nastêpne)
+#L_D5_msg80			= Nie ma co czytaæ dalej. No có¿, wydaje siê, ¿e Jakub nie wróci³. Zrobi³ to nagranie przed naszym wyjazdem do Portalu Precursorów, w którym znikn¹³. Biedna dusza...
+#L_D5_ans80			= (Nastêpne)
+#L_D5_msg90			= Przepraszam, nie wiedzia³em. Myœlê, ¿e powinniœmy wyruszyæ do X213 natychmiast. Uda³o mi siê zdobyæ urz¹dzenie od jakiegoœ starego wariata, które otworzy nam portal. Wiêc nie traæmy czasu.
+#L_D5_ans90			= (Nastêpne)
+#L_D5_msg100			= Nie tak szybko. W X213 nie ma portalu. Znajduje siê w X220.
+#L_D5_ans100			= (Nastêpne)
+#L_D5_msg110			= Pamiêtnik-
+#L_D5_ans110			= (Nastêpne)
+#L_D5_msg120			= Pamiêtnik zawiera przypuszczenia i domys³y, a ja mam fakty. Portal znajduje siê w X220. Powiedzcie, czy naprawdê potraficie go otworzyæ?
+#L_D5_ans120			= (Nastêpne)
+#L_D5_msg130			= Po co bym siê w ogóle w to pcha³ w taki kauczak? Mówicie, ¿e jest w X220. Dobra, wam wierzê. Wyruszamy do X220.
+#L_D5_ans130			= (Nastêpne)

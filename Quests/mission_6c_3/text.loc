@@ -8,12 +8,12 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_6M_a=Reach Beta Lethera 1.
-#L_Quest_6M_b=The last signal from the convoy came from Beta Lethera 1. It was a mayday. The ships were most likely destroyed, cargo stolen. But there's still a chance that some of the pilots have survived. Besides, an examination of the wreck site can shed light on what's happened.
-#L_Quest_6K_a=Escort the transports to Al-Ariash.
-#L_Quest_6K_b=100,000 credits is a good pay for escorting a couple of ships to Al-Ariash. Still, the route goes through a few tumultuous areas, so additional help might come in handy.
-#L_Quest_6_01a=Meet with Ternie's friend.
-#L_Quest_6_01b=A friend of Ternie, who resides in New Jerusalem 3, might have heard something about the missing convoy.
+#L_Quest_6M_a			= Dotrzyj do Beta Lethera 1.
+#L_Quest_6M_b			= Ostatni sygna³ z konwoju pochodzi³ z Beta Lethera 1. To by³ mayday. Statki najprawdopodobniej zosta³y zniszczone, ³adunek stolen. But there's still a chance that some of the pilots have survived. Besides, an examination of the wreck site can shed light on what's happened.
+#L_Quest_6K_a			= Eskortuj transporty do Al-Ariash.
+#L_Quest_6K_b			= 100 000 kredytów to dobra p³ata za esortowanie paru statków do Al-Ariash. Niemniej trasa prowadzi przez kilka niepokoj¹cych obszarów, wiêc dodatkowa pomoc mog³aby siê przydaæ.
+#L_Quest_6_01a			= Spotkaj siê z przyjacielem Ternie.
+#L_Quest_6_01b			= Przyjaciel Ternie, który mieszka w Nowym Jerozolimie 3, móg³ us³yszeæ coœ o zaginionym konwoju.
 
 ;*****************************
 ;Speeches

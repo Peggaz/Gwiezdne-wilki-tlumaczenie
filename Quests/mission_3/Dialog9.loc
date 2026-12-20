@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Dispetcher
-#L_D9_msg00=Great, we've been expecting you. Come closer, we'll start unloading it.
-#L_D9_ans00=Got you. What sort of cargo is it, by the way? If that's not a secret.
-#L_D9_msg10=No idea. Besides, it's here on transit. Some geek from the New Empire has been expecting it for two weeks here.
-#L_D9_ans10=What geek?
-#L_D9_msg20=Beats me. Some professor. A funny gramps, if he doesn't talk about space physics. If he does, consider yourself bored. He's been getting on everyone's nerves for quite some time now, so we owe you in a sense. Fine, the unloading is finished. Here you go, 12,500 credits, fair and square.
-#L_D9_ans20=Thanks. Say, do you know any mercenary teams other than those station guards?
-#L_D9_msg30=Sure thing. I'll message you the coordinates of a mothership. A good team, but they charge a lot.
-#L_D9_ans30=It figures: good mercenaries are always expensive. Thanks.
+#L_D9_msg00=Œwietnie, czekaliœmy na ciebie. Przybli¿ siê, rozpoczniemy roz³adunek.
+#L_D9_ans00=Rozumiem. Jakiego to jest ³adunku, przy okazji? Jeœli to nie sekret.
+#L_D9_msg10=Nie mam pojêcia. Poza tym, jest tu w tranzicie. Jakiœ geometra z Nowego Imperium oczekuje na niego tutaj od dwóch tygodni.
+#L_D9_ans10=(Nastêpne)
+#L_D9_msg20=Nie wiem. Jakiœ profesor. Œmieszny dziadek, jeœli nie mówi o fizyce kosmicznej. Jeœli tak, to uwa¿aj siê za znudzonego. Denerwuje wszystkich od jakiegoœ czasu, wiêc w pewnym sensie jesteœmy ci winni. Dobra, roz³adunek zakoñczony. Proszê bardzo, 12500 kredytów, uczciwie i na piechotê.
+#L_D9_ans20=Dziêki. S³uchaj, czy znasz jakieœ zespo³y najemników poza tymi stra¿nikami stacji?
+#L_D9_msg30=Jasne. Przeœlê ci wspó³rzêdne statku macierzystego. Dobra dru¿yna, ale pobieraj¹ du¿o.
+#L_D9_ans30=To logiczne: dobrzy najemnicy zawsze s¹ drodzy. Dziêki.

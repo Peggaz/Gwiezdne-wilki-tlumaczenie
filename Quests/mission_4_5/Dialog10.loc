@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Kertis
-#L_D10_msg00=Well, well, well. Who do we have here? Scavengers, huh? Scram while you're still in one piece.
-#L_D10_ans00=We only need that pod.
-#L_D10_msg10=We need it too, so I'm afraid it's a conflict of interests. Boys, let's teach the scavengers to stay away from other people's goods.
-#L_D10_ans10=(Dalej)
+#L_D10_msg00=Dok¹d teraz, partnerze?
+#L_D10_ans00=Nie mieliœmy szczêœcia z MSF, wiêc spróbujemy Triady. Musimy dostaæ siê do Candeli.
+#L_D10_msg10=Ach, wiêc nie masz absolutnie nic. Wyt³umaczê to tak, ¿e i kamieñ zrozumie: twoja misja to dotrzeæ do stacji handlowej, gdzie przebywa emisariusz Triady. Jego nieszczêsny ty³ek jest chroniony immunitetem dyplomatycznym, wiêc nie mo¿emy go ruszyæ. Ale! Powiesz mu o dryfuj¹cym tutaj ³adunku i obiecasz go odebraæ, jeœli zapewni ci eskortê.
+#L_D10_ans10=Nastêpnie

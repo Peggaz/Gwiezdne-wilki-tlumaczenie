@@ -1,0 +1,15 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D6_msg00			= Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00			= (Nastêpne)
+#L_D6_msg10			= O, moi starzy przyjaciele! Ju¿ siê doczeka³em.
+#L_D6_ans10			= Dotarliœmy tak szybko, jak tylko mogliœmy.
+#L_D6_msg20			= No skoro jesteœcie, to wszystko w porz¹dku. Przyjaciele, przejdŸmy do sedna, tak? Uda³o mi siê zdobyæ pamiêtnik Jakuba Cust, s³ynnego odkrywcy dalekiej przestrzeni. To prawdziwa kopalnia zaskakuj¹cych faktów i odkryæ. Ale ostatnie nagranie jest najciekawsze. Przeczytam wam to. "Nie mogê spaæ. Sprawdzam moje obliczenia w kó³ko. Joseph œmieje siê, ¿e dostanê zawa³u serca z tego powodu i nie bêdê musia³ nigdzie lecieæ. Ha, œnij dalej, Joseph! Jutro wyruszymy do X213, gdzie, moim zdaniem, znajduje siê Portal Precursorów." Reszta to szczegó³y wyposa¿enia wyprawy.
+#L_D6_ans20			= Czy mówi coœ o wspó³rzêdnych portalu?
+#L_D6_msg30			= Niestety, nie. Ale mam urz¹dzenie wykrywaj¹ce emisjê sprzêtu hiperspatialnego, wiêc nie bêdziemy mieli problemów ze znalezieniem portalu sami. No dobra, doœæ gadania, wyruszamy do X213 natychmiast. Sesame czeka!
+#L_D6_ans30			= (Nastêpne)

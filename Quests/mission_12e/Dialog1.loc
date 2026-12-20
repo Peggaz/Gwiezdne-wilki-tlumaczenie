@@ -4,24 +4,24 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;InocoOfficer
-#L_D1_msg00=Attention, ships! Stop your engines immediately! Do it! Or we'll open fire!
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=We're glad to see you too, but why so emotional?
-#L_D1_ans10=We have the passcode for InoCo systems, transferring now.
-#L_D1_msg20=Shove that code up your rear nozzle! Stop the engines right now! There will be no second warning!
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=Just wait, will you? I work for corporation maintenance. We're here to-
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=Repairmen? Why didn't you say so? We've been expecting you! Just a sec, I'll contact the control room...
-#L_D1_ans40=What's happened? Why didn't you accept our passcode?
-#L_D1_msg50=This place is going to the dogs! Databases are unavailable, communications are erratic, recognition systems have gone crazy. So, boys, you have yourselves a whole lot of crap to delve into... Ah, there's the reply. My, it's the Central itself! Transmitting channel settings.
-#L_D1_ans50=(Dalej)
-#L_D1_msg60=...remember you...not corporation employees...Why are you here?
-#L_D1_ans60=We need help. Someone kidnapped one of our team. We don't know who the kidnappers are exactly, but we have their engine signatures. You can track the portals they've jumped through, can't you?
-#L_D1_msg70=...can't...help...
-#L_D1_ans70=I thought we could expect some help, given the favor we had done to you. Moreover, the kidnappers flew the same grey ships involved in the attack on Hapha!
-#L_D1_msg80=...want...can't...hacker's attack...can't regain control...changes tactics all the time...losing servers... must stop hacker...destroy his ship...in Cadi...can't send our ships...be war...
-#L_D1_ans80=All right, we'll do it. Will you provide us with the data then?
-#L_D1_msg90=...yes...take my copy...destroy hacker's ship...will tell you...can't continue...resources leaking...
-#L_D1_ans90=(Dalej)
+;InocoBiuror
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie
+#L_D1_msg60=Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60=Nastêpnie
+#L_D1_msg70=Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70=Nastêpnie
+#L_D1_msg80=Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80=Nastêpnie
+#L_D1_msg90=To brzmi za ³atwo. Jakby: "Czeœæ, pracujê na ³adowni, gdzie trzymacie swoje fundusze?"
+#L_D1_ans90=Nastêpnie

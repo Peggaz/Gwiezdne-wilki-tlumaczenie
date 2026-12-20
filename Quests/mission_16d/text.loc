@@ -8,49 +8,49 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_16d_01a=Eliminate the portal guards.
-#L_Quest_16d_01b=Until you eliminate the portal guards, neither Greys nor Templars can't enter the system and join the assault
-#L_Quest_16d_02a=Destroy the station.
-#L_Quest_16d_02b=Destroy the Astrolabs Station, on which SAM's server is located.
+#L_Quest_16d_01a			= Wyeliminuj stra¿ników portali.
+#L_Quest_16d_01b			= Dopóki nie wyeliminujesz stra¿ników portali, ani Greys, ani Templars nie mog¹ wejœæ do systemu i do³¹czyæ do szturmu
+#L_Quest_16d_02a			= Zniszcz stacjê.
+#L_Quest_16d_02b			= Zniszcz Stacjê Astrolabs, na której znajduje siê serwer SAM.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=Just look at that guard of honor. So, partner, shall we surprise them by a good old stab in the back?
+#L_Lastochka_01			= Popatrz na tê wartê honorow¹. Wiêc, partnersze, zaskoczymy ich dobrym starym ciosem w plecy?
 
-#L_Alex_01=Do we really have to waste our time and ammo on those?
-#L_Hero_01=I don't want to spend time expecting a stab in the back.
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_Cleric_01=Hah, those pieces of metal hasn't booted completely yet. Whack them!
-#L_Kalem_01=But they are coming to senses pretty fast.
+#L_Cleric_01			= Hah, te kawa³ki metalu jeszcze siê nie uruchomi³y completamente. Zbij je!
+#L_Kalem_01			= To bêdzie trudne do ogarniêcia.
 
-#L_Sedoy_01=Boss, should we kill some more tincans?
-#L_Hero_02=I'd like to spare ammo, we'll need it.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
 
-#L_sim_01=We are personal guards of InoCo's chief executive officer. You are trespassing. Leave immediately or be destroyed. This is the first and last warning.
-#L_Hero_03=We just wanted to talk to SAM.
-#L_Sedoy_02=So much for politeness.
+#L_sim_01			= Jesteœmy osobistymi stra¿nikami dyrektora generalnego InoCo. Wchodzisz na teren zabroniony. Opuœæ go natychmiast lub zostaniesz zniszczony. To pierwsze i ostatnie ostrze¿enie.
+#L_Hero_03			= O, ju¿.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_inoco_01=Attention, unknown ships. You are trespassing in the space of InoCo Corporation. Stop your engines and heave aback. Otherwise we shall resort to force.
-#L_Cleric_02=You don't know who're you dealing with! Run for it!
-#L_inoco_02=I see. Everyone, attack!
+#L_inoco_01			= Uwaga, nieznane statki. Przecieczyacie w przestrzeni korporacji InoCo. Zatrzymajcie silniki i zawróæcie. W przeciwnym razie pos³u¿ymy siê si³¹.
+#L_Cleric_02			= You don't know who're you dealing with! Run for it!
+#L_inoco_02			= Widzê. Wszyscy, atakujcie!
 
-#L_Alex_02=Berserks at the rear!
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
 
-#L_Hero_04=Cleric, what's on the scanner?
-#L_Cleric_03=The corporators remained by the portal. By the way, I've intercepted an order from the station not to chase us.
-#L_Sedoy_03=Boss, this is strange.
-#L_Hero_05=Why should we care? The station is our goal.
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
+#L_Cleric_03			= Korporatorzy zostali przy portalu. Przy okazji, przechwyci³em rozkaz ze stacji, by nie goniæ nas.
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Hero_05			= Dlaczego mamy siê tym przejmowaæ? The station is our goal.
 
-#L_Sedoy_04=This place is crawling with tincans! It'll be a hot fight!
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
 
-#L_Sedoy_05=All right, these are junk.
-#L_Hero_06=We just need to send SAM to the same junkyard. Get to it, team!
+#L_Sedoy_05			= To wszystko, czego nam potrzeba. Przygotuj torpedy. Jeœli szybko nie zniszczymy fregaty, jesteœmy skazani!
+#L_Hero_06			= Uwa¿aæ! Za tob¹!
 
-#L_Sedoy_06=Damn! Boss, we're in deep trouble!
-#L_Alex_03=On all fronts at that. Corporators at the rear!
-#L_Alex_04=On all fronts at that. Berserks at the rear!
+#L_Sedoy_06			= Nie blefowa³bym z tymi facetami, szefie.
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...
+#L_Alex_04			= Przyjaciele, bardzo dziêkujê za esortê, nigdy byœmy nie dali rady bez Was. By³o dziwne, ¿e nie poczekaliœcie na mnie przy portalu. A by³em jeszcze bardziej zaskoczony, ¿e nie by³o Was w XT-41. Dok¹d poszliœcie? No, pewnie mieliœcie jakieœ sprawy do za³atwienia. W ka¿dym razie, spe³niliœcie kontrakt w pe³ni, i przelejê pieni¹dze. Mam teraz inne interesy, ale skontaktujê siê z Wami wkrótce. Powodzenia.
 
-#L_Sedoy_07=Boss, we need to blow that dump up as soon as possible, or those rats will never stop coming!
+#L_Sedoy_07			= B¹dŸ rád, ¿e wci¹¿ ¿yjesz.
 
-#L_sys_01=You fled from combat. Mission failed. SAM won!
+#L_sys_01			= Uciek³eœ z walki. Misja nieudana. SAM won!

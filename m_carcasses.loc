@@ -17,69 +17,69 @@ FILETYPE STANDART
 ; 1 generation
 ;-------------								
 
-#M_Name_Excalibur		= Excalibur
-#M_Hint_Excalibur		= Excalibur|Myœliwiec przewagi kosmicznej.
-#M_SDesc_Excalibur		= Myœliwiec przewagi kosmicznej. 
-#M_LDesc_Excalibur		= This fighter has been developed for gaining superiority in space. To be able to fulfill its mission, it carries an impressive set of equipment: a heavy gun, missiles on two universal suspension units, and two mounted systems - the classic antimissile and emergency repair. The Excalibur is an effective, universal vessel capable of accomplishing a wide range of tasks. Recognized as the best first-generation fighter, it has been successfully competing with more advanced and expensive crafts.
+#M_Name_Excalibur			= Excalibur
+#M_Hint_Excalibur			= Excalibur|Myœliwiec przewagi kosmicznej.
+#M_SDesc_Excalibur			= Myœliwiec przewagi kosmicznej.
+#M_LDesc_Excalibur			= Ten myœliwiec zosta³ opracowany w celu uzyskania przewagi w kosmosie. Aby wype³niæ swoj¹ misjê, dysponuje imponuj¹cym zestawem uzbrojenia: ciê¿kim dzia³em, pociskami na dwóch uniwersalnych zawieszeniach oraz dwoma zainstalowanymi systemami - klasycznym przeciwlotniczym i awaryjnym systemem naprawczym. Excalibur to skuteczny, uniwersalny statek zdolny do wykonania szerokiego zakresu zadañ. Uznany za najlepszy myœliwiec pierwszej generacji, z powodzeniem konkuruje z bardziej zaawansowanymi i dro¿szymi konstrukcjami.
 
-#M_Name_Excalibur_wolf		= Excalibur Korsarza
-#M_Hint_Excalibur_wolf		= Excalibur Korsarza|Myœliwiec przewagi kosmicznej.
-#M_SDesc_Excalibur_wolf		= Myœliwiec przewagi kosmicznej. 
-#M_LDesc_Excalibur_wolf		= Red Corsair had his personal fighter customized from a standard Excalibur vessel by adding the newest computer circuitry and blocks. Though primary improvements had to do with the engine and force field generators. These changes allowed the vessel to reach the performance level of second-generation ships.
+#M_Name_Excalibur_wolf			= Excalibur Korsarza
+#M_Hint_Excalibur_wolf			= Excalibur Korsarza|Myœliwiec przewagi kosmicznej.
+#M_SDesc_Excalibur_wolf			= Myœliwiec przewagi kosmicznej.
+#M_LDesc_Excalibur_wolf			= Korsarz Czerwony spersonalizowa³ swój myœliwiec zaczynaj¹c od standardowego Excalibura, dodaj¹c najnowsze uk³ady elektroniczne i bloki. G³ówne ulepszenia dotyczy³y silnika i generatorów pola si³owego. Te zmiany pozwoli³y statkowi osi¹gn¹æ poziom wydajnoœci statków drugiej generacji.
 
 #M_Name_Hatchet			= Maczeta
-#M_Hint_Hatchet			= Maczeta|Myœliwiec do zadañ specjalnych.	
-#M_SDesc_Hatchet		= Myœliwiec do zadañ specjalnych.
-#M_LDesc_Hatchet		= The original design of this vessel has to do with its special purpose: providing support to space fighters by means of special onboard systems. The first series was produced for the MSF in several modifications, including the antimissile, early warning, repair and special recon. The upgrade carried out in 2182 made it possible to re-equip the ship on site for any task by replacing unified system units.
+#M_Hint_Hatchet			= Maczeta|Myœliwiec do zadañ specjalnych.
+#M_SDesc_Hatchet			= Myœliwiec do zadañ specjalnych.
+#M_LDesc_Hatchet			= Oryginalny projekt tego statku zwi¹zany jest z jego specjalnym przeznaczeniem: zapewnianie wsparcia dla myœliwców kosmicznych za pomoc¹ specjalnych systemów pok³adowych. Pierwsza seria zosta³a wyprodukowana dla MSF w kilku modyfikacjach, w tym przeciwlotniczej, wczesnego ostrzegania, naprawczej i specjalnego rozpoznania. Modernizacja przeprowadzona w 2182 roku umo¿liwi³a przeosadzenie statku na miejscu na dowolne zadanie poprzez wymianê ustandaryzowanych jednostek systemowych.
 
-#M_Name_Naginata		= Naginata 
-#M_Hint_Naginata		= Naginata|Lekki myœliwiec.
-#M_SDesc_Naginata		= Lekki myœliwiec.
-#M_LDesc_Naginata 		= Naginata is a light attack fighter of the first generation that offers decent speed and protection for its time. The upgrade carried out in 2179 provided it with modern radioelectronics and a capability to carry any types of missiles on two suspension units. Though obsolescent, these vessels were commonly used as light missile carriers during the civil war due to the lack of military hardware. Naginatas were the most popular choice of pirates and defending colonists.
+#M_Name_Naginata			= Naginata
+#M_Hint_Naginata			= Naginata|Lekki myœliwiec.
+#M_SDesc_Naginata			= Lekki myœliwiec.
+#M_LDesc_Naginata			= Naginata to lekki myœliwiec szturmowy pierwszej generacji oferuj¹cy przyzwoit¹ prêdkoœæ i ochronê jak na swój czas. Modernizacja przeprowadzona w 2179 roku wyposa¿y³a go w nowoczesn¹ radi elektronikê i mo¿liwoœæ przenoszenia dowolnych typów pocisków na dwóch zawieszeniach. Mimo ¿e jest przestarza³y, statki te by³y powszechnie u¿ywane jako lekkie nosiciele pocisków podczas wojny domowej z powodu braku sprzêtu wojskowego. Naginaty by³y najpopularniejszym wyborem piratów i kolonistów stawiaj¹cych opór.
 
 #M_Name_Yari			= Yari
 #M_Hint_Yari			= Yari|Myœliwiec przechwytuj¹cy.
 #M_SDesc_Yari			= Myœliwiec przechwytuj¹cy.
-#M_LDesc_Yari 			= Even now this light interceptor has a halo of elitism. However, only a man of considerable courage or a fool would take it to challenge modern vessels, because in terms of specifications Yari yields significantly to fighters of the second and third generations. This vessel was phased out in 2205, and a lot of existing Yaris were either sent to the MSF reserves for dead storage or thrown to the open market. Now these vessels are actively used by Patrol forces as well as pirates and defending colonists.
+#M_LDesc_Yari			= Nawet teraz ten lekki myœliwiec przechwytuj¹cy ma aureê elitaryzmu. Jednak tylko cz³owiek o znacznym odwadze lub g³upiec wzi¹³by go, aby stawiæ czo³a nowoczesnym statkom, poniewa¿ pod k¹tem specyfikacji Yari znacznie ustêpuje myœliwcom drugiej i trzeciej generacji. Statek ten zosta³ wycofany w 2205 roku, a wiele istniej¹cych Yarów zosta³o albo wys³anych do rezerw MSF na magazyn, albo wrzuconych na wolny rynek. Obecnie statki te s¹ aktywnie u¿ywane przez si³y Patrolu oraz przez piratów i kolonistów stawiaj¹cych opór.
 
 #M_Name_Brigand			= Bandzior
 #M_Hint_Brigand			= Bandzior|Myœliwiec przechwytuj¹cy.
-#M_SDesc_Brigand		= Myœliwiec przechwytuj¹cy.
-#M_LDesc_Brigand		= This old-fashioned vessel was one of the first to carry heavy guns. Thanks to honed technological process and good design, Brigands had been produced for nearly forty years with no major changes. Today this vessel might be attractive only because of its exceptionally low price.
+#M_SDesc_Brigand			= Myœliwiec przechwytuj¹cy.
+#M_LDesc_Brigand			= Ten starej daty statek by³ jednym z pierwszych przenosz¹cych ciê¿kie dzia³a. Dziêki dopracowanemu procesowi technologicznemu i dobremu projektowi, Bandziory by³y produkowane przez prawie czterdzieœci lat bez wiêkszych zmian. Dziœ ten statek mo¿e byæ atrakcyjny tylko ze wzglêdu na swoj¹ wyj¹tkowo nisk¹ cenê.
 
 #M_Name_Yacht			= Jacht
 #M_Hint_Yacht			= Jacht|Myœliwiec wyœcigowy.
 #M_SDesc_Yacht			= Myœliwiec wyœcigowy.
-#M_LDesc_Yacht			= Former racing yachts remade into fighters are not rare. Such vessels have a lot of advantages, of which exceptionally high speed is the main. However, since yachts have never been intended for combat, their protection leaves much to be desired.
+#M_LDesc_Yacht			= By³e jachty wyœcigowe przerobione na myœliwce nie s¹ rzadkoœci¹. Takie statki maj¹ wiele zalet, z których wyj¹tkowo wysoka prêdkoœæ jest g³ówn¹. Jednak poiché jachty nigdy nie by³y przeznaczone do walki, ich ochrona pozostawia wiele do ¿yczenia.
 
 ;-------------
 ; 2 generation
 ;-------------
 
-#M_Name_Stormcrow		= Kruk Burzy
-#M_Hint_Stormcrow		= Kruk Burzy|Lekki myœliwiec.
-#M_SDesc_Stormcrow		= Lekki myœliwiec.
-#M_LDesc_Stormcrow		= Stormcrow is an advanced incarnation of the classic light fighter concept. Besides its highly specialized purpose, this vessel is capable of accomplishing a lot of other tasks of modern combat. This is achieved by installation of a heavy gun, a unified missile launcher and two systems. The high speed and maneuverability still make this fighter dangerous in close combat.
+#M_Name_Stormcrow			= Kruk Burzy
+#M_Hint_Stormcrow			= Kruk Burzy|Lekki myœliwiec.
+#M_SDesc_Stormcrow			= Lekki myœliwiec.
+#M_LDesc_Stormcrow			= Kruk Burzy to zaawansowana ods³ona klasycznej koncepcji lekkiego myœliwca. Oprócz seu wysoko wyspecjalizowanego przeznaczenia, ten statek jest zdolny do wykonania wielu innych zadañ nowoczesnego boju. Osi¹ga siê to poprzez monta¿ ciê¿kiego dzia³a, ustandaryzowanej wyrzutni pocisków i dwóch systemów. Wysoka prêdkoœæ i zwrotnoœæ nadal czyni¹ tego myœliwca niebezpiecznym w walce wrêcz.
 
-#M_Name_Hammerhead		= M³ot
-#M_Hint_Hammerhead		= M³ot|Ciê¿ki okrêt rakietowy.
-#M_SDesc_Hammerhead		= Ciê¿ki okrêt rakietowy.
-#M_LDesc_Hammerhead		= When this vessel first appeared, it was considered a real "flying tank" capable of withstanding heavy enemy fire. However, soon after the adoption of new force field series it lost its primary advantage - superior protection. Today most pilots consider this vessel cumbersome and poorly equipped. Although Hammerheads are still used as cheap missile carriers. 
+#M_Name_Hammerhead			= M³ot
+#M_Hint_Hammerhead			= M³ot|Ciê¿ki okrêt rakietowy.
+#M_SDesc_Hammerhead			= Ciê¿ki okrêt rakietowy.
+#M_LDesc_Hammerhead			= Kiedy ten statek pojawi³ siê po raz pierwszy, uznawano go za prawdziwy "lataj¹cy czo³g" zdolny do wytrzymania ciê¿kiego ognia wroga. Jednak wkrótce po wprowadzeniu nowej serii pól si³owych straci³ swoj¹ g³ówn¹ zaletê - wy¿sz¹ ochronê. Dziœ wiêkszoœæ pilotów uwa¿a ten statek za nieporêczny i s³abo wyposa¿ony. Chocia¿ M³oty s¹ nadal u¿ywane jako tanie nosiciele pocisków.
 
 #M_Name_TieFly			= Klasa T
 #M_Hint_TieFly			= Klasa T|Lekki myœliwiec.
 #M_SDesc_TieFly			= Lekki myœliwiec .
-#M_LDesc_TieFly			= A light recon fighter that combines record speed, excellent maneuverability and versatility. These impressive advantages were achieved by discarding massive and cumbersome heavy guns. To somehow make up for the lack of firepower, a new-generation small-caliber gun was developed at the same time (to be adopted as the M-113 Mace later). The wide use of new vessels totally proved their fighting efficiency, in particular, during the Operation Fall of the Titan. It was a success thanks precisely to aggressive raids upon supply lines of the rebels.
+#M_LDesc_TieFly			= Lekki myœliwiec rozpoznawczy ³¹cz¹cy rekordow¹ prêdkoœæ, doskona³¹ zwrotnoœæ i wszechstronnoœæ. Te imponuj¹ce zalety zosta³y osi¹gniête poprzez odrzucenie masowych i nieporêcznych ciê¿kich dzia³. Aby w jakiœ sposób zrekompensowaæ brak si³y ognia, w tym samym czasie opracowano nowej generacji ma³okalibrowe dzia³o (które póŸniej zosta³o przyjête jako M-113 Mace). Szerokie zastosowanie nowych statków ca³kowicie udowodni³o ich skutecznoœæ bojow¹, w szczególnoœci podczas Operacji Upadek Tytana. By³ to sukces dziêki w³aœnie agresywnym rajdom na linie zaopatrzenia rebeliantów.
 
 #M_Name_Cleaner			= Sprz¹tacz
 #M_Hint_Cleaner			= Sprz¹tacz|Ciê¿ki myœliwiec.
-#M_SDesc_Cleaner		= Ciê¿ki myœliwiec.
-#M_LDesc_Cleaner 		= When developing this heavy fighter, the constructors pursued two goals: to radically improve firepower and keep maneuverability high. The former was achieved by installing two heavy guns at once. To achieve the latter, they had to discard missiles and come up with an original design. The resulting fighter turned out to be short, wide and clearly stood out against other vessels of this class. Despite somewhat wary adoption of the Cleaner, MSF pilots soon appreciated its high firepower and good protection. These fighters are still used by the MSF. It's also rumored that USS has deployed two Cleaner assembly halls and is using these vessels in small saboteur teams.
+#M_SDesc_Cleaner			= Ciê¿ki myœliwiec.
+#M_LDesc_Cleaner			= Przy opracowywaniu tego ciê¿kiego myœliwca konstruktorzy przyœwieca³y dwa cele: radykalna poprawa si³y ognia i utrzymanie wysokiej zwrotnoœci. Pierwszy zosta³ osi¹gniêty poprzez monta¿ dwóch ciê¿kich dzia³ naraz. Aby osi¹gn¹æ drugi, musieli zrezygnowaæ z pocisków i wymyœliæ oryginalny projekt. Powsta³y myœliwiec okaza³ siê krótki, szeroki i wyraŸnie wyró¿nia³ siê na tle innych statków tej klasy. Mimo nieco ostro¿nego przyjêcia Sprz¹tacza, piloci MSF szybko docenili jego wysok¹ si³ê ognia i dobr¹ ochronê. Te myœliwce s¹ nadal u¿ywane przez MSF. Plotka g³osi, ¿e USS uruchomi³ dwie hali monta¿owe Sprz¹taczy i u¿ywa tych statków w ma³ych zespo³ach sabota¿owych.
 		
 #M_Name_Raptor			= Drapie¿nik
 #M_Hint_Raptor			= Drapie¿nik|Lekki myœliwiec.
 #M_SDesc_Raptor			= Lekki myœliwiec.
-#M_LDesc_Raptor			= This fast recon vessel was initially developed according to the maximum speed concept. However, its chief designer, having prevented all efforts of the corporation board of directors to interfere with the development, managed to install not two, but four small-caliber guns onto it. The resulting ship turned out to be surprisingly combat-efficient and capable of living through difficult situations. It was so bestselling on the military hardware market that it was simultaneously listed in several classes, pressing out special-purpose antimissile, repair, early warning vessels and even light fighters out of their traditional niches.
+#M_LDesc_Raptor			= Ten szybki statek rozpoznawczy zosta³ pocz¹tkowo opracowany zgodnie z koncepcj¹ maksymalnej prêdkoœci. Jednak jego g³ówny projektant, powstrzymuj¹c wszystkie wysi³ki zarz¹du korporacji w celu ingerencji w rozwój, zdo³a³ zainstalowaæ na nim nie dwa, lecz cztery ma³okalibrowe dzia³a. Powsta³y statek okaza³ siê zaskakuj¹co bojowo skuteczny i zdolny do przetrwania trudnych sytuacji. By³ tak najlepiej sprzedaj¹cym siê na rynku sprzêtu wojskowym, ¿e zosta³ jednoczeœnie sklasyfikowany w kilku klasach, wypychaj¹c specjalne statki przeciwlotnicze, naprawcze, wczesnego ostrzegania oraz nawet lekkie myœliwce z ich tradycyjnych nisz.
 
 ;-------------
 ; 3 generation
@@ -87,38 +87,38 @@ FILETYPE STANDART
 
 #M_Name_Raptor2			= Drapie¿nik T
 #M_Hint_Raptor2			= Drapie¿nik T|Lekki myœliwiec.
-#M_SDesc_Raptor2		= Lekki myœliwiec.
-#M_LDesc_Raptor2		= Templar enthusiasts liked the high-speed and decently equipped Raptor. By boosting its power unit and reinforcing the frame they managed to install more armor plates, a new engine and a heavy gun in addition to vessel's standard weaponry. Since controls, repair and navigation systems, and radars have also been upgraded, Templar's fighter should be considered a truly unique vessel. It's available neither in stores nor on the black market. The white paint indicates an ordinary member of the Order, while the black paint marks a high-ranked leader.
+#M_SDesc_Raptor2			= Lekki myœliwiec.
+#M_LDesc_Raptor2			= Entuzjaœci Zakonu Templariuszy polubili wysok¹ prêdkoœæ i przyzwoicie wyposa¿onego Drapie¿nika. Poprawiaj¹c jego jednostkê zasilania i wzmacniaj¹c ramê, zdo³ali zainstalowaæ wiêcej p³yt pancerza, nowy silnik i ciê¿kie dzia³ê oprócz standardowego uzbrojenia statku. Poniewa¿ systemy sterowania, naprawy i nawigacji oraz radary równie¿ zosta³y zmodernizowane, myœliwiec Templariuszy powinien byæ uwa¿any za naprawdê wyj¹tkowy statek. Nie jest dostêpny ani w sklepach, ani na czarnym rynku. Bia³y malowanie oznacza zwyk³ego cz³onka Zakonu, a czarne malowanie oznacza wysokiego rang¹ przywódcê.
 
-#M_Name_Stormcrow2		= Kruk Burzy II
-#M_Hint_Stormcrow2		= Kruk Burzy II|Lekki myœliwiec.
-#M_SDesc_Stormcrow2		= Lekki myœliwiec.
-#M_LDesc_Stormcrow2		= Good fighters are rare in the border sector. As rare as vessels of the third or fourth generations. However, thanks to extensive modifications, border pilots manage to squeeze similar performance from lower-grade ships. Black Stormcrow is one of the most successful mods of this kind. Having kept excellent maneuverability of the original Stormcrow, border craftsmen managed to install another heavy gun and add some armor plates. Despite the increased firepower similar to that of ships of the 3rd or even 4th generation, the survivability leaves much to be desired.
+#M_Name_Stormcrow2			= Kruk Burzy II
+#M_Hint_Stormcrow2			= Kruk Burzy II|Lekki myœliwiec.
+#M_SDesc_Stormcrow2			= Lekki myœliwiec.
+#M_LDesc_Stormcrow2			= Dobre myœliwce s¹ rzadkoœci¹ w sektorze pogranicza. Tak samo rzadkie jak statki trzeciej lub czwartej generacji. Jednak dziêki obszernym modyfikacjom, piloci pogranicza potrafi¹ wycisn¹æ podobne osi¹gi z ni¿szej klasy statków. Czarny Kruk Burzy jest jednym z najbardziej udanych modów tego rodzaju. Zachowuj¹c doskona³¹ zwrotnoœæ oryginalnego Kruka Burzy, rzemieœlnicy pogranicza zdo³ali zainstalowaæ kolejne ciê¿kie dzia³ê i dodaæ kilka p³yt pancerza. Mimo zwiêkszonej si³y ognia podobnej do statków 3. a nawet 4. generacji, przetrwalalnoœæ pozostawia wiele do ¿yczenia.
 
-#M_Name_Cleaner2		= Sprz¹tacz II
-#M_Hint_Cleaner2		= Sprz¹tacz II|Ciê¿ki myœliwiec.
-#M_SDesc_Cleaner2		= Ciê¿ki myœliwiec.
-#M_LDesc_Cleaner2		= The Eraser is a deep modification of the Cleaner made border craftsmen. Comparing to the original, it has more armor and better shields as well as a missile launcher in addition to two heavy guns. Besides, the Eraser now has space for another system. All this takes the vessel close to the MSF Tiger. Like other ships made at the border, Erasers are a rare offer on the market.
+#M_Name_Cleaner2			= Sprz¹tacz II
+#M_Hint_Cleaner2			= Sprz¹tacz II|Ciê¿ki myœliwiec.
+#M_SDesc_Cleaner2			= Ciê¿ki myœliwiec.
+#M_LDesc_Cleaner2			= Gumka jest g³êbok¹ modyfikacj¹ Sprz¹tacza wykonan¹ przez rzemieœlników pogranicza. W porównaniu z orygina³em, ma wiêcej pancerza i lepsze os³ony oraz wyrzutniê pocisków oprócz dwóch ciê¿kich dzia³. Poza tym, Gumka ma teraz miejsce na kolejny system. Wszystko to zbli¿a statek do Tygrysa MSF. Podobnie jak inne statki wykonane na pograniczu, Gumki s¹ rzadk¹ ofert¹ na rynku.
 
-#M_Name_Tiger			= Tygrys 
+#M_Name_Tiger			= Tygrys
 #M_Hint_Tiger			= Tygrys|Ciê¿ki myœliwiec.
 #M_SDesc_Tiger			= Ciê¿ki myœliwiec.
-#M_LDesc_Tiger 			= This heavy fighter equipped with two heavy guns and three systems was created at the turn of the century as a primary MSF and Patrol fighter. According to the special-purpose concept of that time, vessel's draft proposal didn't provide for missiles. The development took longer than planned and by the time it was ready the new fighter had to compete not with second-generation ships, but with newest vessels of the class, which were harder to surpass. The Tiger entered mass production in 2207 and soon after became the main assault vessel of the MSF. In some time Tigers entered the public market.
+#M_LDesc_Tiger			= Ten ciê¿ki myœliwiec wyposa¿ony w dwa ciê¿kie dzia³ania i trzy systemy zosta³ stworzone na prze³omie stulecia jako g³ówny myœliwiec MSF i Patrolu. Zgodnie z koncepcj¹ specjalnego przeznaczenia tamtego czasu, projekt statku nie przewidywa³ pocisków. Rozwój zaj¹³ wiêcej czasu ni¿ planowano i w momencie gdy by³ gotowy, nowy myœliwiec musia³ konkurowaæ nie ze statkami drugiej generacji, ale z najnowszymi jednostkami tej klasy, które trudniej by³o przebiæ. Tygrys wszed³ do masowej produkcji w 2207 roku i wkrótce poté st siê g³ównym statkiem szturmowym MSF. Po jakimœ czasie Tygrysy trafi³y na rynek publiczny.
 
 #M_Name_Bident			= Dwuz¹b
 #M_Hint_Bident			= Dwuz¹b|Ciê¿ki okrêt rakietowy.
 #M_SDesc_Bident			= Ciê¿ki okrêt rakietowy.
-#M_LDesc_Bident 		= The arrival of this promising missile carrier in 2199 marked the new stage of military space forces development. Before that time, military theorists believed that a massive attack of fighters, attack fighters and corvettes was required to destroy a capital ship. However, the very first field test of the new missile carrier proved that a salvo of a single wing could take out a whole squadron consisting of a support carrier and a few escort ships. Precisely thanks to the massive use of missile carriers, the MSF managed to achieve the decisive superiority over Berserks. Today Bidents are rarely used by the MSF, and a lot are available for sale.
+#M_LDesc_Bident			= Pojawienie siê tego obiecuj¹cego nosiciela pocisków w 2199 roku oznaczy³o nowy etap w rozwoju si³ kosmicznych. Przed tym czasem teoretycy wojskowi uwa¿ali, ¿e konieczny by³ masowy atak myœliwców, szturmowców i korwet, aby zniszczyæ okrêt liniowy. Jednak ju¿ pierwszy test polowy nowego nosiciela pocisków wykaza³, ¿e salva jednego skrzyd³a mo¿e unicestwiæ ca³y eskwaderê sk³adaj¹c¹ siê z nosiciela wsparcia i kilku statków eskortowych. Dok³adnie dziêki masowemu wykorzystaniu nosicieli pocisków, MSF osi¹gnê³o decyduj¹c¹ przewagê nad Berserkami. Dziœ Dwuzêby s¹ rzadko u¿ywane przez MSF, a wiele jest dostêpnych do sprzedazy.
 
 #M_Name_EvilEye			= Sztylet
 #M_Hint_EvilEye			= Sztylet|Lekki myœliwiec.
-#M_SDesc_EvilEye		= Lekki myœliwiec.
-#M_LDesc_EvilEye		= The Stiletto was initially developed as means against light fighters. It carries a heavy gun and a missile launcher. Besides, the space enough for three systems and high speed make this vessel dangerous even in its own class. The Stiletto is capable of conducting a wide range of tasks. However, such versatility is not valued much in the regular fleet where they still prefer special-purpose vessels.
+#M_SDesc_EvilEye			= Lekki myœliwiec.
+#M_LDesc_EvilEye			= Sztylet zosta³ pocz¹tkowo opracowany jako œrodek przeciwko lekkim myœliwcom. Posiada ciê¿kie dzia³ê i wyrzutniê pocisków. Poza tym, wystarczaj¹ca przestrzeñ na trzy systemy i wysoka prêdkoœæ czyni¹ ten statek niebezpiecznym nawet w swojej w³asnej klasie. Sztylet jest zdolny do wykonania szerokiego zakresu zadañ. Jednak taka wszechstronnoœæ nie jest zbyt ceniona w regularnej flocie, gdzie wci¹¿ preferuj¹ statki specjalnego przeznaczenia.
 
 #M_Name_THFA			= Jaguar
 #M_Hint_THFA			= Jaguar|Ciê¿ki myœliwiec
 #M_SDesc_THFA			= Ciê¿ki myœliwiec.
-#M_LDesc_THFA			= A few major losses at the early stages of the war forced the New Empire to invest huge money into organizing and upgrading its fleet. After hot debates they decided to adopt InoCo's HAF Jaguar as a heavy attack fighter. Though Jaguar's price is close to that of the MSF Tiger, the former is more durable and can carry a missile launcher in addition to two heavy guns. Still, only two available system slots greatly reduce its tactical versatility.
+#M_LDesc_THFA			= Kilka du¿ych strat na wczesnym etapie wojny zmusi³o Nowe Imperium do ogromnych inwestycji w organizacjê i modernizacjê swojej floty. Po gor¹cych debatach zdecydowali siê przyj¹æ HAF Jaguar InoCo jako ciê¿ki myœliwiec szturmowy. Chocia¿ cena Jaguara jest zbli¿ona do Tygrysa MSF, pierwszy jest trwalszy i mo¿e nosiæ wyrzutniê pocisków oprócz dwóch ciê¿kich dzia³. Nadal, tylko dwa dostêpne gniazda systemowe znacznie ograniczaj¹ jego taktyczn¹ wszechstronnoœæ.
 
 ;-------------
 ; 4 generation
@@ -126,235 +126,235 @@ FILETYPE STANDART
 
 #M_Name_Trident			= Trójz¹b
 #M_Hint_Trident			= Trójz¹b|Myœliwiec do zadañ specjalnych.
-#M_SDesc_Trident		= Myœliwiec do zadañ specjalnych.
-#M_LDesc_Trident 		= Trident is a special-purpose fighter and the primary support ship of the MSF. Thanks to its capability of carrying up to four special systems, three light guns and a missile launcher, Trident can perform the widest range of tasks. The Empire has already launched the mass production of these promising vessels and is actively assigning them to strike teams.
+#M_SDesc_Trident			= Myœliwiec do zadañ specjalnych.
+#M_LDesc_Trident			= Trójz¹b to myœliwiec specjalnego przeznaczenia i g³ówny statek wsparcia MSF. Dziêki swojej mo¿liwoœci przenoszenia do czterech specjalnych systemów, trzech lekkich dzia³ i wyrzutni pocisków, Trójz¹b mo¿e wykonywaæ najszerszy zakres zadañ. Imperium ju¿ uruchomi³o masow¹ produkcjê tych obiecuj¹cych statków i aktywnie przydziela je do zespo³ów uderzeniowych.
 
-#M_Name_Panthera		= Pantera
-#M_Hint_Panthera		= Pantera|Ciê¿ki myœliwiec.
-#M_SDesc_Panthera		= Ciê¿ki myœliwiec.
-#M_LDesc_Panthera		= A modification of the popular Tiger heavy fighter equipped with two heavy guns. Combat proved insufficient survivability of Tigers that already had no significant advantage over the newest projects like Stiletto and Trident. Reinforced armor and more powerful engine of the new modification increase vessel's tactical value. The fighter is produced exclusively for the MSF and is not available in the public market.
+#M_Name_Panthera			= Pantera
+#M_Hint_Panthera			= Pantera|Ciê¿ki myœliwiec.
+#M_SDesc_Panthera			= Ciê¿ki myœliwiec.
+#M_LDesc_Panthera			= Modyfikacja popularnego ciê¿kiego myœliwca Tygrys wyposa¿onego w dwa ciê¿kie dzia³ania. Walka wykaza³a niewystarczaj¹c¹ przetrwalalnoœæ Tygrysów, które ju¿ nie mia³y znacz¹cej przewagi nad najnowszymi projektami takimi jak Sztylet i Trójz¹b. Wzmocniony pancerz i mocniejszy silnik nowej modyfikacji zwiêkszaj¹ taktyczn¹ wartoœæ statku. Myœliwiec jest produkowane wy³¹cznie dla MSF i nie jest dostêpny na rynku publicznym.
 
-#M_Name_Puma			= Puma 
+#M_Name_Puma			= Puma
 #M_Hint_Puma			= Puma|Ciê¿ki myœliwiec.
 #M_SDesc_Puma			= Ciê¿ki myœliwiec.
-#M_LDesc_Puma			= Another modification of the popular Tiger heavy fighter. Significantly lighter weight comparing to the Panther at the similar engine power not only allowed to increase vessel speed, but also provided space for missiles. The Puma was developed exclusively for the Imperial Security and MSF special forces. In its very first battles the fighter showed excellent fighting efficiency that allowed it to be on a par with corporate Gunslingers. However, vessel's high price prevents it from entering the mass production.
+#M_LDesc_Puma			= Kolejna modyfikacja popularnego ciê¿kiego myœliwca Tygrys. Znacznie l¿ejsza waga w porównaniu z Panter¹ przy podobnej mocy silnika nie tylko pozwoli³a zwiêkszyæ prêdkoœæ statku, ale tak¿e zapewni³a miejsce na pociski. Puma zosta³a opracowana wy³¹cznie dla Bezpieczeñstwa Imperium i jednostek specjalnych MSF. W swoich pierwszych bitwach myœliwiec wykaza³ doskona³¹ skutecznoœæ bojow¹, która pozwoli³a mu równaæ siê z Rewolwerowcami korporacyjnymi. Jednak wysoka cena statku uniemo¿liwia jego wejœcie do masowej produkcji.
 
-#M_Name_Hrimturs		= Hrimthurs
-#M_Hint_Hrimturs		= Hrimthurs|Ciê¿ki okrêt rakietowy.
-#M_SDesc_Hrimturs		= Ciê¿ki okrêt rakietowy.
-#M_LDesc_Hrimturs 		= The draft proposal for this fourth-generation attack vessel was offered to three major corporations on competitive terms. At that, requirements to ship protection and missile armaments were marked as critical. While all three prototypes fell short of achieving required specifications, the USS sample was chosen for mass production as the least expensive. Pilots started complaining about new vessels right after their adoption. And six months later, Imperial Security operatives uncovered facts, which proved rumors of massive bribery of fleet experts and high-ranked officers, which were on the committee that approved the new missile carrier.
+#M_Name_Hrimturs			= Hrimthurs
+#M_Hint_Hrimturs			= Hrimthurs|Ciê¿ki okrêt rakietowy.
+#M_SDesc_Hrimturs			= Ciê¿ki okrêt rakietowy.
+#M_LDesc_Hrimturs			= Projekt tego szturmowca czwartej generacji zosta³ zaoferowany trzem du¿ym korporacjom na warunkach konkurencyjnych. W tym wymagania dotycz¹ce ochrony statku i uzbrojenia rakietowego zosta³y uznane za krytyczne. Chocia¿ wszystkie trzy prototypy nie osi¹gnê³y wymaganych specyfikacji, próbka USS zosta³a wybrana do masowej produkcji jako najtañsza. Piloci zaczêli skar¿yæ siê na nowe statki zaraz po ich wprowadzeniu. I szeœæ miesiêcy póŸniej, agenci Bezpieczeñstwa Imperium odkryli fakty, które potwierdzi³y plotki o masowym ³apownictwie ekspertów floty i wysokich rang¹ oficerów, którzy byli w komisji zatwierdzaj¹cej nowego nosiciela pocisków.
 
-#M_Name_Gunslinger		= Rewolwerowiec
-#M_Hint_Gunslinger		= Rewolwerowiec|Ciê¿ki myœliwiec.
-#M_SDesc_Gunslinger		= Ciê¿ki myœliwiec.
-#M_LDesc_Gunslinger 		= The Gunslinger was developed as an attack fighter with good flying capabilities. The resulting vessel became the most powerful and dangerous among all 4th-generation ships. Great armor, decent speed and maneuverability, and three heavy guns at once enable the Gunslinger to compete with more expensive fighters of the 5th generation.
+#M_Name_Gunslinger			= Rewolwerowiec
+#M_Hint_Gunslinger			= Rewolwerowiec|Ciê¿ki myœliwiec.
+#M_SDesc_Gunslinger			= Ciê¿ki myœliwiec.
+#M_LDesc_Gunslinger			= Rewolwerowiec zosta³ opracowany jako szturmowy myœliwiec z dobrymi w³aœciwoœciami lotnymi. Powsta³y statek sta³ siê najpotê¿niejszym i najniebezpieczniejszym wœród wszystkich statków 4. generacji. Œwietny pancerz, przyzwoita prêdkoœæ i zwrotnoœæ, a tak¿e trzy ciê¿kie dzia³ka naraz umo¿liwiaj¹ Rewolwerowcowi konkurowanie z dro¿szymi myœliwcami 5. generacji.
 
 #M_Name_TLFG			= Gepard
 #M_Hint_TLFG			= Gepard|Myœliwiec do zadañ specjalnych.
 #M_SDesc_TLFG			= Myœliwiec do zadañ specjalnych.
-#M_LDesc_TLFG			= The lack of a modern special-purpose and support fighter was a serious tactical oversight that the New Empire tried to correct as quickly as possible. InoCo offered them a vessel that had been developed, but had never made it to mass production. The NESF had placed an order for 2,000 of such ships and the corporation started producing them under the name "Cheetah". Codenamed "Cheetah", the fighter offers the best-in-class speed and maneuverability and can carry four systems as well as two light guns and two missile launchers. This clearly indicates ship's task range: recon and pointed missile strikes. Cheetah's armor and shields are insufficient for the fully-fledged combat.
+#M_LDesc_TLFG			= Brak nowoczesnego myœliwca specjalnego przeznaczenia i wsparcia by³ powa¿nym b³êdem taktycznym, który Nowe Imperium stara³o siê naprawiæ jak najszybciej. InoCo zaproponowa³o im statek, który zosta³ opracowany, ale nigdy nie wszed³ do masowej produkcji. NESF z³o¿y³o zamówienie na 2000 takich statków, a korporacja zaczê³a je produkowaæ pod nazw¹ "Gepard". Nazwa kodowa "Gepard", myœliwiec oferuje najlepsz¹ w klasie prêdkoœæ i zwrotnoœæ i mo¿e przenosiæ cztery systemy oraz dwa lekkie dzia³ka i dwie wyrzutnie pocisków. To jasno wskazuje zakres zadañ statku: rozpoznawanie i celowane uderzenia rakietowe. Pancerz i os³ony Geparda s¹ niewystarczaj¹ce do pe³noprawnej walki.
 
 #M_Name_TMFB			= Smilodon
 #M_Hint_TMFB			= Smilodon|Ciê¿ki okrêt rakietowy.
 #M_SDesc_TMFB			= Ciê¿ki okrêt rakietowy.
-#M_LDesc_TMFB			= This prototype was initially developed by InoCo as an answer to the expensive, but effective Hrimthurs made by USS. InoCo's engineers deviated from the special-purpose concept and equipped the Smilodon with two light guns capable of dealing with lower-grade ships when out of primary missiles. Other advantages of the ship include speed, slightly higher than that of the Hrimthurs, and relatively low price that made the New Empire order a lot of these vessels for its fleet.
+#M_LDesc_TMFB			= Ten prototyp zosta³ pocz¹tkowo opracowany przez InoCo jako odpowiedŸ na drogi, ale skuteczny Hrimthurs wykonany przez USS. In¿ynierowie InoCo odchylili siê od koncepcji specjalnego przeznaczenia i wyposa¿yli Smilodona w dwa lekkie dzia³ka zdolne do radzenia sobie z statkami ni¿szej klasy po wyczerpaniu podstawowych pocisków. Inne zalety statku obejmuj¹ prêdkoœæ, nieco wy¿sz¹ ni¿ Hrimthurs, oraz stosunkowo nisk¹ cenê, co sk³oni³o Nowe Imperium do zamówienia du¿ej liczby tych statków dla swojej floty.
 
-#M_Name_EvilEye2		= Sztylet II
-#M_Hint_EvilEye2		= Sztylet II|Lekki myœliwiec.
-#M_SDesc_EvilEye2		= Lekki myœliwiec.
-#M_LDesc_EvilEye2		= This deep mod of the Stiletto had been designed by joint efforts of USS and InoCo, but wasn't adopted. Unlike the prototype, the Mk2 was given more armor plates, a better force field generator and an additional heavy gun. However, the key improvements were made to the engines, making the ship slightly faster though somewhat less maneuverable than the original. Despite the nearly doubled price, the New Empire ordered a large quantity of these modified vessels that were highly appreciated by combat pilots.
+#M_Name_EvilEye2			= Sztylet II
+#M_Hint_EvilEye2			= Sztylet II|Lekki myœliwiec.
+#M_SDesc_EvilEye2			= Lekki myœliwiec.
+#M_LDesc_EvilEye2			= Ta g³êboka modyfikacja Sztyletu zosta³a zaprojektowana wspólnymi si³ami USS i InoCo, ale nie zosta³a przyjêta. W przeciwieñstwie do prototypu, Mk2 otrzyma³ wiêcej p³yt pancerza, lepszy generator pola si³owego i dodatkowe ciê¿kie dzia³ê. Jednak kluczowe ulepszenia zosta³y wprowadzone w silnikach, co sprawi³o, ¿e statek jest nieco szybszy, choæ nieco mniej zwrotny ni¿ orygina³. Mimo niemal podwójnej ceny, Nowe Imperium zamówi³o du¿¹ iloœæ tych zmodyfikowanych statków, które by³y wysoko cenione przez pilotów bojowych.
 
 ;-------------
 ; 5 generation
 ;-------------
 
-#M_Name_Trident2		= Trójz¹b T
-#M_Hint_Trident2		= Trójz¹b T|Myœliwiec do zadañ specjalnych.
-#M_SDesc_Trident2		= Myœliwiec do zadañ specjalnych.
-#M_LDesc_Trident2		= Outwardly, Templar vessels remind their standard variants with the most basic equipment. This ship differs from the original Trident by better hull armor and shields. Despite additional weight implied by modification, the vessel remains as fast and maneuverable as the prototype and has the same flight dynamics. Heavy fighter pilots used to mistake modified Tridents for their relatively vulnerable originals - an easy prey - and that usually led to unpleasant consequences. Such encounters added to the myth of Templars' unbelievable combat abilities.
+#M_Name_Trident2			= Trójz¹b T
+#M_Hint_Trident2			= Trójz¹b T|Myœliwiec do zadañ specjalnych.
+#M_SDesc_Trident2			= Myœliwiec do zadañ specjalnych.
+#M_LDesc_Trident2			= Z zewn¹trz statki Zakonu przypominaj¹ ich standardowe warianty z najprostszym wyposa¿eniem. Ten statek ró¿ni siê od oryginalnego Trójzêba lepszym pancerzem kad³uba i os³onami. Mimo dodatkowej wagi wynikaj¹cej z modyfikacji, statek pozostaje tak szybki i zwrotny jak prototyp i ma te same w³aœciwoœci lotne. Piloci ciê¿kich myœliwców czêsto mylili zmodyfikowane Trójzêby ze swoimi stosunkowo wra¿liwymi orygina³ami - ³atw¹ ³up¹ - co zazwyczaj prowadzi³o do nieprzyjemnych konsekwencji. Takie spotkania dodawa³y do mitu o niesamowitych zdolnoœciach bojowych Zakonu.
 
-#M_Name_Hrimturs2		= Hrimthurs T
-#M_Hint_Hrimturs2		= Hrimthurs T|Ciê¿ki okrêt rakietowy.
-#M_SDesc_Hrimturs2		= Ciê¿ki okrêt rakietowy.
-#M_LDesc_Hrimturs2		= Even a standard Hrimthurs is a formidable foe. However, having been modified by the Templar Order, the vessel became a truly enduring machine that was much faster than the prototype at that. Other advantages of the Hrimthurs T include a modern targeting system that makes it the deadliest fighter of all. Like other Templar ships, the Hrimthurs T is not available on both open and black markets. The white paint indicates an ordinary member of the Order, while the black paint marks a high-ranked leader.
+#M_Name_Hrimturs2			= Hrimthurs T
+#M_Hint_Hrimturs2			= Hrimthurs T|Ciê¿ki okrêt rakietowy.
+#M_SDesc_Hrimturs2			= Ciê¿ki okrêt rakietowy.
+#M_LDesc_Hrimturs2			= Nawet standardowy Hrimthurs jest groŸnym wrogiem. Jednak po zmodyfikowaniu przez Zakon Templariuszy, statek sta³ siê naprawdê trwa³¹ maszyn¹, która by³a znacznie szybsza ni¿ prototyp. Inne zalety Hrimthursa T obejmuj¹ nowoczesny system celowania, który czyni go najgroŸniejszym myœliwcem ze wszystkich. Podobnie jak inne statki Zakonu, Hrimthurs T nie jest dostêpny ani na rynku otwartym, ani na czarnym rynku. Bia³y malowanie oznacza zwyk³ego cz³onka Zakonu, a czarne malowanie oznacza wysokiego rang¹ przywódcê.
 
-#M_Name_Gunslinger2		= Rewolwerowiec T
-#M_Hint_Gunslinger2		= Rewolwerowiec T|Ciê¿ki myœliwiec.
-#M_SDesc_Gunslinger2		= Ciê¿ki myœliwiec.
-#M_LDesc_Gunslinger2		= Order engineers seriously upgraded a few trophy Gunslingers into vessels carrying four heavy guns and three systems at the same speed and maneuverability. Like other Templar ships, the Gunslinger T is not available on both open and black markets. The white paint indicates an ordinary member of the Order, while the black paint marks a high-ranked leader.
+#M_Name_Gunslinger2			= Rewolwerowiec T
+#M_Hint_Gunslinger2			= Rewolwerowiec T|Ciê¿ki myœliwiec.
+#M_SDesc_Gunslinger2			= Ciê¿ki myœliwiec.
+#M_LDesc_Gunslinger2			= In¿ynierowie Zakonu powa¿nie zmodernizowali kilka trofeowych Rewolwerowców w statki przenosz¹ce cztery ciê¿kie dzia³ka i trzy systemy przy tej samej prêdkoœci i zwrotnoœci. Podobnie jak inne statki Zakonu, Rewolwerowiec T nie jest dostêpny ani na rynku otwartym, ani na czarnym rynku. Bia³y malowanie oznacza zwyk³ego cz³onka Zakonu, a czarne malowanie oznacza wysokiego rang¹ przywódcê.
 
 #M_Name_Wyvern			= Wywerna
 #M_Hint_Wyvern			= Wywerna|Prototyp myœliwca.
 #M_SDesc_Wyvern			= Prototyp myœliwca.
-#M_LDesc_Wyvern 		= This prospective 5th-generation fighter designed by InoCo extensively uses technologies of Precursors, an ancient race that vanished eons ago and left a lot of artifacts. The original design, powerful weaponry and excellent flight characteristics make Wyvern stand out against other vessels of today. Despite an exorbitant price, the corporation decided to produce it in small amounts.
+#M_LDesc_Wyvern			= Ten obiecuj¹cy myœliwiec 5. generacji zaprojektowany przez InoCo szeroko wykorzystuje technologie Prekursorów, staro¿ytnej rasy, która wyginê³a miliony lat temu i zostawi³a wiele artefaktów. Oryginalny projekt, potê¿ne uzbrojenie i doskona³e w³aœciwoœci lotne sprawiaj¹, ¿e Wywerna wyró¿nia siê na tle innych statków dzisiaj. Mimo wygórowanej ceny, korporacja zdecydowa³a siê j¹ produkowaæ w ma³ych iloœciach.
 
 #M_Name_Wyvern2			= Wywerna II
 #M_Hint_Wyvern2			= Wywerna II|Prototyp myœliwca.
-#M_SDesc_Wyvern2		= Prototyp myœliwca.
-#M_LDesc_Wyvern2		= This fighter was created by USS after they had captured and examined one of the dangerous InoCo Wyverns. The uncapped funding of the project resulted in a real masterpiece, carrying 2 missile launchers aside from the standard armaments. There was only one drawback: a very high price. Still, Wyvern Mk2 seemed interesting to Triada that started producing it in small quantities.
+#M_SDesc_Wyvern2			= Prototyp myœliwca.
+#M_LDesc_Wyvern2			= Ten myœliwiec zosta³ stworzony przez USS po tym jak schwytali i zbadali jedn¹ z niebezpiecznych Wyvern InoCo. Nieograniczone finansowanie projektu zaowocowa³o prawdziwym arcydzie³em, przenosz¹cym 2 wyrzutnie pocisków oprócz standardowego uzbrojenia. Istnia³a tylko jedna wada: bardzo wysoka cena. Niemniej, Wywerna Mk2 wydawa³a siê interesuj¹ca dla Triady, która zaczê³a j¹ produkowaæ w ma³ych iloœciach.
 
 #M_Name_THFG			= Smok
 #M_Hint_THFG			= Smok|Ciê¿ki myœliwiec.
 #M_SDesc_THFG			= Ciê¿ki myœliwiec.
-#M_LDesc_THFG			= The Dragon is positioned as an affordable alternative to the extremely expensive and complex Wyvern. This fighter is less durable, slower and less maneuverable than InoCo's flagship, but the developers tried to make up for this by installing four heavy guns at once. A Dragon will hardly win over a Wyvern in a dogfight, but it remains an excellent, nearly unsurpassed combat vessel. Today these ships are mass-produced for the New Empire fleet and InoCo security.
+#M_LDesc_THFG			= Smok jest positionowany jako przystêpna alternatywa dla wyj¹tkowo drogi i z³o¿onego Wywerni. Ten myœliwiec jest mniej trwa³y, wolniejszy i mniej zwrotny ni¿ flagowiec InoCo, ale deweloperzy spróbowali zrekompensowaæ to instaluj¹c cztery ciê¿kie dzia³ka naraz. Smok raczej nie wygra z Wywern¹ w walce powietrznej, ale pozostaje doskona³ym, niemal nieprzeœcignionym statkiem bojowym. Dziœ statki te s¹ masowo produkowane dla floty Nowego Imperium i bezpieczeñstwa InoCo.
 
 #M_Name_Satan			= Szatan
 #M_Hint_Satan			= Szatan|Myœliwiec Prekursorów.
 #M_SDesc_Satan			= Myœliwiec Prekursorów.
-#M_LDesc_Satan			= This fighter was codenamed "Satan" by Imperial scientists researching Precursor legacy. Most vessels that have lived to the present day are in very good condition. This can be explained by their ability to regenerate over time.
+#M_LDesc_Satan			= Ten myœliwiec otrzyma³ nazwê kodow¹ "Szatana" od imperialnych naukowców badaj¹cych dziedzictwo Prekursorów. Wiêkszoœæ statków, które przetrwa³y do dnia dzisiejszego, jest w bardzo dobrym stanie. Mo¿na to wyjaœniæ ich zdolnoœci¹ do regeneracji w czasie.
 
 ;-------
 ; Others
 ;-------
 
-#M_Name_Berserk_breeze		= Pch³a 
-#M_Hint_Berserk_breeze		= Pch³a|Myœliwiec Berserków.
-#M_SDesc_Berserk_breeze		= Myœliwiec Berserków.
-#M_LDesc_Berserk_breeze		= A Berserk fighter.|There's not enough space even for a cockpit.
+#M_Name_Berserk_breeze			= Pch³a
+#M_Hint_Berserk_breeze			= Pch³a|Myœliwiec Berserków.
+#M_SDesc_Berserk_breeze			= Myœliwiec Berserków.
+#M_LDesc_Berserk_breeze			= Myœliwiec Berserków.|Nie ma nawet miejsca na kokpit.
 
-#M_Name_Berserk_heavy		= Kleszcz
-#M_Hint_Berserk_heavy		= Kleszcz|Myœliwiec Berserków.
-#M_SDesc_Berserk_heavy		= Myœliwiec Berserków.
-#M_LDesc_Berserk_heavy		= A Berserk fighter. An importunate, bothersome louse.|The cockpit would be so small that pilot's head and legs would be sticking out into open space. Most people would find this uncomfortable.
+#M_Name_Berserk_heavy			= Kleszcz
+#M_Hint_Berserk_heavy			= Kleszcz|Myœliwiec Berserków.
+#M_SDesc_Berserk_heavy			= Myœliwiec Berserków.
+#M_LDesc_Berserk_heavy			= Myœliwiec Berserków. Natrêtny, irytuj¹cy wszy.|Kokpit by³by tak ma³y, ¿e g³owa i nogi pilota wystawa³yby na otwart¹ przestrzeñ. Wiêkszoœæ osób uzna³aby to za niewygodne.
 
-#M_Name_Berserk_assault		= Fryne
-#M_Hint_Berserk_assault		= Fryne|Myœliwiec Berserków.
-#M_SDesc_Berserk_assault	= Myœliwiec Berserków.
-#M_LDesc_Berserk_assault	= This heavy Berserk fighter is good and comfortable, but lacks a WC. How should you fly such a ship?
+#M_Name_Berserk_assault			= Fryne
+#M_Hint_Berserk_assault			= Fryne|Myœliwiec Berserków.
+#M_SDesc_Berserk_assault			= Myœliwiec Berserków.
+#M_LDesc_Berserk_assault			= Ten ciê¿ki myœliwiec Berserków jest dobry i wygodny, ale nie ma toalety. Jak mo¿na lataæ takim statkiem?
 
 #M_Name_Cancer			= Krab
 #M_Hint_Cancer			= Krab|Bombowiec Berserków.
 #M_SDesc_Cancer			= Bombowiec Berserków.
-#M_LDesc_Cancer			= Ideal for a human pilot. Given he finds the rudder, controls and access hatch.
+#M_LDesc_Cancer			= Idealny dla ludzkiego pilota. Pod warunkiem ¿e znajdzie ster, sterowanie i lukê dostêpow¹.
 
-#M_Name_A_Bomber		= Sabota¿ysta
-#M_Hint_A_Bomber		= Sabota¿ysta|Kanonierka Obcych.
-#M_SDesc_A_Bomber		= Kanonierka Obcych.
-#M_LDesc_A_Bomber		= While this vessel is used as an attack fighter, it's fast and maneuverable enough to be dangerous for fighters as well. A single salvo of a few such attack fighters can destroy any team or even get a capital ship into trouble.
+#M_Name_A_Bomber			= Sabota¿ysta
+#M_Hint_A_Bomber			= Sabota¿ysta|Kanonierka Obcych.
+#M_SDesc_A_Bomber			= Kanonierka Obcych.
+#M_LDesc_A_Bomber			= Choæ ten statek jest u¿ywany jako szturmowy myœliwiec, jest bastante szybki i zwrotny, aby byæ niebezpiecznym równie¿ dla myœliwców. Jedna salva kilku takich szturmowych myœliwców mo¿e zniszczyæ dowolny zespó³ lub nawet wprowadziæ okrêt liniowy w k³opoty.
 
-#M_Name_A_Fighter		= Wojownik
-#M_Hint_A_Fighter		= Wojownik|Myœliwiec Obcych.
-#M_SDesc_A_Fighter		= Myœliwiec Obcych.
-#M_LDesc_A_Fighter		= This fast and maneuverable fighter carries two deadly rapid-fire cannons that surpass any counterparts of human make. Very dangerous.
+#M_Name_A_Fighter			= Wojownik
+#M_Hint_A_Fighter			= Wojownik|Myœliwiec Obcych.
+#M_SDesc_A_Fighter			= Myœliwiec Obcych.
+#M_LDesc_A_Fighter			= Ten szybki i zwrotny myœliwiec nosi dwa œmiertelne szybkostrzelne dzia³ka, które przewy¿szaj¹ jakiekolwiek ludzkie odpowiedniki. Bardzo niebezpieczny.
 
-#M_Name_Tug_utility		= Holownik
-#M_Hint_Tug_utility		= Holownik|Wielofunkcyjny robot kosmiczny.
-#M_SDesc_Tug_utility		= Wielofunkcyjny robot kosmiczny.
-#M_LDesc_Tug_utility		= 
+#M_Name_Tug_utility			= Holownik
+#M_Hint_Tug_utility			= Holownik|Wielofunkcyjny robot kosmiczny.
+#M_SDesc_Tug_utility			= Wielofunkcyjny robot kosmiczny.
+#M_LDesc_Tug_utility			= 
 
-#M_Name_Mining_robot		= Robot górniczy
-#M_Hint_Mining_robot		= Robot górniczy|Standardowy sprzêt poszukiwaczy z³ó¿ mineralnych. 
-#M_SDesc_Mining_robot		= Standardowy sprzêt poszukiwaczy z³ó¿ mineralnych.
-#M_LDesc_Mining_robot		= 
+#M_Name_Mining_robot			= Robot górniczy
+#M_Hint_Mining_robot			= Robot górniczy|Standardowy sprzêt poszukiwaczy z³ó¿ mineralnych.
+#M_SDesc_Mining_robot			= Standardowy sprzêt poszukiwaczy z³ó¿ mineralnych.
+#M_LDesc_Mining_robot			= 
 
 #M_Name_a_mine			= Satelita obronny
 #M_Hint_a_mine			= Satelita obronny|Prymitywny system obronny.
-#M_SDesc_a_mine			= Prymitywny system obronny. 
-#M_LDesc_a_mine			= Usually these primitive defense devices carry one to three light cannons, friend or foe identification system and low-power engines. They are often used to scare away occasional thieves from temporary warehouses established in outer space.
+#M_SDesc_a_mine			= Prymitywny system obronny.
+#M_LDesc_a_mine			= Zazwyczaj te prymitywne urz¹dzenia obronne przenosz¹ od jednego do trzech lekkich dzia³, system rozpoznawania przyjaciel-wróg i silniki o niskiej mocy. S¹ czêsto u¿ywane do odstraszania przypadkowych z³odziei od tymczasowych magazynów ustanowionych w przestrzeni kosmicznej.
 
-#M_Name_a_target		= Cel æwiczebny
-#M_Hint_a_target		= Cel æwiczebny|Zwyk³y cel æwiczebny.
-#M_SDesc_a_target		= Zwyk³y cel æwiczebny.
-#M_LDesc_a_target		= There are no reasons for you to pilot it.
+#M_Name_a_target			= Cel æwiczebny
+#M_Hint_a_target			= Cel æwiczebny|Zwyk³y cel æwiczebny.
+#M_SDesc_a_target			= Zwyk³y cel æwiczebny.
+#M_LDesc_a_target			= Nie ma ¿adnych powodów, abyœ nim pilota¿owa³.
 
-#M_Name_Gunslinger_crushes	= Wrak myœliwca
-#M_Hint_Gunslinger_crushes	= Wrak myœliwca
-#M_SDesc_Gunslinger_crushes	= Wrak myœliwca
-#M_LDesc_Gunslinger_crushes	= Gunslinger debris found where the convoy had been wrecked. This burned hull isn't going to fly anywhere.
+#M_Name_Gunslinger_crushes			= Wrak myœliwca
+#M_Hint_Gunslinger_crushes			= Wrak myœliwca
+#M_SDesc_Gunslinger_crushes			= Wrak myœliwca
+#M_LDesc_Gunslinger_crushes			= Wrak Rewolwerowca znaleziony tam, gdzie konwój zosta³ zniszczony. Ten spalony kad³ub nigdzie nie poleci.
 
 ;----------
 ; Corvettes
 ;----------
 
-#M_Name_Cavalier		= Kawaler
-#M_Hint_Cavalier		= Kawaler|Korweta
-#M_SDesc_Cavalier		= Korweta.
-#M_LDesc_Cavalier		= The Cavalier missile corvette is a medium vessel adopted so long ago that it had time to become obsolete. Though its four missile launchers pose a serious threat to enemies, low maneuverability and protection negate all possible advantages. Patrol continues to use Cavaliers only because they are cheap. Sometimes these ships are offered on the black market, but they are in low demand. Pirates call them "flying coffins", while mercenaries prefer more maneuverable vessels.
+#M_Name_Cavalier			= Kawaler
+#M_Hint_Cavalier			= Kawaler|Korweta
+#M_SDesc_Cavalier			= Korweta.
+#M_LDesc_Cavalier			= Kawaler, korweta rakietowa, to œredni statek wprowadzony tak dawno, ¿e zd¹¿y³ siê przestarzaæ. Chocia¿ jego cztery wyrzutnie pocisków stanowi¹ powa¿ne zagro¿enie dla wrogów, niska zwrotnoœæ i ochrona neguj¹ wszystkie mo¿liwe zalety. Patrol nadal u¿ywa Kawalerów tylko dlatego, ¿e s¹ tanie. Czasami te statki s¹ oferowane na czarnym rynku, ale maj¹ niskie zapotrzebowanie. Piraci nazywaj¹ je "lataj¹cymi trumnami", a najemnicy wol¹ bardziej zwrotne statki.
 
 #M_Name_Butcher			= RzeŸnik
 #M_Hint_Butcher			= RzeŸnik|Korweta
-#M_SDesc_Butcher		= Korweta.
-#M_LDesc_Butcher		= The Butcher is a heavy, powerful MSF corvette for fighting heavy enemy ships. Its four heavy cannons give no chances to escape, while solid armor and a fighter defense turret improve survivability. Butchers are used only by the MSF. Due to high price these vessels are not regularly shipped to the military and are produced lot-for-lot only. However, they say that USS has established production of these corvettes for the black market.
+#M_SDesc_Butcher			= Korweta.
+#M_LDesc_Butcher			= RzeŸnik to ciê¿ki, potê¿ny korweta MSF do walki z ciê¿kimi okrêtami wroga. Jego cztery ciê¿kie dzia³a nie daj¹ szansy na ucieczkê, a sta³y pancerz i wie¿yczka obrony myœliwców poprawiaj¹ przetrwalalnoœæ. RzeŸnicy s¹ u¿ywane tylko przez MSF. Ze wzglêdu na wysok¹ cenê statki te nie s¹ regularnie dostarczane do wojska i s¹ produkowane tylko partiami. Jednak mówi siê, ¿e USS uruchomi³ produkcjê tych korwet dla czarnego rynku.
 
 ;----------
 ; Big Ships
 ;----------
 
-#M_Name_Mothership		= Gwiezdny Wilk
-#M_Hint_Mothership		= Statek-baza|Gwiezdny Wilk
-#M_SDesc_Mothership		= Statek-baza Gwiezdny Wilk.
-#M_LDesc_Mothership		= A former military transport remade into a smaller ship. The Star Wolf has decent protection and can carry up to four turrets and five systems. Compatibility with newest engine optimizers enables to significantly improve its flying properties.
+#M_Name_Mothership			= Gwiezdny Wilk
+#M_Hint_Mothership			= Statek-baza|Gwiezdny Wilk
+#M_SDesc_Mothership			= Statek-baza Gwiezdny Wilk.
+#M_LDesc_Mothership			= By³y transport wojskowy przerobiony na mniejszy statek. Gwiezdny Wilk ma przyzwoit¹ ochronê i mo¿e przenosiæ do czterech wie¿yczek i piêæ systemów. Zgodnoœæ z najnowszymi optymalizatorami silnika pozwala znacz¹co poprawiæ jego w³aœciwoœci lotne.
 
 #M_Name_Arba2p			= Mastyf
 #M_Hint_Arba2p			= Transportowiec|Mastyf
 #M_SDesc_Arba2p			= Transportowiec Mastyf.
-#M_LDesc_Arba2p			= A heavy old transport that was captured by pirates and remade into a mobile base. Its distinctive appearance, paint and electronic ID unambiguously link it to a pirate clan. For this reason, Mastiff is not safe (but fun) for traveling across civilized stellar systems.
+#M_LDesc_Arba2p			= Ciê¿ki, stary transport schwytany przez piratów i przerobiony na mobiln¹ bazê. Jego charakterystyczny wygl¹d, malowanie i elektroniczny ID jednoznacznie ³¹cz¹ go z klanem piratów. Z tego powodu Mastiff nie jest bezpieczny (ale zabawny) w podró¿ach po zamieszkanych systemach gwiazdowych.
 
 #M_Name_Arba2			= Mastyf
 #M_Hint_Arba2			= Transportowiec|Mastyf
 #M_SDesc_Arba2			= Transportowiec Mastyf.
-#M_LDesc_Arba2			= After minor modifications, the pirate base turned back into an old heavy transport that had seen better days, judging by the amount of weld seams not provided for by the original design. Mastiff's capability to carry weapons and decent armor make this ship a powerful but cumbersome enemy.
+#M_LDesc_Arba2			= Po niewielkich modyfikacjach, baza piratów zamieni³a siê z powrotem w stary ciê¿ki transport, który widzia³ lepsze dni, oceniaj¹c po iloœci spawów nieprzewidzianych w oryginalnym projekcie. Zdolnoœæ Mastiffa do przenoszenia broni i przyzwoity pancerz czyni¹ ten statek potê¿nym, ale nieporêcznym wrogiem.
 
 #M_Name_Astarta			= Astarte
 #M_Hint_Astarta			= Statek-baza|CTS-2 Astarte
-#M_SDesc_Astarta		= Statek-baza CTS-2 Astarte.
-#M_LDesc_Astarta		= The experimental breakthrough vessel developed by the Old Empire. Field tests showed considerable design drawbacks that made the ship slow and cumbersome. Since there was no time for a redesign, the prototype was written off and sent for permanent storage to an Old Empire system.
+#M_SDesc_Astarta			= Statek-baza CTS-2 Astarte.
+#M_LDesc_Astarta			= Eksperymentalny statek prze³omowy opracowany przez Stare Imperium. Testy polowe wykaza³y znacz¹ce wady projektu, które sprawi³y, ¿e statek by³ wolny i nieporêczny. Skoro nie by³o czasu na przebudowê, prototyp zosta³ skreœlony i wys³any na sta³e przechowywanie do systemu Starego Imperium.
 
-#M_Name_Mothership_corporate	= Nosoro¿ec
-#M_Hint_Mothership_corporate	= Statek-baza|Nosoro¿ec
-#M_SDesc_Mothership_corporate	= Statek-baza Nosoro¿ec.
-#M_LDesc_Mothership_corporate	= Triada's main ship that can carry up to six fighters and decent weaponry. Besides, the Rhino is greatly adapted for long flights. The lady of this ship significantly improved all its specifications, turning the mothership into a powerful combat unit capable of challenging a cruiser.
+#M_Name_Mothership_corporate			= Nosoro¿ec
+#M_Hint_Mothership_corporate			= Statek-baza|Nosoro¿ec
+#M_SDesc_Mothership_corporate			= Statek-baza Nosoro¿ec.
+#M_LDesc_Mothership_corporate			= G³ówny statek Triady, który mo¿e przenosiæ do szeœciu myœliwców i przyzwoite uzbrojenie. Poza tym, Nosoro¿ec jest œwietnie przystosowany do d³ugich lotów. Pani tego statku znacz¹co poprawi³a wszystkie jego specyfikacje, zamieniaj¹c statek-bazê w potê¿n¹ jednostkê bojow¹ zdoln¹ do rywalizacji z kr¹¿ownikiem.
 
-#M_Name_Mothership_empire	= FSS-2T12
-#M_Hint_Mothership_empire	= Statek-baza|FSS-2T12
-#M_SDesc_Mothership_empire	= Statek-baza FSS-2T12.
-#M_LDesc_Mothership_empire	= This fleet supply ship is a gift from Admiral Alex Trump that once wanted to turn an old transport into a well-armed carrier with a spacious hangar. It was equipped with additional weapon platforms and adapted for long flights.
+#M_Name_Mothership_empire			= FSS-2T12
+#M_Hint_Mothership_empire			= Statek-baza|FSS-2T12
+#M_SDesc_Mothership_empire			= Statek-baza FSS-2T12.
+#M_LDesc_Mothership_empire			= Ten statek zaopatrzeniowy floty jest podarunkiem Admira³a Alexa Trumpa, który kiedyœ chcia³ przerobiæ stary transport w dobrze uzbrojony nosiciel z przestronnym hangarem. Zosta³ wyposa¿ony w dodatkowe platformy uzbrojenia i przystosowany do d³ugich lotów.
 
-#M_Name_Mothership_KFNI		= MSS-19
-#M_Hint_Mothership_KFNI		= Statek-baza|MSS-19 Gwiezdny Wilk
-#M_SDesc_Mothership_KFNI	= Statek-baza MSS-19 Gwiezdny Wilk.
-#M_LDesc_Mothership_KFNI	= After serving its lot, military supply ship Star Wolf 19 was retired and sold to a private party. It changed a lot of owners until it went to the Star Wolves mercenary unit. When the New Empire was founded, this Star Wolf was transferred to NESF special operations and was fully refitted.
+#M_Name_Mothership_KFNI			= MSS-19
+#M_Hint_Mothership_KFNI			= Statek-baza|MSS-19 Gwiezdny Wilk
+#M_SDesc_Mothership_KFNI			= Statek-baza MSS-19 Gwiezdny Wilk.
+#M_LDesc_Mothership_KFNI			= Po zakoñczeniu s³u¿by, wojskowy statek zaopatrzeniowy Gwiezdny Wilk 19 zosta³ wycofany ze s³u¿by i sprzedany prywatnej stronie. Zmieni³ wielu w³aœcicieli, dopóki nie trafi³ do oddzia³u najemników Gwiezdnych Wilków. Kiedy Nowe Imperium zosta³o za³o¿one, ten Gwiezdny Wilk zosta³ przekazany do operacji specjalnych NESF i zosta³ w pe³ni zmodernizowany.
 
-#M_Name_Mothership_uel		= Mantykora
-#M_Hint_Mothership_uel		= Statek-baza|Mantykora
-#M_SDesc_Mothership_uel		= Statek-baza Mantykora.
-#M_LDesc_Mothership_uel		= This unique ship was designed and constructed by Al, InoCo's artificial intelligence. Wide use of the latest technologies of the corporation and Berserks affected both its design and specifications, providing it with high maneuverability and impressive firepower.
+#M_Name_Mothership_uel			= Mantykora
+#M_Hint_Mothership_uel			= Statek-baza|Mantykora
+#M_SDesc_Mothership_uel			= Statek-baza Mantykora.
+#M_LDesc_Mothership_uel			= Ten unikalny statek zosta³ zaprojektowany i zbudowany przez Al, sztuczn¹ inteligencjê InoCo. Szerokie zastosowanie najnowszych technologii korporacji i Berserków wp³ynê³o zarówno na jego projekt jak i specyfikacje, zapewniaj¹c mu wysok¹ zwrotnoœæ i imponuj¹c¹ si³ê ognia.
 
-#M_Name_Cruiser_Moskow		= Moskwa
-#M_Hint_Cruiser_Moskow		= Kr¹¿ownik|Moskwa
-#M_SDesc_Cruiser_Moskow		= Kr¹¿ownik Moskwa.
-#M_LDesc_Cruiser_Moskow		= One of the first Lion Mk 1 cruisers, Moscow serves as headquarters to Admiral Trump.
+#M_Name_Cruiser_Moskow			= Moskwa
+#M_Hint_Cruiser_Moskow			= Kr¹¿ownik|Moskwa
+#M_SDesc_Cruiser_Moskow			= Kr¹¿ownik Moskwa.
+#M_LDesc_Cruiser_Moskow			= Jeden z pierwszych kr¹¿owników Lew Mk 1, Moskwa s³u¿y jako kwatera g³ówna Admira³a Trumpa.
 
-#M_Name_Mothership_LionMk1	= Lew
-#M_Hint_Mothership_LionMk1	= Kr¹¿ownik|Lew
-#M_SDesc_Mothership_LionMk1	= Kr¹¿ownik Lew.
-#M_LDesc_Mothership_LionMk1	= The war with Aliens proved that the Empire had no heavy ships to effectively oppose enemy cruisers. So the MSF urgently needed a new ship that would be faster than a battleship and more protected than a Stone Arrow. Heavy cruiser Lion became such a ship. Well-armored and armed, carrying a better power plant, it became the fastest and most maneuverable cruiser of the Empire.
+#M_Name_Mothership_LionMk1			= Lew
+#M_Hint_Mothership_LionMk1			= Kr¹¿ownik|Lew
+#M_SDesc_Mothership_LionMk1			= Kr¹¿ownik Lew.
+#M_LDesc_Mothership_LionMk1			= Wojna z Obcymi udowodni³a, ¿e Imperium nie mia³o ciê¿kich statków, aby skutecznie przeciwstawiæ siê wrogim kr¹¿ownikom. Wiêc MSF pilnie potrzebowa³o nowego statku, który by³by szybszy ni¿ okrêt liniowy i bardziej chroniony ni¿ Strza³a Kamienna. Ciê¿ki kr¹¿ownik Lew sta³ siê takim statkiem. Dobrze opancerzony i uzbrojony, nios¹cy lepsz¹ jednostkê zasilaj¹c¹, sta³ siê najszybszym i najbardziej zwrotnym kr¹¿ownikiem Imperium.
 
-#M_Name_Mothership_Lion		= Lew II
-#M_Hint_Mothership_Lion		= Kr¹¿ownik|Lew II
-#M_SDesc_Mothership_Lion	= Kr¹¿ownik Lew II.
-#M_LDesc_Mothership_Lion	= This prototype was created exclusively for testing devices intended for the Lion Mk 2. It was retired as soon as those tests were over. Viper put it back into service when she was in need of a greatly protected, heavily armored medium cruiser.
+#M_Name_Mothership_Lion			= Lew II
+#M_Hint_Mothership_Lion			= Kr¹¿ownik|Lew II
+#M_SDesc_Mothership_Lion			= Kr¹¿ownik Lew II.
+#M_LDesc_Mothership_Lion			= Ten prototyp zosta³ stworzony wy³¹cznie do testowania urz¹dzeñ przeznaczonych dla Lwa Mk 2. Zosta³ wycofany z u¿ycia zaraz po zakoñczeniu tych testów. ¯mija wprowadzi³a go z powrotem do s³u¿by, gdy potrzebowa³a bardzo dobrze chronionego, ciê¿ko opancerzonego œredniego kr¹¿ownika.
 
-#M_Name_Mothership_LionMk2	= Lew II
-#M_Hint_Mothership_LionMk2	= Kr¹¿ownik|Lew II
-#M_SDesc_Mothership_LionMk2	= Kr¹¿ownik Lew II.
-#M_LDesc_Mothership_LionMk2	= Despite all advantages of Lions Mk 1, tests indicated their low efficiency against heavily armored targets. They had to remake this cruiser in such a way so it would be on a par even with battleships, while keeping its usual propulsive performance. Having shifted the lower part of its armored hull, they installed two more main cannons above it and compensated for the increased weight by adding to engine output at the expense of some hangar space. Named "Lion Mk 2", the new cruiser had proved to be so successful that they discontinued older Lion Mk 1 completely.
+#M_Name_Mothership_LionMk2			= Lew II
+#M_Hint_Mothership_LionMk2			= Kr¹¿ownik|Lew II
+#M_SDesc_Mothership_LionMk2			= Kr¹¿ownik Lew II.
+#M_LDesc_Mothership_LionMk2			= Mimo wszystkich zalet Lwów Mk 1, testy wykaza³y ich nisk¹ skutecznoœæ przeciwko ciê¿ko opancerzonym celom. Musieli przerobiæ ten kr¹¿ownik w taki sposób, aby by³ na równi nawet z okrêtami liniowymi, zachowuj¹c jednoczeœnie zwyk³e osi¹gi napêdowe. Przesun¹wszy doln¹ czêœæ opancerzonego kad³uba, zainstalowali dwa dodatkowe g³ówne dzia³a nad ni¹ i zrekompensowali zwiêkszon¹ wagê poprzez dodanie mocy silnika kosztem czêœci miejsca w hangarii. Nazwany "Lewem Mk 2", nowy kr¹¿ownik okaza³ siê tak udany, ¿e ca³kowicie zaprzestano produkcji starszego Lwa Mk 1.
 
-#M_Name_Mothership_LionMk4	= Lew IV
-#M_Hint_Mothership_LionMk4	= Kr¹¿ownik|Lew IV
-#M_SDesc_Mothership_LionMk4	= Kr¹¿ownik Lew IV.
-#M_LDesc_Mothership_LionMk4	= Heavy cruiser Lion Mk 4 surpasses everything that the Empire has ever created. Its better power plant and more powerful engines allowed to improve the armor and weaponry. The MSF has just adopted one or two Lion Mk 4 corps, and they say that the Empire wants to assemble a whole strike fleet of these ships.
+#M_Name_Mothership_LionMk4			= Lew IV
+#M_Hint_Mothership_LionMk4			= Kr¹¿ownik|Lew IV
+#M_SDesc_Mothership_LionMk4			= Kr¹¿ownik Lew IV.
+#M_LDesc_Mothership_LionMk4			= Ciê¿ki kr¹¿ownik Lew Mk 4 przewy¿sza wszystko, co Imperium stworzy³o do tej pory. Lepsza jednostka zasilaj¹ca i mocniejsze silniki umo¿liwi³y poprawê pancerza i uzbrojenia. MSF dopiero co przyjê³o jeden lub dwa korpusy Lwa Mk 4, i mówi¹, ¿e Imperium chce zmontowaæ ca³¹ eskadrê uderzeniow¹ tych statków.
 
 ;----------
 ; New Ships
 ;----------
 
-#M_Name_Alien_Bomber		= Sabota¿ysta
-#M_Hint_Alien_Bomber		= Sabota¿ysta|Kanonierka Obcych
-#M_SDesc_Alien_Bomber		= Kanonierka Obcych.
-#M_LDesc_Alien_Bomber		= While this vessel is used as an attack fighter, it's fast and maneuverable enough to be dangerous for fighters as well. A single salvo of a few such attack fighters can destroy any team or even get a capital ship into trouble.
+#M_Name_Alien_Bomber			= Sabota¿ysta
+#M_Hint_Alien_Bomber			= Sabota¿ysta|Kanonierka Obcych
+#M_SDesc_Alien_Bomber			= Kanonierka Obcych.
+#M_LDesc_Alien_Bomber			= Choæ ten statek jest u¿ywany jako szturmowy myœliwiec, jest bastante szybki i zwrotny, aby byæ niebezpiecznym równie¿ dla myœliwców. Jedna salva kilku takich szturmowych myœliwców mo¿e zniszczyæ dowolny zespó³ lub nawet wprowadziæ okrêt liniowy w k³opoty.
 
-#M_Name_Alien_Fighter		= Wojownik
-#M_Hint_Alien_Fighter		= Wojownik|Myœliwiec Obcych
-#M_SDesc_Alien_Fighter		= Myœliwiec Obcych.
-#M_LDesc_Alien_Fighter		= This fast and maneuverable fighter carries two deadly rapid-fire cannons that surpass any counterparts of human make. Very dangerous.
+#M_Name_Alien_Fighter			= Wojownik
+#M_Hint_Alien_Fighter			= Wojownik|Myœliwiec Obcych
+#M_SDesc_Alien_Fighter			= Myœliwiec Obcych.
+#M_LDesc_Alien_Fighter			= Ten szybki i zwrotny myœliwiec nosi dwa œmiertelne szybkostrzelne dzia³ka, które przewy¿szaj¹ jakiekolwiek ludzkie odpowiedniki. Bardzo niebezpieczny.

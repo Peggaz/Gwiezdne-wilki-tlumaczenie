@@ -1,0 +1,11 @@
+;*****************************
+;Dialog34.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D34_msg00			= Dok¹d teraz, szefu?
+#L_D34_ans00			= Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.
+#L_D34_ans01			= Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.
+#L_D34_ans02			= By³oby mi³o uzyskaæ jakieœ informacje od MSF. Dlaczego w ogole zaatakowali system Triady? We're going to New Jerusalem 2.

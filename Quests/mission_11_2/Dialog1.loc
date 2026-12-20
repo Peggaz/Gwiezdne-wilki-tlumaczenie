@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D1_msg00=That's it for the phoenixes.
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=I can't connect to the portal. It seems fully discharged. Damn, door is not going to open for us. Wait! There's a weak source of hyperspace emission. It might be another portal.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=So where to now? To a den of Aliens?
-#L_D1_ans20=We have nothing to lose. Retreat to the new portal!
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Nie mogê po³¹czyæ siê z portalem. Wygl¹da na ca³kowicie roz³adowane. Cholera, drzwi siê dla nas nie otworz¹. Chwila! Jest s³abe Ÿród³o emisji hiperspatialnej. Mo¿e to kolejny portal.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=I dok¹d teraz? Do nory Obcych?
+#L_D1_ans20=Nie mamy nic do stracenia. Wycofywaæ siê do nowego portalu!

@@ -1,0 +1,12 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksAce
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= (Nastêpne)
+#L_D13_msg10			= So it has begun. Nie bêdzie ¿o³nierzy, przysiêgam! Dziêkujê, przyjacielu, by³eœ bardzo pomocny! Gdy nasi rodziny bêd¹ bezpieczne, ³atwiej bêdzie nam walczyæ. Daj mi tylko trochê czasu, by przygotowaæ ludzi do ewakuacji.
+#L_D13_ans10			= Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?
+#L_D13_ans11			= Musisz œniæ na jawie. Zafundujê ci wystawny pogrzeb zamiast pieniêdzy!

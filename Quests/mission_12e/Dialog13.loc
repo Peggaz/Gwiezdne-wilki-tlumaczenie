@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m10_Hunter
-#L_D13_msg00=Hey, old buddies! We've been awaiting you.
-#L_D13_ans00=Zurab, don't tell me you got a make on us.
-#L_D13_msg10=Exactly! Frankly speaking, I was surprised to see a list of sins that long: piracy, terrorism, kidnapping, smuggling, cyberimplant trafficking. Why, we're not angels ourselves, but that... Besides, I know your situation, you're too busy for any of that.
-#L_D13_ans10=What about the ship that transmitted the bounty message?
-#L_D13_msg20=We shook him out of the ship and delivered to the station. Imagine, I flew up and politely asked what seemed to be the problem, and he started jawing at me. Temporarily disabled my ship even. But we're no rookies and always have support. In other words, our boys gave him a warm reception, so now your Cleric, or whatever he calls himself, is resting in our guardroom.
-#L_D13_ans20=(Dalej)
-#L_D13_msg30=Confirmed. The attack is ceasing. Communications are coming to normal.
-#L_D13_ans30=(Dalej)
-#L_D13_msg40=Hey, what's that strange thing doing in pilot's cockpit?
-#L_D13_ans40=Don't worry, that's a gift from InoCo. A copy of their Superior Artificial Mind.
-#L_D13_msg50=A tincan?! Guys, are you crazy? You hadn't had enough Berserk 'gifts' and decided to get an upgraded one as well? Move aside, I'll missile it!
-#L_D13_ans50=No, Zurab, wait! That's our only chance to find Ternie!
-#L_D13_msg60=Like hell it is! It's a chance to doom us all! Fire at will!
-#L_D13_ans60=(Dalej)
+#L_D13_msg00=Hej, po co taki poœpiech?
+#L_D13_ans00=S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10=Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10=Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?
+#L_D13_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D13_ans20=Nastêpnie
+#L_D13_msg30=Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D13_ans30=Nastêpnie
+#L_D13_msg40=Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D13_ans40=Nastêpnie
+#L_D13_msg50=Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D13_ans50=Nastêpnie
+#L_D13_msg60=Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D13_ans60=Nastêpnie

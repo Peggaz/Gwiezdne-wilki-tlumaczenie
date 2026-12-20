@@ -1,0 +1,41 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;AdmiralVKS_Heder
+#L_D2_msg00			= Dobra, jesteœmy na miejscu. Saperzy, wiecie co robiæ. Zespo³y bojowe, os³aniacie saperów. Nie mog¹ byæ rozpraszani.
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Admira³ Hader? Mogê coœ?
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Mogê. Mam rozkaz skonfiskowaæ wszystkie bazy danych z kwatery i zniszczyæ stacjê.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= Co rozumiesz przez zniszczyæ? A personel? A cenny sprzêt?!
+#L_D2_ans30			= (Nastêpne)
+#L_D2_msg40			= Personel... Hmm, wyœlij ich gdzieœ. Cesarstwo nie bêdzie potrzebowaæ ich us³ug wkrótce. Co do sprzêtu — wróg nie mo¿e go dostaæ.
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg50			= Nie mo¿e dostaæ? Czy zamierzasz oddaæ ten system wrogowi?
+#L_D2_ans50			= (Nastêpne)
+#L_D2_msg60			= Nie mam na to czasu, major. Ewakuuj personel i niech zrobiê swoj¹ robotê.
+#L_D2_ans60			= (Nastêpne)
+#L_D2_msg70			= Chodzi przez to o zniszczenie kwatery Bezpieczeñstwa w tym sektorze, zniszczenie cennego sprzêtu i kradzie¿ baz danych. To wszystko?
+#L_D2_ans70			= (Nastêpne)
+#L_D2_msg80			= Uwa¿aj na jêzyk, major, rozmawiasz z wy¿szym oficerem! Mogê uznaæ twoje postêpowanie za niepos³uszeñstwo!
+#L_D2_ans80			= (Nastêpne)
+#L_D2_msg90			= Obecnie rozmawiam z przedstawicielem floty w mundurze admira³a, którego czyny mo¿na zaklasyfikowaæ jako zdradê stanu. Co do twoich rozkazów — czy jesteœ admira³em, czy Najwy¿szym Dowódc¹ samym, nie dowodzisz s³u¿b¹ bezpieczeñstwa i w ogóle nie mo¿esz mi rozkazywaæ.
+#L_D2_ans90			= (Nastêpne)
+#L_D2_msg100			= To skandal! Wynoœ siê sprzed moich oczu, major, zanim stracê panowanie nad sob¹! Masz na koncie tyle wpadki, ¿e ¿aden s¹d ci nie usprawiedliwi. Ta pora¿ka w Dionizos, b³êdna ocena si³ wroga w Angarsku, na przyk³ad! Jakby tego by³o ma³o, zaszyfrowa³eœ bazy danych imperium, wiêc musia³em tu przyjechaæ po raz drugi!
+#L_D2_ans100			= (Nastêpne)
+#L_D2_msg110			= Admira³, nie bêdê przeszkadzaæ w tym, co próbujesz zrobiæ, pod jednym warunkiem: jeœli poka¿esz mi rozkaz cesarza lub mojego bezpoœredniego prze³o¿onego. Oczywiœcie, z wszystkimi kodami weryfikacyjnymi i podpisami cyfrowymi. W przeciwnym razie aresztujê ciebie i twoich ludzi do czasu wyjaœnienia wszystkich okolicznoœci twojej misji, zw³aszcza g³ównego sprawcy.
+#L_D2_ans110			= (Nastêpne)
+#L_D2_msg120			= G³upi zacofany fanatyku! Jak œmiasz odpowiadaæ?! Mnie, flagowy admira³ Jego Królewskiej Moœci! Rzucam ciê lwom — tobie i twojemu opiekunowi Trumpie. Uwaga, wszyscy! Mówi flagowy admira³ Jego Królewskiej Moœci James Hader. Major Viper zosta³a usuniêta z dowodzenia i wykluczona! Atakujcie j¹ wszystkim, co macie! Ka¿dy, kto zlekcewa¿y ten rozkaz, bêdzie oskar¿ony o zdradê i wyeliminowany!
+#L_D2_ans120			= (Nastêpne)
+#L_D2_msg130			= Uwaga, wszyscy. Mówi wasz bezpoœredni prze³o¿ony, major Viper. Admira³ jest oskar¿ony o zdradê stanu i ma zostaæ aresztowany! Broniæ stacji za wszelk¹ cenê!
+#L_D2_ans130			= (Nastêpne)
+#L_D2_msg140			= Po¿a³ujesz tego, ¿ebraku na koniu!
+#L_D2_ans140			= (Nastêpne)
+#L_D2_msg150			= Jedyna rzecz, której bêdê ¿a³owa³, to ¿e nie mo¿esz umrzeæ wiêcej ni¿ raz!
+#L_D2_ans150			= (Nastêpne)
+#L_D2_msg160			= Tak, szczekaj dalej, nie masz du¿o czasu. Uwaga, saperzy, trzymajcie siê planu.
+#L_D2_ans160			= (Nastêpne)

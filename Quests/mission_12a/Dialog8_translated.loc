@@ -1,0 +1,17 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Tramp
+#L_D8_msg00			= Wróciliœcie. Dobrze. Co siê dowiedzieliœcie?
+#L_D8_ans00			= Nie du¿o, szybko nas rozmaskowano. Przesy³am dane teraz.
+#L_D8_msg10			= Masz racjê, to nie du¿o. Ok, przytrzymamy siê tego, co mamy.
+#L_D8_ans10			= S¹ podejrzanymi typami.
+#L_D8_msg20			= Nie mogê siê bardziej zgodziæ. Cholera, Centrala wywiera na mnie presjê, by natychmiast przywróciæ dostawy rudy. Przypuszczam, ¿e bêdziemy musieli rozpocz¹æ operacjê z tymi danymi na rêkê... Taktyka, co masz? Hmm, wstêpny plan ataku... Panowie, obawiam siê, ¿e kolejna przys³ugê dla Imperium do wykonania. Wasz zespó³ ma wejœæ do systemu i rozproszyæ wroga.
+#L_D8_ans20			= (Nastêpne)
+#L_D8_msg30			= Z³y pomys³.
+#L_D8_ans30			= (Nastêpne)
+#L_D8_msg40			= Najlepsze, co mam. Potem wyœlê grupê uderzeniow¹. Zacznijmy.
+#L_D8_ans40			= (Nastêpne)

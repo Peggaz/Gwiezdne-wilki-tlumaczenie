@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m6c_GuardVKS
-#L_D1_msg00=Attention, incoming ships, stay away from the convoy.
-#L_D1_ans00=We are free traders. We were hired to escort an FTU transport in Al-Ariash. They said we could join your convoy.
-#L_D1_msg10=I know nothing about this. You being a part of the convoy is not desirable.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Calm down, officer. We were told that, perhaps, a few escorted transports will join us. Nobody promised that for sure though.
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=It's a gross violation! I'm the one responsible for convoy security and I have to know every detail!
-#L_D1_ans30=Listen, we have a more serious problem than to listen who have to do what. There's information that the convoy will be ambushed in Prien.
-#L_D1_msg40=The Imperial Intelligence has nothing on that. Stop make up stories.
-#L_D1_ans40=My source is reliable, so you'd better call for backup.
-#L_D1_msg50=Hah, civilians! Ready to alert the whole Empire only because someone has seen a few pirate tubs in the system. I'll contact our base in Hanoi to check your information out. Meanwhile, you can join the convoy at the designated spot.
-#L_D1_ans50=(Dalej)
-#L_D1_msg60=Welcome aboard, people.
-#L_D1_ans60=(Dalej)
+#L_D1_msg00=Uwaga, nadchodz¹ce statki, trzymajcie siê z dala od konwoju.
+#L_D1_ans00=Jesteœmy wolnymi handlarzami. Zostaliœmy wynajêci, by eskortowaæ transport FTU w Al-Ariash. Powiedziano nam, ¿e mo¿emy do³¹czyæ do Waszego konwoju.
+#L_D1_msg10=Nic o tym nie wiem. Wasze do³¹czenie do konwoju nie jest po¿¹dane.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Spokojnie, panie oficerze. Powiedziano nam, ¿e mo¿e do³¹czyæ kilka esortowanych transportów. Nikt jednak nie obieca³ tego na pewno.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=To ra¿¹ce naruszenie! Ja jestem odpowiedzialny za bezpieczeñstwo konwoju i muszê znaæ ka¿dy szczegó³!
+#L_D1_ans30=S³uchaj, mamy powa¿niejszy problem ni¿ s³uchanie, kto ma co robiæ. Jest informacja, ¿e konwój zostanie zaatakowany w Prien.
+#L_D1_msg40=Wywiad Imperium nie ma na ten temat nic. Przestañ wymyœlaæ historie.
+#L_D1_ans40=Moje Ÿród³o jest wiarygodne, wiêc lepiej wezwij wsparcie.
+#L_D1_msg50=Ha, cywile! Gotowi alarmowaæ ca³e Imperium tylko dlatego, ¿e ktoœ widzia³ kilka ³ajb piratów w systemie. Skontaktujê siê z nasz¹ baz¹ w Hanoi, by zweryfikowaæ Wasze informacje. W miêdzy czasie mo¿ecie do³¹czyæ do konwoju w wyznaczonym miejscu.
+#L_D1_ans50=Nastêpnie
+#L_D1_msg60=Witajcie na pok³adzie, ludzie.
+#L_D1_ans60=Nastêpnie

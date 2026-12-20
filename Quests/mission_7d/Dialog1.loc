@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D1_msg00=I marked the location where Alex should be waiting on the map.
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=But we don't even know what we're getting into!
-#L_D1_ans10=I doubt that my friend will offer us anything shady or dubious. Let's move.
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?

@@ -4,97 +4,97 @@ FILETYPE STANDART
 ;*****************************************************************************
 ;* Ïğèâåòñòâèå ïàòğóëÿ è ïîñûëàíèå íàñ íàôèõ, ò.ê. ó íàñ íåòó íè÷åãî äëÿ íèõ *
 ;*****************************************************************************
-#PS_PatrolFOMsg1 = Attention, ships, this area is off limits. Please leave immediately.
-#PS_PatrolFOMsg2 = Docking is prohibited. Please leave the station area immediately.
-#PS_PatrolFOMsg3 = Your presence at the station is undesirable. Docking is prohibited.
-#PS_PatrolFOMsg4 = We are sorry, but the station is barred to the public.
-#PS_PatrolFOMsg5 = We insist that you stay away from this station.
+#PS_PatrolFOMsg1			= Uwaga, statki, ten obszar jest zamkniêty. Proszê opuœciæ go natychmiast.
+#PS_PatrolFOMsg2			= Dokowanie jest zabronione. Proszê natychmiast opuœciæ obszar stacji.
+#PS_PatrolFOMsg3			= Pañstwa obecnoœæ na stacji jest niepo¿¹dana. Dokowanie jest zabronione.
+#PS_PatrolFOMsg4			= Przepraszamy, ale stacja jest nieczynna dla publicznoœci.
+#PS_PatrolFOMsg5			= Insystujemy, aby Pañstwo trzymali siê z dala od tej stacji.
 
 ;***************************************************************
 ;* Îòâåò ãåğîÿ - óñòàíîâêó íàôèõ ïğèíÿëè, ïğèéäåì â äğóãîé ğàç *
 ;***************************************************************
-#PS_OkFO1 = Leaving already.
-#PS_OkFO2 = Damn, it's as if they are in collusion.
-#PS_OkFO3 = Yeah, yeah, I'm leaving. I want no troubles.
-#PS_OkFO4 = Come on! You're always barred when you're needed!
-#PS_OkFO5 = Understood. Docking procedures aborted.
+#PS_OkFO1			= Ju¿ odlatujê.
+#PS_OkFO2			= Do licha, jakby siê ze sob¹ dogadali.
+#PS_OkFO3			= No tak, no tak, odlatujê. Nie chcê ¿adnych k³opotów.
+#PS_OkFO4			= No dobra! Zawsze jestcie nieczynni, gdy jesteœcie potrzebni!
+#PS_OkFO5			= Rozumiem. Procedury dokowania anulowane.
 
 ;**********************************************************
 ;* Ïğèâåòñòâèå ïàòğóëÿ ïğè ñòûêîâêå ñ ïàòğóëüíîé ñòàíöèåé *
 ;**********************************************************
-#PS_PatrolGreetMsg1 = Welcome to our station.
-#PS_PatrolGreetMsg2 = Welcome.
-#PS_PatrolGreetMsg3 = Glad to see you at our station.
-#PS_PatrolGreetMsg4 = Our patrol station welcomes you.
-#PS_PatrolGreetMsg5 = We welcome you at our patrol station.
+#PS_PatrolGreetMsg1			= Witamy na naszej stacji.
+#PS_PatrolGreetMsg2			= Witamy.
+#PS_PatrolGreetMsg3			= Mi³o was widzieæ na naszej stacji.
+#PS_PatrolGreetMsg4			= Nasza stacja patrolu wita Pañstwa.
+#PS_PatrolGreetMsg5			= Witamy Pañstwa na naszej stacji patrolu.
 
 ;******************************
 ;* ïğåòñòâóåì ïàòğóëü â îòâåò *
 ;******************************
-#PS_OkGreet1 = Nice to meet you too.
-#PS_OkGreet2 = Thanks.
-#PS_OkGreet3 = Thanks, that's appreciated.
-#PS_OkGreet4 = Great, we have business to discuss.
-#PS_OkGreet5 = It's nice to be welcome.
+#PS_OkGreet1			= Mi³o was poznaæ równie¿.
+#PS_OkGreet2			= Dziêkujê.
+#PS_OkGreet3			= Dziêkujê, doceniam to.
+#PS_OkGreet4			= Œwietnie, mamy do omówienia interesy.
+#PS_OkGreet5			= Mi³o jest byæ mile widzianym.
 
 ;***************************************************************************
 ;* Ñîîáùåíèå ñ áëàãîäàğíîñòüş, î òîì ÷òî ìû ïğèâåçëè èì ñïàñåííûõ îôèöåğîâ *
 ;***************************************************************************
-#PS_SurrenderGoodGuy1 = We are grateful for saving our pilots.
-#PS_SurrenderGoodGuy2 = Thank you very much. Their families have already lost hope.
-#PS_SurrenderGoodGuy3 = Thanks for saving our brothers in arms.
-#PS_SurrenderGoodGuy4 = Thank you so much for not leaving our pilots in the lurch.
-#PS_SurrenderGoodGuy5 = You've helped our people, we owe you one.
+#PS_SurrenderGoodGuy1			= Jesteœmy wdziêczni za uratowanie naszych pilotów.
+#PS_SurrenderGoodGuy2			= Dziêkujê bardzo. Ich rodziny ju¿ straci³y nadziejê.
+#PS_SurrenderGoodGuy3			= Dziêkujemy za uratowanie naszych braci w broni.
+#PS_SurrenderGoodGuy4			= Dziêkujemy bardzo za to, ¿e nie zostawiliœcie naszych pilotów w potrzebie.
+#PS_SurrenderGoodGuy5			= Pomogliœcie naszym ludziom, jesteœmy wam winni przys³ugê.
 
 
 ;************************************************
 ;* Îòâåò ãåğîÿ - ìîë íåçà÷òî âñåãäà ğàäû ïîìî÷ü *
 ;************************************************
-#PS_OkForGoodGuy1 = Glad to be of help.
-#PS_OkForGoodGuy2 = I don't leave people to die in escape pods.
-#PS_OkForGoodGuy3 = I couldn't just pass by.
-#PS_OkForGoodGuy4 = Always welcome.
-#PS_OkForGoodGuy5 = Ah, don't mention it.
+#PS_OkForGoodGuy1			= Mi³o móc pomóc.
+#PS_OkForGoodGuy2			= Nie zostawiam ludzi do œmierci w kapsu³ach ratunkowych.
+#PS_OkForGoodGuy3			= Nie mog³em semplicemente przejœæ obojêtnie.
+#PS_OkForGoodGuy4			= Zawsze mile widziani.
+#PS_OkForGoodGuy5			= Ach, nie ma za co.
 
 ;************************************************************************
 ;* Ñîîáùåíèå î òîì ÷òî ó íàñ áûëè èçüÿòû ïèğàòû è çà íèõ íàì äàëè äåíåã *
 ;************************************************************************
 ;âàğèàíò äëÿ îäíîãî ïîéìàííîãî ïèğàòà
-#PS_SurrenderBadGuySingle1 = Thank you for capturing the criminal. You've earned #PIRATE_REWARD# credits.
-#PS_SurrenderBadGuySingle2 = Thank you for arresting this criminal. Here are your #PIRATE_REWARD# credits.
-#PS_SurrenderBadGuySingle3 = For your help in apprehending the pirate you are rewarded with #PIRATE_REWARD# credits. Thank you.
-#PS_SurrenderBadGuySingle4 = One less pirate in space. I think a reward of #PIRATE_REWARD# credits will come in handy along with our gratitude.
-#PS_SurrenderBadGuySingle5 = Oh, you've got a pirate! Good. Take #PIRATE_REWARD# credits as a reward and don't forget to sign. Thank you.
+#PS_SurrenderBadGuySingle1			= Dziêkujê za schwytanie przestêpcy. Zas³u¿yliœcie na #PIRATE_REWARD# kredytów.
+#PS_SurrenderBadGuySingle2			= Dziêkujê za aresztowanie tego przestêpcy. Oto wasze #PIRATE_REWARD# kredytów.
+#PS_SurrenderBadGuySingle3			= Za pomoc w schwytaniu pirata otrzymujecie nagrodê #PIRATE_REWARD# kredytów. Dziêkujemy.
+#PS_SurrenderBadGuySingle4			= Jeden mniej piratów w kosmosie. Myœlê, ¿e nagroda #PIRATE_REWARD# kredytów przyda siê wraz z nasz¹ wdziêcznoœci¹.
+#PS_SurrenderBadGuySingle5			= O, z³apaliœcie pirata! Dobrze. WeŸcie #PIRATE_REWARD# kredytów jako nagrodê i nie zapomnijcie siê podpisaæ. Dziêkujemy.
 ;âàğèàíò äëÿ íåñêîëüêèõ ïîéìàííûõ ïèğàòîâ
-#PS_SurrenderBadGuy1 = Thank you for capturing #PIRATE_COUNT# pirates. Please accept #PIRATE_REWARD# credits as a reward.
-#PS_SurrenderBadGuy2 = Oh, you've got a good catch: #PIRATE_COUNT# pirates. You're lucky, your reward is #PIRATE_REWARD# credits.
-#PS_SurrenderBadGuy3 = #PIRATE_COUNT# pirates... This equals to #PIRATE_REWARD# credits. Thank you for your help.
-#PS_SurrenderBadGuy4 = #PIRATE_COUNT# pirates... This equals to... er... ah, yes, this equals to #PIRATE_REWARD# credits. Please sign here. Thank you.
-#PS_SurrenderBadGuy5 = According to standard rates, #PIRATE_COUNT# pirates equals to #PIRATE_REWARD# credits. Thank you for cooperation.
+#PS_SurrenderBadGuy1			= Dziêkujê za schwytanie #PIRATE_COUNT# piratów. Proszê przyj¹æ #PIRATE_REWARD# kredytów jako nagrodê.
+#PS_SurrenderBadGuy2			= O, z³apaliœcie dobry ³ów: #PIRATE_COUNT# piratów. Macie szczêœcie, wasza nagroda to #PIRATE_REWARD# kredytów.
+#PS_SurrenderBadGuy3			= #PIRATE_COUNT# piratów... To równa siê #PIRATE_REWARD# kredytów. Dziêkujemy za pomoc.
+#PS_SurrenderBadGuy4			= #PIRATE_COUNT# piratów... To równa siê... eee... ach, tak, to równa siê #PIRATE_REWARD# kredytów. Proszê podpisaæ tutaj. Dziêkujemy.
+#PS_SurrenderBadGuy5			= Zgodnie z wykazanymi stawkami, #PIRATE_COUNT# piratów równa siê #PIRATE_REWARD# kredytów. Dziêkujemy za wspó³pracê.
 
 ;************************************************
 ;* Îòâåò ãåğîÿ - ìîë âñåãäà ãîòîâû ñîòğóäíè÷àòü *
 ;************************************************
-#PS_OkForBadGuy1 = Glad to be of help.
-#PS_OkForBadGuy2 = I'd like to capture more, but they are so quick.
-#PS_OkForBadGuy3 = Thank you.
-#PS_OkForBadGuy4 = Not much but still something.
-#PS_OkForBadGuy5 = Always welcome.
+#PS_OkForBadGuy1			= Mi³o móc pomóc.
+#PS_OkForBadGuy2			= Chcia³bym z³apaæ wiêcej, ale s¹ tak szybcy.
+#PS_OkForBadGuy3			= Dziêkujê.
+#PS_OkForBadGuy4			= Nie du¿o, ale zawsze coœ.
+#PS_OkForBadGuy5			= Zawsze mile widziani.
 
 ;***************************************
 ;* Ïàòğóëüíàÿ ñòàíöèÿ ñ íàìè ïğîùàåòñÿ *
 ;***************************************
-#PS_GoodBye1 = Nice to have business with you.
-#PS_GoodBye2 = You're always welcome.
-#PS_GoodBye3 = Clear space to you!
-#PS_GoodBye4 = Drop by again.
-#PS_GoodBye5 = Good luck and clear space to you.
+#PS_GoodBye1			= Mi³o z wami interesowaæ siê.
+#PS_GoodBye2			= Zawsze mile widziani.
+#PS_GoodBye3			= Niech wam bêdzie czysta przestrzeñ!
+#PS_GoodBye4			= Wpadnijcie znowu.
+#PS_GoodBye5			= Powodzenia i niech wam bêdzie czysta przestrzeñ.
 
 ;******************************
 ;* è ìû ñ íèìè òîæå ïğîùàåìñÿ *
 ;******************************
-#PS_OkGoodBye1 = Good luck.
-#PS_OkGoodBye2 = You too.
-#PS_OkGoodBye3 = Good luck. I might drop by again.
-#PS_OkGoodBye4 = And bright stars to you.
-#PS_OkGoodBye5 = Same to you! I hope your patrolling will be quiet.
+#PS_OkGoodBye1			= Powodzenia.
+#PS_OkGoodBye2			= Wam tak¿e.
+#PS_OkGoodBye3			= Powodzenia. Mo¿e wpadnê znowu.
+#PS_OkGoodBye4			= I jaœniejszych gwiazd wam ¿yczê.
+#PS_OkGoodBye5			= Wzajemnie! Mam nadziejê, ¿e wasz patrol bêdzie spokojny.

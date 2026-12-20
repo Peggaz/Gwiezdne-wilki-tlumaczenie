@@ -1,0 +1,15 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D9_msg00			= Œwietnie, czekaliœmy na ciebie. Przybli¿ siê, rozpoczniemy roz³adunek.
+#L_D9_ans00			= Rozumiem. Jakiego to jest ³adunku, przy okazji? Jeœli to nie sekret.
+#L_D9_msg10			= Nie mam pojêcia. Poza tym, jest tu w tranzicie. Jakiœ geometra z Nowego Imperium oczekuje na niego tutaj od dwóch tygodni.
+#L_D9_ans10			= (Nastêpne)
+#L_D9_msg20			= Nie wiem. Jakiœ profesor. Œmieszny dziadek, jeœli nie mówi o fizyce kosmicznej. Jeœli tak, to uwa¿aj siê za znudzonego. Denerwuje wszystkich od jakiegoœ czasu, wiêc w pewnym sensie jesteœmy ci winni. Dobra, roz³adunek zakoñczony. Proszê bardzo, 12500 kredytów, uczciwie i na piechotê.
+#L_D9_ans20			= Dziêki. S³uchaj, czy znasz jakieœ zespo³y najemników poza tymi stra¿nikami stacji?
+#L_D9_msg30			= Jasne. Przeœlê ci wspó³rzêdne statku macierzystego. Dobra dru¿yna, ale pobieraj¹ du¿o.
+#L_D9_ans30			= To logiczne: dobrzy najemnicy zawsze s¹ drodzy. Dziêki.

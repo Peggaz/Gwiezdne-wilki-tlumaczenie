@@ -1,0 +1,23 @@
+;*****************************
+;Dialog21.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D21_msg00			= Hej, stacji. Przyjmujê dostawê dla Triady.
+#L_D21_ans00			= Nastêpnie
+#L_D21_msg10			= Œwietna robota! Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Mam nadziejê, ¿e nasza wspó³praca bêdzie siê rozwijaæ w przysz³oœci.
+#L_D21_ans10			= Dziêki za pieni¹dze. Co do reszty, czas poka¿e.
+#L_D21_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D21_ans20			= Nie chcesz poznaæ prawdy?
+#L_D21_msg30			= Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D21_ans30			= Nastêpnie
+#L_D21_msg40			= Widzisz, zaoferowali mi piln¹ umowê, ale mia³em ten wypadek zaledwie kilka dni temu. Nie zabezpieczy³em niektórych skrzyñ w ³adowni i jedna spad³a mi prosto na kark. Lekarz za³o¿y³ mi gorset i powiedzia³, ¿e muszê spêdziæ miesi¹c w niewa¿koœci, aby nie przeci¹¿aæ pleców. Zlekciewa³em jego receptê, ale mogê poruszaæ tylko rêkami i nogami, nie wspominaj¹c o lataniu statkiem. Mo¿esz mi pomóc? Zabierz mój statek na Stacjê Copernicus, to nie daleko. Zap³acê ci 20000 teraz i kolejne 20 tysiêcy, gdy oddasz statek.
+#L_D21_ans40			= Ale nie jesteœmy ¿o³nierzami, jesteœmy handlarzami!
+#L_D21_msg50			= Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Czas gra tu rolê, jeœli siê spóŸnisz, nie zapomn¹ o karach.
+#L_D21_ans50			= (Nastêpne)
+#L_D21_msg60			= Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D21_ans60			= Tylko z ciekawoœci, jestem tego pewien.
+#L_D21_msg70			= Nie wiele, ale wystarczaj¹co, by zaskoczyæ ca³e Bezpieczeñstwo Nowego Imperium. Wydaje siê, ¿e MSF i korporacje nie s¹ najgorszymi wrogami we're going to zaanga¿owa³ siê. I described the investigation results in a message. Read it in your spare time. Now please excuse me, but I need to make sure the InoCo's cargo makes it to the destination. See you soon. Good luck.
+#L_D21_ans70			= (Nastêpne)

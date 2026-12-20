@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D9_msg00=This time they've noticed us for sure, boss. We're in really deep trouble, those Greys won't just leave alone now.
-#L_D9_ans00=Why was he alone?
-#L_D9_msg10=Probably lost all his friends in all the fuss. This place is a mess, very easy to kiss a mine or get a missile from a cloaked patrol. So we should consider ourselves lucky I guess.
-#L_D9_ans10=You can't always rely on luck. We need to locate those guys before they get us. Time is against us. Damn, I hate when it happens.
+#L_D9_msg00=Dok¹d teraz, partnerze?
+#L_D9_ans00=(Nastêpne)
+#L_D9_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10=(Nastêpne)

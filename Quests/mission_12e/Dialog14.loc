@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D14_msg00=Boss, we need to scram! Soon this place will be crawling with border guards. And that's more than we can chew up!
-#L_D14_ans00=(Dalej)
-#L_D14_msg10=But why did they attack? Don't they understand that SAM's previous bugs have been fixed completely?
-#L_D14_ans10=They have vast and unpleasant experience. Greyhair is right, let's scram!
+#L_D14_msg00=Zdarzy³y siê nieprzewidziane okolicznoœci. Korporaci nie mogli mi zapewniæ eskorty. Wszystkie ich statki wojskowe zosta³y przypisane do jakiegoœ grubego ryba, który wyp³yn¹³ ze stacji.
+#L_D14_ans00=Nastêpnie
+#L_D14_msg10=Jaki grubý ryba? Jaki jest jego cel? Ile statków jest w eskodarze? Odpowiedz szybko!
+#L_D14_ans10=Daj spokój, nie wiem! Widzia³em jakieœ dziesiêæ myœliwców albo tak, i coœ du¿ego, wyp³ywaj¹cego. Korporaci nie chcieli mi wyjaœniæ wszystkiego.

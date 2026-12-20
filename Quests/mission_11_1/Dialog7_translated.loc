@@ -1,0 +1,21 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D7_msg00			= Phantom, czy to oznacza, ¿e Obcy s¹ potomkami Precursorów?
+#L_D7_ans00			= (Nastêpne)
+#L_D7_msg10			= Wed³ug wszystkich wstêpnych informacji.
+#L_D7_ans10			= To dziwne. Ich technologie s¹ gorsze ni¿ Precursorów.
+#L_D7_msg20			= Jest wiele powodów degradacji spo³ecznej: katastrofy, wojny, stagnacja, która nastêpuje, gdy spo³eczeñstwo traci globalny cel, a ka¿dy zaczyna d¹¿yæ do w³asnych celów. Nasza historia ma te¿ takie przyk³ady.
+#L_D7_ans20			= (Nastêpne)
+#L_D7_msg30			= Dlaczego chroni¹ te artefakty?
+#L_D7_ans30			= (Nastêpne)
+#L_D7_msg40			= Ponowne aktywowanie moich kopii zajmie cenny czas, co nie jest wydajne. Oferujê wam now¹ erê. Przestañcie atakowaæ i do³¹cz do mnie.
+#L_D7_ans40			= (Nastêpne)
+#L_D7_msg50			= Nie potrafiê odpowiedzieæ na to pytanie. Byæ mo¿e, by uczciæ ich dziedzictwo. Albo dlatego, ¿e próbuj¹ odzyskaæ swoje utracone osi¹gniêcia naukowe. Kto wie? Ale, moja droga, podzielam twoj¹ ocenê ich zachowania. To taka strata dla naszej nauki. Nie do zast¹pienia.
+#L_D7_ans50			= (Nastêpne)
+#L_D7_msg60			= ChodŸ, spokojnie. B¹dŸ rád, ¿e ¿yjemy. Nauka i pieni¹dze przyjd¹.
+#L_D7_ans60			= (Nastêpne)

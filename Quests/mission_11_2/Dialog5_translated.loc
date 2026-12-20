@@ -1,0 +1,29 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= (Nastêpne)
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg20			= Skanowanie... Skanowanie... Brak znaków.
+#L_D5_ans20			= Przez Wielk¹ Przestrzeñ! To jak mamy j¹ znaleŸæ?
+#L_D5_msg30			= Ktoœ mo¿e mi powiedzieæ, co tu siê dzieje? Co to by³y za szare statki?
+#L_D5_ans30			= (Nastêpne)
+#L_D5_msg40			= Gdybyœmy wiedzieli!
+#L_D5_ans40			= (Nastêpne)
+#L_D5_msg50			= Widzia³em, jak zabrali kapsu³ê. Oznacza to, ¿e potrzebuj¹ naszego przyjaciela przy ¿yciu. Skontaktowa³em siê ju¿ z facetami przy portalu, by powstrzymaæ wszystkie statki. Ale bior¹c pod uwagê ich ukryte podejœcie, nic nie stoi na przeszkodzie, by odeszli t¹ sam¹ drog¹.
+#L_D5_ans50			= Albo ukrywaj¹ siê gdzieœ w pobli¿u.
+#L_D5_msg60			= Jeœli tak, to ich znajdziemy.
+#L_D5_ans60			= (Nastêpne)
+#L_D5_msg70			= Jestem w waszym d³ugu: wyci¹gnêliœcie mnie z mojej nory i z powrotem do ¿ycia. Przetrz¹snê wszystkie systemy tego sektora, ka¿dy kamieñ. Jeœli te szare bastardy s¹ tutaj, je znajdê i dam znaæ.
+#L_D5_ans70			= Dziêki.
+#L_D5_msg80			= Te Szare na pewno nie ¿artuj¹. Przepraszam za twoj¹ dziewczynê. Jest gor¹c¹ krwi¹, ale doskona³¹ wojowniczk¹. Jeœli kiedykolwiek dowiem siê coœ o Szarych lub waszym przyjacielu, skontaktujê siê z wami natychmiast. Ale na razie powodzenia w poszukiwaniach.
+#L_D5_ans80			= Nie chcesz pomóc?
+#L_D5_msg90			= Nie, kolego, masz swoje cele, ja swoje, które s¹ zupe³nie inne. Powodzenia.
+#L_D5_ans90			= (Nastêpne)
+#L_D5_msg100			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D5_ans100			= (Nastêpne)

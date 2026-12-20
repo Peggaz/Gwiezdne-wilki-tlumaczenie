@@ -1,0 +1,13 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D2_msg00			= Dok¹d teraz, partnerze?
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Co siê dzieje? Nie mogê po³¹czyæ siê z portalem. Wygl¹da na to, ¿e zasilanie jest ca³kowicie roz³adowane. Nie uciekniemy przez ten. Chwila, wykry³em s³abe Ÿród³o emisji hiperspatialnej. Mo¿e byæ jeszcze jeden portal.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= I dok¹d teraz? Do nory Obcych?
+#L_D2_ans20			= Nie mamy nic do stracenia. Wycofywaæ siê do nowego portalu!

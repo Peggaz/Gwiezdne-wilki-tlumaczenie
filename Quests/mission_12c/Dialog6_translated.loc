@@ -1,0 +1,15 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D6_msg00			= This is Special-Purpose Patrol Zespó³ Theta. Civilian ships, you are prohibited to be here. Leave or I'll have to resort to radical measures!
+#L_D6_ans00			= (Nastêpne)
+#L_D6_msg10			= Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10			= (Nastêpne)
+#L_D6_msg20			= Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20			= (Nastêpne)
+#L_D6_msg30			= General alert, guards are under attack! Zespó³, withdraw!
+#L_D6_ans30			= (Nastêpne)

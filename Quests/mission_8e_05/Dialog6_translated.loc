@@ -1,0 +1,9 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D6_msg00			= Oho! That was quite impressive! It's a pity we can't buy at InoCo stations anymore. Dok¹d teraz, szefu?
+#L_D6_ans00			= (Nastêpne)

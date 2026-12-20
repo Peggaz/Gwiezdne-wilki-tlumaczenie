@@ -8,43 +8,43 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_18a_01a=Reach the defensive perimeter.
-#L_Quest_18a_01b=Reach the defensive perimeter. Don't wander off the course or you might hit a mine.
-#L_Quest_18a_02a=Kill the emperor.
-#L_Quest_18a_02b=Kill the emperor before he escapes the system.
+#L_Quest_18a_01a			= Dotrzyj do linii obronnej.
+#L_Quest_18a_01b			= Dotrzyj do linii obronnej. Don't wander off the course or you might hit a mine.
+#L_Quest_18a_02a			= Kill the emperor.
+#L_Quest_18a_02b			= Kill the emperor before he escapes the system.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_vks_01=I knew you were lying! General alert!
-#L_Viper_01=Idiot! I told you to stay put!
+#L_vks_01			= Uwaga, konwoju handlowym, stañ i przygotuj siê do sprawdzenia.
+#L_Viper_01			= Statki Triady, poddajcie siê natychmiast. Opor jest bezcelowy.
 
-#L_vks_02=Major, your request has been granted. You will now contact His Imperial Majesty. Stay where you are.
+#L_vks_02			= Jesteœmy w przestrzeni neutralnej, wiêc powinieneœ zaj¹æ siê swoimi sprawami gdzie indziej. Ci handlarze podlegaj¹ sprawdzeniu.
 
-#L_vks_03=Major, my men will escort you to the destination. I hope I don't have to repeat that you must not wander off the course.
-#L_Viper_02=You don't. We are not here to kick up a fuss.
+#L_vks_03			= Maj¹ szpiegów. Doœæ rozmów.
+#L_Viper_02			= Wszystkie zespo³y, atakujcie myœliwce i niech transport nie ucieknie!
 
-#L_Viper_03=You can't get rid of us just like that, you bastards. Retreat to our forces!
+#L_Viper_03			= Korporackie myœliwce, poddajcie siê. Jesteœcie otoczeni!
 
-#L_emperor_01=Central, get the hyper catapult ready!
-#L_Viper_04=He must not escape!
+#L_emperor_01			= Admira³, przyby³eœ w sam¹ porê!
+#L_Viper_04			= Atakujcie myœliwce, chroniæcie transport!
 
-#L_emperor_02=Major, you're making a huge mistake! I am empire's only hope to survive!
-#L_Viper_05=I know that, but you see... Your idea of blood and chaos, I got too enthusiastic over that already!
+#L_emperor_02			= Admira³o, rozka¿ kapitanowi mojego statku, aby siê od³¹czy³ i opuœci³ system! Czy zapomnia³eœ, ¿e zabierasz mnie na Zgodê? Zgadzam siê, aby mnie os¹dziæ przez trybuna³, ale umarli mê¿czyŸni nie mog¹ zeznawaæ!
+#L_Viper_05			= Proste jak drut. Hej, handlarzu, zebrañ kapsu³y i ruszamy do siedziby.
 
-#L_vks_04=By Space, they killed the emperor himself!
-#L_vks_05=Run for it!
-#L_vks_06=Stop right there! On second thought... Aw, what the hell. Run for it!
+#L_vks_04			= Jamshedji, pamiêtam nasz¹ umowê, wiêc mo¿esz piekielnie st¹d wyjœæ. Ale Cleric idzie z nami i to nie podlega dyskusji! Aby przyœpieszyæ Twoje myœlenie: stacja wkrótce zostanie otoczona, wsparcie jest w drodze.
+#L_vks_05			= Dobra, ch³opaki, zmiatajmy z tym t³umem. I czy ktoœ móg³by zniszczyæ ten transport!
+#L_vks_06			= Nie wiem, o co Ci chodzi, drobny przestêpco! Ruszaj!
 
-#L_disp_01=We're under attack!
-#L_emperor_03=Damn, change the course! Activate the portal!
-#L_Viper_06=The bastard is trying to reach the portal. Step on it!
+#L_disp_01			= Wys³ano wsparcie, utrzymuj pozycjê.
+#L_emperor_03			= Kane, wiesz co robiæ!
+#L_Viper_06			= Myœla³em, ¿e da³em ci jasny rozkaz, aby przyprowadziæ ludzi Triady tutaj.
 
-#L_vks_07=The emperor has escaped! Everyone, get to the rendezvous point!
+#L_vks_07			= Czy wszystko w porz¹dku?
 
-#L_disp_02=We're ready for a jump, Your Majesty!
-#L_emperor_04=Then initiate it! Are you trying to get us killed?!
+#L_disp_02			= Major, mamy problem! Pani zastêpczyni uciek³a ze stacji po w³amaniu siê do twojego biura!
+#L_emperor_04			= Then initiate it! Are you trying to get us killed?!
 
-#L_sys_01=Main character died.
-#L_sys_02=Game over.
-#L_sys_03=You and Viper must visit the designated coordinates in your fighters.
+#L_sys_01			= G³ówny bohater nie ¿yje.
+#L_sys_02			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
+#L_sys_03			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

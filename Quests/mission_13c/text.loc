@@ -8,62 +8,62 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_13c_01a=Reach the MSF station.
-#L_Quest_13c_01b=Reach the abandoned MSF station in XT-24, where Greys are supposedly located.
-#L_Quest_13c_02a=Reach the pirate station.
-#L_Quest_13c_02b=Reach the pirate station that Ternie has been transported to.
-#L_Quest_13c_03a=Eliminate the guards.
-#L_Quest_13c_03b=Eliminate the pirate station guards.
-#L_Quest_13c_04a=Leave the system.
-#L_Quest_13c_04b=Ternie is safe, but you shouldn't hang around in this system without a reason.
+#L_Quest_13c_01a			= Dotrzyj do stacji MSF.
+#L_Quest_13c_01b			= Dotrzyj do opuszczonej stacji MSF w XT-24, gdzie rzekomo znajduj¹ siê Szare.
+#L_Quest_13c_02a			= Dotrzyj do stacji pirackiej.
+#L_Quest_13c_02b			= Dotrzyj do stacji pirackiej, do której przetransportowano Ternie.
+#L_Quest_13c_03a			= Wyeliminuj stra¿ników.
+#L_Quest_13c_03b			= Wyeliminuj stra¿ników stacji pirackiej.
+#L_Quest_13c_04a			= Opuœæ system.
+#L_Quest_13c_04b			= Ternie jest bezpieczna, ale nie powinieneœ wariowaæ w tym systemie bez powodu.
 
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=I knew it. The scanner's a total mess.
-#L_Hero_01=Then we'll be very careful. I marked the approximate coordinates of that MSF base we had been told about on the map.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_gray_01=General alarm! Orderly, to the radio!
-#L_Sedoy_02=Don't let their courier get away, boss! Or this place will soon be in a flap!
+#L_gray_01			= Alarm ogólny! Kolejno, do radia!
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Che_01=They are nimble, like cucarachas on fire! We shouldn't push our luck, amigos. Let's get away from them to save missiles for the final battle.
-#L_Sedoy_03=I couldn't agree more. Boss, let's advance slowly and quietly.
+#L_Che_01			= Torpedy, ha! Przyjaciele, nie zbli¿ycie siê nawet na liniê wzroku do du¿ego celu. To wymaga bardziej subtelnego podejœcia.
+#L_Sedoy_03			= Nie mogê siê bardziej zgodziæ. Boss, let's advance slowly and quietly.
 
-#L_Sedoy_04=There's more...
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
 
-#L_base_01=Reactor damage critical, emergency state initiated. Engine damage critical, systems disabled. Hull damage critical.
-#L_Sedoy_05=Aw, damn you! May you burn in plasma!
+#L_base_01			= Krytyczne uszkodzenie reaktora, og³oszono stan zagro¿enia. Krytyczne uszkodzenie silnika, systemy wy³¹czone. Krytyczne uszkodzenie kad³uba.
+#L_Sedoy_05			= To wszystko, czego nam potrzeba. Przygotuj torpedy. Jeœli szybko nie zniszczymy fregaty, jesteœmy skazani!
 
-#L_Che_02=Fire at the transports or we're all dead!
+#L_Che_02			= Przyjaciele, straszacie mnie. Nie mam wystarczaj¹co farby, aby narysowaæ znak takiego lewiatana na swoim statku!
 
-#L_Sedoy_06=Boss, we need to deal with the last one before there's more!
-#L_Lastochka_01=Don't shoot... We're here... Fix this cursed radio, Kalem!
-#L_Kalem_01=Don't panic, I'm on it.
-#L_Hero_02=Ternie?! Hold on, we're approaching!
+#L_Sedoy_06			= Nie blefowa³bym z tymi facetami, szefie.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Kalem_01			= To bêdzie trudne do ogarniêcia.
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
 
-#L_Hero_03=Our next target is the station! Come on, people, we don't have much time!
+#L_Hero_03			= O, ju¿.
 
-#L_Che_03=What's our tactical plan?
-#L_Hero_04=We kill all the pirates and stay alive ourselves. Isn't this obvious?
+#L_Che_03			= Yahoo! Piekielny lot to by³, przyjaciele!
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
 
-#L_pirate_01=Look out, brothers! We're busted!
-#L_pirate_02=But the client-
-#L_pirate_03=Pays us too little for all the fuss! But you can stay here, if you want.
-#L_Sedoy_07=That's what I call a victory!
+#L_pirate_01			= Uwa¿aæ! WychodŸmy st¹d jak najszybciej!
+#L_pirate_02			= Rywale, co? Próbujecie ukraœæ cudze rzeczy? ChodŸcie, ch³opcy, zabijemy goœci. Handlarze poczekaj¹!
+#L_pirate_03			= Zostawcie nam transporty i zróbcie sobie nogi. Nie dokoñczymy Was!
+#L_Sedoy_07			= B¹dŸ rád, ¿e wci¹¿ ¿yjesz.
 
-#L_Hero_05=Kalem, can you install your guns here?
-#L_Alexandra_01=What guns?
-#L_Hero_06=Customized major caliber.
-#L_Alexandra_02=Oh, is that so? I think they'll fit in perfectly. The Star Wolf has the latest equipment interfaces.
+#L_Hero_05			= Dlaczego nie pomog³eœ, gdy grozili mi? Myœla³em, ¿e pracujemy razem.
+#L_Alexandra_01			= Ba³wany, ufa³em Wam!
+#L_Hero_06			= Uwa¿aæ! Za tob¹!
+#L_Alexandra_02			= Postaram siê nam zapewniæ posi³ki, ale nie liczy³bym na nic powa¿nego.
 
-#L_pirate_04=Oh, dammit, they wrecked the place! And the client hasn't yet paid us for the month! Come on, boys, they'll pay us with their meager lives!
-#L_Lastochka_02=I'll show you, bastards! Partner, don't be surprised by what you'll see and don't shoot at our allies.
-#L_Sedoy_08=What the?..
-#L_Lastochka_03=It's all right. Let's make it hot for the pirates!
+#L_pirate_04			= O, do licha, zdemolowali miejsce! A klient jeszcze nie zap³aci³ nam za miesi¹c! ChodŸcie, ch³opcy, zap³ac¹ nam swoim skromnym ¿yciem!
+#L_Lastochka_02			= Wiêc, ruszamy?
+#L_Sedoy_08			= Obawiam siê, ¿e nie bêdzie sam.
+#L_Lastochka_03			= Partnerze, czy straci³eœ rozum?! Do licha, 100 tysiêcy w b³oto!
 
-#L_Alexandra_03=Watch out for the enemies!
+#L_Alexandra_03			= Uwa¿aj na wrogów!
 
-#L_sysmsg_01=Ternie is dead. Your life has become empty and meaningless.
+#L_sysmsg_01			= Cleric zosta³ przetransportowany do bazy MSF. Misja nieudana.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

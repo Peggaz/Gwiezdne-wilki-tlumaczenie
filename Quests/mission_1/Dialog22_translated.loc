@@ -1,0 +1,13 @@
+;*****************************
+;Dialog22.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D22_msg00			= To ten facet, który ciê oszuka³ w kasynie?
+#L_D22_ans00			= (Nastêpne)
+#L_D22_msg10			= Wygl¹da na to.
+#L_D22_ans10			= (Nastêpne)
+#L_D22_msg20			= To czas, aby daæ mu nauczkê.
+#L_D22_ans20			= (Nastêpne)

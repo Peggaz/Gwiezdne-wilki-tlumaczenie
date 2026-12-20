@@ -1,0 +1,13 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Tramp
+#L_D11_msg00			= Dok¹d teraz, partnerze?
+#L_D11_ans00			= (Nastêpne)
+#L_D11_msg10			= Proszê chwileczkê.
+#L_D11_ans10			= (Nastêpne)
+#L_D11_msg20			= Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20			= (Nastêpne)

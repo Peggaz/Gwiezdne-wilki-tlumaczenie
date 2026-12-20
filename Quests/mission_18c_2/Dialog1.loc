@@ -5,21 +5,21 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;KfniAce
-#L_D1_msg00=General alert! General alert!
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=Calm down, we're friends. Uploading ID codes.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Codes verified. Cancel the alarm. Lieutenant, I have Corsair's order to escort you to the Eridan portal.
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=Captain, we have just arrived from the Capricorn Sector and, frankly speaking, I can't understand what's going on. Do you know why the high command need to occupy Tira? My security clearance allows requesting information on current orders.
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=Your clearance is all right. But to be honest I don't understand it myself. We were ordered to occupy Shula, Tira and Corrino and persuade thick skulls not to resist. Easier said than done! Many of those are stubborn, eager to fight to the death. But the reasons... The order clearly says to consolidate in the occupied systems and wait for some "grey fleet". Moreover, when that fleet has been encountered, we are to open fire on sight, without contacting or offering to surrender first.
-#L_D1_ans40=(Dalej)
-#L_D1_msg50=I see...
-#L_D1_ans50=(Dalej)
-#L_D1_msg60=I see, too! Partner, we're being dragged into some devilry we might not survive!
-#L_D1_ans60=(Dalej)
-#L_D1_msg70=So what. We've rescued you from one devilry, we'll manage this one as well.
-#L_D1_ans70=I wish I knew what this was about.
-#L_D1_msg80=Please be patient. All we need to do is reach Eridan. Then you will get to know everything, I promise.
-#L_D1_ans80=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie
+#L_D1_msg60=Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60=Nastêpnie
+#L_D1_msg70=Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70=Nastêpnie
+#L_D1_msg80=Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80=Nastêpnie

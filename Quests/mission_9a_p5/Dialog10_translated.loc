@@ -1,0 +1,25 @@
+;*****************************
+;Dialog10.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D10_msg00			= Dok¹d teraz, partnerze?
+#L_D10_ans00			= Nie mieliœmy szczêœcia z MSF, wiêc spróbujemy Triady. Musimy dostaæ siê do Candeli.
+#L_D10_msg10			= Ach, wiêc nie masz absolutnie nic. Wyt³umaczê to tak, ¿e i kamieñ zrozumie: twoja misja to dotrzeæ do stacji handlowej, gdzie przebywa emisariusz Triady. Jego nieszczêsny ty³ek jest chroniony immunitetem dyplomatycznym, wiêc nie mo¿emy go ruszyæ. Ale! Powiesz mu o dryfuj¹cym tutaj ³adunku i obiecasz go odebraæ, jeœli zapewni ci eskortê.
+#L_D10_ans10			= (Nastêpne)
+#L_D10_msg20			= Nie masz myœleæ, masz wykonywaæ rozkazy! Wiêc zamknij siê i weŸ siê do roboty. Zabierz eskortê z powrotem tutaj, nie kontaktuj siê z nikim, zebrañ ³adunek. Potem zlikwidujemy Triadê i wrócimy do siedziby MSF. Myœlê, ¿e jest teraz jasne. Jeœli boisz siê s³abych korporatów próbuj¹cych zemsty, nie wspomnê o tobie w raporcie, jakbyœ nigdy nie by³ w Corrino. Ale zapamiêtam, kim jesteœ i co zrobi³eœ. Rozumiesz? Wiêc jeœli zrobisz coœ g³upiego, ciê znajdê. Lepiej pod¹¿aj za planem. Teraz ruszaj.
+#L_D10_ans20			= (Nastêpne)
+#L_D10_msg30			= Dok¹d, partnerze?
+#L_D10_ans30			= Jakbym mia³ wybór. Oczywiœcie, zgadzam siê...
+#L_D10_msg40			= Masz wybór, nie zmuszê ciê. Ale twoja odmowa uczyni³aby nasz¹ dalsz¹ wspó³pracê niemo¿liw¹. Zadanie nie jest ³atwe, ale uznasz je za akceptowalne od strony moralnej, jeœli ci zale¿y. Wszystkie szczegó³y otrzymasz w wiadomoœci, a taktyka nale¿y do ciebie. Teraz proszê mnie wymówiæ, jestem bardzo zajêty.
+#L_D10_ans40			= (Nastêpne)
+#L_D10_msg50			= Partnerze, zmieniamy strony polityczne jak rêkawiczki.
+#L_D10_ans50			= O, oszczêdŸ mój jad. Zostalibyœmy tutaj zabici. Albo, bardziej prawdopodobne, zostalibyœmy zabici w nastêpnej misji Vipra.
+#L_D10_msg60			= Gdyby moja ciotka by³a facetem, by³aby moim wujkiem. Co chc¹ od nas kochacze kwiatów?
+#L_D10_ans60			= Etykietujesz ka¿dego, kogo spotykasz?
+#L_D10_msg70			= Ja nie, inni tak. MSF to grube czaszki, NESF to kochacze kwiatów, USS to kuglarze. Tylko InoCo i Triada nie maj¹ jeszcze etykiet.
+#L_D10_ans70			= Œwietnie...
+#L_D10_msg80			= Ale to wygodne. Wiêc czego chc¹, partnerze? Albo czy mnie wyprowadzasz w pole?
+#L_D10_ans80			= (Nastêpne)

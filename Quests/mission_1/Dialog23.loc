@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Viper
-#L_D23_msg00=Hey, what do you think you're doing? What were your orders?!
-#L_D23_ans00=I thought that maybe flashing the cargo at the station would make Triada more cooperative.
-#L_D23_msg10=Somebody, do humanity a service. Kill that idiot.
-#L_D23_ans10=(Dalej)
+#L_D23_msg00=Hej, co ty w ogóle robisz? Jakie by³y twoje rozkazy?!
+#L_D23_ans00=Pomyœla³em, ¿e mo¿e pokazanie ³adunku na stacji sprawi, ¿e Triada bêdzie bardziej sk³onna do wspó³pracy.
+#L_D23_msg10=Ktoœ, zrób ludzkoœci przys³ugê. Zabij tego idiota.
+#L_D23_ans10=Nastêpnie

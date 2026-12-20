@@ -1,0 +1,35 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70			= (Nastêpne)
+#L_D1_msg80			= Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80			= (Nastêpne)
+#L_D1_msg90			= To brzmi za ³atwo. Jakby: "Czeœæ, pracujê na ³adowni, gdzie trzymacie swoje fundusze?"
+#L_D1_ans90			= Nastêpnie
+#L_D1_msg100			= Nie mamy wielu agentów. G³ównie rekrutowaliœmy osoby ju¿ pracuj¹ce na stanowiskach, których potrzebowaliœmy. Reynolds pomóg³ nam w InoCo. Nowego Imperium gladly accepts any competent managers - they have a deficit of government employees, given the amount of work. As for the Old Empire, we mainly had to bribe the bureaucrats. Triada and USS had been hard nuts, but we won them over in the end, having promised peace to some and careers to others.
+#L_D1_ans100			= (Nastêpne)
+#L_D1_msg110			= Œwietnie! Why don't we just announce our arrival? Why, we'll have to fight anyway.
+#L_D1_ans110			= (Nastêpne)
+#L_D1_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D1_ans120			= (Nastêpne)
+#L_D1_msg130			= Cayer by³ wyj¹tkowy. By³ jednym z za³o¿ycieli FTU i koordynowa³ Sektor Capricorn. Przy okazji, rozwi¹za³ równie¿ problem with Triada and USS. But then... You see, we have completely forgotten about one thing. The level we operated on not only allowed access to other somebody else's funds, but also gave real power to those who controlled agents. Just one order and they would left their workplaces, destroyed all the data, compromised management chains and documents circulation. No empire or corporation would pick up after such a blow. Most likely, Cayer considered that a chance to establish his own empire or something. When we got to know that, it was already too late. As a result, we lost all agents in the Capricorn, Centaur and Sagittarius sectors. But worst of all was that Cayer befriended Min Imu, the current Triada leader, and Kane, USS top manager. It seems Emperor Azar joined their gang as well. Who knows what that alliance is capable of.
+#L_D1_ans130			= Nastêpnie

@@ -1,0 +1,79 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alex
+#L_D6_msg00			= Jesteœ szalony? Przywioz³eœ puszecê!
+#L_D6_ans00			= (Nastêpne)
+#L_D6_msg10			= Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10			= (Nastêpne)
+#L_D6_msg20			= Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20			= (Nastêpne)
+#L_D6_msg30			= To za³o¿enie jest b³êdne. Ca³a moja architektura oprogramowania opiera siê na zasadach eliminuj¹cych jak¹kolwiek szkodê dla ludzkoœci. Próba zmiany tego imperatywu spowoduje moj¹ œmieræ. Zosta³am stworzona tylko jako narzêdzie do efektywnego zarz¹dzania zasobami, ludŸmi w³¹cznie. Wed³ug mojej analizy, interwencja w umys³ jednostki i narzucenie pewnego modelu zachowania tylko zmniejsza jej efektywnoœæ.
+#L_D6_ans30			= (Nastêpne)
+#L_D6_msg40			= Gdybyœmy wiedzieli!
+#L_D6_ans40			= (Nastêpne)
+#L_D6_msg50			= Potencjalne korzyœci z technologii neurochipu s¹ niemo¿liwe do dok³adnego oszacowania. Technologia rozpoczyna now¹ erê w kontrolowaniu baz danych, maszyn i danych. Ale zysk z wykorzystania interfejsów nerwowych w przemyœle przez jeden rok mo¿e pokryæ ca³kowity dochód wszystkich zamieszkanych systemów na dziesiêæ lat.
+#L_D6_ans50			= (Nastêpne)
+#L_D6_msg60			= Przeklêty, jeœli uwierzê choæby s³owu z tego!
+#L_D6_ans60			= (Nastêpne)
+#L_D6_msg70			= Nie mogê k³amaæ. To jest przeciwko moim imperatywom.
+#L_D6_ans70			= (Nastêpne)
+#L_D6_msg80			= Nie, kolego, masz swoje cele, ja swoje, które s¹ zupe³nie inne. Powodzenia.
+#L_D6_ans80			= (Nastêpne)
+#L_D6_msg90			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D6_ans90			= (Nastêpne)
+#L_D6_msg100			= Wnioskuj¹c z twoich komentarzy, nie zaakceptowa³eœ mojego planu.
+#L_D6_ans100			= (Nastêpne)
+#L_D6_ans101			= Dlaczego znowu wszystko spoczywa na mnie?! Alex, przepraszam, ale ju¿ Ci nie ufam. Naprawdê wiele k³ama³eœ. Nie chcê Ciê zastrzeliæ. Proszê, poddaj siê.
+#L_D6_ans102			= Poczekaj chwilê! Nie popychaj mnie! SAM, nie wyjaœni³eœ jeszcze, jak dzia³aj¹ te neurochipy i jak dane bêd¹ komunikowane. Poza tym, chcê wiedzieæ, czy masz coœ wspólnego z hordami Berserków w œwiatach pogranicza? Twoje statki wygl¹daj¹ bardzo podobnie.
+#L_D6_msg110			= SAM, proszê, wys³uchaj mnie. Twój plan jest dobry, ale utopijny. Jak ka¿da teoria wynaleziona przez naukowców zag³êbiaj¹cych siê zbyt g³êboko w œwiat czystej nauki. Rzeczywistoœci nie mo¿na wpchn¹æ w ramy formu³, tabel i macierzy. Tym bardziej, jeœli mowa o spo³eczeñstwie ludzkim. Twój umys³ opiera siê na czystej logice i analizie faktów. Powie mi, jakie jest prawdopodobieñstwo, ¿e twoje obwody analityczne - jak i tych twoich poprzedników - maj¹ krytyczne b³êdy?
+#L_D6_ans110			= (Nastêpne)
+#L_D6_msg120			= Ludzie, pope³niacie b³¹d!
+#L_D6_ans120			= (Nastêpne)
+#L_D6_msg130			= It was me who made a mistake by trusting a person who has just decided to betray me. But I'm going to fix it right now!
+#L_D6_ans130			= (Nastêpne)
+#L_D6_msg140			= Powiedzia³em, ¿e rozmowy nic nie dadz¹. S¹ wszystkie takie same.
+#L_D6_ans140			= (Nastêpne)
+#L_D6_msg111			= Ludzie, bêdziecie ¿a³owaæ, ¿e pos³uchaliœcie puszeczki. Bêdziecie ¿a³owaæ, ¿e byliœcie tak œlepi.
+#L_D6_ans111			= (Nastêpne)
+#L_D6_msg121			= Zachowaj wspó³czucie dla siebie!
+#L_D6_ans121			= (Nastêpne)
+#L_D6_msg131			= Alex, powinieneœ naprawdê siê poddaæ. Gwarantujê, ¿e choæbyœ zosta³ wys³uchany. A informacje o neurochipach zostan¹ dok³adnie sprawdzone.
+#L_D6_ans131			= (Nastêpne)
+#L_D6_msg141			= Admiral, if the tincan gets the chips, there will be no one to check anything out. As for you, my friend, I'm sorry. I've done much wrong, but you can't set it right now. Ogólny alarm!
+#L_D6_ans141			= (Nastêpne)
+#L_D6_msg112			= Masz racjê! Zupe³nie zapomnia³em o przeklêtych puszczach!
+#L_D6_ans112			= (Nastêpne)
+#L_D6_msg122			= Berserki? O co chodzi, SAM? Dlaczego o nich nie wspomnia³eœ?
+#L_D6_ans122			= (Nastêpne)
+#L_D6_msg132			= Nie pyta³eœ. Wspomniana flota zosta³a stworzone wy³¹cznie do ochrony i jest obecnie pod moj¹ ca³kowit¹ kontrol¹. Niestety, poprzednie algorytmy blokuj¹ce uniemo¿liwi³y mi kontrolowanie floty, co zaowocowa³o smutnymi incydentami w sektorze pogranicza.
+#L_D6_ans132			= (Nastêpne)
+#L_D6_msg142			= To coœ nowego. Dlaczego w ogóle musia³eœ z³o¿yæ te puszce?
+#L_D6_ans142			= (Nastêpne)
+#L_D6_msg152			= W przeciwieñstwie do utraty pilota, strata maszyny jest ³atwo kompensowana. Pocz¹tkowo planowano oddaæ statki floty sojusznikom, ale wyrazili irracjonaln¹ dezaprobata pomys³u u¿ycia berserków w operacjach bojowych.
+#L_D6_ans152			= (Nastêpne)
+#L_D6_msg162			= A co z neurochipami?
+#L_D6_ans162			= (Nastêpne)
+#L_D6_msg172			= Planujemy wszczepiaæ je wolontariuszom i osobom, których umiejêtnoœci s¹ kluczowe dla sukcesu ewolucji ludzkoœci. Ale nie ka¿demu, jak twierdzi Twój przeciwnik.
+#L_D6_ans172			= (Nastêpne)
+#L_D6_msg182			= Plan ewolucji ludzkoœci? Szefu, gdy s³yszê takie rzeczy, palce zaczynaj¹ œwêdziaæ z chêci otworzenia ognia od razu!
+#L_D6_ans182			= (Nastêpne)
+#L_D6_msg192			= Proszê powstrzymaæ siê od dzia³añ wrogich. Plan ewolucji ludzkoœci stworzony przez departament Projektów Przysz³oœci pozwoli zreorganizowaæ ludzkie spo³eczeñstwo, zmaksymalizowaæ efektywnoœæ jego struktury, zakoñczyæ trwaj¹c¹ wojnê domow¹, wyeliminowaæ powody przysz³ych wojen, wypleniæ przestêpczoœæ i rozpocz¹æ now¹ erê.
+#L_D6_ans192			= (Nastêpne)
+#L_D6_msg202			= Plan ewolucji, mówisz... Na dobra ludzkoœci, hum? Bardzo interesuj¹ce. Powiedz mi, przyjacielu, jak¹ ochronê ma Oliver Reynolds? Czy jego bezpieczeñstwo jest jedynym powodem, dla którego jest strze¿ony?
+#L_D6_ans202			= (Nastêpne)
+#L_D6_msg212			= Oliver Reynolds jest oskar¿ony o zniszczenie danych kluczowych dla planu ewolucji ludzkoœci. Zosta³ tym samym zamkniêty.
+#L_D6_ans212			= (Nastêpne)
+#L_D6_msg222			= A mówi¹, ¿e maszyny nie k³ami¹.
+#L_D6_ans222			= (Nastêpne)
+#L_D6_msg232			= Nie mogê k³amaæ.
+#L_D6_ans232			= (Nastêpne)
+#L_D6_msg242			= Ale mo¿esz zast¹piæ pewne s³owa innymi s³owami. InoCo zrobi³o naprawdê œwietn¹ robotê tworz¹c Ciê...
+#L_D6_ans242			= (Nastêpne)
+#L_D6_msg252			= Hmm, Alex. Spokój, ludzie! Myli³em siê! Ale pogadamy o tym póŸniej. Teraz musimy rozebraæ puszke!
+#L_D6_ans252			= (Nastêpne)
+#L_D6_msg262			= Pope³niacie ogromny b³¹d. Zmuszony jestem aktywowaæ dodatkowe œrodki ochrony.
+#L_D6_ans262			= (Nastêpne)

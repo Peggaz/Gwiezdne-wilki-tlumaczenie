@@ -1,0 +1,16 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksAce
+#L_D12_msg00			= Dok¹d teraz, partnerze?
+#L_D12_ans00			= Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.
+#L_D12_msg10			= Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D12_ans10			= O, to jeszcze lepiej. Eskorta mog³aby siê przydaæ.
+#L_D12_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D12_ans20			= Nie chcesz poznaæ prawdy?
+#L_D12_ans21			= Jakie stawki masz. Dobrze, zgadzam siê. Przelewam pieni¹dze.
+#L_D12_msg31			= Ok then, let's not waste time. Contact your friends and I'll tell my morons to get back to the post.|Ale trzymaj siê prosto za mn¹. Nie b³¹dŸ nigdzie, albo nie ma umowy. Jasne?
+#L_D12_ans31			= You bet.

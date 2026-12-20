@@ -5,20 +5,20 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Heretic
-#L_D4_msg00=Are you the trader to deliver the cargo to Achilles?
-#L_D4_ans00=What have you done to my engines?
-#L_D4_msg10=Your engines are fine, I've just disabled them temporarily. Let me ask you once again: are you the trader-
-#L_D4_ans10=Listen, I don't have to report to you. Now be so kind as to enable the engines.
-#L_D4_msg20=Don't bother answering. A scan indicates you're the man I've been looking for. Do you know you're carrying heavy weapon parts?
-#L_D4_ans20=This can be a cargo of glass fly swatters for all I care! I repeat: get my engines back to working condition!
-#L_D4_msg30=Damn, just ponder over my words for a second! Your customers are a local bandit clan willing to start making heavy weaponry. To sell to pirates! Who do you think they'll attack first? Traders!
-#L_D4_ans30=This is all very interesting, but then again I need to move. Besides, my mother taught me not to trust strangers.
-#L_D4_msg40=Damn! I hoped you'd listen to logical arguments. You may call me Heretic. I'm here to see to it that pirates do not get any powerful weaponry. Listen, my budget is limited, but I'm ready to pay you 5,000 credits for your cargo.
-#L_D4_ans40=This is a half of what I've been promised. Besides, what if you're just another pirate trying to con me out of this valuable cargo?
-#L_D4_msg50=If I was a pirate, I would've gutted you long ago. Or do you think engines are all I can disable? As for the price, your right decision will save thousands of lives and bring law and order to systems crawling with pirates and other riffraff.
-#L_D4_ans50=Well, I suspected the Laszlo clan of being bandits. All right, I'll hand over the cargo to you. How are you going to pick it up?
-#L_D4_ans51=Sounds reasonable, but not reasonable enough to set my friend up. He's staked his life on this cargo. I'm very sorry, Mister Heretic, but this is no deal.
-#L_D4_msg60=I have a transport nearby, I'll mark its coordinates on the map.
-#L_D4_ans60=Great, let's go.
-#L_D4_msg61=This is stupid. But violence is not my style. I don't wish you good luck.
-#L_D4_ans61=(Dalej)
+#L_D4_msg00=Czy jesteœ handlarzem, który ma dostarczyæ ³adunek do Achilles?
+#L_D4_ans00=Co zrobi³eœ z moimi silnikami?
+#L_D4_msg10=Twoje silniki s¹ w porz¹dku, tylko tymczasowo je wy³¹czy³em. Pozwól, ¿e zapytam jeszcze raz: czy jesteœ handlarzem-
+#L_D4_ans10=S³uchaj, nie muszê ci raportowaæ. Teraz b¹dŸ tak mi³y i w³¹cz silniki.
+#L_D4_msg20=Nie odpowiadaj. Skan wskazuje, ¿e jesteœ tym, którego szukam. Wiesz, ¿e nosisz czêœci ciê¿kiej broni?
+#L_D4_ans20=To mo¿e byæ ³adunek ze szk³anych mucho³apek, mnie to obchodzi! Powtarzam: przywróæ moje silniki do sprawnoœci!
+#L_D4_msg30=Do licha, zastanów siê nad moimi s³owami na chwilê! Twoi klienci to lokalny klan bandytów gotowy zacz¹æ produkowaæ ciê¿k¹ broñ. Aby sprzedaæ j¹ piratom! Kogo wed³ug ciebie zaatakuj¹ pierwszymi? Handlarzy!
+#L_D4_ans30=To wszystko bardzo interesuj¹ce, ale z drugiej strony muszê siê ruszyæ. Poza tym, moja matka nauczy³a mnie nie ufaæ obcym.
+#L_D4_msg40=Do licha! Mia³em nadziejê, ¿e wys³uchasz logicznych argumentów. Mo¿esz mnie nazywaæ Heretyk. Jestem tutaj, aby dopilnowaæ, ¿e piraci nie dostan¹ ¿adnej potê¿nej broni. S³uchaj, mój bud¿et jest ograniczony, ale jestem gotów zap³aciæ ci 5000 kredytów za twój ³adunek.
+#L_D4_ans40=To po³owa tego, co mi obiecano. Poza tym, co jeœli jesteœ kolejnym piratem, który chce mnie oszukaæ i wy³udziæ ten cenny ³adunek?
+#L_D4_msg50=Gdybym by³ piratem, dawno by ciê rozp³ata³. Albo s¹dzisz, ¿e silniki to wszystko, co mogê wy³¹czyæ? Jeœli chodzi o cenê, twoja s³uszna decyzja uratuje tysi¹ce istnieñ i przywróci prawo i porz¹dek w systemach zagruntowanych piratami i innymi odpadkami.
+#L_D4_ans50=No, podejrzewa³em, ¿e klan Laszlo to bandyci. Dobra, oddam ci ³adunek. Jak go odbierzesz?
+#L_D4_ans51=Brzmi rozs¹dnie, ale nie rozs¹dnie wystarczaj¹co, ¿eby wystawiæ mojego przyjaciela. On postawi³ na kartê ten ³adunek. Bardzo mi przykro, panie Heretyku, ale to nie do zrobienia.
+#L_D4_msg60=Mam transport w pobli¿u, zaznaczê jego wspó³rzêdne na mapie.
+#L_D4_ans60=Œwietnie, chodŸmy.
+#L_D4_msg61=To g³upie. Ale przemoc nie jest w moim stylu. Nie ¿yczê ci powodzenia.
+#L_D4_ans61=Nastêpnie

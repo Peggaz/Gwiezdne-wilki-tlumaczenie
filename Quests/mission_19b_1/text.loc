@@ -8,16 +8,16 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_19b_01a=Wait for Aja.
-#L_Quest_19b_01b=Wait until Aja returns and tells you the latest news.
-#L_Quest_19b_02a=Reach the Riyadh Commerce Station.
-#L_Quest_19b_02b=Refugee transports are expecting you by the Riyadh Commerce Station. Hurry up, the enemy may attack any time.
-#L_Quest_19b_03a=Escort the transports to the portal.
-#L_Quest_19b_03b=Defend refugee transports until they jump into the Dalled portal.
-#L_Quest_19b_04a=Leave the system.
-#L_Quest_19b_04b=The Berserks are going to block all system exits. Don't waste time, run for it!
+#L_Quest_19b_01a			= Wait for Aja.
+#L_Quest_19b_01b			= Poczekaj, a¿ Aja wróci i przekazuje Ci najnowsze wiadomoœci.
+#L_Quest_19b_02a			= Dotrzyj do Stacji Handlowej Riyadh.
+#L_Quest_19b_02b			= Transporty uchodŸców czekaj¹ na Ciebie przy Stacji Handlowej Riyadh. Poœpiesz siê, wróg mo¿e zaatakowaæ w ka¿dej chwili.
+#L_Quest_19b_03a			= Eskortuj transporty do portalu.
+#L_Quest_19b_03b			= Broniæ transportów uchodŸców, dopóki nie wskocz¹ w portal Dalled.
+#L_Quest_19b_04a			= Opuœæ system.
+#L_Quest_19b_04b			= Berserki zablokuj¹ wszystkie wyjœcia z systemu. Nie traæ czasu, uciekaj!
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=That's it for us, boss.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?

@@ -1,0 +1,26 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D8_msg00			= Dok¹d teraz, partnerze?
+#L_D8_ans00			= (Nastêpne)
+#L_D8_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D8_ans10			= (Nastêpne)
+#L_D8_msg20			= Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D8_ans20			= (Nastêpne)
+#L_D8_msg30			= To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy wdziêczni za dostawê. I, bior¹c pod uwagê Wasze decyzyjne dzia³anie w obronie konwoju, chêtnie oferujê Wam podwójn¹ p³acê. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D8_ans30			= (Nastêpne)
+#L_D8_msg40			= Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D8_ans40			= (Nastêpne)
+#L_D8_msg50			= Widzia³em, jak zabrali kapsu³ê. Oznacza to, ¿e potrzebuj¹ naszego przyjaciela przy ¿yciu. Skontaktowa³em siê ju¿ z facetami przy portalu, by powstrzymaæ wszystkie statki. Ale bior¹c pod uwagê ich ukryte podejœcie, nic nie stoi na przeszkodzie, by odeszli t¹ sam¹ drog¹.
+#L_D8_ans50			= (Nastêpne)
+#L_D8_msg60			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D8_ans60			= (Nastêpne)
+#L_D8_ans61			= O, to inna para butów, dziêkujê! Nie martw siê o ma³¹ nagrodê - grosz do grosza a bêdzie ³apka.
+#L_D8_msg70			= Jesteœ na pewno ob³¹kany. Zaczn¹ strzelaæ, jak tylko nas zobacz¹ w Eridan!
+#L_D8_ans70			= (Nastêpne)
+#L_D8_msg71			= Well, it's your call. Patrols will take you to the portal. Be sure not to wander off or I won't be able to guarantee your safety. Over and out.
+#L_D8_ans71			= (Nastêpne)

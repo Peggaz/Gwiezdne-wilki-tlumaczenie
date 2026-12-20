@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Corsair
-#L_D1_msg00=I think we made it. Is everyone here? Where are your men, Alex?
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=Charging hyper springs, they've been moving here from Prien, portal after portal. They'll be here soon, just wait a bit.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=We can't wait. Approaching to us from the Heos portal is a large InoCo force. They are moving in a wide semicircle.
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=To press us to the Zebos portal.
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=Oh, this is all so unexpected. Our petty gang broke into enemy's lair - only to be offered resistance! How could this be? I am so confused.
-#L_D1_ans40=(Dalej)
-#L_D1_msg50=I appreciate you irony, girl, but it's out of place right now.
-#L_D1_ans50=(Dalej)
-#L_D1_msg60=Boss, we need to head for the Zebos portal and jump in before the tincan has time to gather forces. Otherwise they will smash us like a hammer and an anvil.
-#L_D1_ans60=(Dalej)
-#L_D1_msg70=I agree. This is reasonable.
-#L_D1_ans70=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie
+#L_D1_msg60=Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60=Nastêpnie
+#L_D1_msg70=Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70=Nastêpnie

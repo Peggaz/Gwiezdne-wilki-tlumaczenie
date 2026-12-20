@@ -1,0 +1,55 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D8_msg00			= Dok¹d teraz, partnerze?
+#L_D8_ans00			= (Nastêpne)
+#L_D8_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D8_ans10			= (Nastêpne)
+#L_D8_msg20			= Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D8_ans20			= (Nastêpne)
+#L_D8_msg30			= To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy wdziêczni za dostawê. I, bior¹c pod uwagê Wasze decyzyjne dzia³anie w obronie konwoju, chêtnie oferujê Wam podwójn¹ p³acê. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D8_ans30			= (Nastêpne)
+#L_D8_msg40			= Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D8_ans40			= (Nastêpne)
+#L_D8_msg50			= Widzia³em, jak zabrali kapsu³ê. Oznacza to, ¿e potrzebuj¹ naszego przyjaciela przy ¿yciu. Skontaktowa³em siê ju¿ z facetami przy portalu, by powstrzymaæ wszystkie statki. Ale bior¹c pod uwagê ich ukryte podejœcie, nic nie stoi na przeszkodzie, by odeszli t¹ sam¹ drog¹.
+#L_D8_ans50			= (Nastêpne)
+#L_D8_msg60			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D8_ans60			= (Nastêpne)
+#L_D8_msg70			= Jesteœ na pewno ob³¹kany. Zaczn¹ strzelaæ, jak tylko nas zobacz¹ w Eridan!
+#L_D8_ans70			= (Nastêpne)
+#L_D8_msg80			= Bardzo przepraszam za to, co siê sta³o. Za wci¹gniêcie was w tê ekspedycjê. Za ten niefortunny wynik.
+#L_D8_ans80			= (Nastêpne)
+#L_D8_msg90			= Mam pewne koneksje w rz¹dzie Nowego Imperium. Jeœli kiedykolwiek dowiem siê coœ o Szarych lub waszym przyjacielu, skontaktujê siê z wami natychmiast.
+#L_D8_ans90			= (Nastêpne)
+#L_D8_msg100			= To s³aba pociecha, ale mam jeszcze trochê œrodków z ekspedycji. Proszê, przyjmij je.
+#L_D8_ans100			= Nastêpnie
+#L_D8_msg110			= Powinienem. Kup porz¹dne bronie, zap³aæ informatorom i porz¹dnie daæ po ³apach porywaczom.
+#L_D8_ans110			= (Nastêpne)
+#L_D8_msg120			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D8_ans120			= (Nastêpne)
+#L_D8_msg130			= Co, mój przyjacielu, przynosi nas do problemu zaginionych konwojów. M³ody ch³opiec o imieniu Cleric niedawno do³¹czy³ do Zakonu.
+#L_D8_ans130			= (Nastêpne)
+#L_D8_msg140			= Jak¹ treœæ informacyjn¹ ma twój œwiadek?
+#L_D8_ans140			= (Nastêpne)
+#L_D8_msg150			= Ona jest jedyn¹ ocala³¹ spoœród ca³ego personelu stacji. Jano, czy masz jakieœ kody, sygnaturê elektroniczn¹ lub cokolwiek, czego u¿ywasz jako identyfikator?
+#L_D8_ans150			= (Nastêpne)
+#L_D8_msg160			= To nie jest wcale punk! Twój przyjaciel z jakiegoœ powodu bagatelizuje niebezpieczeñstwo. Cleric mówi, ¿e jest to zwi¹zane z tzw. alled Grey Brotherhood. And those guys are very dangerous. We're just clowning about, enjoying the show. But the Grey Brotherhood is a large and serious organization that is doing its best to remain unseen.
+#L_D8_ans160			= (Nastêpne)
+#L_D8_msg170			= ID potwierdzone. Koszty uznane za rozs¹dne, kredyty transferred. Oczekujemy na informacje.
+#L_D8_ans170			= (Nastêpne)
+#L_D8_msg180			= Hej, puszko, na pewno nie targujesz siê. Podoba mi siê to!
+#L_D8_ans180			= (Nastêpne)
+#L_D8_msg190			= Mi³o mi pomóc. Oczekujemy na informacje.
+#L_D8_ans190			= (Nastêpne)
+#L_D8_msg200			= Nie wiem wiele. Zosta³em przeniesiony na stacjê szeœæ miesiêcy temu jako m³odszy technik. Nied³ugo przed atakiem otrzymaliœmy rozkaz przygotowaæ ca³y sprzêt do transportu. Potem przyby³y statki, aby zabraæ wszystkich wy¿szych rang¹ i sprzêt. A nas zostawili... Zostawili do œmierci!
+#L_D8_ans200			= (Nastêpne)
+#L_D8_msg210			= Kto wyda³ rozkaz? Dok¹d zabrano starszych pracowników i sprzêt? Proszê podaæ wiêcej danych.
+#L_D8_ans210			= (Nastêpne)
+#L_D8_msg220			= Nie wiem! Czy myœlisz, ¿e ktoœ do mnie doniós³ czy coœ?! Po prostu zabrali ich i nas zostawili!
+#L_D8_ans220			= Wtedy zróbmy to. It was nice meeting you, Patriarch. Very educational.
+#L_D8_msg230			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku.
+#L_D8_ans230			= (Nastêpne)

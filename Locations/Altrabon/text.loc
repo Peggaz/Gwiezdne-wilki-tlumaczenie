@@ -4,9 +4,9 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_01=Portal do Altrabon
-#L_nav_02=Portal do XT-93
-#L_nav_05=Kontakt
-#L_nav_06=Urzêdnik
-#L_STO=Stacja konserwacyjna
-#L_trade=Stacja Handlowa w Al Trabon
+#L_nav_01			= Konwój Aleksa
+#L_nav_02			= Zniszczona stacja piratów
+#L_nav_05			= Si³y uderzeniowe MSF
+#L_nav_06			= Urzêdnik
+#L_STO			= Stacja konserwacyjna
+#L_trade			= Stacja "Wyspa Skarbów"

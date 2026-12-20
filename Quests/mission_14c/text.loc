@@ -8,32 +8,32 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_14c_01a=Reach the portal.
-#L_Quest_14c_01b=Reach the XT-26 portal.
+#L_Quest_14c_01a			= Dotrzyj do portala.
+#L_Quest_14c_01b			= Dotrzyj do portalu XT-26.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Alexandra_01=Great, we did it! Oh, how I hate those dust bags, those nebulas. I must confess to something... I needed your help very badly. And though I did hurry up to XT-24, because I worried about you, the main reason was still to persuade you to take on a mission. Let's head for the XT-26 portal and I'll fill you in on the details on the way.
+#L_Alexandra_01			= Ba³wany, ufa³em Wam!
 
-#L_Alexandra_02=Get ready to fight!
-#L_Che_01=Caramba! Let's dance salsa on their bones, amigos!
+#L_Alexandra_02			= Postaram siê nam zapewniæ posi³ki, ale nie liczy³bym na nic powa¿nego.
+#L_Che_01			= Torpedy, ha! Przyjaciele, nie zbli¿ycie siê nawet na liniê wzroku do du¿ego celu. To wymaga bardziej subtelnego podejœcia.
 
-#L_Gray_01=Dammit! They've killed Cayer!
-#L_Alexandra_03=Stop resisting or you'll be next!
+#L_Gray_01			= Do licha! Zabili Cayera!
+#L_Alexandra_03			= Przestañ siê opieraæ, albo bêdziesz nastêpny!
 
-#L_Kair_01=Curses! Don't dawdle over that huckster, you lame dogs! Whack him already!
+#L_Kair_01			= Przeklêcia! Nie oci¹gaj siê z tym oszustem, chamy! Zbij go ju¿!
 
-#L_Kair_02=Idiots! Can't you handle a bunch of surface rats?! I'm calling in backup!
-#L_Sedoy_01=Now we're done for, boss.
+#L_Kair_02			= Idioci! Nie poradzicie sobie z garœci¹ szczurów powierzchni?! Wzywam posi³ki!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_unknown_01=Mission accomplished. Return to the HQ.
-#L_Sedoy_02=That's some ending. What was that?
-#L_Che_02=If two tarantulas are leading a vendetta here, there might as well be the third one we won't be able to squash. We'd better get away to a quieter place, amigos.
-#L_Sedoy_03=Boss, if I ever talk much before starting a fight, do stop me, all right? That's a typical cliche that always ends bad for the talker.
-#L_Lastochka_01=Another cliche is to hang around a battlefield, being a nice target for more grey lamebrains. It's high time to hit it, partner.
-#L_Alexandra_04=I couldn't agree more. We don't have enough forces to fight Greys non-stop.
+#L_unknown_01			= Misja zakoñczona. Powrót do HQ.
+#L_Sedoy_02			= That's some ending. Co to by³o?
+#L_Che_02			= Przyjaciele, straszacie mnie. Nie mam wystarczaj¹co farby, aby narysowaæ znak takiego lewiatana na swoim statku!
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Alexandra_04			= Nie mogê siê bardziej zgodziæ. We don't have enough forces to fight Greys non-stop.
 
-#L_Alexandra_05=Great, we've reached the spot. I don't know what's on the other side, so watch your scanners.
+#L_Alexandra_05			= Œwietnie, dotarliœmy na miejsce. Nie wiem, co jest po drugiej stronie, wiêc pilnuj skanerów.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D9_msg00=Well, those morons were easy to deal with. I haven't expected that.
-#L_D9_ans00=(Dalej)
-#L_D9_msg10=Attention, everyone, fighters incoming. At least three teams.
-#L_D9_ans10=(Dalej)
-#L_D9_msg20=It's probably the backup we've pretended to be. So, let's welcome the dear guests properly, shall we?
-#L_D9_ans20=(Dalej)
+#L_D9_msg00=Dok¹d teraz, partnerze?
+#L_D9_ans00=Nastêpnie
+#L_D9_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10=Nastêpnie
+#L_D9_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D9_ans20=Nastêpnie

@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;InocoOfficer
-#L_D1_msg00=Gentlemen, the space of InoCo Corporation is off-limits.
-#L_D1_ans00=Transmitting the passcode.
-#L_D1_msg10=Validity confirmed, you may pass. People, don't you have too many guns for a team of repairmen?
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Not if you fly all the way from Ashelon.
-#L_D1_ans20=(Dalej)
+;InocoBiuror
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie

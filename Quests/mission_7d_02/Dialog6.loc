@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D6_msg00=Partner, I've got a message from your friend.
-#L_D6_ans00=(Dalej)
-#L_D6_msg10=Listen, if you didn't need this job, you could just tell me. But running away like this, hoping you wouldn't be noticed... It's not serious. But I took your hint, thanks. I'll manage on my own. Bye.
-#L_D6_ans10=(Dalej)
-#L_D6_msg20=Seems like we flushed the contract down the drain. Sorry for saying this, boss.
-#L_D6_ans20=Well, it's not the first and won't be the last. Let's move on.
-#L_D6_msg30=Where to, partner?
-#L_D6_ans30=It would be nice to get some information from the MSF. Why have they attacked a Triada system at all? We're going to New Jerusalem 2.
+#L_D6_msg00=Partnerze, dosta³em wiadomoœæ od twojego przyjaciela.
+#L_D6_ans00=Nastêpnie
+#L_D6_msg10=S³uchaj, jeœli nie potrzebujesz tej pracy, mo¿esz po prostu mi powiedzieæ. Ale uciekanie w ten sposób, maj¹c nadziejê, ¿e nie zostaniesz zauwa¿ony... To niepowa¿ne. Ale wzi¹³em podpowiedŸ, dziêkujê. Dam sobie radê sam. Do widzenia.
+#L_D6_ans10=Nastêpnie
+#L_D6_msg20=Wygl¹da na to, ¿e sp³ukaliœmy kontrakt w kanale. Przepraszam za to, szefu.
+#L_D6_ans20=No có¿, to nie pierwsze i nie ostatnie. Ruszajmy dalej.
+#L_D6_msg30=Dok¹d, partnerze?
+#L_D6_ans30=By³oby mi³o uzyskaæ jakieœ informacje od MSF. Dlaczego w ogole zaatakowali system Triady? We're going to New Jerusalem 2.

@@ -8,10 +8,10 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_16b_04a=Get to Cadenoa.
-#L_Quest_16b_04b=Chances are that Min Imu's convoy will pass through the Cadenoa system. Go there and find a good spot for attack.
+#L_Quest_16b_04a			= Dostaæ siê do Cadenoa.
+#L_Quest_16b_04b			= Prawdopodobne, ¿e konwój Min Imu przejdzie przez system Cadenoa. Udaj siê tam i znajdŸ dobre miejsce na atak.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_sys_01=Min Imu reached the destination. Mission failed.
+#L_sys_01			= Min Imu dotar³ do celu. Misja nieudana.

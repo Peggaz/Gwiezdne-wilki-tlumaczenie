@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m10_Hunter
-#L_D6_msg00=Did we miss something?
-#L_D6_ans00=Zurab?! How did you get here?
-#L_D6_msg10=It's a sad story. We lost the border sector, it's been overrun by Berserks. It's good we had time to evacuate the majority of inhabitants right after the first raid. Joseph was killed...
-#L_D6_ans10=I'm so sorry.
-#L_D6_msg20=We all are. USS is still trying to hold Berserks at bay by the Al-Ariash portal, but that system is as good as lost. Corporators have started a massive evac into the Triada's space. And we hid our people in a safe place and came here, as soon as we got to know you had decided to whack the emperor. We have a crow to pick with him.
-#L_D6_ans20=(Dalej)
-#L_D6_msg30=Alex, did you put up a notice to hire volunteers? I bet you put up an ad in the Galanet.
-#L_D6_ans30=(Dalej)
-#L_D6_msg40=It was Cleric who told us about your plans. Man, I had no idea someone could curse so fluently. Right now he's with my people, organizing a "data black hole" or whatnot.
-#L_D6_ans40=(Dalej)
-#L_D6_msg50=So the guy was right about Berserks, and we should have listened to him. Oh, boss, we flopped big time.
-#L_D6_ans50=(Dalej)
-#L_D6_msg60=We can still fix it all. If we eliminate the emperor, the NESF will have resources and MSF soldiers at their disposal. In that case they should be able to overcome Berserks. However, we're quite pinched.
-#L_D6_ans60=(Dalej)
-#L_D6_msg70=Let's hurry ip to Vaudille then.
-#L_D6_ans70=(Dalej)
+#L_D6_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00=(Nastêpne)
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=(Nastêpne)
+#L_D6_msg20=Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20=Nastêpnie
+#L_D6_msg30=To za³o¿enie jest b³êdne. Ca³a moja architektura oprogramowania opiera siê na zasadach eliminuj¹cych jak¹kolwiek szkodê dla ludzkoœci. Próba zmiany tego imperatywu spowoduje moj¹ œmieræ. Zosta³am stworzona tylko jako narzêdzie do efektywnego zarz¹dzania zasobami, ludŸmi w³¹cznie. Wed³ug mojej analizy, interwencja w umys³ jednostki i narzucenie pewnego modelu zachowania tylko zmniejsza jej efektywnoœæ.
+#L_D6_ans30=Nastêpnie
+#L_D6_msg40=Gdybyœmy wiedzieli!
+#L_D6_ans40=Nastêpnie
+#L_D6_msg50=Potencjalne korzyœci z technologii neurochipu s¹ niemo¿liwe do dok³adnego oszacowania. Technologia rozpoczyna now¹ erê w kontrolowaniu baz danych, maszyn i danych. Ale zysk z wykorzystania interfejsów nerwowych w przemyœle przez jeden rok mo¿e pokryæ ca³kowity dochód wszystkich zamieszkanych systemów na dziesiêæ lat.
+#L_D6_ans50=Nastêpnie
+#L_D6_msg60=Przeklêty, jeœli uwierzê choæby s³owu z tego!
+#L_D6_ans60=Nastêpnie
+#L_D6_msg70=Nie mogê k³amaæ. To jest przeciwko moim imperatywom.
+#L_D6_ans70=Nastêpnie

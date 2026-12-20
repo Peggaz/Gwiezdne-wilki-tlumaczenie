@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Uel
-#L_D7_msg00=Wait, you're making a mistake. The Humanity cannot unite without assistance. You will not be able to put an end to wars, chaos and crime on your own.
-#L_D7_ans00=(Dalej)
-#L_D7_msg10=We'll try.
-#L_D7_ans10=(Dalej)
-#L_D7_msg20=Destroying this station will not achieve anything.
-#L_D7_ans20=(Dalej)
-#L_D7_msg30=Is that why you're talking us out of it?
-#L_D7_ans30=(Dalej)
-#L_D7_msg40=Reactivating my copies will take precious time, which is not efficient. I am offering you a new era. Stop attacking and join me.
-#L_D7_ans40=(Dalej)
-#L_D7_msg50=Like those brain-dead dummies? No thanks, we'll manage on our own.
-#L_D7_ans50=(Dalej)
-#L_D7_msg60=They were but a failed experiment. All bugs have been fixed. Let me open your minds to new horizons, give you new abilities.
-#L_D7_ans60=Why don't you let us riddle you with missiles instead? Be a good boy, don't resist and shut your electronic mouth!
+#L_D7_msg00=Poczekaj, pope³niasz b³¹d. Ludzkoœæ nie mo¿e siê zjednoczyæ bez pomocy. Nie bêdziesz w stanie po³o¿yæ kresu wojnom, chaosowi i przestêpczoœci samemu.
+#L_D7_ans00=Nastêpnie
+#L_D7_msg10=Spróbujemy.
+#L_D7_ans10=Nastêpnie
+#L_D7_msg20=Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D7_ans20=Nastêpnie
+#L_D7_msg30=O to ci chodzi, ¿e nas od tego zniechêcasz?
+#L_D7_ans30=Nastêpnie
+#L_D7_msg40=Ponowne aktywowanie moich kopii zajmie cenny czas, co nie jest wydajne. Oferujê wam now¹ erê. Przestañcie atakowaæ i do³¹cz do mnie.
+#L_D7_ans40=Nastêpnie
+#L_D7_msg50=Jak ci bezmózgi g³¹bki? Dziêkujê nie, damy radê sami.
+#L_D7_ans50=Nastêpnie
+#L_D7_msg60=To by³ tylko nieudany eksperyment. Wszystkie b³êdy zosta³y naprawione. Niech otworzê wasze umys³y na nowe horyzonty, dam wam nowe umiejêtnoœci.
+#L_D7_ans60=Dlaczego nie pozwolisz nam zbombardowaæ ciê rakietami zamiast tego? B¹dŸ grzecznym ch³opcem, nie opieraj siê i zamknij swoje elektroniczne usta!

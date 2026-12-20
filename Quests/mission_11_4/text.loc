@@ -8,12 +8,12 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_11_1_06a=Escort Phantom.
-#L_Quest_11_1_06b=Take Phantom to inhabited systems.
-#L_Quest_11_2_06a=Escort Heretic.
-#L_Quest_11_2_06b=Take Heretic to inhabited systems.
+#L_Quest_11_1_06a			= Esortuj Photoma.
+#L_Quest_11_1_06b			= Zabierz Photoma do zamieszkanych systemów.
+#L_Quest_11_2_06a			= Esortuj Heretyka.
+#L_Quest_11_2_06b			= Zabierz Heretyka do zamieszkanych systemów.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_sys_01=This game is obviously not for you. Try playing Doom, Quake or Lineage. You might like them better.
+#L_sys_01			= Ta gra oczywiœcie nie jest dla ciebie. Spróbuj zagraæ w Doom, Quake lub Lineage. Mo¿e ci siê bardziej spodobaæ.

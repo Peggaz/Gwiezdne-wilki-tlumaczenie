@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m9b_Fry
-#L_D3_msg00=I hope I'm not interrupting. Let me introduce myself, Ethan Fry, USS Chief Information Officer. I happened to find out about your plans and came here to lend a hand.
-#L_D3_ans00=Ethan, you?!
-#L_D3_msg10=Hey. I can't say I was surprised, when I saw you here. Your team has been frequenting hot spots of late.
-#L_D3_ans10=(Dalej)
-#L_D3_msg20=Do you know each other?
-#L_D3_ans20=We went to school together. Ethan, why did you decide to fight against your corporation?
-#L_D3_msg30=Not against the corporation, but against Kane. That's not the same, believe me. The transports I've brought along are mine layers. Unfortunately, all fighters are now patrolling the border sector. Rumor has it Berserks have been sighted there.
-#L_D3_ans30=(Dalej)
-#L_D3_msg40=Mines? That's nice. Boss, now we have something to plug the Sunji portal with.
-#L_D3_ans40=(Dalej)
-#L_D3_msg50=How did you find out about us?
-#L_D3_ans50=(Dalej)
-#L_D3_msg60=Let's say I have eyes and ears in this system, which in cases of emergency report to me on what's going on in Prien. I wish I had the same in three systems ruled by Kane, but alas... Anyway, your attack nicely fits into my plans and those of USS. That's why I consider it my duty to take part in the operation.
-#L_D3_ans60=(Dalej)
-#L_D3_msg70=I see. You can join the fleet. Well, friends, let's not waste time. Initiating a jump to Ergelan.
-#L_D3_ans70=(Dalej)
+#L_D3_msg00=Dok¹d teraz, partnerze?
+#L_D3_ans00=Nastêpnie
+#L_D3_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10=Nastêpnie
+#L_D3_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20=Nastêpnie
+#L_D3_msg30=Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30=Nastêpnie
+#L_D3_msg40=Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40=Nastêpnie
+#L_D3_msg50=Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50=Nastêpnie
+#L_D3_msg60=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60=Nastêpnie
+#L_D3_msg70=Dobra. Teraz s³uchaj uwa¿nie, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych, w których ocala³y korporatowiec. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D3_ans70=Nastêpnie

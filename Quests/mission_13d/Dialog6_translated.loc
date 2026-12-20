@@ -1,0 +1,15 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D6_msg00			= To ich nora. Ci bastardowie maj¹ powa¿ne obrony... ¯ebyœmy mieli wiêcej ludzi!
+#L_D6_ans00			= Nic wiêcej nie ma.
+#L_D6_msg10			= Mo¿emy wróciæ do XT-23 i poszukaæ najemników.
+#L_D6_ans10			= Nie myœlê, ¿e znajdziemy jakiekolwiek inne zespo³y. To nie Gie³da Kassilijska. Zaatakujmy ich tym, co mamy.
+#L_D6_msg20			= Uwaga, wykryto statki wroga! Przesy³am dane!
+#L_D6_ans20			= (Nastêpne)
+#L_D6_msg30			= To wszystko. Nie mamy ju¿ wyboru.
+#L_D6_ans30			= (Nastêpne)

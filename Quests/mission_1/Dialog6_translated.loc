@@ -1,0 +1,11 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D6_msg00			= Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê do siedziby g³ównej.
+#L_D6_ans00			= Dlaczego nie dostali eskorty wczeœniej?
+#L_D6_msg10			= Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10			= (Nastêpne)

@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m51_USSAgent
-#L_D6_msg00=Where have you been?! What in the phrase "time is running out" didn't you get?
-#L_D6_ans00=You left us unprotected, so we had to go round to avoid pirates.
-#L_D6_msg10=I don't care about your excuses. Dock and start loading.
-#L_D6_ans10=(Dalej)
+#L_D6_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00=(Nastêpne)
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=Nastêpnie

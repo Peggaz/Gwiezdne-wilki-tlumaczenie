@@ -1,0 +1,13 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSOperative
+#L_D16_msg00			= W imieniu naszej korporacji pozwolê sobie podziêkowaæ Wam za skuteczn¹ ochronê ³adunku. S³ysza³em ju¿ o zasadzce. Mam nadziejê, ¿e wszyscy jesteœcie cali i zdrowi.
+#L_D16_ans00			= Mog³o byæ gorzej.
+#L_D16_msg10			= Wykonalibyœcie bezb³êdn¹ robotê! I jestem szczególnie zadowolony, mog¹c wynagrodziæ Wam obiecane 250 000 kredytów.
+#L_D16_ans10			= Œwietnie!
+#L_D16_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D16_ans20			= (Nastêpne)

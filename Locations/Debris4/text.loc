@@ -4,11 +4,11 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_02=Otoczony sojusznik
-#L_nav_03=Statek flagowy Berserków
-#L_nav_04=Portal do Debris (Strefa 1)
-#L_nav_05=Portal do Kronos
-#L_Name_Station_uss=Stacja wydobywcza uranu USS
-#L_nav_01=Stacja patrolu USS
-#L_mining=Stacja wydobywcza uranu
-#L_mining=Stacja wydobywcza uranu
+#L_nav_02			= Zniszczona stacja piratów
+#L_nav_03			= Statek flagowy Berserków
+#L_nav_04			= Mg³awica
+#L_nav_05			= Si³y uderzeniowe MSF
+#L_Name_Station_uss			= Stacja wydobywcza uranu USS
+#L_nav_01			= Konwój Aleksa
+#L_mining			= Stacja wydobywcza uranu
+#L_mining			= Stacja wydobywcza uranu

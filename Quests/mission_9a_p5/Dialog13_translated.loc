@@ -1,0 +1,25 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10			= Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10			= Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?
+#L_D13_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D13_ans20			= Nie chcesz poznaæ prawdy?
+#L_D13_msg30			= Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D13_ans30			= Jakbym mia³ wybór. Oczywiœcie, zgadzam siê...
+#L_D13_msg40			= Masz wybór, nie zmuszê ciê. Ale twoja odmowa uczyni³aby nasz¹ dalsz¹ wspó³pracê niemo¿liw¹. Zadanie nie jest ³atwe, ale uznasz je za akceptowalne od strony moralnej, jeœli ci zale¿y. Wszystkie szczegó³y otrzymasz w wiadomoœci, a taktyka nale¿y do ciebie. Teraz proszê mnie wymówiæ, jestem bardzo zajêty.
+#L_D13_ans40			= (Nastêpne)
+#L_D13_msg50			= Partnerze, zmieniamy strony polityczne jak rêkawiczki.
+#L_D13_ans50			= O, oszczêdŸ mój jad. Zostalibyœmy tutaj zabici. Albo, bardziej prawdopodobne, zostalibyœmy zabici w nastêpnej misji Vipra.
+#L_D13_msg60			= Gdyby moja ciotka by³a facetem, by³aby moim wujkiem. Co chc¹ od nas kochacze kwiatów?
+#L_D13_ans60			= Etykietujesz ka¿dego, kogo spotykasz?
+#L_D13_msg70			= Ja nie, inni tak. MSF to grube czaszki, NESF to kochacze kwiatów, USS to kuglarze. Tylko InoCo i Triada nie maj¹ jeszcze etykiet.
+#L_D13_ans70			= Œwietnie...
+#L_D13_msg80			= Ale to wygodne. Wiêc czego chc¹, partnerze? Albo czy mnie wyprowadzasz w pole?
+#L_D13_ans80			= (Nastêpne)

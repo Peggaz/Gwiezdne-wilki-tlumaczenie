@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D8_msg00=So, are we happy?
-#L_D8_ans00=Not quite. I didn't hire any mercs, but I negotiated with the Wild Cats pirates.
-#L_D8_msg10=Jeez, how could you fail it? Anyway, we'll try to make it. Now for the second stage. I shall stick a beacon to your ship, return to the base and persuade the pirates to chase you. Considering their total brain volume is about one teaspoonful, you'll be hunted by the best, by which I mean the dumbest. Maybe Breakneck himself will lead the hunt. Anyway, the base will be much emptier, so I'll be able to capture the wheelhouse and disable security systems. Then I'll wait for you. All clear?
-#L_D8_ans10=Couldn't be clearer.
-#L_D8_msg20=Great. Proceed to the base as soon as you finish killing the pirates. They won't abandon it completely and I won't be able to hold out alone.
-#L_D8_ans20=I see. Ternie, tell me why do you really need all this? You mentioned starting the life anew, but there must be more to it.
-#L_D8_msg30=You got it right, boy. What I really want is to save my hide from that gang. They might cut my throat any of these days.
-#L_D8_ans30=Is there a reason?
-#L_D8_msg40=Yeah, I displayed no team spirit. Let's talk about this, when our problem has been solved. Good luck. And don't worry, we'll make it!
-#L_D8_ans40=(Dalej)
+#L_D8_msg00=Wiêc, jesteœmy zadowoleni?
+#L_D8_ans00=Nie do koñca. Nie wynaj¹³em ¿adnych najemników, ale negocjowa³em z piratami Dzika Kota.
+#L_D8_msg10=Jeez, jak mog³eœ zawieœæ? W ka¿dym razie, spróbujemy daæ radê. Teraz drugi etap. Przyklejê nadajnik do twojego statku, wrócê do bazy i namówiê piratów, aby ciê goni³y. Maj¹c na uwadze, ¿e ich ³¹czna objêtoœæ mózgu to oko³o jednej ³y¿eczki, bêdziecie polowani przez najlepszych, przez co rozumiem najg³upszych. Mo¿e sam Breakneck poprowadzi polowanie. W ka¿dym razie baza bêdzie znacznie pusta, wiêc bêdê móg³ przej¹æ kabinê sterowania i wy³¹czyæ systemy zabezpieczeñ. Nastêpnie poczekam na ciebie. Wszystko jasne?
+#L_D8_ans10=Jaœniej byæ nie mo¿e.
+#L_D8_msg20=Œwietnie. Udaj siê do bazy tak szybko, jak skoñczysz zabijaæ piratów. Nie opuszcz¹ jej ca³kowicie i ja sam nie dam rady wytrzymaæ.
+#L_D8_ans20=Rozumiem. Ternie, powiedz mi, po co ci to wszystko w realtÃ ? Wspomnia³eœ o rozpoczêciu ¿ycia od nowa, ale musi byæ wiêcej w tym.
+#L_D8_msg30=Trafi³eœ w sedno, ch³opcze. Co naprawdê chcê, to ocaliæ swoj¹ skórê przed tym gangiem. Mog¹ mi przekroiæ gard³o w ka¿dej chwili.
+#L_D8_ans30=Jakiœ powód?
+#L_D8_msg40=Tak, nie wykaza³em ducha zespo³owego. Porozmawiamy o tym, kiedy nasz problem zostanie rozwi¹zany. Powodzenia. I nie martw siê, damy radê!
+#L_D8_ans40=Nastêpnie

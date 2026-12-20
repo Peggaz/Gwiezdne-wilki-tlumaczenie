@@ -1,0 +1,9 @@
+LOCALE_FILE
+FILETYPE STANDART
+
+;*******************************************
+; TradeStation
+;*******************************************
+
+#UI_TradeStationWndCaption      	= Stacja Handlowa
+#UI_TradeStationDockRequest     	= Rozpocz

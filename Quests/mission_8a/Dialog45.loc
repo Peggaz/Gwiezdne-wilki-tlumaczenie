@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Viper
-#L_D45_msg00=Teams Alpha and Gamma, defensive position. Team Delta, recon. As for you, what the hell is going on here?
+#L_D45_msg00=Zespó³s Alpha and Gamma, defensive position. Zespó³ Delta, recon. As for you, what the hell is going on here?
 #L_D45_ans00=You're so smart, aren't you. Nothing special, just something exploded. Oh, it was that bomb you had given us.
 #L_D45_msg10=This is ridiculous! It was set to explode at much later time. Who messed with the detonator?
 #L_D45_ans10=The bomb was locked in a container. How could we reach it?
-#L_D45_msg20=Major, a large enemy force is approaching.
-#L_D45_ans20=(Dalej)
-#L_D45_msg30=Curses. Emergency evac! Fighters cover the retreat.
-#L_D45_ans30=(Dalej)
+#L_D45_msg20=Major, zbli¿a siê du¿a si³a wroga.
+#L_D45_ans20=Nastêpnie
+#L_D45_msg30=Przeklêcie. Ewakuacja awaryjna! Myœliwcy przykrywaj¹ odwrót.
+#L_D45_ans30=Nastêpnie

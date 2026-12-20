@@ -4,8 +4,8 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;VksOfficer
-#L_D33_msg00=Glad to see you, citizen. Our command rewards you with 7,500 credits.
-#L_D33_ans00=Nice doing business with you.
-#L_D33_msg10=While there are citizens like you, the Empire is unconquerable! Our ships will escort you to your destination.
-#L_D33_ans10=Oh, that's even better. A convoy might come in handy.
+;VksBiuror
+#L_D33_msg00=Mi³o ciê widzieæ, obywatelu. Nasze dowodzenie nagradza ciê 7500 kredytów.
+#L_D33_ans00=Mi³o by³o z tob¹ interesowaæ siê.
+#L_D33_msg10=Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D33_ans10=O, to jeszcze lepiej. Eskorta mog³aby siê przydaæ.

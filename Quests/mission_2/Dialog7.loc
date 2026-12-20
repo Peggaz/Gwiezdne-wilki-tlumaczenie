@@ -5,23 +5,23 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m2_Recruit
-#L_D7_msg00=Hey, trader, need an escort within this system? This place is crawling with pirates, and we don't charge much, just 1,000 credits. We'll escort you to the destination and back here. All fair and square.
-#L_D7_ans00=I can use a few guards. Transferring money.
-#L_D7_ans01=No thanks, considering the sum, it'll be easier for me to pay pirates off.
-#L_D7_msg10=Great! Tell us where to go, boss.
-#L_D7_ans10=We have two objectives. The first is the quadrant 819-236, I have a meeting there. The second is Copernicus Scientific Station.
-#L_D7_msg20=Boss, we have a rule: one contract - one destination.
-#L_D7_ans20=All right, then let's go to the quadrant 819-236.
-#L_D7_msg30=Boss, this is none of my business, but why do you have to visit that quadrant? There's nothing valuable, no station, but lots of pirates.
-#L_D7_ans30=I'm afraid I can't answer your question. I've already gone beyond the contract rules, having hired you.
-#L_D7_ans31=I was asked to deliver a package. The man looked trustworthy, some blue blood from the Donelly family.
-#L_D7_msg40=As you wish. But, boss, it will be better, if our team will escort you cloaked.
-#L_D7_ans40=(Dalej)
-#L_D7_msg41=Donelly? Malcolm Donelly? Hah! Boss, I'll save you both credits and nerves. Let's get back to the station.
-#L_D7_ans41=Huh? Why would we do that?
-#L_D7_msg51=Malcolm Donelly was born in an aristocratic family, though busted, but honest people only call him "Vulture". He lures pilots into a trap, asking to deliver some cargo, then his gang of pirates rob them blindly or even worse.
-#L_D7_ans51=The bastard! I think we should take him down a peg or two.
-#L_D7_msg61=It's turkey, boss. First, you won't find him at those coordinates, just his stooges. Second, Donelly has some connections with the MSF, so their patrols leave him alone.
-#L_D7_ans61=Then we should really turn back.
-#L_D7_msg71=What worries me is that Vulture usually arrives to serious turmoil to cover the tracks of his dirty business. I have a feeling things will become hot here soon.
-#L_D7_ans71=(Dalej)
+#L_D7_msg00=Hej, handlarzu, potrzebujesz eskorty w tym systemie? To miejsce jest zagruntowane piratami, a nie bierzemy du¿o, tylko 1000 kredytów. Eskortujemy ciê do celu i z powrotem tutaj. Wszystko uczciwie i na piechotê.
+#L_D7_ans00=Mogê u¿yæ kilku stra¿ników. Przelewam pieni¹dze.
+#L_D7_ans01=Nie dziêkujê, bior¹c pod uwagê sumê, ³atwiej bêdzie mi wykupiæ siê od piratów.
+#L_D7_msg10=Œwietnie! Powiedz, dok¹d mamy jechaæ, szefie.
+#L_D7_ans10=(Nastêpne)
+#L_D7_msg20=Szefie, mamy zasadê: jedna umowa - jeden cel.
+#L_D7_ans20=Dobra, to jedŸmy do kwadrantu 819-236.
+#L_D7_msg30=Szefie, to nie moja sprawa, ale dlaczego musisz odwiedziæ ten kwadrant? Nie ma tam nic cennego, ¿adnej stacji, ale mnóstwo piratów.
+#L_D7_ans30=Obawiam siê, ¿e nie mogê odpowiedzieæ na twoje pytanie. Przeszedem ju¿ poza zasady umowy, zatrudniaj¹c ciê.
+#L_D7_ans31=Poproszono mnie o dostarczenie paczki. Ten facet wygl¹da³ zaufanie, jakaœ b³êkitna krew z rodziny Donelly.
+#L_D7_msg40=Jak chcesz. Ale, szefie, lepiej bêdzie, jeœli nasz zespó³ eskortuje ciê w ukryciu.
+#L_D7_ans40=Nastêpnie
+#L_D7_msg41=Donelly? Malcolm Donelly? Ha! Szefie, zaoszczêdzê ci i kredytów, i nerwów. Wróæmy na stacjê.
+#L_D7_ans41=Co? Dlaczego mielibyœmy to zrobiæ?
+#L_D7_msg51=Malcolm Donelly urodzi³ siê w arystokratycznej rodzinie, choæ zrujnowanej, ale uczciwi ludzie nazywaj¹ go tylko "Sêpem". Z³apuje pilotów w pu³apkê, prosz¹c o dostarczenie jakiegoœ ³adunku, a potem jego banda piratów okrada ich do suchego lub nawet gorzej.
+#L_D7_ans51=Taki ³ajdak! Myœlê, ¿e powinniœmy go nieco wyprowadziæ z równowagi.
+#L_D7_msg61=To ptaszek, szefie. Po pierwsze, nie znajdziesz go pod tymi wspó³rzêdnymi, tylko jego szpile. Po drugie, Donelly ma jakieœ koneksje z MSF, wiêc ich patrolle go nie molestuj¹.
+#L_D7_ans61=Wtedy naprawdê powinniœmy zawróciæ.
+#L_D7_msg71=To, co mnie martwi, to ¿e Sêp zazwyczaj pojawia siê przy powa¿nym zamieszaniu, aby zakryæ œlady swojego brudnego interesu. Mam przeczucie, ¿e wkrótce tutaj zrobi siê gor¹co.
+#L_D7_ans71=Nastêpnie

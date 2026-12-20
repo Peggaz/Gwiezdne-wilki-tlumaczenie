@@ -1,0 +1,15 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m12a_Kishimov
+#L_D6_msg00			= Œwietna robota! Hej, transport. Mówi dowódca oddzia³u specjalnego Tigers. Udaæ siê do wyznaczonych wspó³rzêdnych. I nie skrêcajcie nigdzie indziej, albo roztrzaskam wasz¹ blaszkê jednym strza³em.
+#L_D6_ans00			= (Nastêpne)
+#L_D6_msg10			= Hej, nie strzelaj, poddajemy siê. Ty! Tak, ty, który obieca³eœ nam pomóc! Nigdy nie zapomnimy twojej zdrady. Nigdy!
+#L_D6_ans10			= Hej, uratowa³em wam ¿ycie! Albo spodziewaliœcie siê serdecznego powitania od Triady?
+#L_D6_msg20			= Po tym wszystkim znowu zacznê piæ...
+#L_D6_ans20			= (Nastêpne)
+#L_D6_msg30			= Przy okazji, admira³ chce was widzieæ. Mówi, ¿e ma coœ dotycz¹cego waszej sprawy.
+#L_D6_ans30			= Dlaczego tego wczeœniej nie powiedzia³eœ?!

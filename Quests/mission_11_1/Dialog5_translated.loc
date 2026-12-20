@@ -1,0 +1,19 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D5_msg00			= Mówi³em wam, ¿e to ich nora. Mi³o by³o was poznaæ, kolesie.
+#L_D5_ans00			= (Nastêpne)
+#L_D5_msg10			= Bierzecie to, co nie wasze. Przedmioty, ¿ycia.
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg20			= Tylko badamy. Nie chcemy nikogo ura¿aæ.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= Miejsce naszych przodków. Miejsce smutku. WychodŸcie. To nasze dziedzictwo, nie wasze.
+#L_D5_ans30			= (Nastêpne)
+#L_D5_msg40			= Chwila! Pozwólcie nam zbadaæ wasz naród, wasze wielkie osi¹gniêcia. Moglibyœmy wykorzystaæ tê wiedzê na wspólne dobro.
+#L_D5_ans40			= (Nastêpne)
+#L_D5_msg50			= Nie. Nie zrozumiecie. To za wczesny czas na was. WychodŸcie. Zostaliœcie ostrze¿eni. Nie wracajcie. Albo wasze œwiaty stan¹ siê waszymi grobami. Roznieœcie te s³owa wœród swoich. WychodŸcie...|Pod¹¿aj œcie¿k¹. Zbocznij, a umrzesz.
+#L_D5_ans50			= (Nastêpne)

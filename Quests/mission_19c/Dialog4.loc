@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Tramp
-#L_D4_msg00=I agree with Corsair, these high-tech communication devices provide wonderful recon capabilities.
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=Admiral, what do you think about the confession of our Grey friend?
-#L_D4_ans10=(Dalej)
-#L_D4_msg20=Well, I can say we blew it - I mean the Old and New Empires. It's not about overlooking an organization that have managed to infiltrate our institutions, but about being incapable of protecting trade routes. This is true. It is also true that our inertness cost civilians dear.
-#L_D4_ans20=(Dalej)
-#L_D4_msg30=It may cost even dearer, if we continue to ignore obvious facts and butcher each other.
-#L_D4_ans30=(Dalej)
-#L_D4_msg40=And by facts you mean that bogeyman story, in which InoCo is an evil demon striving to devour the entire humanity?
-#L_D4_ans40=(Dalej)
-#L_D4_msg50=Not InoCo, but SAM. Triada - or rather the alliance of Imu, Kane and Azar - can't be disregarded too. If they join imperial funds with USS manufacturing capacities, they will build a fleet capable of crushing any resistance. And Imu will provide it with crew hired from pirates.
-#L_D4_ans50=(Dalej)
-#L_D4_msg60=Man, aren't you a smooth talker, I'm spellbound. But let's ask people who have a more direct interest in it.
-#L_D4_ans60=(Dalej)
-#L_D4_msg70=Did you bring Triada goons here?!
-#L_D4_ans70=(Dalej)
+#L_D4_msg00=Dok¹d teraz, partnerze?
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10=Nastêpnie
+#L_D4_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20=Nastêpnie
+#L_D4_msg30=Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30=Nastêpnie
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=Nastêpnie
+#L_D4_msg50=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50=Nastêpnie
+#L_D4_msg60=Dobra. Teraz przyjrzyj siê bli¿ej, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych z ocala³ymi korporatowcami w œrodku. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans60=Nastêpnie
+#L_D4_msg70=Niestety, mu uciek³.
+#L_D4_ans70=Nastêpnie

@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D5_msg00=All right, these are junk. What now, boss?
-#L_D5_ans00=To the station. Cleric, are you sure SAM is there?
-#L_D5_msg10=Absolutely. After I stole its ship, the dummy has to hide at server stations.
-#L_D5_ans10=(Dalej)
-#L_D5_msg20=Wait a second! Are there many stations like this?
-#L_D5_ans20=(Dalej)
-#L_D5_msg30=At least more than one. But if we destroy this one, SAM will need time to reactivate its copies and reorganize data streams. It will also lose some data permanently. In the meantime, I'll be able to find other server stations.
-#L_D5_ans30=Then let's do it.
+#L_D5_msg00=Dok¹d teraz, partnerze?
+#L_D5_ans00=Do stacji. Cleric, czy jesteœ pewien, ¿e SAM jest tam?
+#L_D5_msg10=Absolutnie. Po tym, jak ukrad³em mu statek, ten g³¹bek musi siê chowaæ przy stacjach serwerów.
+#L_D5_ans10=Nastêpnie
+#L_D5_msg20=Chwileczkê! Jest du¿o takich stacji?
+#L_D5_ans20=Nastêpnie
+#L_D5_msg30=Przynajmniej wiêcej ni¿ jedna. Ale jeœli zniszczymy tê, SAM bêdzie potrzebowa³ czasu, aby ponownie aktywowaæ swoje kopie i zreorganizowaæ strumienie danych. Stracenie te¿ niektóre dane na zawsze. W tym czasie bêdê móg³ znaleŸæ inne stacje serwerów.
+#L_D5_ans30=Wtedy zróbmy to.

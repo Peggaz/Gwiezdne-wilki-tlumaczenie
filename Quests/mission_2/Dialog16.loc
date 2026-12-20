@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D16_msg00=Calling Copernicus Station. I've delivered your cargo, who's going to pick it up?
-#L_D16_ans00=(Dalej)
-#L_D16_msg10=Oh, great! You're just in time. We'll unload it right away. What's happened to Ray? It's his transport, isn't it?
-#L_D16_ans10=Ray is having health issues and can't work.
-#L_D16_msg20=Oh, it's a pity for sure. Send him our kindest regards. If you need work, do come visit us here.
-#L_D16_ans20=I will. Good luck.
+#L_D16_msg00=Wzywam Stacjê Copernicus. Dostarczy³em ³adunek, kto go odbierze?
+#L_D16_ans00=Nastêpnie
+#L_D16_msg10=O, œwietnie! Przyby³eœ w sam czas. Roz³adunkujemy go od razu. Co sta³o siê z Rayem? To jego transport, prawda?
+#L_D16_ans10=Ray ma problemy ze zdrowiem i nie mo¿e pracowaæ.
+#L_D16_msg20=O, to na pewno szkoda. Przeka¿ mu nasze najlepsze uk³ony. Jeœli potrzebujesz pracy, do nas wpadnij.
+#L_D16_ans20=Zrobiê to. Powodzenia.

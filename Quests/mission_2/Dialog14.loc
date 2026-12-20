@@ -5,12 +5,12 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m2_Recruit
-#L_D14_msg00=Boss, if you said it before, we would've avoided trouble. Malky Donelly is a notorious bastard. He lures pilots into a trap, asking to deliver some cargo, then his gang of pirates rob them blindly or even worse.
-#L_D14_ans00=How could I know? He sounded trustworthy.
-#L_D14_msg10=Oh, he sure can crook an unwary, but greedy trader. Anyway, what's done is done. Now what? Should we escort you to where we met or sign a new contract?
-#L_D14_ans10=I think we should prolong our cooperation. You did help me a greal deal. Here's another 1,000 credits.
-#L_D14_ans11=No thanks, considering the sum, it'll be easier for me to pay pirates off.
-#L_D14_msg20=Great! Tell us where to go, boss.
-#L_D14_ans20=Copernicus Scientific Station, and fast.
-#L_D14_msg30=Then we should use a portal. Chances are there are pirates lurking around, but that's our problem.
-#L_D14_ans30=(Dalej)
+#L_D14_msg00=Szefie, gdybyœ to wczeœniej powiedzia³, uniknêlibyœmy k³opotów. Malky Donelly to znany ³ajdak. Z³apuje pilotów w pu³apkê, prosz¹c o dostarczenie jakiegoœ ³adunku, a potem jego banda piratów okrada ich do suchego lub nawet gorzej.
+#L_D14_ans00=Sk¹d mia³em wiedzieæ? Brzmia³ zaufanie.
+#L_D14_msg10=O, na pewno potrafi oszukaæ nieostro¿nego, ale chciwego handlarza. W ka¿dym razie, co siê sta³o, siê sta³o. Teraz co? Czy mamy ciê eskortowaæ tam, gdzie siê spotkaliœmy, czy podpisaæ now¹ umowê?
+#L_D14_ans10=Myœlê, ¿e powinniœmy przed³u¿yæ nasz¹ wspó³pracê. Pomog³eœ mi bardzo. Oto kolejne 1000 kredytów.
+#L_D14_ans11=Nie dziêkujê, bior¹c pod uwagê sumê, ³atwiej bêdzie mi wykupiæ siê od piratów.
+#L_D14_msg20=Œwietnie! Powiedz, dok¹d mamy jechaæ, szefie.
+#L_D14_ans20=(Nastêpne)
+#L_D14_msg30=Wtedy powinniœmy u¿yæ portala. Prawdopodobnie grasuj¹ tam piraci, ale to nasz problem.
+#L_D14_ans30=Nastêpnie

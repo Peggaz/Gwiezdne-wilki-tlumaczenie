@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D2_msg00=No afternoon nap for us, it seems.
-#L_D2_ans00=(Dalej)
-#L_D2_msg10=I've located a source of hyperspace emission. Come on!
-#L_D2_ans10=(Dalej)
-#L_D2_msg20=So now we have to protect this insolent bastard? Sheesh...
-#L_D2_ans20=We'll get no artifacts without him, so keep your eyes open. Greyhair is right, there will be no afternoon nap for us.
-#L_D2_msg30=Greyhair is often right, but seldom heard...
-#L_D2_ans30=(Dalej)
+#L_D2_msg00=Nie po po³udniowej siestrze dla nas, jak siê wydaje.
+#L_D2_ans00=Nastêpnie
+#L_D2_msg10=Znalez³em Ÿród³o emisji hiperrzeczywistej. Pojaw siê!
+#L_D2_ans10=Nastêpnie
+#L_D2_msg20=Teraz musimy chroniæ tego nieumiarkowanego szmatla? Ejch...
+#L_D2_ans20=Bêdziemy nie dostaæ ¿adnych artefaktów bez niego, wiêc trzymaj oczy otwarte. Sier¿ jest w prawo, dla nas nie bêdzie po³udniowej sieste.
+#L_D2_msg30=Srebrne w³osy s¹ czêsto s³uszne, ale rzadko s³yszane...
+#L_D2_ans30=Nastêpnie

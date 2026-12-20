@@ -8,31 +8,31 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_8d_1_01a=Meet with Òèòî.
-#L_Quest_8d_1_01b=Alex asked me to meet with his debtor Tito who resides at the Brennan's Triumph Station in Shula.
-#L_Quest_8d_1_02a=Deliver the cargo.
-#L_Quest_8d_1_02b=You must deliver the cargo to the Miner's Paradise Station in Debris 1.
-#L_Quest_8d_1_03a=Find the station.
-#L_Quest_8d_1_03b=The exact coordinates of the Miner's Paradise Station are unknown, but it should be located near one of the spots marked on the map.
-#L_Quest_8d_1_04a=Deliver the cargo to Debris 3.
-#L_Quest_8d_1_04b=You must deliver the cargo to Triada's mining station in Debris 3.
+#L_Quest_8d_1_01a			= Meet with Òèòî.
+#L_Quest_8d_1_01b			= Alex poprosi³ mnie, abym spotka³ siê z jego d³u¿nikiem Tito, który mieszka na Stacji Brennan's Triumph w Shula.
+#L_Quest_8d_1_02a			= Dostarcz ³adunek.
+#L_Quest_8d_1_02b			= You must deliver the cargo to the Miner's Paradise Station in Debris 1.
+#L_Quest_8d_1_03a			= Find the station.
+#L_Quest_8d_1_03b			= The exact coordinates of the Miner's Paradise Station are unknown, but it should be located near one of the spots marked on the map.
+#L_Quest_8d_1_04a			= Dostarcz ³adunek to Debris 3.
+#L_Quest_8d_1_04b			= Musisz dostarczyæ ³adunek do stacji górniczej Triady w Debris 3.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Hero_01=What the... I knew we'd have trouble, it was all too smooth. Where should we look for this station?
-#L_Sedoy_01=We'll have to check asteroid clusters.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_Lastochka_01=Leave your paltry dole to yourself, loser!
-#L_Sedoy_02=Now we're on Triada's black list. Which means we're on pirates' black list too. Boss, you're full of surprises.
-#L_Hero_02=It's life that is full of surprises. I can just add in a few. Anyway, let's find those miners.
-#L_Lastochka_02=Right! And charge them a triple pay! As compensation.
-#L_Hero_03=Another fit of greed?
-#L_Lastochka_03=Not greed, but healthy appetatite for revenue! I have a right after all.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_Lastochka_02			= Wiêc, ruszamy?
+#L_Hero_03			= O, ju¿.
+#L_Lastochka_03			= Partnerze, czy straci³eœ rozum?! Do licha, 100 tysiêcy w b³oto!
 
-#L_tri_01=Stupid life - stupid death. Fortunately, your logic was flawless. Now let's finish this.
+#L_tri_01			= G³upie ¿ycie - g³upia œmieræ. Na szczêœcie twoja logika by³a bezb³êdna. Teraz skoñczmy to.
 
-#L_Hero_04=Now let's head for Charon and don't stop anywhere.
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
 
-#L_min_01=What are you doing?!
-#L_tri_02=That was stupid.
+#L_min_01			= What are you doing?!
+#L_tri_02			= That was stupid.

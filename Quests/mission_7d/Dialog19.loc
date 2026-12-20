@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;VksAce
-#L_D19_msg00=Attention, pirate ships, stop your engines and prepare to surrender!
-#L_D19_ans00=(Dalej)
-#L_D19_msg10=Uh-oh.
-#L_D19_ans10=Hey, we're not pirates! We're escorting a transport convoy, it's right behind us.
-#L_D19_msg20=Yeah, sure. Fire at the pirates!
-#L_D19_ans20=(Dalej)
+#L_D19_msg00=SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_D19_ans00=Nastêpnie
+#L_D19_msg10=W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_D19_ans10=Nastêpnie
+#L_D19_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D19_ans20=Nastêpnie

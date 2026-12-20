@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D6_msg00=So, partner, tell me I was great at wringing cash from that tincan.
-#L_D6_ans00=I take off my hat to you.
-#L_D6_msg10=You don't have one. Not even a neck guard. Anyway, let's visit InoCo stores. Jana you tag along.
-#L_D6_ans10=I thought letting people into the team was to be decided collectively.
-#L_D6_msg20=So do that. And I've already promoted Jana to a team member. Guys, you're great and whatnot, I sure value your friendship. But I'm fed up with bull session. I just want to yak with another girl, and Jana has no choice anyway. You're not going back to the corporation, are you?
-#L_D6_ans20=(Dalej)
-#L_D6_msg30=To be blasted along with another station? No thanks! I'm with you, if you don't mind.
-#L_D6_ans30=(Dalej)
-#L_D6_msg40=Who minds? They mind? They sure don't, so don't worry. Let me send you a secure channel frequency, so we can chat, not having to deal with praised men's logic.
-#L_D6_ans40=(Dalej)
-#L_D6_msg50=Have you heard that, boss?
-#L_D6_ans50=I sure have and I'm shocked. Well, Greyhair, it seems we have no choice but to accept the inevitable. I hope Jana isn't a twaddler like Ternie.
-#L_D6_msg60=Hey, I heard that!
-#L_D6_ans60=Yeah, yeah, I'm shutting up. Jana, welcome to the team.
+#L_D6_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00=(Nastêpne)
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=(Nastêpne)
+#L_D6_msg20=Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20=Nastêpnie
+#L_D6_msg30=To za³o¿enie jest b³êdne. Ca³a moja architektura oprogramowania opiera siê na zasadach eliminuj¹cych jak¹kolwiek szkodê dla ludzkoœci. Próba zmiany tego imperatywu spowoduje moj¹ œmieræ. Zosta³am stworzona tylko jako narzêdzie do efektywnego zarz¹dzania zasobami, ludŸmi w³¹cznie. Wed³ug mojej analizy, interwencja w umys³ jednostki i narzucenie pewnego modelu zachowania tylko zmniejsza jej efektywnoœæ.
+#L_D6_ans30=Nastêpnie
+#L_D6_msg40=Gdybyœmy wiedzieli!
+#L_D6_ans40=Nastêpnie
+#L_D6_msg50=Potencjalne korzyœci z technologii neurochipu s¹ niemo¿liwe do dok³adnego oszacowania. Technologia rozpoczyna now¹ erê w kontrolowaniu baz danych, maszyn i danych. Ale zysk z wykorzystania interfejsów nerwowych w przemyœle przez jeden rok mo¿e pokryæ ca³kowity dochód wszystkich zamieszkanych systemów na dziesiêæ lat.
+#L_D6_ans50=(Nastêpne)
+#L_D6_msg60=Przeklêty, jeœli uwierzê choæby s³owu z tego!
+#L_D6_ans60=(Nastêpne)

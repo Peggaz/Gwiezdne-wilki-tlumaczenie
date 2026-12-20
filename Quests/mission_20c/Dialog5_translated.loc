@@ -1,0 +1,11 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Uel
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= (Nastêpne)

@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D16_msg00=Partner, are you out of your mind? Why the hell did you start firing?!
-#L_D16_ans00=Calm down. They were luring us into a trap, haven't you noticed?
-#L_D16_msg10=Well... You may be right, but how are we going to find the stash now?
-#L_D16_ans10=Are you sure they were leading us to it?
-#L_D16_msg20=No, I'm not. We are truly in a scrape. Should we leave?
-#L_D16_ans20=Leave now? No way, that Quarter of yours owes me one. Let's get back to the station and put muscle on the old bastard. He might know something.
-#L_D16_msg30=Partner, I love adventuring, but there's a whole gang of pirates!
-#L_D16_ans30=Count again, Ternie. The station was guarded by only one team plus Squinty's men. Your Quarter seems to be a greedy bastard who saves on everything, including security. So let's pick up the trophies and pay him a return visit.
+#L_D16_msg00=Partnerze, czy zwariowa³eœ? Do cholery, dlaczego zacz¹³eœ strzelaæ?!
+#L_D16_ans00=Muszê skontaktowaæ siê z przedstawicielem Triady.
+#L_D16_msg10=Proszê chwileczkê.
+#L_D16_ans10=(Nastêpne)
+#L_D16_msg20=Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D16_ans20=Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D16_msg30=Partnerze, kocham przygody, ale jest tu ca³y gang piratów!
+#L_D16_ans30=Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.

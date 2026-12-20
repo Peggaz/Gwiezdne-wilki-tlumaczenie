@@ -1,0 +1,13 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D12_msg00			= Dok¹d teraz, partnerze?
+#L_D12_ans00			= (Nastêpne)
+#L_D12_msg10			= Hej, czekaliœmy na spotkanie z tob¹.
+#L_D12_ans10			= Jestem tu w sprawie cesarskiej, mój klient jest bardzo wp³ywowy. Dotknij mnie, a bêdziesz w k³opotach!
+#L_D12_msg20			= O tak, Malky jest na pewno wp³ywowy. Zw³aszcza gdy chodzi o g³upki. S³uchaj, handlarzu, œpimy. Myœlimy, ¿e twoja skóra kosztuje 5 tysiêcy, wiêc albo wy³ó¿ je, albo siê módl.
+#L_D12_ans20			= (Nastêpne)

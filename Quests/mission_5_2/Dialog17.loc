@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D17_msg00=Partner, are you out of your mind? Why the hell did you start firing?!
-#L_D17_ans00=Calm down. They were luring us into a trap, haven't you noticed?
-#L_D17_msg10=Now, mister trader, I would like to know what's really going on here. And why haven't we been informed on the operation plan?
-#L_D17_ans10=There was no plan. We acted under the circumstances.
-#L_D17_msg20=I'm sure this is not the end of it. I'm not risking my people, so our contract has been executed. Over and out.
-#L_D17_ans20=Hey, wait, I have another small mission to offer you. I'll pay!
-#L_D17_msg30=We are truly in a scrape. Should we leave?
-#L_D17_ans30=Leave now? No way, that Quarter of yours owes me one. Let's get back to the station and put muscle on the old bastard. He might know something.
-#L_D17_msg40=Partner, I love adventuring, but there's a whole gang of pirates!
-#L_D17_ans40=Count again, Ternie. The station was guarded by only one team plus Squinty's men. Your Quarter seems to be a greedy bastard who saves on everything, including security. So let's pick up the trophies and pay him a return visit.
+#L_D17_msg00=Partnerze, czy zwariowa³eœ? Do cholery, dlaczego zacz¹³eœ strzelaæ?!
+#L_D17_ans00=O, nic cennego, panie oficerze. Tylko artyku³y piœmiennicze i inne biurowe œmieci. Mam to dostarczyæ na stacjê Taihon.
+#L_D17_msg10=No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10=(Nastêpne)
+#L_D17_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20=Hej, poczekaj, mam kolejn¹ ma³¹ misjê do zaoferowania. Zap³acê!
+#L_D17_msg30=Do licha, zastanów siê nad moimi s³owami na chwilê! Twoi klienci to lokalny klan bandytów gotowy zacz¹æ produkowaæ ciê¿k¹ broñ. Aby sprzedaæ j¹ piratom! Kogo wed³ug ciebie zaatakuj¹ Ð¿ÐµÑ€Ð²Ñ‹Ð¼Ð¸? Handlarzy!
+#L_D17_ans30=(Nastêpne)
+#L_D17_msg40=Partnerze, kocham przygody, ale jest tu ca³y gang piratów!
+#L_D17_ans40=(Nastêpne)

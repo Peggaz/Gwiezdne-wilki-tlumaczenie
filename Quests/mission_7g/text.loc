@@ -8,58 +8,58 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_7g_a=Reach the XB-17 system.
-#L_Quest_7g_b=The fighter prototype stolen from the MSF is located in the XB-17 system. But don't underestimate the mercenaries who stole the ship.
-#L_Quest_7g_01a=Reach the vessel parking space.
-#L_Quest_7g_01b=You have honestly paid for the ship. Now you have to visit the parking space and exchange your old mothership with the new one.
-#L_Quest_7g_02a=Leave the system.
-#L_Quest_7g_02b=Now you have a new mothership and no more business in this system. You can leave it and pursue other goals.
-#L_Quest_7g_03a=Reach the vessel parking space.
-#L_Quest_7g_03b=You won't get the ship peacefully now. Try to reach the parking space as quickly as possible and seize it.
-#L_Quest_7g_04a=Find the ship.
-#L_Quest_7g_04b=They had time to hide the ship, but had no time to take it far away from the parking space. Try to find its location.
-#L_Quest_7g_05a=Get rid of the guards.
-#L_Quest_7g_05b=Get rid of the ship guards as quickly as possible by either eliminating them or luring them away from the ship.
-#L_Quest_7g_06a=Approach Astarte.
-#L_Quest_7g_06b=Your old mothership is too far from the new ship. Take it closer to be able to move the equipment.
-#L_Quest_7g_07a=Leave the system.
-#L_Quest_7g_07b=You have successfully captured Astarte. You can leave the system and pursue other goals now.
+#L_Quest_7g_a			= Dotrzyj do systemu XB-17.
+#L_Quest_7g_b			= The fighter prototype stolen from the MSF is located in the XB-17 system. But don't underestimate the mercenaries who stole the ship.
+#L_Quest_7g_01a			= Dotrzyj do miejsca postoju statków.
+#L_Quest_7g_01b			= You have honestly paid for the ship. Now you have to visit the parking space and exchange your old mothership with the new one.
+#L_Quest_7g_02a			= Opuœæ system.
+#L_Quest_7g_02b			= Now you have a new mothership and no more business in this system. You can leave it and pursue other goals.
+#L_Quest_7g_03a			= Dotrzyj do miejsca postoju statków.
+#L_Quest_7g_03b			= You won't get the ship peacefully now. Try to reach the parking space as quickly as possible and seize it.
+#L_Quest_7g_04a			= Find the ship.
+#L_Quest_7g_04b			= They had time to hide the ship, but had no time to take it far away from the parking space. Try to find its location.
+#L_Quest_7g_05a			= Get rid of the guards.
+#L_Quest_7g_05b			= Get rid of the ship guards as quickly as possible by either eliminating them or luring them away from the ship.
+#L_Quest_7g_06a			= Approach Astarte.
+#L_Quest_7g_06b			= Your old mothership is too far from the new ship. Take it closer to be able to move the equipment.
+#L_Quest_7g_07a			= Opuœæ system.
+#L_Quest_7g_07b			= You have successfully captured Astarte. You can leave the system and pursue other goals now.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_merc_01=This is Team Gamma, we're in trouble. Withdraw the birdie!
-#L_merc_02=Affirmative.
-#L_Lastochka_01=Dammit, they had time to hide the base.
+#L_merc_01			= This is Zespó³ Gamma, we're in trouble. Withdraw the birdie!
+#L_merc_02			= Hej, uspokój siê, kolego, tylko oferowaliœmy nasze us³ugi.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
 
-#L_Lastochka_02=Wait a second, I detected the base's reply. I'll mark it on the map.
+#L_Lastochka_02			= Wiêc, ruszamy?
 
-#L_Hero_01=They got away...
-#L_Sedoy_01=Not too far. Boss, don't forget that a base has acceleration of a metal chunk. We should search around.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_merc_03=General alert, we have visitors!
+#L_merc_03			= Szefu, jesteœmy za Tob¹, wszystko w porz¹dku.
 
-#L_Lastochka_03=Partner, they damaged our old tub!
-#L_Lastochka_04=Partner, they found and damaged our old tub!
-#L_Hero_02=Status?
-#L_Lastochka_05=The reactor is critical! The cooling system won't last long!
-#L_Hero_03=Then let's deal with our friends quickly!
-#L_Hero_04=Then let's deal with our friends quickly! Command the autopilot to take the base here!
+#L_Lastochka_03			= Partnerze, czy straci³eœ rozum?! Do licha, 100 tysiêcy w b³oto!
+#L_Lastochka_04			= Jakaœ to by³a walka! Co dalej, partnerze?
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_Lastochka_05			= Jest portal intrasystemowy, sugerujê go u¿yæ. W przeciwnym razie bêdzie to d³ugi lot.
+#L_Hero_03			= O, ju¿.
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
 
-#L_Lastochka_06=Partner, we need to get our possessions from the old base. I'm afraid its reactor won't last long.
-#L_Sedoy_02=Yeah, yeah, I'm on the transporter already! Got it! Watch out, it's going to explode!
-#L_Lastochka_07=Good bye, old friend... We lived through a lot together...
+#L_Lastochka_06			= Ojej, ledwo uciekliœmy. Co teraz, partnerze?
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
+#L_Lastochka_07			= Tak typowe dla korporatorów. Najpierw prosz¹ Ciê, abyœ coœ dla nich zdoby³, a potem robisz ca³¹ brudn¹ robotê. Gdzie powinniœmy szukaæ?
 
-#L_Hero_05=We shouldn't hang around here.
-#L_Lastochka_08=That's it, we're good to go. But let's visit a maintenance station along the way. Perhaps, they will hot the base engine up a bit.
+#L_Hero_05			= Dlaczego nie pomog³eœ, gdy grozili mi? Myœla³em, ¿e pracujemy razem.
+#L_Lastochka_08			= Partnerze, widzê coœ. Tak, to na pewno stacja piratów. Czy wezwaæ posi³ki?
 
-#L_merc_04=All right, take the base.
-#L_Lastochka_09=Not so fast. We gave you the money and the ship. But our possessions are not a part of the deal.
+#L_merc_04			= To by³o fajne, szefu! Co dalej?
+#L_Lastochka_09			= Niestety, zdarza siê to doœæ czêsto ostatnio. Zazwyczaj z³omiarze trzymaj¹ siê w tle, ale jeœli strzeg¹ obszaru bogatego w wraki, mog¹ staæ siê agresywni. S¹ szybcy w staniu siê nieprzyjemni, poza tym czasem znajduj¹ naprawdê dobry sprzêt wojskowy.
 
-#L_Sedoy_03=One hell of a vessel, boss. But it requires much efforts.
-#L_Hero_06=We'll sort it out. Ternie, how's the loading going?
-#L_Lastochka_10=Done.
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Hero_06			= Uwa¿aæ! Za tob¹!
+#L_Lastochka_10			= Przekleñstwa! Partnerze, czy drzemiesz tam czy co?!
 
-#L_merc_05=Hey, decided to play a game?! So let's play then!
+#L_merc_05			= Jak mówisz. Przykryjemy Ciê.
 
-#L_Lastochka_11=What idiot laid his hands on the guns? Or you thought I'd live with you in a tent on an asteroid, cook and wash your clothes till the end of me?
+#L_Lastochka_11			= Czy jesteœ zwariowany?! Wychodzimy, œci¹gaj¹ si³y!

@@ -1,0 +1,13 @@
+;*****************************
+;Dialog28.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D28_msg00			= Doskona³y, obywatelu. Twój ³adunek zosta³ przyjêty zgodnie z inwentarzem. Dziêkujemy za wspó³pracê. Pomoc si³om prawa i porz¹dku zas³u¿y³a ciê na nagrodê w wysokoœci 1250 kredytów.
+#L_D28_ans00			= Cieszê siê, ¿e mog³em pomóc, ale wasi ludzie powinni byæ bardziej grzeczni wobec cywili.
+#L_D28_msg10			= O naprawdê? What should we have done then?
+#L_D28_ans10			= Nastêpnie
+#L_D28_msg20			= Ka¿dy ma problemy z piratami. Ale to nie oznacza, ¿e ca³y Wszechœwiat musi na ciebie czekaæ. W ka¿dym razie, teraz bêdziemy musieli siêgn¹æ po paragraf karny. Twoja nagroda to 15000 kredytów. Szkoda, ¿e Ray nie móg³ tu przyjechaæ. On jest naprawdê punktualny. Koñczê ³¹cznoœæ.
+#L_D28_ans20			= (Nastêpne)

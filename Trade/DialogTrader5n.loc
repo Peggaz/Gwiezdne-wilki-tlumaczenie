@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-#L_DT5n_msg00=Czeœæ!
-#L_DT5n_ans00=Czeœæ! Czy mo¿esz mi powiedzieæ coœ ciekawego?
-#L_DT5n_msg10=Ale oczywiœcie! Zaledwie 5000 kredytów i twoje problemy z wrogami s¹ rozwi¹zane!
-#L_DT5n_ans10=No dalej, powiedz mi.
-#L_DT5n_msg20=Nie s³yszysz mnie? 5000 kredytów! Jeœli nie masz takiej sumy, dlaczego nie powiedzia³eœ od razu. Narazie!
-#L_DT5n_ans20=(Dalej)
+#L_DT5n_msg00			= Czeœæ!
+#L_DT5n_ans00			= Czeœæ! Czy mo¿esz mi powiedzieæ coœ ciekawego?
+#L_DT5n_msg10			= Ale oczywiœcie! Zaledwie 5000 kredytów i twoje problemy z wrogami s¹ rozwi¹zane!
+#L_DT5n_ans10			= No dalej, powiedz mi.
+#L_DT5n_msg20			= Nie s³yszysz mnie? 5000 kredytów! Jeœli nie masz takiej sumy, dlaczego nie powiedzia³eœ od razu. Narazie!
+#L_DT5n_ans20			= Nastêpnie
 

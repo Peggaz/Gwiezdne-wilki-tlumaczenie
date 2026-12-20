@@ -1,0 +1,12 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D8_msg00			= Partnerze, grube czaszki nie pozwol¹ nam po prostu odejœæ. Uciekajmy!
+#L_D8_ans00			= Dok¹d?
+#L_D8_msg10			= Do samego piek³a lub coœ takiego, tylko z dala od systemow imperium.
+#L_D8_ans10			= Spróbujmy siê dowiedzieæ, co Triada wie o moim konwoju. Pojedziemy do Candeli.
+#L_D8_ans11			= Siwy, wspomnia³eœ o Rynku Najemnikow w Cassily. Pojedziemy tam. Mo¿na te¿ coœ znaleŸæ something out about those fighter remains we've found.

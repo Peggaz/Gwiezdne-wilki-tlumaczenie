@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Cleric
-#L_D3_msg00=Hey, can anyone here me? Two news: the bad and the worst. The bad is that I've located the source of attack on our networks. SAM joined forces with three dummies nearby. Together they are changing tactics so fast that the station server can't keep up.
-#L_D3_ans00=(Dalej)
-#L_D3_msg10=What's the worst news then?
-#L_D3_ans10=(Dalej)
-#L_D3_msg20=That that quadruplet is surrounded by a throng of Berserks, so hindering them will be hard! But it's still necessary!
-#L_D3_ans20=(Dalej)
-#L_D3_msg30=Aren't there any other ways to start up the buoy?
-#L_D3_ans30=(Dalej)
-#L_D3_msg40=Wait, there is! The built-in defense trigger. Shooting the buoy will activate it automatically.
-#L_D3_ans40=Shooting the buoy will smash it to smithereens.
-#L_D3_msg50=Then do it gently.
-#L_D3_ans50=(Dalej)
-#L_D3_msg60=Do what you want, but hurry up! Berserks are heading for the station! All together now!
-#L_D3_ans60=(Dalej)
+#L_D3_msg00=Dok¹d teraz, partnerze?
+#L_D3_ans00=Nastêpnie
+#L_D3_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10=Nastêpnie
+#L_D3_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20=Nastêpnie
+#L_D3_msg30=Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30=Nastêpnie
+#L_D3_msg40=Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40=Nastêpnie
+#L_D3_msg50=Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50=Nastêpnie
+#L_D3_msg60=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60=Nastêpnie

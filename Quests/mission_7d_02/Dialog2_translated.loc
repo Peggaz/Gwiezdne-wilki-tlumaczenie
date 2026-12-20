@@ -1,0 +1,17 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D2_msg00			= Partnerze, dosta³em wiadomoœæ od twojego przyjaciela.
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= S³uchaj, jeœli nie potrzebujesz tej pracy, mo¿esz po prostu mi powiedzieæ. Ale uciekanie w ten sposób, maj¹c nadziejê, ¿e nie zostaniesz zauwa¿ony... To niepowa¿ne. Ale wzi¹³em podpowiedŸ, dziêkujê. Dam sobie radê sam. Do widzenia.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Wygl¹da na to, ¿e sp³ukaliœmy kontrakt w kanale. Przepraszam za to, szefu.
+#L_D2_ans20			= No có¿, to nie pierwsze i nie ostatnie. Ruszajmy dalej.
+#L_D2_msg30			= Dok¹d, partnerze?
+#L_D2_ans30			= By³oby mi³o uzyskaæ jakieœ informacje od MSF. Dlaczego w ogole zaatakowali system Triady? We're going to New Jerusalem 2.
+#L_D2_ans31			= Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.
+#L_D2_ans32			= Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.

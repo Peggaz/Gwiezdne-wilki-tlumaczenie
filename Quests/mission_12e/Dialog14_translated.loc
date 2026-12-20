@@ -1,0 +1,11 @@
+;*****************************
+;Dialog14.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D14_msg00			= Zdarzy³y siê nieprzewidziane okolicznoœci. Korporaci nie mogli mi zapewniæ eskorty. Wszystkie ich statki wojskowe zosta³y przypisane do jakiegoœ grubego ryba, który wyp³yn¹³ ze stacji.
+#L_D14_ans00			= (Nastêpne)
+#L_D14_msg10			= Jaki grubý ryba? Jaki jest jego cel? Ile statków jest w eskodarze? Odpowiedz szybko!
+#L_D14_ans10			= Daj spokój, nie wiem! Widzia³em jakieœ dziesiêæ myœliwców albo tak, i coœ du¿ego, wyp³ywaj¹cego. Korporaci nie chcieli mi wyjaœniæ wszystkiego.

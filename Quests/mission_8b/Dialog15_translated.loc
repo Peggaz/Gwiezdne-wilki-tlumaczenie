@@ -1,0 +1,27 @@
+;*****************************
+;Dialog15.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m7b_8b_Roem
+#L_D15_msg00			= Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00			= Cieszê siê, ¿e to s³yszê. To, co s³ysza³em dzisiaj, to g³ównie groŸby.
+#L_D15_msg10			= Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10			= Hmm, pomyœlê...
+#L_D15_ans11			= Well, it's ok as long as you pay. What's the object?
+#L_D15_msg20			= Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20			= Rozumiem twoje zdanie, ale wci¹¿ muszê odmówiæ.
+#L_D15_msg21			= Actually we don't know it ourselves. The satellite has just detected it. Wait, here are the coordinates. We're waiting for intel. Good luck.
+#L_D15_ans21			= (Nastêpne)
+#L_D15_msg31			= Cieszê siê, ¿e dojdziemy do porozumienia. Teraz spiesz siê, ka¿da minuta siê liczy.
+#L_D15_ans31			= Nastêpnie
+#L_D15_msg41			= Oh, partner, are you going to grow wiser? Look at the map. To get to the spot, we'll have to go a crazy way round patrols. Or fight every one of them.
+#L_D15_ans41			= (Nastêpne)
+#L_D15_msg51			= I vote for a fight. At least, they won't stab us in the back, if we're detected.
+#L_D15_ans51			= Nastêpnie
+#L_D15_ans52			= I vote for fighting too.
+#L_D15_msg61			= Pozwól, ¿e wyznaczê kurs. Gotowe!
+#L_D15_ans61			= (Nastêpne)
+#L_D15_msg62			= Then let's rush in headlong like space cowboys, which we are.
+#L_D15_ans62			= (Nastêpne)

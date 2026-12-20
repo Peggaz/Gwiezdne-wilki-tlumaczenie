@@ -1,0 +1,11 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?

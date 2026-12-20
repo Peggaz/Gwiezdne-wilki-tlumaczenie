@@ -1,0 +1,34 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Viper
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= (Nastêpne)
+#L_D3_msg60			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60			= (Nastêpne)
+#L_D3_msg70			= Dobra. Teraz s³uchaj uwa¿nie, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych, w których ocala³y korporatowiec. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D3_ans70			= (Nastêpne)
+#L_D3_msg80			= Szkoda, ¿e nie chcecie zrozumieæ kluczowej zasady tworzenia konwoju - wzajemnego wsparcia. Obawiam siê, ¿e ju¿ nie jesteœcie tu mile widziani. I co teraz, panie oficerze?
+#L_D3_ans80			= (Nastêpne)
+#L_D3_msg90			= Jesteœmy zbyt daleko od najbli¿szych stacji patrolowych i dalekiej ³¹cznoœæ jest zag³uszona. Co oznacza, ¿e nie wiemy, kiedy nadejd¹ posi³ki. Ale nie mo¿emy siê te¿ wycofaæ, wiêc zostaje tylko jedno: zaatakowaæ tym, co mamy.|A ty nie wtr¹caj siê.
+#L_D3_ans90			= (Nastêpne)
+#L_D3_msg100			= Nie mogê k³amaæ. To jest przeciwko moim imperatywom.
+#L_D3_ans100			= (Nastêpne)
+#L_D3_msg110			= Nie bêdzie ¿o³nierzy, przysiêgam! Dziêkujê, przyjacielu, by³eœ bardzo pomocny! Gdy nasi rodziny bêd¹ bezpieczne, ³atwiej bêdzie nam walczyæ. Daj mi tylko trochê czasu, by przygotowaæ ludzi do ewakuacji.
+#L_D3_ans110			= Nastêpnie
+#L_D3_ans111			= Nastêpnie
+#L_D3_msg121			= Wiêc wy, ³ajdacy, te¿ siê odwróciliœcie przeciwko mnie, eh? S³u¿y mnie praw¹, przypuszczam... W³aœnie podpisaliœcie sobie wyrok œmierci!
+#L_D3_ans121			= (Nastêpne)

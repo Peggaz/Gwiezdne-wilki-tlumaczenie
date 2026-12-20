@@ -1,0 +1,19 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Gdybym mia³ armiê najemców. Poka¿ê im!
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= Poka¿ im co? Twój pusty czaszkê? Partnerze, jak mog³eœ uwierzyæ w tego gadu³ê?
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg30			= Hej, to by³o nie na miejscu.
+#L_D4_ans30			= Przerwa. Sugerujê, ¿ebyœcie wszyscy milczeli, zanim powieszcie za du¿o.
+#L_D4_msg40			= Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40			= (Nastêpne)
+#L_D4_msg50			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50			= (Nastêpne)

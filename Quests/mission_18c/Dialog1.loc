@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Corsair
-#L_D1_msg00=Alexandra! You persuaded the admiral to hear us out!
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=I can't say I have a lot of choices to turn down the invitation.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Approach the station, admiral. I'll try to explain.
-#L_D1_ans20=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie

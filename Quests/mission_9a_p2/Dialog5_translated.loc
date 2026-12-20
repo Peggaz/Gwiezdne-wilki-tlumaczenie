@@ -1,0 +1,10 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_ans01			= To ten. Wróæmy do Muscovy i poczekamy po tamtej stronie portalu.

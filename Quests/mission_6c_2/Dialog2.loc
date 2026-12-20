@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;USSOperative
-#L_D2_msg00=On behalf of our corporation allow me to thank you for effective cargo protection. I hope your flight was untroubled.
-#L_D2_ans00=I wouldn't say so. Your own agent tried to steal the cargo.
-#L_D2_msg10=Do you have him?
-#L_D2_ans10=Unfortunately, he managed to escape.
-#L_D2_msg20=That's quite a pity. Our security service would like to ask him a few questions. But we're glad you've protected the cargo. Here are the 100,000 credits, as we've agreed. Now please excuse me, I have other business to attend to. Thanks again, over and out.
-#L_D2_ans20=(Dalej)
+#L_D2_msg00=W imieniu naszej korporacji pozwolê sobie podziêkowaæ Wam za skuteczn¹ ochronê ³adunku. Mam nadziejê, ¿e Wasz lot by³ spokojny.
+#L_D2_ans00=Nie powiedzia³bym tak. Wasz w³asny agent próbowa³ ukraœæ ³adunek.
+#L_D2_msg10=Nie zrozumia³eœ? Ka¿ê ci pod¹¿aæ za nami. Nie martw siê, bêdziesz bezpieczny, jeœli zrobisz to, co mówimy. Mo¿esz nawet dostaæ nagrodê.
+#L_D2_ans10=Niestety, mu uciek³.
+#L_D2_msg20=To ca³kiem szkoda. Nasza s³u¿ba bezpieczeñstwa chcia³aby zadaæ mu kilka pytañ. Ale cieszymy siê, ¿e ochroniliœcie ³adunek. Oto 100 000 kredytów, jak siê umawialiœmy. Teraz proszê mnie wymówiæ, mam inne interesy do za³attwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D2_ans20=Nastêpnie

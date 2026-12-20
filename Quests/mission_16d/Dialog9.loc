@@ -5,21 +5,21 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Cleric
-#L_D9_msg00=Damn, we lost it!
-#L_D9_ans00=(Dalej)
-#L_D9_msg10=What was that?
-#L_D9_ans10=(Dalej)
-#L_D9_msg20=A powerful data impulse - SAM escaped. Too bad, but... Now we'll be able to track it. Hmm, let me connect to the portal network... All right, what do we have here? Oh really, I say... I have good news and bad news. Let me start with the former: it seems SAM only had one backup to which it uploaded everything. Now the bad news is that it's located in Zebos.
-#L_D9_ans20=(Dalej)
-#L_D9_msg30=At Triada's? That's interesting. By the way, you were really quick with tracing it and whatnot. Nice work.
-#L_D9_ans30=(Dalej)
-#L_D9_msg40=Hah, piece of cake. Even a lamer would do it just like that. Portals are still sending reports on passing data streams. So I only had to poll a few gates and voila. What should we do next?
-#L_D9_ans40=(Dalej)
-#L_D9_msg50=We must destroy SAM. But we can't do this unaided. I'm afraid our grey brotherhood will have to step out of shadows, because we'll need all the help we can get. Damn, I hate explanations. As my friend Watchmaker says, "Oh woe ".
-#L_D9_ans50=What help are you talking about?
-#L_D9_msg60=I'm talking about the New Empire and other fine parties, which are gathering in Eridan. You will laugh, but if our agents have got it right, our future allies are now discussing ways to blow up the FTU headquarters.
-#L_D9_ans60=(Dalej)
-#L_D9_msg70=You're definitely cracked. They will start firing as soon as they see us in Eridan!
-#L_D9_ans70=(Dalej)
-#L_D9_msg80=Who said we'll be there alone? Start up the hyper engine, Cleric, we're leaving.
-#L_D9_ans80=(Dalej)
+#L_D9_msg00=Do diab³a, straciliœmy to!
+#L_D9_ans00=Nastêpnie
+#L_D9_msg10=Co to by³o?
+#L_D9_ans10=Nastêpnie
+#L_D9_msg20=Potê¿ny impuls danych - SAM uciek³. Szkoda, ale... Teraz bêdziemy mogli go namierzyæ. Hmm, niech mnie pod³¹czy do sieci portali... Dobra, co tu mamy? O naprawdê, mówiê... Mam dobre i z³e wiadomoœci. Niech zacznê od tych pierwszych: wygl¹da na to, ¿e SAM mia³ tylko jedn¹ kopiê zapasow¹, na któr¹ wgra³ wszystko. Teraz z³e wiadomoœci: znajduje siê ona w Zebos.
+#L_D9_ans20=Nastêpnie
+#L_D9_msg30=U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D9_ans30=Nastêpnie
+#L_D9_msg40=Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D9_ans40=Nastêpnie
+#L_D9_msg50=Musimy zniszczyæ SAM. Ale nie mo¿emy zrobiæ tego sami. Obawiam siê, ¿e nasze szare bractwo bêdzie musia³o wyjœæ z cieni, bo bêdziemy potrzebowaæ ca³ej pomocy, jak¹ mo¿emy dostaæ. Do diab³a, nienawidzê wyjaœnieñ. Jak mówi mój przyjaciel Watchmaker, "O biada ".
+#L_D9_ans50=O jakiej pomocy mówisz?
+#L_D9_msg60=Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D9_ans60=Nastêpnie
+#L_D9_msg70=Jesteœ na pewno ob³¹kany. Zaczn¹ strzelaæ, jak tylko nas zobacz¹ w Eridan!
+#L_D9_ans70=Nastêpnie
+#L_D9_msg80=Uruchom silnik hipernapêdowy, Cleric, wychodzimy.
+#L_D9_ans80=Nastêpnie

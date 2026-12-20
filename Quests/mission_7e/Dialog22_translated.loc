@@ -1,0 +1,15 @@
+;*****************************
+;Dialog22.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Corsair
+#L_D22_msg00			= To ten facet, który ciê oszuka³ w kasynie?
+#L_D22_ans00			= Nastêpnie
+#L_D22_msg10			= Wygl¹da na to.
+#L_D22_ans10			= Nastêpnie
+#L_D22_msg20			= To czas, aby daæ mu nauczkê.
+#L_D22_ans20			= Nastêpnie
+#L_D22_msg30			= Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D22_ans30			= Tylko z ciekawoœci, jestem tego pewien.

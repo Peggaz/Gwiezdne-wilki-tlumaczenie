@@ -1,0 +1,13 @@
+;*****************************
+;Dialog17.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSBiuror
+#L_D17_msg00			= Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00			= O, nic cennego, panie oficerze. Tylko artyku³y piœmiennicze i inne biurowe œmieci. Mam to dostarczyæ na stacjê Taihon.
+#L_D17_msg10			= No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10			= (Nastêpne)
+#L_D17_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20			= (Nastêpne)

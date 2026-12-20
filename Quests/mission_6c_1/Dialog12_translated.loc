@@ -1,0 +1,15 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D12_msg00			= Spójrz tylko na pieni¹dze, partnerze!
+#L_D12_ans00			= Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D12_msg10			= Oczywiœcie, ¿e tak. Ale dostaliœmy 500 tysiêcy od korporatorów!
+#L_D12_ans10			= Nie przeszkadza Ci, ¿e jesteœmy wykorzystywani?
+#L_D12_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D12_ans20			= Nie chcesz poznaæ prawdy?
+#L_D12_msg30			= Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D12_ans30			= (Nastêpne)

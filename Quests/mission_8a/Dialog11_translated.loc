@@ -1,0 +1,9 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D11_msg00			= Ona jest tak¹ g³upk¹. Prawdopodobnie dosta³a trucizny do mózgu lub coœ. Co dalej, partnerze?
+#L_D11_ans00			= Spróbujmy siê dowiedzieæ, co Triada wie o moim konwoju. Pojedziemy do Candeli.

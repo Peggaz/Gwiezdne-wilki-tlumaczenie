@@ -1,0 +1,15 @@
+;*****************************
+;Dialog23.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Rey
+#L_D23_msg00			= O, wróci³eœ. Znalaz³eœ swój magnum contractus?
+#L_D23_ans00			= Pomyœla³em, ¿e mo¿e pokazanie ³adunku na stacji sprawi, ¿e Triada bêdzie bardziej sk³onna do wspó³pracy.
+#L_D23_msg10			= A co z moim ³adunkiem? Ale spóŸniam siê z dostaw¹, wiêc kara ju¿ obowi¹zuje. Teraz to 40000 kredytów ³¹cznie.
+#L_D23_ans10			= To ostre! Dobra, przyjmê to.
+#L_D23_msg20			= Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Nie zwlekaj, jeœli przegapimy kolejny termin, jego prawnicy nas rozszarpi¹.
+#L_D23_ans20			= Nie martw siê, to nie mój pierwszy dzieñ w otwartej przestrzeni. Nie boisz siê powierzyæ swój statek obcemu cz³owiekowi tak po prostu?
+#L_D23_msg30			= Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D23_ans30			= Tylko z ciekawoœci, jestem tego pewien.

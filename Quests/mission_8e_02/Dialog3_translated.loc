@@ -1,0 +1,12 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D3_msg00			= Byæ mo¿e powinniœmy zostaæ, partnerze. Spêdziliœmy tyle czasu na poszukiwaniu tego przeklêtego ³adunku. To's such a pity.
+#L_D3_ans00			= Zbyt wiele mglistoœci i zbyt wiele sekretow ze strony InoCo.
+#L_D3_msg10			= Zgadzam siê, szefu. Nie lubiê skakaæ w ciemno. Co teraz?
+#L_D3_ans10			= Zastanawiam siê, dlaczego MSF zaatakowa³o stacjê, do ktorej moje transporty dostawa³y przeklêty ³adunek. Niech's visit the MSF HQ in New Jerusalem 2 and try to find something out there.
+#L_D3_ans11			= Sprobujmy siê czegoœ dowiedzieæ o tych szcz¹tkach myœliwcow, ktore znaleŸliœmy. Siwy, wspomnia³eœ o Mercenary Market. Is it in Cassily? We're going there.

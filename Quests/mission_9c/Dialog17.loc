@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alexandra
-#L_D17_msg00=Finally, you're here. I've heard the news. Sorry for getting you involved in this mess.
-#L_D17_ans00=Well, you couldn't have known.
-#L_D17_msg10=I see you haven't managed to deliver the cargo safe and sound. It sure is a pity. Now I'll have to makes excuses to InoCo. Since they put that new AI - SAM or something - in charge of nearly everything, conversing with InoCo has turned into sheer torture.
-#L_D17_ans10=We can explain, the MSF offered fierce resistance.
-#L_D17_msg20=I'm afraid that is not possible. For some reason, InoCo closed Vulcan for all ships with no exception. Even for the NESF. Considering that they are our strategic partner, we have to respect their demands for sovereignty. Don't worry about the cargo, our men will escort it to the Vulcan portal and hand over to InoCo representatives. So consider your job done. Which reminds me that I owe you 250,000 credits for your help in liberating the system and cargo delivery.
-#L_D17_ans20=Not much, but better than nothing.
-#L_D17_msg30=It sure is. By the way, I got a message from Dionysus. The captain of their security is very grateful to you for helping him out and to me for dispatching such smart soldiers.
-#L_D17_ans30=Oh, you dispatched a team into there? That's strange we haven't seen anyone.
-#L_D17_msg40=Don't be stupid, partner. She means us.
-#L_D17_ans40=But we're no soldiers, we're traders!
-#L_D17_msg50=Ah, boss's humor. Missing the mark as usual.
-#L_D17_ans50=(Dalej)
-#L_D17_msg60=It's unimportant who you think you are. It's important that you've helped to save a multitude of lives. Now let's talk about our agreement, the Greys.
-#L_D17_ans60=Have you found out anything?
-#L_D17_msg70=Not much, but enough to startle all New Empire Security. It seems that the MSF and corporations are not the worst enemies we're going to engage. I described the investigation results in a message. Read it in your spare time. Now please excuse me, but I need to make sure the InoCo's cargo makes it to the destination. See you soon. Good luck.
-#L_D17_ans70=(Dalej)
+#L_D17_msg00=Wreszcie jesteœ. S³ysza³em wieœci. Przepraszam, ¿e wpl¹ta³em Ciê w ten ba³agan.
+#L_D17_ans00=No có¿, nie móg³eœ wiedzieæ.
+#L_D17_msg10=No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10=(Nastêpne)
+#L_D17_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20=(Nastêpne)
+#L_D17_msg30=Jasne. Przy okazji, dosta³em wiadomoœæ z Dionizysu. Kapitan ich bezpieczeñstwa jest bardzo wdziêczny Ci za pomoc him out and to me for dispatching such smart soldiers.
+#L_D17_ans30=O, wys³a³eœ tam dru¿ynê? To dziwne, ¿e nikogo nie widzieliœmy.
+#L_D17_msg40=Nie b¹dŸ g³upi, partnerze. Ona ma na nas na myœli.
+#L_D17_ans40=Ale nie jesteœmy ¿o³nierzami, jesteœmy handlarzami!
+#L_D17_msg50=Ach, humore szefa. Chybi³ trafi³ jak zwykle.
+#L_D17_ans50=Nastêpnie
+#L_D17_msg60=Nieistotne, kim myœlisz, ¿e jesteœ. Wa¿ne, ¿e pomog³eœ uratowaæ mnóstwo istnieñ. Teraz porozmawiajmy obout our agreement, the Greys.
+#L_D17_ans60=Coœ siê dowiedzia³eœ?
+#L_D17_msg70=Nie wiele, ale wystarczaj¹co, by zaskoczyæ ca³e Bezpieczeñstwo Nowego Imperium. Wydaje siê, ¿e MSF i korporacje nie s¹ najgorszymi wrogami we're going to zaanga¿owa³ siê. I described the investigation results in a message. Read it in your spare time. Now please excuse me, but I need to make sure the InoCo's cargo makes it to the destination. See you soon. Good luck.
+#L_D17_ans70=Nastêpnie

@@ -1,0 +1,10 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D16_msg00			= Dok¹d teraz, partnerze?
+#L_D16_ans00			= Sprobujmy uzyskaæ jakieœ informacje od MSF. Udajmy siê do Nowego Jerozolimy 2.
+#L_D16_ans01			= Jestem pewien, ¿e Triada musi mieæ informacje, których potrzebujemy. Pojedziemy do Candeli.

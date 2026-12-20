@@ -1,0 +1,65 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= (Nastêpne)
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= Nastêpnie
+#L_D5_msg20			= Twoje dane biometryczne s¹ identyczne z danymi zespo³u, który zaatakowa³ stacjê Triady w XT-45.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30			= (Nastêpne)
+#L_D5_msg40			= OdpowiedŸ nie rozpoznana. Stacja Hapha nie odpowiada na nasze wezwania. Nie mogê zlokalizowaæ mobilnych si³ bezpieczeñstwa korporacji. ¯¹dam wiêcej danych.
+#L_D5_ans40			= Jeœli to by³o pytanie, mogê powiedzieæ, ¿e twoja stacja zosta³a rozebrana. Rzecz¹ istotn¹ jest to, ¿e to dok³adnie-
+#L_D5_msg50			= Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D5_ans50			= (Nastêpne)
+#L_D5_msg60			= Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D5_ans60			= (Nastêpne)
+#L_D5_msg70			= Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D5_ans70			= (Nastêpne)
+#L_D5_msg80			= Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D5_ans80			= (Nastêpne)
+#L_D5_msg90			= To porównanie nie ma sensu. Co sta³o siê ze stacj¹ i mobilnymi si³ami bezpieczeñstwa korporacji?
+#L_D5_ans90			= Kiedy weszliœmy do systemu, nie by³o mobilnych si³. A twoja stacja by³a rozbierana przez MSF.
+#L_D5_msg100			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D5_ans100			= Sk¹d ja mam wiedzieæ?!
+#L_D5_msg110			= Niewystarczaj¹ce dane.
+#L_D5_ans110			= Nastêpnie
+#L_D5_msg120			= Hej! Co robisz, partnerze? Ledwo prze¿yliœmy z grubymi czaszkami tam z ty³u, a ty wyzion¹æ to wszystko do puszki tak po prostu?
+#L_D5_ans120			= (Nastêpne)
+#L_D5_msg130			= Zbyt wiele idiomów. Proszê sformu³owaæ bardziej precyzyjne zapytanie.
+#L_D5_ans130			= (Nastêpne)
+#L_D5_msg140			= To i tak jest w porz¹dku. My z naszej strony zatrzymamy wszystkie operacje militarne przeciwko MSF. Niech twoi ludzie skupi¹ siê na utrzymaniu porz¹dku w systemach, jak ju¿ zasugerowa³em.
+#L_D5_ans140			= (Nastêpne)
+#L_D5_msg150			= Jak¹ treœæ informacyjn¹ ma twój œwiadek?
+#L_D5_ans150			= (Nastêpne)
+#L_D5_msg160			= Ona jest jedyn¹ ocala³¹ spoœród ca³ego personelu stacji. Jano, czy masz jakieœ kody, sygnaturê elektroniczn¹ lub cokolwiek, czego u¿ywasz jako identyfikator?
+#L_D5_ans160			= (Nastêpne)
+#L_D5_msg170			= Oprócz rzeczy, które ju¿ wspomnia³em, zaopatruj¹ piratów w broñ i misje oraz pierz¹ ich pieni¹dze. Uwa¿am, ¿e to wystarczy.
+#L_D5_ans170			= (Nastêpne)
+#L_D5_msg180			= ID potwierdzone. Koszty uznane za rozs¹dne, kredyty transferred. Oczekujemy na informacje.
+#L_D5_ans180			= (Nastêpne)
+#L_D5_msg190			= Hej, puszko, na pewno nie targujesz siê. Podoba mi siê to!
+#L_D5_ans190			= (Nastêpne)
+#L_D5_msg200			= Mi³o mi pomóc. Oczekujemy na informacje.
+#L_D5_ans200			= (Nastêpne)
+#L_D5_msg210			= Nie wiem wiele. Zosta³em przeniesiony na stacjê szeœæ miesiêcy temu jako m³odszy technik. Nied³ugo przed atakiem otrzymaliœmy rozkaz przygotowaæ ca³y sprzêt do transportu. Potem przyby³y statki, aby zabraæ wszystkich wy¿szych rang¹ i sprzêt. A nas zostawili... Zostawili do œmierci!
+#L_D5_ans210			= (Nastêpne)
+#L_D5_msg220			= Kto wyda³ rozkaz? Dok¹d zabrano starszych pracowników i sprzêt? Proszê podaæ wiêcej danych.
+#L_D5_ans220			= (Nastêpne)
+#L_D5_msg230			= Nie wiem! Czy myœlisz, ¿e ktoœ do mnie doniós³ czy coœ?! Po prostu zabrali ich i nas zostawili!
+#L_D5_ans230			= (Nastêpne)
+#L_D5_msg240			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku. Hand over the pod with the second object.
+#L_D5_ans240			= Nastêpnie
+#L_D5_msg250			= Ewakuacja stacji nie by³a autoryzowana. Strata m³odszego personelu nie jest czêœci¹ zasad efektywnego zarz¹dzania.
+#L_D5_ans250			= Kurwa, ale kto móg³ to wszystko urz¹dziæ?
+#L_D5_msg260			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku.
+#L_D5_ans260			= (Nastêpne)
+#L_D5_msg270			= Dobra, SAM, czuj siê swobodnie, analizuj i tak dalej, i bêdziemy w drodze. Powiedzieliœmy ci wszystko, co wiemy, i ju¿ nas nie potrzebujesz, prawda?
+#L_D5_ans270			= (Nastêpne)
+#L_D5_msg280			= Koniecznoœæ waszej osobistej obecnoœci jest obecnie minimalna. Jesteœcie wolni, aby odejœæ. Mo¿ecie byæ skontaktowani w przysz³oœci, przepustki do przestrzeni InoCo pozostan¹ wa¿ne.
+#L_D5_ans280			= (Nastêpne)

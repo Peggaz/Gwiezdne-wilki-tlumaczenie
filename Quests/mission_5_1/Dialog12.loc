@@ -4,8 +4,8 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;USSOfficer
-#L_D12_msg00=May I wonder what's happened to our convoy? And who are those gentlemen? It would also be nice to explain why the cargo is missing.
-#L_D12_ans00=Your convoy was the source of trouble. First, your people were seriously past the deadline. Then they left us unprotected. Finally, it turned out they had been working along with pirates.
-#L_D12_msg10=All our employees are carefully selected and thoroughly trained. Cooperation with pirates is out of the question. Thus, I have to ask you once again: what's happened to our convoy?
-#L_D12_ans10=We had to shoot it down. As for "out of the question", here's a recording of a conversation with your employees. I'm sure you'll find it very informative.
+;USSBiuror
+#L_D12_msg00=Dok¹d teraz, partnerze?
+#L_D12_ans00=Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.
+#L_D12_msg10=Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D12_ans10=O, to jeszcze lepiej. Eskorta mog³aby siê przydaæ.

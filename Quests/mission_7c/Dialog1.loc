@@ -5,23 +5,23 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m7c_Recruit
-#L_D1_msg00=Did that teach you?! Haha! Thanks, guys. Sorry, I don't know your names and who you are.
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=Hey, bro, can't you recognize one of your kind?
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Whoa! Bro?! Fangs out!
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=Sierra Hotel!
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=Nice to meet you, bro!
-#L_D1_ans40=(Dalej)
-#L_D1_msg50=Yep, they have finally cracked. Hey, what are you talking about?!
-#L_D1_ans50=(Dalej)
-#L_D1_msg60=Nevermind, it's military slang, you civilians won't get it. It's just a sign of being a part of the mercenary brotherhood.
-#L_D1_ans60=(Dalej)
-#L_D1_msg70=Hey, aren't you heading for the Exchange by any chance? If you are, we can join forces. It'll be the best mercenary team ever!
-#L_D1_ans70=(Dalej)
-#L_D1_msg80=We have something else in mind actually. But thanks for the offer.
-#L_D1_ans80=(Dalej)
-#L_D1_msg90=Well then, good luck. We would escort you, but we're out of everything after this skirmish. Besides, the way is clear. Thanks again, we're in your debt.
-#L_D1_ans90=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie
+#L_D1_msg60=Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60=Nastêpnie
+#L_D1_msg70=Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70=Nastêpnie
+#L_D1_msg80=Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80=Nastêpnie
+#L_D1_msg90=To brzmi za ³atwo. Jakby: "Czeœæ, pracujê na ³adowni, gdzie trzymacie swoje fundusze?"
+#L_D1_ans90=Nastêpnie

@@ -1,0 +1,12 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D5_msg00			= Partnerze, grube czaszki nie pozwol¹ nam po prostu odejœæ. Uciekajmy!
+#L_D5_ans00			= Dok¹d?
+#L_D5_msg10			= Do samego piek³a lub coœ takiego, tylko z dala od systemow imperium.
+#L_D5_ans10			= Spróbujmy siê dowiedzieæ, co Triada wie o moim konwoju. Pojedziemy do Candeli.
+#L_D5_ans11			= Zatrzymajmy œledztwo na chwilê i poprawmy nasz status finansowy. Moj przyjaciel Alex oferuje jedno-time well-paid mission. Let's go to XT-54.

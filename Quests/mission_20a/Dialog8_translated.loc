@@ -1,0 +1,9 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Uel
+#L_D8_msg00			= Dok¹d teraz, partnerze?
+#L_D8_ans00			= (Nastêpne)

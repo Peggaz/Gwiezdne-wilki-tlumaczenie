@@ -1,0 +1,10 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= Nie mogê siê bardziej zgodziæ. Turn back.
+#L_D4_ans01			= To ten. Wróæmy do Muscovy i poczekamy po tamtej stronie portalu.

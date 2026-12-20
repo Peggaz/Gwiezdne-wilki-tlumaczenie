@@ -8,14 +8,14 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_9b_06a=Escort Alice and Ethan.
-#L_Quest_9b_06b=Escort Alice and Ethan back to Al-Ariash.
+#L_Quest_9b_06a			= Esortuj Alicjê i Ethana.
+#L_Quest_9b_06b			= Esortuj Alicjê i Ethana z powrotem do Al-Ariash.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Itan_01=Damn, we have another problem. I'm detecting a USS fighter team ahead.
-#L_Hero_01=Kane again?
-#L_Itan_02=Most likely. No, wait! Cancel the alarm, those are my allies.
+#L_Itan_01			= Ktoœ z wnêtrza korporacji.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Itan_02			= Nie masz pojêcia, w jakim stopniu. K³óc¹ siê na wszystkich frontach. By³eœ m¹dry, ¿e odszed³eœ do prywatnego biznesu zamiast zag³êbiaæ siê w œwiat korporacji. Teraz, gdy stawki s¹ szczególnie wysokie, to walka o przetrwanie. A¿ do fizycznej eliminacji rywali.
 
-#L_sysmsg_01=Don't stall Ethan, he's being awaited.
+#L_sysmsg_01			= Cleric zosta³ przetransportowany do bazy MSF. Misja nieudana.

@@ -1,0 +1,17 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alisa
+#L_D7_msg00			= Zrobi³aœ dobr¹ rzecz, dziewczyno. Twój ojciec by³by z ciebie dumny.
+#L_D7_ans00			= (Nastêpne)
+#L_D7_msg10			= W¹tpiê. Jeszcze niczego nie zrobi³am, aby mój ojciec by³ z mnie dumny.
+#L_D7_ans10			= (Nastêpne)
+#L_D7_msg20			= Ajo, powinnaœ przestaæ byæ tak¹ surow¹ dla siebie.
+#L_D7_ans20			= (Nastêpne)
+#L_D7_msg30			= Nie, nie powinnam. Musimy przewy¿szyæ naszych przodków, aby z nich byæ dumni.
+#L_D7_ans30			= Wtedy pomyœl o sugestii Alex. Mimochodem, dosta³em od niego kolejny wiadomoœæ. Okazuje siê, ¿e jest znacznie powa¿niejsza ni¿ siê wydawa³o. Poczekaj, wyœlê j¹ do wspólnej skrzynki pocztowej.
+#L_D7_msg40			= OK, na to spojrzê. Ale najpierw odwiedzimy Ethana w Al-Ariash. Chcia³bym zadaæ mu kilka pytañ. Przygotujcie siê do skoku.
+#L_D7_ans40			= (Nastêpne)

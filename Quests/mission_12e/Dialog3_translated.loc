@@ -1,0 +1,41 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m12_CaptainVKSgraft
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= Nastêpnie
+#L_D3_ans11			= Sprobujmy siê czegoœ dowiedzieæ o tych szcz¹tkach myœliwcow, ktore znaleŸliœmy. Siwy, wspomnia³eœ o Mercenary Market. Is it in Cassily? We're going there.
+#L_D3_ans12			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= Nastêpnie
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= Nastêpnie
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= Nastêpnie
+#L_D3_msg21			= Brzmi logicznie. Dam znaæ Savay.
+#L_D3_ans21			= Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.
+#L_D3_msg31			= Aj, kolego, nie jestem z³y, ale to jednak szkoda. OdwiedŸ mnie, jeœli chcesz, utknê tu na d³ugo. Ale pamiêtaj o karach za dostarczanie z opóŸnieniem.
+#L_D3_ans31			= (Nastêpne)
+#L_D3_msg41			= Hej, jesteœmy uczciwymi biznesmenami!
+#L_D3_ans41			= (Nastêpne)
+#L_D3_msg51			= Chwila, kim w³aœciwi jesteœcie?
+#L_D3_ans51			= (Nastêpne)
+#L_D3_msg22			= Nie znasz Imu. Nie zdziwiê siê, jeœli odwiedzi toalety, u¿ywaj¹c wszystkich cech terenu jako os³ony dla swojego ¿a³osnego ty³ka.
+#L_D3_ans22			= Nie, nie zamierzam zostawiaæ transportów nawet na minutê. Ruszajmy razem do portalu. Zw³aszcza ¿e dzia³a na transportach mog¹ siê przydaæ.
+#L_D3_msg32			= No, to Wasza decyzja. Ale pope³niacie wielki b³¹d.
+#L_D3_ans32			= (Nastêpne)
+#L_D3_msg42			= But, captain, what about the portal?
+#L_D3_ans42			= (Nastêpne)
+#L_D3_msg52			= Don't bother me, no one's going to steal it.
+#L_D3_ans52			= (Nastêpne)
+#L_D3_msg62			= Dlaczego? Jesteœmy lepsi ni¿ oni! Ale to twoja decyzja. Oto koordynaty punktu odwrotu. Miejsce powinno byæ puste, s¹dzê.
+#L_D3_ans62			= Jeœli siê rozdzielimy, tylko os³abimy obronê konwoju. Myœlê, ¿e powinniœmy przesun¹æ statki bojowe na czele. I mo¿ecie liczyæ na nasze dzia³a.
+#L_D3_msg72			= No dobra, jest w tym jakaœ logika. Uwaga, konwoju, kontynuujcie ruch. Statki bojowe na czele.
+#L_D3_ans72			= (Nastêpne)

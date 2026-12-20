@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D20_msg00=Partner, are you out of your mind? Why the hell did you start firing?!
-#L_D20_ans00=Calm down. They were luring us into a trap, haven't you noticed?
-#L_D20_msg10=Boss, it's good that you had warned us beforehand and we had a chance to prepare. What now?
-#L_D20_ans10=Now? I think we should visit Quarter and thank him for being so caring.
-#L_D20_msg20=Fine! All right, boys, let's shake that pirate hive!
-#L_D20_ans20=(Dalej)
+#L_D20_msg00=Partnerze, czy zwariowa³eœ? Do cholery, dlaczego zacz¹³eœ strzelaæ?!
+#L_D20_ans00=Nastêpnie
+#L_D20_msg10=Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Jeœli kiedykolwiek bêdziesz potrzebowa³ korporackiej pracy, daj znaæ. Cz³owiek o twoim talencie i lojalnoœci wobec klientów ma zapewniony sukces w Triadzie.
+#L_D20_ans10=Dziêki za pieni¹dze. Co do reszty, czas poka¿e.
+#L_D20_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D20_ans20=Nastêpnie

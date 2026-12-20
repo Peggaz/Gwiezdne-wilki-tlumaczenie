@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D1_msg00=Boss, are you sure we did the right thing? Shouldn't we deal with the tincan?
-#L_D1_ans00=Greyhair, we've promised to help Aja and we'll do it. At least for that she's helped us free Ternie.
-#L_D1_msg10=And I just like the idea to whack Imu. If Aja starts hunting pirates as well, I'll vote with my both hands!
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=I wouldn't underestimate the machine.
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=Come on, machines comes and go, but pirates have been shedding people's blood for as long as humanity has been in space. So who's bigger problem, eh?
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=I agree with Ternie on this one. Without Imu the outer space will be a much safer place. Much safer. Besides, he's connected with Kane, and I'll be glad to drive a wedge into that party.
-#L_D1_ans40=Jeez, who am I keeping company with? Valkyries? Here are the coordinates Aja should be awaiting at.
+#L_D1_msg00=Szefie, czy jesteœ pewien, ¿e zrobiliœmy coœ s³usznego? Nie powinniœmy siê zaj¹æ tym blaszakiem?
+#L_D1_ans00=Srebrzyku, obiecaliœmy pomóc Aji i to zrobimy. Przynajmniej za to, ¿e pomog³a nam uwolniæ Ternie.
+#L_D1_msg10=A po prostu podoba mi siê pomys³, by unieszkodliwiæ Imu. Jeœli Aja zacznie te¿ polowaæ na pirackie, oddam za to oba g³osy!
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Nie bagatelizowa³bym maszyny.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=No chwileczkê, maszyny przychodz¹ i odchodz¹, ale piraci wylewaj¹ krew ludzi odk¹d ludzkoœæ jest w kosmosie. Wiêc kto jest wiêkszym problemem, co?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=Zgadzam siê z Ternie w tej sprawie. Bez Imu przestrzeñ kosmiczna bêdzie znacznie bezpieczniejszym miejscem. Znacznie bezpieczniejsza. Poza tym, jest powi¹zany z Kane, i chêtnie wtr¹cê kij w to ko³o.
+#L_D1_ans40=O Jezu, z kim ja towarzyszê? Walkiriami? Oto koordynaty, gdzie Aja powinna czekaæ.

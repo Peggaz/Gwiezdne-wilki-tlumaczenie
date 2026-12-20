@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D4_msg00=Well, that was unfortunate.
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=I wish I had an army of mercenaries. I'd show them!
-#L_D4_ans10=(Dalej)
-#L_D4_msg20=Show them what? Your empty skull? Partner, how could you believe this windbag?
-#L_D4_ans20=(Dalej)
-#L_D4_msg30=Hey, that was uncalled for.
-#L_D4_ans30=Time out. I suggest that you all shut up before you've said too much.
-#L_D4_msg40=I don't say too much. I talk business. All right, all right, I better shut up. Or you'll start grumbling again. Not only I've lost a whole fortune, I'll have to listen to your grouching.
-#L_D4_ans40=Ternie!
-#L_D4_msg50=Oh, here it goes... My lips are sealed.
-#L_D4_ans50=(Dalej)
+#L_D4_msg00=Dok¹d teraz, partnerze?
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Gdybym mia³ armiê najemców. Poka¿ê im!
+#L_D4_ans10=Nastêpnie
+#L_D4_msg20=Poka¿ im co? Twój pusty czaszkê? Partnerze, jak mog³eœ uwierzyæ w tego gadu³ê?
+#L_D4_ans20=Nastêpnie
+#L_D4_msg30=Hej, to by³o nie na miejscu.
+#L_D4_ans30=Przerwa. Sugerujê, ¿ebyœcie wszyscy milczeli, zanim powieszcie za du¿o.
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=(Nastêpne)
+#L_D4_msg50=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50=Nastêpnie

@@ -1,0 +1,17 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D3_msg00			= Zastanawiam siê, co tym mieliœmy na myœli.
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Kto siê przejmuje. Œwietna robota, equipes! Doskona³a robota!
+#L_D3_ans10			= Kim w ogóle jest ten Hader?
+#L_D3_msg20			= Flagowy admiarz cesarza. Cz³owiek, który doradza naszemu suserenowi w sprawach taktyki wojskowej. I zdrajca, jak siê okaza³o. To bardzo, bardzo Ÿle — jeœli cesarza strasz¹ bastardy tacy jak Hader, Jego Moœæ jest po ptakach. Dlatego skaczemy na Ziemiê natychmiast. Œmia³o uzupe³niajcie amunicjê na stacji, jeœli zosta³o cokolwiek. W tym czasie ka¿ê uruchomiæ katapultê. Wystarczy, ¿e przejdziecie przez dowolny portal, wiêc nie traæmy czasu, equipes.
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Do diab³a, jestem znudzony ca³ym tym teams stuff. Mamy imiona, wiesz.
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Przepraszam, kochanie, ale nigdy nie nazywam towarzyszy broni po imionach — tym ³atwiej znosiæ ich stratê. Ale nie tuszê te¿ imion wrogów, by dr¿eli za ka¿dym razem, gdy s³ysz¹ w³asne wywo³awcze! Teraz przestañcie gadacie, mamy mnóstwo roboty do zrobienia.
+#L_D3_ans40			= (Nastêpne)

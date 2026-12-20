@@ -1,0 +1,29 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Cleric
+#L_D8_msg00			= Do diab³a, straciliœmy to!
+#L_D8_ans00			= (Nastêpne)
+#L_D8_msg10			= Co to by³o?
+#L_D8_ans10			= (Nastêpne)
+#L_D8_msg20			= Potê¿ny impuls danych - SAM uciek³. Szkoda, ale... Teraz bêdziemy mogli go namierzyæ. Hmm, niech mnie pod³¹czy do sieci portali... Dobra, co tu mamy? O naprawdê, mówiê... Mam dobre i z³e wiadomoœci. Niech zacznê od tych pierwszych: wygl¹da na to, ¿e SAM mia³ tylko jedn¹ kopiê zapasow¹, na któr¹ wgra³ wszystko. Teraz z³e wiadomoœci: znajduje siê ona w Zebos.
+#L_D8_ans20			= (Nastêpne)
+#L_D8_msg30			= U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D8_ans30			= (Nastêpne)
+#L_D8_msg40			= Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D8_ans40			= (Nastêpne)
+#L_D8_msg50			= Musimy zniszczyæ SAM. Ale nie mo¿emy zrobiæ tego sami. Obawiam siê, ¿e nasze szare bractwo bêdzie musia³o wyjœæ z cieni, bo bêdziemy potrzebowaæ ca³ej pomocy, jak¹ mo¿emy dostaæ. Do diab³a, nienawidzê wyjaœnieñ. Jak mówi mój przyjaciel Watchmaker, "O biada".
+#L_D8_ans50			= O jakiej pomocy mówisz?
+#L_D8_msg60			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D8_ans60			= (Nastêpne)
+#L_D8_msg70			= Jesteœ na pewno ob³¹kany. Zaczn¹ strzelaæ, jak tylko nas zobacz¹ w Eridan!
+#L_D8_ans70			= (Nastêpne)
+#L_D8_msg80			= Kto powiedzia³, ¿e bêdziemy tam sami? Patriarcho, jesteœ tam? Chcesz daæ maszynie   jedna lekcja?
+#L_D8_ans80			= (Nastêpne)
+#L_D8_msg90			= Jeden bezinteresowny bohaterski czyn by³ wiêcej ni¿ wystarczaj¹cy. Ale bêdê siê za ciebie modli³.
+#L_D8_ans90			= (Nastêpne)
+#L_D8_msg100			= Wtedy powodzenia, spotkamy siê ponownie. Ale nastêpnym razem rom po twojej stronie. Uruchom silnik hipernapêdowy, Cleric, wychodzimy.
+#L_D8_ans100			= (Nastêpne)

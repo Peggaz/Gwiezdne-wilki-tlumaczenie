@@ -8,36 +8,36 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_10_02a=Reach the Precursor portal.
-#L_Quest_10_02b=The Precursor portal is somewhere in X220. Find and activate it.
-#L_Quest_10_03a=Find the Precursor portal.
-#L_Quest_10_03b=The Precursor portal is somewhere in X213. Find and activate it.
-#L_Quest_10_04a=Protect Phantom.
-#L_Quest_10_04b=Protect Phantom. He's the only one who can activate the Precursor portal.
-#L_Quest_10_05a=Protect Heretic.
-#L_Quest_10_05b=Protect Heretic. He's the only one who can activate the Precursor portal.
-#L_Quest_10_06a=Continue the search for the Precursor portal.
-#L_Quest_10_06b=There was no Precursor portal in X213, but a signal from X220 indicates that the portal may be there.
+#L_Quest_10_02a			= Dotrzyj do Portalu Precursorów.
+#L_Quest_10_02b			= Portal Precursorów znajduje siê gdzieœ w X220. ZnajdŸ go i aktywuj.
+#L_Quest_10_03a			= ZnajdŸ Portal Precursorów.
+#L_Quest_10_03b			= Portal Precursorów znajduje siê gdzieœ w X213. ZnajdŸ go i aktywuj.
+#L_Quest_10_04a			= Ochroniaj Photoma.
+#L_Quest_10_04b			= Ochroniaj Photoma. On jest jedynym, który mo¿e aktywowaæ Portal Precursorów.
+#L_Quest_10_05a			= Ochroniaj Heretyka.
+#L_Quest_10_05b			= Ochroniaj Heretyka. On jest jedynym, który mo¿e aktywowaæ Portal Precursorów.
+#L_Quest_10_06a			= Kontynuuj poszukiwania Portalu Precursorów.
+#L_Quest_10_06b			= W X213 nie by³o Portalu Precursorów, ale sygna³ z X220 wskazuje, ¿e portal mo¿e tam byæ.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=Great Space, I didn't see that many even during the war! Let's hit it, boss!
+#L_Sedoy_01			= Wielka Przestrzeñ, nie widzia³em tyle nawet podczas wojny! Ruszajmy, szefie!
 
-#L_Lastochka_01=Bastards! They shot the transport down!
-#L_Sedoy_02=We've got 2 more. Easier to protect.
-#L_Lastochka_02=But fewer artifacts to save! Hey, partner, be quicker with the guns!
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Sedoy_02			= Mamy jeszcze 2. £atwiej chroniæ.
+#L_Lastochka_02			= Ale mniej artefaktów do uratowania! Hej, partnerze, szybciej z lufami!
 
-#L_Lastochka_03=We've lost 2 ships! Partner, have you forgotten your gunnery skills?!
-#L_Hero_01=Don't sleep at the rudder yourself.
-#L_Phantom_01=Take it easy, youngsters. Information is our goal, it's priceless.
-#L_Lastochka_04=We don't get paid for science.
+#L_Lastochka_03			= Straciliœmy 2 statki! Partnerze, nie zapomnia³eœ o swoich umiejêtnoœciach strzeleckich?!
+#L_Hero_01			= Nie œpij przy sterze sam.
+#L_Phantom_01			= Spokojnie, m³odzie¿. Informacja jest naszym celem, jest bezcenna.
+#L_Lastochka_04			= Nie p³ac¹ nam za naukê.
 
-#L_Lastochka_05=That's it... Our journey to this poky hole was in vain.
-#L_Hero_02=Enough. I've heard enough moaning about financial losses. We still have the mothership, its cargo bay is large enough. Besides, our hides are more valuable than all transports together.
-#L_Lastochka_06=But-
-#L_Hero_03=Enough I said! Let's focus on the current tasks.
+#L_Lastochka_05			= To koniec... Nasza podró¿ do tego nêdznego k¹cika by³a na nic.
+#L_Hero_02			= Doœæ. Wystarczy narzekania na straty finansowe. Wci¹¿ mamy matkê-statek, jego ³adownia jest wystarczaj¹co du¿a. Poza tym, nasze skóry s¹ cenniejsze ni¿ wszystkie transporty razem wziête.
+#L_Lastochka_06			= Ojej, ledwo uciekliœmy. Co teraz, partnerze?
+#L_Hero_03			= Doœæ, powiedzia³em! Skupmy siê na obecnych zadaniach.
 
-#L_sys_01=This game is obviously not for you. Try playing Doom, Quake or Lineage. You might like them better.
-#L_sys_02=Phantom is dead, you failed to protect him. That was a fatal mistake.
-#L_sys_03=Heretic is dead, you failed to protect him. That was a fatal mistake.
+#L_sys_01			= Ta gra oczywiœcie nie jest dla ciebie. Spróbuj zagraæ w Doom, Quake lub Lineage. Mo¿e ci siê bardziej spodobaæ.
+#L_sys_02			= Phantom nie ¿yje, nie uda³o ci siê go ochroniæ. To by³ b³¹d krytyczny.
+#L_sys_03			= Heretyk nie ¿yje, nie uda³o ci siê go ochroniæ. To by³ b³¹d krytyczny.

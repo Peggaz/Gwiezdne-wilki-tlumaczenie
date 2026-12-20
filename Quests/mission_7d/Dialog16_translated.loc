@@ -1,0 +1,10 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D16_msg00			= Stacja Taihon. Mogê ci pomóc?
+#L_D16_ans00			= Muszê skontaktowaæ siê z przedstawicielem Triady.
+#L_D16_ans01			= Jestem pewien, ¿e Triada musi mieæ informacje, których potrzebujemy. Pojedziemy do Candeli.

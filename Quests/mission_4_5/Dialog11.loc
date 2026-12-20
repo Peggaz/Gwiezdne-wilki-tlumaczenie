@@ -5,20 +5,20 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Karl
-#L_D11_msg00=Here you go. No sleuth will pick on you now.
-#L_D11_ans00=Thanks, Carl.
-#L_D11_msg10=Thanks to you for all you've done. If you ever visit our neck of the woods again, be sure to drop by!
-#L_D11_ans10=(Dalej)
-#L_D11_msg20=So, what's the plan? Should we remain partners or sell this clunker and follow our own ways?
-#L_D11_ans20=What would you prefer?
-#L_D11_msg30=Well, I'd like to wander around outer space. Carl made me new papers, I have no plans for the future, I have nowhere to go, so...
-#L_D11_ans30=And I need a reliable partner. Can I count on you?
-#L_D11_msg40=Only if you're not thinking of becoming a pirate. I've had enough of that at the last job.
-#L_D11_ans40=Oh, it's only the number five on my agenda. Besides, we have short odds of being killed more earlier. So don't worry.
-#L_D11_msg50=You sure know how to set a mind at rest.
-#L_D11_ans50=Oh yes, I can do that! Anyway, let's return to my friend in Aurora. I'm sure he will have a serious mission for us this time.
-#L_D11_msg60=Then Aurora it is. We can pass through Gredos controlled by the Old Empire, but I'd prefer a route through Hephaestus.
-#L_D11_ans60=Do you remember we've come into the spotlight there?
-#L_D11_msg70=Exactly. Let's check how good Carl's work is. The MSF should have the freshest intel on us. If Carl has flopped, we'll be able to escape to Elio and have him do it again.
-#L_D11_ans70=Well, to put our new ID to the test is a good idea. Let's go through Hephaestus.
-#L_D11_ans71=What if patrols start firing before asking for any IDs? Let's go through Gredos. Imperials are also logging all ships, but we haven't clashed with them yet. Besides, this route is shorter.
+#L_D11_msg00=Dok¹d teraz, partnerze?
+#L_D11_ans00=Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D11_msg10=Proszê chwileczkê.
+#L_D11_ans10=Nastêpnie
+#L_D11_msg20=Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20=Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D11_msg30=S³ucham.
+#L_D11_ans30=Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.
+#L_D11_msg40=Czy ³adunek jest nadal tam?
+#L_D11_ans40=Nie wiem, nie sprawdza³em.
+#L_D11_msg50=Wiêc bêdziesz musia³. I dostarczyæ go tutaj. Wtedy uznamy twój d³ug wobec Triady za sp³acony w pe³ni.
+#L_D11_ans50=Ma³e utrudnienie. Potrzebujê ochrony. £adunek znajduje siê w niebezpiecznym kwadrancie, a mój statek nie wytrzyma sekundy nawet przy lekkiem ogniu. Oczywiœcie, mo¿esz odebraæ ³adunek sam.
+#L_D11_msg60=Dobra, przydzielê ci niezawodn¹ eskortê. Poza tym, mogê zagwarantowaæ, ¿e ¿aden pirat ciê nie dotknie. Coœ jeszcze?
+#L_D11_ans60=Nie. Dostarczê ³adunek.
+#L_D11_msg70=Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D11_ans70=Nastêpnie
+#L_D11_ans71=Nastêpnie

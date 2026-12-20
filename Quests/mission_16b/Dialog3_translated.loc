@@ -1,0 +1,19 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Blade
+#L_D3_msg00			= Ethan wys³a³ sygna³. Imu opuœci³ stacjê w Al-Ariash.
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Wtedy musimy siê pospieszyæ i znaleŸæ dobre miejsce na atak.
+#L_D3_ans10			= Dalled by³oby najlepszym miejscem. Tak, s³ysza³em o ich silnych obronach, ale tym lepiej. Jeœli Imu bêdzie pewny swego bezpieczeñstwa, pójdzie najkrótsz¹ drog¹ i nie bêdziemy musieli b³¹kaæ siê szukaj¹c go.
+#L_D3_ans11			= Jeœli udamy siê do Dalled, dostaniemy ³omot. Jeœli udamy siê do Cadenoa, stracimy Imu, bior¹c pod uwagê, ¿e zdecyduje siê przejœæ przez ten system. Zostañmy w Deosis i poczekajmy na wiêcej wieœci od Fry'a. Jeœli powie, ¿e Imu zmierza do Fiasar, bêdziemy mogli go przechwyciæ przy wejœciu do Cadenoa. Jeœli Imu nie skrêci nigdzie, wpadnie prosto w nasz¹ pu³apkê.
+#L_D3_ans12			= Spróbujmy go przechwyciæ w drodze do Cadenoa. To najprostsza trasa do Candela. W¹tpiê, by Imu du¿o omija³, bior¹c pod uwagê, ¿e jest eskortowany przez Triada i USS.
+#L_D3_msg20			= Masz racjê. Wiêc Dalled to bêdzie. Dam znaæ Savay.
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg21			= Brzmi logicznie. Dam znaæ Savay.
+#L_D3_ans21			= (Nastêpne)
+#L_D3_msg22			= Nie znasz Imu. Nie zdziwiê siê, jeœli odwiedzi toalety, u¿ywaj¹c wszystkich cech terenu jako os³ony dla swojego ¿a³osnego ty³ka.
+#L_D3_ans22			= (Nastêpne)

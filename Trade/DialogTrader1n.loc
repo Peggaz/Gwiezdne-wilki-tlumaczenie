@@ -4,9 +4,9 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-#L_DT1n_msg00=Hej, ¿o³nierze!
-#L_DT1n_ans00=Czeœæ.
-#L_DT1n_msg10=S³uchaj, mam kilka cennych informacji, specjalnie dla Ciebie! Zaledwie 5000 kredytów - to prawie za darmo!
-#L_DT1n_ans10=Tak, wrêcz tanie ... Mów.
-#L_DT1n_msg20=Tanie czy nie, nie masz pieniêdzy. Wpadnij kiedy je zdobêdziesz.
-#L_DT1n_ans20=(Dalej)
+#L_DT1n_msg00			= Hej, ¿o³nierze!
+#L_DT1n_ans00			= Czeœæ.
+#L_DT1n_msg10			= S³uchaj, mam kilka cennych informacji, specjalnie dla Ciebie! Zaledwie 5000 kredytów - to prawie za darmo!
+#L_DT1n_ans10			= Tak, wrêcz tanie ... Mów.
+#L_DT1n_msg20			= Tanie czy nie, nie masz pieniêdzy. Wpadnij kiedy je zdobêdziesz.
+#L_DT1n_ans20			= Nastêpnie

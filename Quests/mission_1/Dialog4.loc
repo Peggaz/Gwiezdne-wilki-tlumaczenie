@@ -5,24 +5,24 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Viper
-#L_D4_msg00=Excellent. Now we'll grab Triada by the throat. Lieutenant, escort this transport to the station. I'll contact the prosecutor.
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=Major, we have a little problem. The transport's cargo bay is empty.
-#L_D4_ans10=(Dalej)
-#L_D4_msg20=What do you mean empty? Hey, transport! What have you corporate bastards done to the cargo?! Answer quickly and clearly before I lose my temper!
-#L_D4_ans20=I had nothing in my crago bay, but they mentioned some documents adrift nearby. Here, they gave me the coordinates!
-#L_D4_ans21=They didn't tell me that. Just threatened to shoot me, if I resist. And I must say I don't like the mess you have in this system! A loyal trader that pays taxes you live by cannot travel safely anymore!
-#L_D4_msg30=It's good you've decided to talk. This will be taken into account at the trial.
-#L_D4_ans30=Hey, what trial?! I'm a mere trader and those guys held me at gunpoint. It's none of my doing. And I must say I don't like the mess you have in this system! A loyal trader that pays taxes you live by cannot travel safely anymore!
-#L_D4_msg40=Shut up. Lieutenant, what do we know about this transport?
-#L_D4_ans40=(Dalej)
-#L_D4_msg50=It's registered in the Free Traders Union. The portal patrol has confirmed it had arrived alone and empty.
-#L_D4_ans50=(Dalej)
-#L_D4_msg60=Good. Now look closer, loyal one. We'll load you with escape pods that have corporate survivors inside. You will deliver them to the local MSF HQ. When you arrive, report to the officer on duty that you have a cargo from Major Viper. One turn in the wrong direction and I'll skin you alive. And I mean it. Now get going.
-#L_D4_ans60=(Dalej)
-#L_D4_msg31=Shut up. Lieutenant, what do we know about this transport?
-#L_D4_ans31=(Dalej)
-#L_D4_msg41=It's registered in the Free Traders Union. The portal patrol has confirmed it has arrived alone and empty.
-#L_D4_ans41=(Dalej)
-#L_D4_msg51=Good. Now listen close, loyal one. We'll load you with escape pods that have survived corporators inside. You will deliver those to the local MSF HQ. When you arrive, report to the officer on duty that you have a cargo from Major Viper. One turn in the wrong direction and I'll skin you alive. And I mean it. Now get going.
-#L_D4_ans51=(Dalej)
+#L_D4_msg00=Doskona³e. Teraz schwycimy Triadê za gard³o. Poruczniku, eskortuj ten transport na stacjê. Skontaktujê siê z prokuratorem.
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10=Nastêpnie
+#L_D4_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20=Nie mia³em nic w ³adowni, ale wspomnieli o niektórych dokumentach dryfuj¹cych w pobli¿u. Oto, dali mi wspó³rzêdne!
+#L_D4_ans21=Nie powiedzieli mi tego. Tylko grozili, ¿e postrzel¹ mnie, jeœli siê opierê. I muszê powiedzieæ, ¿e nie podoba mi siê ba³agan, który macie w tym systemie! Lojalny handlarz p³ac¹cy podatki, wed³ug których ¿yjecie, nie mo¿e ju¿ bezpiecznie podró¿owaæ!
+#L_D4_msg30=Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30=Hej, jaki proces?! Jestem zwyk³ym handlarzem, a ci goœcie trzymali mnie na lufê. To nie moja wina. I muszê powiedzieæ, ¿e nie podoba mi siê ba³agan, który macie w tym systemie! Lojalny handlarz p³ac¹cy podatki, wed³ug których ¿yjecie, nie mo¿e ju¿ bezpiecznie podró¿owaæ!
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=Nastêpnie
+#L_D4_msg50=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50=Nastêpnie
+#L_D4_msg60=Dobra. Teraz przyjrzyj siê bli¿ej, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych z ocala³ymi korporatowcami w œrodku. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans60=Nastêpnie
+#L_D4_msg31=No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D4_ans31=Nastêpnie
+#L_D4_msg41=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans41=Nastêpnie
+#L_D4_msg51=Dobra. Teraz s³uchaj uwa¿nie, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych, w których ocala³y korporatowiec. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans51=Nastêpnie

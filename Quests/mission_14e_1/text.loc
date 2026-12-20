@@ -8,31 +8,31 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_14e_01a=Reach Zebos.
-#L_Quest_14e_01b=Meet with SAM at the central server station in Zebos.
-#L_Quest_14e_03a=Head for the station.
-#L_Quest_14e_03b=Don't attack the Berserks. Reach the station.
-#L_Quest_14e_04a=Proceed to the warehouse.
-#L_Quest_14e_04b=Reach SAM's warehouse.
-#L_Quest_14e_05a=Reach New Kyoto.
-#L_Quest_14e_05b=Leave the InoCo's space as soon as possible and head for New Kyoto.
-#L_Quest_14e_06a=Outstrip your pursuers.
-#L_Quest_14e_06b=It is vital that you outstrip the Berserks and copies of SAM that are pursuing you. Avoid fighting to remain undetected.
-#L_Quest_14e_07a=Find a transport.
-#L_Quest_14e_07b=You can't get through a portal without a mothership. Try looking for a transport on the outskirts of this system.
+#L_Quest_14e_01a			= Dotrzyj do Zebos.
+#L_Quest_14e_01b			= Spotkaj siê z SAM na centralnej stacji serwerowej w Zebos.
+#L_Quest_14e_03a			= Head for the station.
+#L_Quest_14e_03b			= Nie atakuj Berserków. Dotrzyj do stacji.
+#L_Quest_14e_04a			= Udaj siê do magazynu.
+#L_Quest_14e_04b			= Dotrzyj do magazynu SAM.
+#L_Quest_14e_05a			= Dotrzyj do Nowego Kioto.
+#L_Quest_14e_05b			= Opuœæ przestrzeñ InoCo tak szybko, jak to mo¿liwe i udaj siê do Nowego Kioto.
+#L_Quest_14e_06a			= Wygraj z poœcigiem.
+#L_Quest_14e_06b			= Kluczowe jest, abyœ wyprzedzi³ Berserków i kopie SAM, które Ciê goni¹. Unikaj walki, aby pozostaæ niewykrytym.
+#L_Quest_14e_07a			= Find a transport.
+#L_Quest_14e_07b			= Nie mo¿esz przejœæ przez portal bez statku-matki. Spróbuj poszukaæ transportu na obrze¿ach tego systemu.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=Berserks! Fight back, boss!
-#L_Uel_01=Wait! They won't do you any harm. Please proceed to the station and refrain from hostile actions. I shall explain everything.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Uel_01			= Poczekaj! Nie zrobi¹ Wam krzywdy. Proszê, udajcie siê do stacji i powstrzymajcie siê od dzia³añ wrogich. Wyjaœniê wszystko.
 
-#L_Uel_02=I am sorry you have made such a decision.
+#L_Uel_02			= I am sorry you have made such a decyzjê.
 
-#L_Sedoy_02=Let's floor it, boss!
-#L_Hero_01=We're in trouble, deep trouble... We can't get out without a mothership. We'll get torn apart on passing intersystem portal gravitational threshold. Damn! Think, think, think...
-#L_Hero_02=Let's assume that the system is self-dependent and relies on a closed-circuit production cycle. But even then the cursed tincan needs transports to deliver hardware to stations. It can't haul it by fighters, can it?
-#L_Hero_03=So if there are transports, one of them just might have a hangar. But then again where can we find it?
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_Hero_03			= O, ju¿.
 
-#L_sys_01=Main character died.
-#L_sys_02=Game over.
+#L_sys_01			= G³ówny bohater nie ¿yje.
+#L_sys_02			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

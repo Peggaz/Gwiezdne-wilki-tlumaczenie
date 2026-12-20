@@ -1,0 +1,10 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D8_msg00			= InoCo nie pozwala zwyk³ym œmiertelnikom na swoj¹ przestrzeñ. Szefu, stoi za tym wszystkim coœ naprawdê wielkiegoss.
+#L_D8_ans00			= Masz racjê. Chcia³bym te¿ wiedzieæ, czego InoCo od nas chce. PojedŸmy do Lidau.
+#L_D8_ans01			= InoCo to tajemnicza firma. Zanim ich odwiedzimy, powinniœmy spróbowaæ uzyskaæ informacje z alternatywnych Ÿróde³. Dowiedzmy siê o tych szcz¹tkach szarego myœliwca - do którego zespo³u najemników nale¿a³y. Udajmy siê na Rynek Najemników w Cassily.

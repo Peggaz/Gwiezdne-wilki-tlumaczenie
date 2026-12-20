@@ -1,0 +1,16 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D5_msg00			= Partnerze, dosta³em wiadomoœæ od twojego przyjaciela.
+#L_D5_ans00			= (Nastêpne)
+#L_D5_msg10			= S³uchaj, jeœli nie potrzebujesz tej pracy, mo¿esz po prostu mi powiedzieæ. Ale uciekanie w ten sposób, maj¹c nadziejê, ¿e nie zostaniesz zauwa¿ony... To niepowa¿ne. Ale wzi¹³em podpowiedŸ, dziêkujê. Dam sobie radê sam. Do widzenia.
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg20			= Wygl¹da na to, ¿e sp³ukaliœmy kontrakt w kanale. Przepraszam za to, szefu.
+#L_D5_ans20			= No có¿, to nie pierwsze i nie ostatnie. Ruszajmy dalej.
+#L_D5_msg30			= Dok¹d, partnerze?
+#L_D5_ans30			= By³oby mi³o uzyskaæ jakieœ informacje od MSF. Dlaczego w ogole zaatakowali system Triady? We're going to New Jerusalem 2.
+#L_D5_ans31			= Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.

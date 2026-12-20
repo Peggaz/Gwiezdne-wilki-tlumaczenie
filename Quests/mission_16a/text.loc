@@ -8,61 +8,61 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_16a_01a=Approach the station.
-#L_Quest_16a_01b=Approach the MSF HQ to replenish ammo and wait for Viper.
-#L_Quest_16a_02a=Approach the Ashelon portal.
-#L_Quest_16a_02b=Head for the Ashelon portal to start up the hyper catapult.
-#L_Quest_16a_03a=Stop Hader.
-#L_Quest_16a_03b=Protect the MSF HQ from Hader's attack. Viper must survive.
-#L_Quest_16a_04a=Eliminate the traitor.
-#L_Quest_16a_04b=Run down and eliminate the traitor who has stolen the database passes.
-#L_Quest_16a_05a=Jump into any portal.
-#L_Quest_16a_05b=Jump into any portal to start up the hyper catapult.
+#L_Quest_16a_01a			= Zbli¿ siê do stacji.
+#L_Quest_16a_01b			= Zbli¿ siê do siedziby MSF, aby uzupe³niæ amunicjê i poczekaæ na Viper.
+#L_Quest_16a_02a			= Zbli¿ siê do portalu Ashelon.
+#L_Quest_16a_02b			= Udaj siê do portalu Ashelon, aby uruchomiæ hiperkatapultê.
+#L_Quest_16a_03a			= Zatrzymaj Hader.
+#L_Quest_16a_03b			= Ochrona siedziby MSF przed atakiem Hader. Viper musi prze¿yæ.
+#L_Quest_16a_04a			= Wyeliminuj zdrajcê.
+#L_Quest_16a_04b			= Dopadnij i wyeliminuj zdrajcê, który ukrad³ przepustki do bazy danych.
+#L_Quest_16a_05a			= Wskocz w dowolny portal.
+#L_Quest_16a_05b			= Wskocz w dowolny portal, aby uruchomiæ hiperkatapultê.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Viper_01=All right, team, we're here. Now visit the station and replenish ammo, I'll have them open the warehouse for you. In the meantime, I'll settle up some affairs. Just don't wander about the system like tourists, we don't have for that.
+#L_Viper_01			= Dobra, equipes, jesteœmy tutaj. OdwiedŸcie teraz stacjê i uzupe³nijcie amunicjê, ka¿ê otworzyæ wam magazyn. W tym czasie ja za³atwiê kilka spraw. Tylko nie b³¹dŸcie po systemie jak turyœci, na to nie mamy czasu.
 
-#L_Lastochka_01=She's in her usual vein all right...
-#L_Sedoy_01=To hell with her. Boss, we have a unique chance to hit the MSF store! It's a dream coming true!
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Sedoy_01			= Do licha z ni¹. Szefa, mamy niepowtarzaln¹ szansê uderzyæ w magazyn MSF! To spe³nienie marzeñ!
 
-#L_disp_01=Welcome to the MSF Headquarters in the Centaur Sector. There's a private message from the major to be delivered to you on arrival.
+#L_disp_01			= Witamy w Kwaterze G³ównej MSF w Sektorze Centaura. Na miejscu czeka na was prywatna wiadomoœæ od major.
 
-#L_Viper_02=Shoot down those transports, I'm a little busy here!
+#L_Viper_02			= Str¹æcie te transportowce, jestem trochê zajêta!
 
-#L_Viper_03=Damn, damn, damn! Hader, you will pay for this!
-#L_Heder_01=Some other time, major. Attention, everyone, the job is done. Retreat.
+#L_Viper_03			= Do diab³a, do diab³a, do diab³a! Hader, za to zap³acisz!
+#L_Heder_01			= Indziej razie, major. Uwaga wszystkim, robota skoñczona. Wycofaæ siê.
 
-#L_Heder_02=I'm under attack! Retreat!
-#L_vks_01=But admiral, what about our mission?
-#L_Heder_03=To hell with it! Retreat I say!
+#L_Heder_02			= Jestem atakowany! Wycofaæ siê!
+#L_vks_01			= Ale admira³, a co z nasz¹ misj¹?
+#L_Heder_03			= Do diab³a z tym! Wycofaæ siê, mówiê!
 
-#L_Heder_04=Curses! Worthless dolts, you couldn't perform a simple task! Proceed to Plan Zulu!
-#L_Kalem_01=These will be hard to handle.
+#L_Heder_04			= Przeklêcie! Beznadziejni duracze, nie zdo³aliœcie wykonaæ prostego zadania! Przystêpujemy do Planu Zulu!
+#L_Kalem_01			= To bêdzie trudne do ogarniêcia.
 
-#L_disp_02=Major, we have a problem! Your deputy escaped from the station after having broken into your office!
-#L_Viper_04=Damn, he stole the database passes! Attention, team, that bastard must not get away with those storage drives. Eliminate him!
+#L_disp_02			= Major, mamy problem! Pani zastêpczyni uciek³a ze stacji po w³amaniu siê do twojego biura!
+#L_Viper_04			= Do diab³a, ukrad³ przepustki do bazy danych! Uwaga, equipes, ten b¹bel nie mo¿e ujœæ z tymi napêdami pamiêci. Wyeliminowaæ go!
 
-#L_Lastochka_02=There's our guy. Running somewhere?
-#L_Viper_05=Great work! Fry that scoundrel, I don't need him alive!
+#L_Lastochka_02			= Tam jest nasz typ. Gdzieœ biegnie?
+#L_Viper_05			= Œwietna robota! Sma¿ tego ³ajdaka, nie potrzebujê go ¿ywego!
 
-#L_Heder_05=Retreat! Retreat immediately! Don't be so happy, major. You won a battle, but you lost your war.
+#L_Heder_05			= Wycofaæ siê! Natychmiast wycofaæ siê! Nie ciesz siê za wczeœnie, major. Wygra³aœ bitwê, ale przegra³eœ wojnê.
 
-#L_Heder_06=There you go, bastard! The emperor wishes you a great time in hell!
+#L_Heder_06			= Oto ci, ³ajdaku! Cesarz ¿yczy mi³ego czasu w piekle!
 
-#L_Heder_07=Excellent! Attention, everyone, the job is done. Retreat.
-#L_Sedoy_02=That's it, boss. Game over.
+#L_Heder_07			= Doskonale! Uwaga wszystkim, robota skoñczona. Wycofaæ siê.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Viper_06=I hope His Majesty is still all right. Hmm... That's nice. I've never seen Earth before.
+#L_Viper_06			= Mam nadziejê, ¿e Jego Królewska Moœæ jeszcze wszystko w porz¹dku. Hmm... Mi³e. Nigdy wczeœniej nie widzia³em Ziemi.
 
-#L_Viper_07=Well, well, well. So you, bastard, decided to stab me in the back!
-#L_Lastochka_03=Partner, how dumb was that!
-#L_Sedoy_03=Extremely dumb. To do something like this, when Viper's storyline is almost over!
-#L_Kalem_02=True enough. It would be stupid to believe someone provided passages to alternative storylines here.
+#L_Viper_07			= No, no, no. Wiêc ty, ³ajdaku, postanowi³eœ wbiæ mi nó¿ w plecy!
+#L_Lastochka_03			= Partnerze, jak g³upio to by³o!
+#L_Sedoy_03			= Bardzo g³upio. Robiæ coœ takiego, gdy fabu³a Viper jest prawie skoñczona!
+#L_Kalem_02			= Masz racjê. By³oby g³upim wierzyæ, ¿e ktoœ tu zapewnia przejœcia do alternatywnych fabu³.
 
-#L_sys_01=You fled from combat. Mission failed.
-#L_sys_02=Viper needs to settle up some affairs. Let her go.
-#L_sys_03=I'm fed up with you! Major Viper, MSF Security.
-#L_sys_04=Main character died.
-#L_sys_05=Game over.
+#L_sys_01			= Uciek³eœ z walki. Misja nieudana.
+#L_sys_02			= Viper musi za³atwiæ kilka spraw. Puœæ j¹.
+#L_sys_03			= Jestem zmêczony toba! Major Viper, Bezpieczeñstwo MSF.
+#L_sys_04			= G³ówny bohater nie ¿yje.
+#L_sys_05			= Koniec gry.

@@ -5,25 +5,25 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alice
-#L_D1_msg00=Welcome to the Prometeus Trade Station. Alice speaking, how can I help you?
-#L_D1_ans00=Good day, I need to talk to Pablo Filine.
-#L_D1_msg10=Sure, just a second.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=Hola, senor! My name is Pablo Filine. Are you selling? Or buying? Only Pablo Filine can offer best prices in this system!
-#L_D1_ans20=Actually I'm here for the transportation contract.
-#L_D1_msg30=Oh, the contract. Does senor know he's late? Or does Pablo Filine have to wait for an eternity before someone deigns to pick his cargo up?
-#L_D1_ans30=I'm just five minutes late - because of the MSF!
-#L_D1_msg40=Does senor think Pablo Filine cares about his excuses? You're late. And every minute of idle waiting means loss of money, comprende? Now please excuse me, I'm very, very busy.
-#L_D1_ans40=(Dalej)
-#L_D1_msg50=I see your meeting didn't go as you had expected.
-#L_D1_ans50=I lost the contract. Because of a 5-minute delay.
-#L_D1_msg60=Did he say that? Never you mind. Most likely, that was just an excuse, as the contract had been resold already. Filine just wanted to get rid of you. And he would - by means of another excuse.
-#L_D1_ans60=The bastard. He deserves a good kick in the butt.
-#L_D1_msg70=You shouldn't do that, might get arrested. Do you think you're the first one to have issues with Filine?
-#L_D1_ans70=I think I've lost a chance to buy a decent ship. I shouldn't have visited this place at all. Just a waste of time.
-#L_D1_msg80=Perhaps, it isn't. My friend from the neighboring Typhoon Station was looking for someone to do a one-time contract. Some delivery or something. I don't know the details, so you should talk to her in person.
-#L_D1_ans80=Great! I'll visit her immediately.
-#L_D1_msg90=Since you're going there anyway, can you take a small package along? I'll pay, of course. 50 credits.
-#L_D1_ans90=Oh, this isn't a sum to worry about.
-#L_D1_msg100=All work must be paid for, this is a principle. When you're there, ask for dispatcher Nataly. She'll pay you for the delivery, by the way. Good luck, drop by again.
-#L_D1_ans100=(Dalej)
+#L_D1_msg00=Witam na Stacji Handlowej Prometeus. Mówi Alice, w czym mogê pomóc?
+#L_D1_ans00=Dzieñ dobry, muszê porozmawiaæ z Pablem Filine.
+#L_D1_msg10=Jasne, chwilê.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Hola, panie! Nazywam siê Pablo Filine. Sprzedaje? A mo¿e kupuje? Tylko Pablo Filine mo¿e zaoferowaæ najlepsze ceny w tym systemie!
+#L_D1_ans20=W³aœciwie jestem tu w sprawie umowy transportowej.
+#L_D1_msg30=O, umowa. Czy pan wie, ¿e siê spóŸnia? Czy Pablo Filine ma czekaæ w wiecznoœæ, zanim ktoœ raczy odebraæ jego ³adunek?
+#L_D1_ans30=SpóŸniam siê tylko o piêæ minut - przez MSF!
+#L_D1_msg40=Czy pan s¹dzi, ¿e Pablo Filine obchodz¹ jego wymówki? SpóŸnia siê pan. I ka¿da minuta bezczynnego oczekiwania to strata pieniêdzy, rozumie? Teraz proszê mnie wymówiæ, jestem bardzo, bardzo zajêty.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Widzê, ¿e spotkanie nie posz³o tak, jak pan oczekiwa³.
+#L_D1_ans50=Przegra³em umowê. Przez 5-minutowe spóŸnienie.
+#L_D1_msg60=Czy to powiedzia³? Niech to nie obchodzi pana. Najprawdopodobniej to by³a tylko wymówka, bo umowa zosta³a ju¿ sprzedana. Filine chcia³ siê tylko pan pozbyæ. I zrobi³by to - za pomoc¹ innej wymówki.
+#L_D1_ans60=Ten ³ajdak. Zas³uguje na solidnego kopniaka w ty³ek.
+#L_D1_msg70=Nie powinien pan tego robiæ, mo¿e zostaæ aresztowany. Czy pan s¹dzi, ¿e jest pierwsz¹ osob¹, która ma problemy z Filine?
+#L_D1_ans70=S¹dzê, ¿e straci³em szansê na kupno porz¹dnego statku. W ogóle nie powinienem odwiedzaæ tego miejsca. Zupe³na strata czasu.
+#L_D1_msg80=Przypuszczam, ¿e nie. Mój z s¹siedniej Stacji Typhoon szuka³ kogoœ do jednorazowej umowy. Jakaœ dostawa lub coœ. Nie znam szczegó³ów, wiêc powinien pan porozmawiaæ z ni¹ osobiœcie.
+#L_D1_ans80=Œwietnie! Odwiedzê j¹ natychmiast.
+#L_D1_msg90=Skoro i tak pan tam jedzie, czy móg³by pan zabraæ ze sob¹ ma³¹ paczkê? Zap³acê, oczywiœcie. 50 kredytów.
+#L_D1_ans90=O, to nie jest kwota, o któr¹ warto siê martwiæ.
+#L_D1_msg100=Ca³a praca musi byæ zap³acona, to zasada. Gdy pan tam bêdzie, zapytaæ o dyspozytorkê Nataly. Wyp³aci ona panu za dostawê, przy okazji. Powodzenia, wpadnij ponownie.
+#L_D1_ans100=Nastêpnie

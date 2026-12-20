@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Viper
-#L_D1_msg00=What the hell happened here?!
-#L_D1_ans00=Did Hader know about the project?
-#L_D1_msg10=Of course he did. He was one of its founders.
-#L_D1_ans10=Then I believe this is the "first stage" of the operation. Remember he mentioned the second stage in New Jerusalem 2?
-#L_D1_msg20=I do... Now that bastard has even more to pay. He won't just die, he will do it in pain and suffering.
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=Perhaps, there's still a ship somewhere?
-#L_D1_ans30=(Dalej)
-#L_D1_msg40=I highly doubt that. I'd leave nothing behind, no tracks.
-#L_D1_ans40=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie

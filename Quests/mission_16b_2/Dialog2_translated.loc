@@ -1,0 +1,39 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Aia
+#L_D2_msg00			= Minie, ³ajdaku, nadszed³ czas zap³aciæ za œmieræ Kim Shumova! Atakujcie, equipes! Walczmy o chwa³ê Triada!
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Aja? Ajo, poczekaj! Nie strzelaj, mój ojciec nie jest tutaj!
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Do diab³a! Przestañ strzelaæ! Co masz na myœli, ¿e go nie ma?
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= Ojciec opuœci³ stacjê kilka chwil przed odlotem konwoju. Powiedzia³, ¿e musi za³atwiæ pewne sprawy i ¿e nadgoni nas na myœliwcu.
+#L_D2_ans30			= (Nastêpne)
+#L_D2_msg40			= Do diab³a! Ten podstêpny ³ajdak znowu mnie oszuka³!
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg50			= Nie powinniœmy im daæ w koœæ? ¯eby nas zostawili w spokoju nastêpnym razem.
+#L_D2_ans50			= (Nastêpne)
+#L_D2_msg60			= Muszê pomyœleæ. Hej, Tan, dok¹d polecia³ twój zgni³y rodzic?
+#L_D2_ans60			= (Nastêpne)
+#L_D2_msg70			= Nie powiedzia³.
+#L_D2_ans70			= (Nastêpne)
+#L_D2_msg80			= Nie wierzê jej. K³amie, jak wszystkie Imu. No có¿, Tan, pora, ¿ebyœ poszed³ œladem swojego brata. Ale obiecujê, ¿e twój tata bardzo szybko do³¹czy do ciebie w piekle.
+#L_D2_ans80			= Przestañ! Ajo, to nie by³ uk³ad. Wyeliminowanie Min Imu to jedna rzecz, ale zamordowanie jego córki to zupe³nie co innego. W czym jest jej wina?
+#L_D2_msg90			= Wci¹¿ zapominam, ¿e nie jesteœ korporatyst¹. Tan Imu jest dyrektorem finansowym. Zajmuje siê ca³ym ich praniem pieniêdzy, ustala i wyp³aca nagrody za misje piratom.
+#L_D2_ans90			= (Nastêpne)
+#L_D2_msg100			= Przyznajê, ¿e by³am odpowiedzialna za finanse korporacji. Co mia³am robiæ innego? Wiesz, jestem adoptowan¹ córk¹ Min i siostra przyrodnia Lee. Min mawia³, ¿e jeœli rodzina nie kontroluje ka¿dego aspektu ¿ycia korporacji, to nie kontroluje jej w ca³oœci. A skoro by³am dobra z liczbami, Min mianowa³ mnie swoim osobistym ksiêgowym. Ajo, pewnie mi nie uwierzyš, ale by³am bardzo szczêœliwa, gdy mój brat przyrodni zosta³ zabity. By³ ³ajdakiem i mam nadziejê, ¿e umar³ w bólach. I przysiêgam, jeœli zabijesz mojego ojca chrzestnego, nie uroniê ³zy!
+#L_D2_ans100			= (Nastêpne)
+#L_D2_msg110			= Obiecasz wszystko, by ocaliæ skórê. ¯aden z Imu nigdy nie zas³uguje na zaufanie.
+#L_D2_ans110			= (Nastêpne)
+#L_D2_msg120			= Dobra, a co powiesz na tê umowê? Dam wam wszystkie dane finansowe korporacji, wszystkie has³a do kont. W zamian zostawicie mnie i moj¹ matkê w spokoju. Po prostu znikniemy. Co o tym s¹dzicie?
+#L_D2_ans120			= (Nastêpne)
+#L_D2_msg130			= To nic nie zmieni. Nie spocznê, dopóki choæ jeden Imu ¿yje.
+#L_D2_ans130			= Wymówki, ³apówki, k³amstwa... Ajo, mia³aœ racjê co do tych Imu, wszyscy s¹ z tego samego drewna. Equipes, atakuj!
+#L_D2_msg140			= Partnersze, wys³ali sygna³ alarmowy na ca³y system.
+#L_D2_ans140			= (Nastêpne)
+#L_D2_msg150			= No to walmy! Blade, po³¹cz mnie z Savay.
+#L_D2_ans150			= (Nastêpne)

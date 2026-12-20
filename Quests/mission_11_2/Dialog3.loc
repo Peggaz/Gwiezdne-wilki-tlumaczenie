@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D3_msg00=I told you it was their den. It was nice knowing you, fellows.
-#L_D3_ans00=(Dalej)
-#L_D3_msg10=You're taking what's not yours. Items, lives.
-#L_D3_ans10=(Dalej)
-#L_D3_msg20=We're only examining!
-#L_D3_ans20=(Dalej)
-#L_D3_msg30=The place of our ancestors. The place of sorrow. Leave. This is our legacy, not yours.
-#L_D3_ans30=(Dalej)
-#L_D3_msg40=Now, now. Come on, guys, don't be like this. You've got this place crammed with all sorts of junk. No one will even notice. And humanity needs these technologies badly. For the common good!
-#L_D3_ans40=(Dalej)
-#L_D3_msg50=No. You won't understand. It's too early for you. Leave. You've been warned. Don't come back. Or your worlds will become your graves. Spread these words among your kind. Leave...|Follow the path. Deviate and you'll die.
-#L_D3_ans50=(Dalej)
+#L_D3_msg00=Mówi³em wam, ¿e to ich nora. Mi³o by³o was poznaæ, kolesie.
+#L_D3_ans00=Nastêpnie
+#L_D3_msg10=Bierzecie to, co nie wasze. Przedmioty, ¿ycia.
+#L_D3_ans10=Nastêpnie
+#L_D3_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20=Nastêpnie
+#L_D3_msg30=Miejsce naszych przodków. Miejsce smutku. WychodŸcie. To nasze dziedzictwo, nie wasze.
+#L_D3_ans30=Nastêpnie
+#L_D3_msg40=No, no. ChodŸcie, faceci, nie b¹dŸcie tacy. Macie to miejsce zapchane wszelkim szrotem. Nikt nie zauwa¿y. A ludzkoœæ potrzebuje tych technologii. Na wspólne dobro!
+#L_D3_ans40=Nastêpnie
+#L_D3_msg50=Nie. Nie zrozumiecie. To za wczesny czas na was. WychodŸcie. Zostaliœcie ostrze¿eni. Nie wracajcie. Albo wasze œwiaty stan¹ siê waszymi grobami. Roznieœcie te s³owa wœród swoich. WychodŸcie...|Pod¹¿aj œcie¿k¹. Zbocznij, a umrzesz.
+#L_D3_ans50=Nastêpnie

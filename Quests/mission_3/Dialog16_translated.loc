@@ -1,0 +1,16 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Heretic
+#L_D16_msg00			= Powiedzia³em, ¿e mogê zap³aciæ 25000 kredytów, ale mam inny pomys³. Co ty na to, aby wzi¹æ dwie lasery Berserker? Te maleñstwa naprawdê ciosuj¹. I s¹ doœæ trudne do zdobycia.
+#L_D16_ans00			= Lasery s¹ dobre, ale teraz potrzebujê pieniêdzy.
+#L_D16_ans01			= Myœlê, ¿e lasery bêd¹ dla mnie lepsze teraz.
+#L_D16_msg10			= Œwietnie. Pozwól, ¿e podziêkujê w imieniu Nowego Imperium i ca³ej floty handlowej. O, i nie powinieneœ zbli¿aæ siê do stacji - bez tego ³adunku.
+#L_D16_ans10			= Do licha, powinienem wynaj¹æ jakichœ najemników, ¿eby poradziæ sobie z problemem zwi¹zanym z piratami. Co mam teraz zrobiæ?
+#L_D16_msg20			= O których piratach mówisz?
+#L_D16_ans20			= Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D16_msg30			= O, ci. Maj¹ wroga - klan Dzika Koty. OdwiedŸ Kotów i powiedz im, ¿e znalaz³eœ s³aby punkt Psów, kupi¹ to. Powodzenia i nie martw siê o ³adunek. Zrobi³eœ dobrze.
+#L_D16_ans30			= (Nastêpne)

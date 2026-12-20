@@ -1,0 +1,16 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D9_msg00			= Dok¹d teraz, partnerze?
+#L_D9_ans00			= (Nastêpne)
+#L_D9_msg10			= Hej, czekaliœmy na spotkanie z tob¹.
+#L_D9_ans10			= Jestem tu w sprawie cesarskiej, mój klient jest bardzo wp³ywowy. Dotknij mnie, a bêdziesz w k³opotach!
+#L_D9_msg20			= O tak, Malky jest na pewno wp³ywowy. Zw³aszcza gdy chodzi o g³upki. S³uchaj, handlarzu, œpimy. Myœlimy, ¿e twoja skóra kosztuje 5 tysiêcy, wiêc albo wy³ó¿ je, albo siê módl.
+#L_D9_ans20			= Zap³acê, diab³y was wszystkich!
+#L_D9_ans21			= Ma³a szansa, mia³em do czynienia z gorszymi ³ajdakami ni¿ wy!
+#L_D9_msg30			= U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D9_ans30			= (Nastêpne)

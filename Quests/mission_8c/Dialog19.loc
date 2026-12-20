@@ -4,14 +4,14 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;VksOfficer
-#L_D19_msg00=Thanks for helping us. But we'd have managed on our own.
-#L_D19_ans00=Every gun counts in a fight.
-#L_D19_msg10=True enough! If only all civilians were helping authorities, we'd put space to rights in no time.
-#L_D19_ans10=(Dalej)
-#L_D19_msg20=What did those guys do to you?
-#L_D19_ans20=(Dalej)
-#L_D19_msg30=They were smugglers. While we're at war, they are living at rack and manger. But this bunch got what they deserved. And don't you worry, we'll get the rest sooner or later.
-#L_D19_ans30=Excuse us, officer, but we're in a hurry.
-#L_D19_msg40=Just a second. You earned a reward of 30,000 credtis for helping authorities. I have already reported to my higher-ups about your deed, you have their gratitude. Now you may leave. Good luck.
-#L_D19_ans40=Thanks! Have a peaceful time.
+;VksBiuror
+#L_D19_msg00=SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_D19_ans00=Dojazd by³ tak¹ frajd¹, ¿e jeszcze nie doœæ doszed³em do siebie.
+#L_D19_msg10=W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_D19_ans10=Nastêpnie
+#L_D19_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D19_ans20=Nastêpnie
+#L_D19_msg30=Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D19_ans30=Nastêpnie
+#L_D19_msg40=Nie b¹dŸ g³upi, partnerze. Ona ma na nas na myœli.
+#L_D19_ans40=Nastêpnie

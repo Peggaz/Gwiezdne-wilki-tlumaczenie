@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D2_msg00=What's next, boss?
-#L_D2_ans00=We'll search for Ternie.
-#L_D2_msg10=Sure thing, but where exactly?
-#L_D2_ans10=(Dalej)
-#L_D2_msg20=I suggest that we try mining Triada for information. They collect and process even the weirdest underworld rumors with thoroughness many accountants would envy. I'm sure Greys have left some tracks.
-#L_D2_ans20=I've dealt with Triada before. It'll take an eternity to get even a grain of useful information from them. We don't have that much time.
-#L_D2_msg30=But there's a way to shorten this eternity significantly. Aja, the daughter of my old friend Kim Shumov, was the head of Triada's special security department the last time I heard of her. I hope she still is or has even got promoted. We'll find her in XT-52, at the Changchun Station.
-#L_D2_ans30=Well, we don't have much choice.
+#L_D2_msg00=Dok¹d teraz, partnerze?
+#L_D2_ans00=Bêdziemy szukaæ Ternie.
+#L_D2_msg10=Jasne, ale dok³adnie gdzie?
+#L_D2_ans10=Nastêpnie
+#L_D2_msg20=Sugerujê, ¿ebyœmy spróbowali wydobyæ informacje z Triady. Zbieraj¹ i przetwarzaj¹ nawet najdziwniejsze plotki z pó³œwiatka z dok³adnoœci¹, której zazdroszczyliby im wielu ksiêgowi. Jestem pewien, ¿e Szare zostawi³y jakieœ œlady.
+#L_D2_ans20=Mia³em ju¿ do czynienia z Triad¹. Zajmie wiecznoœæ, by wyci¹gn¹æ od nich choæ ziarno przydatnej informacji. Nie mamy tyle czasu.
+#L_D2_msg30=Ale jest sposób, by skróciæ tê wiecznoœæ znacznie. Aja, córka mojego starego przyjaciela Kima Schumowa, by³a ostatnio, o czym s³ysza³em, szefem specjalnego dzia³u bezpieczeñstwa Triady. Mam nadziejê, ¿e nadal nim jest, albo nawet dosta³a awans. Znajdziemy j¹ w XT-52, na stacji Changchun.
+#L_D2_ans30=No có¿, nie mamy du¿o wyboru.

@@ -1,0 +1,13 @@
+;*****************************
+;Dialog10.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D10_msg00			= Szanowny panie, wie pan, ¿e korzystanie z tego portalu jest us³ug¹ p³atn¹, prawda?
+#L_D10_ans00			= Nigdy o tym nie s³ysza³em.
+#L_D10_msg10			= Czasami wieœci rozchodz¹ siê zbyt wolno, choæ to nic nie znaczy. Op³ata za portal wynosi 1000 kredytów, nasz interes jest uczciwy. Wiêc albo p³aci... albo p³aci. Tylko dwie opcje.
+#L_D10_ans10			= Poczekaj, w³aœnie zosta³em okradziony przez Donelly'ego, ryzykujê karê, a jeœli po tym wszystkim wci¹¿ mam swój statek, uwa¿am siê za szczêœliwego.
+#L_D10_msg20			= O, wiêc jesteœ kolejnym g³upim klientem Malky? Mamy specjaln¹ ofertê dla twojego rodzaju. Hej, Crook, wyœlij mu kredyt, ¿eby wiedzia³, jak jesteœmy mili. Teraz wbijaj, handlarzu, i nie zapomnij nas odwiedziæ, gdy bêdziesz mieæ pieni¹dze.
+#L_D10_ans20			= Gdybym móg³ was zapomnieæ, krwiopijcy...

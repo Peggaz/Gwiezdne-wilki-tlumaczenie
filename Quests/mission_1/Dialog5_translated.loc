@@ -1,0 +1,18 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m1_Pirat
+#L_D5_msg00			= Hej ch³opie, jesteœmy tutaj dla ciebie.
+#L_D5_ans00			= Ch³opaki, nie mam nic cennego.
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= Ale w ten sposób na pewno wpadnê w k³opoty z nimi. Pamiêtaj, jeœli otworzycie ogieñ, uszkodzicie waszych cennych korporatowców.
+#L_D5_ans11			= No, czemu nie skorzystaæ z ³atwych pieniêdzy. Idê z wami.
+#L_D5_msg20			= Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg21			= Zgodzi³eœ siê zbyt szybko.
+#L_D5_ans21			= Mia³em inny powód. Ktoœ z MSF obieca³, ¿e obierze mnie ze skóry. I nie lubiê insomnia³ych, bezmózg³ych ¿o³nierzy, którzy myœl¹, ¿e mog¹ zastraszaæ ka¿dego, na komu przyjdzie im ochota.
+#L_D5_msg31			= Widzê. Jest niedaleko neutralna stacja, dostarcz tam ³adunek. Ch³opie, zarobimy w ten sposób sporo pieniêdzy!
+#L_D5_ans31			= (Nastêpne)

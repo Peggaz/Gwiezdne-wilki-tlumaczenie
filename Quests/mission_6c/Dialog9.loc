@@ -5,10 +5,10 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D9_msg00=Damn, I lost him!
-#L_D9_ans00=Nevermind, he's got only a few ways out. Let's intercept him by the portal.
-#L_D9_msg10=Which one exactly?
-#L_D9_ans10=I think he'll try to escape to New Jerusalem 2 and pretend he's a mercenary. Let's go there.
-#L_D9_ans11=I suspect he's connected to those who has ambushed the convoy in Prien, so he'll probably try to break through to them. Let's go to the New Jerusalem 3 portal.
-#L_D9_ans12=I suspect he'll try to hide on territories of the New Empire. Let's head for the Tira portal.
-#L_D9_ans13=He would want to hide in a neutral system. Al-Trabon is the closest, so let's hurry up there.
+#L_D9_msg00=Cholera, zgubi³em go!
+#L_D9_ans00=Nic nie szkodzi, ma tylko kilka wyjœæ. Zatrzymajmy go przy porcie.
+#L_D9_msg10=Który dok³adnie?
+#L_D9_ans10=Myœlê, ¿e spróbuje uciec do New Jerusalem 2 i podszyæ siê pod najemnika. Ruszajmy tam.
+#L_D9_ans11=Podejrzewam, ¿e jest powi¹zany z tymi, którzy urz¹dzili zasadzkê na konwoju w Prien, wiêc prawdopodobnie spróbuje do nich przedostaæ siê. Ruszajmy do portalu New Jerusalem 3.
+#L_D9_ans12=Podejrzewam, ¿e spróbuje ukryæ siê na terenach Nowego Imperium. Ruszajmy do portalu Tira.
+#L_D9_ans13=Chcia³by ukryæ siê w systemie neutralnym. Al-Trabon jest najbli¿ej, wiêc spieszymy siê tam.

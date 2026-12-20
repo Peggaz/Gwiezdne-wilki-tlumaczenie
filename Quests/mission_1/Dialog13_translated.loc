@@ -1,0 +1,16 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10			= Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10			= Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?
+#L_D13_ans12			= Ale nie mam takich pieniêdzy! S³uchaj, w pobli¿u jest ³adunek Triady, który mam odebraæ. Móg³bym u¿yæ wiêkszej ochrony i podzieliæ siê nagrod¹.
+#L_D13_msg22			= Nagroda brzmi dobrze. Dobra, odbierzemy ³adunek, ty dostaniesz 20%, a ja resztê.
+#L_D13_ans22			= Tylko 20 procent?! Dlaczego?
+#L_D13_msg32			= Mam broñ, ty nie.
+#L_D13_ans32			= (Nastêpne)

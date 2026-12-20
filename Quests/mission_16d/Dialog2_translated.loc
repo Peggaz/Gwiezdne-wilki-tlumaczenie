@@ -1,0 +1,23 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m8d_Alfred
+#L_D2_msg00			= Co tak d³ugo? Mieliœmy nawet czas g³osiæ miejscowym.
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Pozwoliliœmy ci werbowaæ wiêcej dyscyplin dla twojej sekty. Ta dodatkowa armata qualités mo¿e siê przydaæ.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Jak niegrzecznie, mój synu. Teraz jesteœ mi winny conajmniej trzy butelki romu.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= Dlaczego nie zapominasz o ¿artach na razie? Wykrywam powa¿ne si³y InoCo. Uk³ad koñskiej podkowy, zbli¿aj¹ siê do nas.
+#L_D2_ans30			= Wyœwietl na taktycznym wyœwietlaczu wszystkich.
+#L_D2_msg40			= Nie mogê, nie ma takiej opcji tutaj. Mogê tylko oznaczyæ wzglêdnie bezpieczn¹ objazdow¹ drogê.
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg50			= Nie powinniœmy im daæ w koœæ? ¯eby nas zostawili w spokoju nastêpnym razem.
+#L_D2_ans50			= Nie do obu. Spróbujmy ich przekonaæ, ¿e SAM jest niebezpieczny. S¹ ludŸmi mimo swego pochodzenia InoCo.
+#L_D2_ans51			= Ternie ma racjê. Zaatakujmy ich tu i teraz, ¿eby nie sta³y siê problemem póŸniej.
+#L_D2_ans52			= Powinniœmy ich omin¹æ.
+#L_D2_msg62			= Dlaczego? Jesteœmy lepsi ni¿ oni! Ale to twoja decyzja. Oto koordynaty punktu odwrotu. Miejsce powinno byæ puste, s¹dzê.
+#L_D2_ans62			= (Nastêpne)

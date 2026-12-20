@@ -1,0 +1,20 @@
+;*****************************
+;Dialog30.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D30_msg00			= Doskona³y, obywatelu. Twój ³adunek zosta³ przyjêty zgodnie z inwentarzem. Dziêkujemy za wspó³pracê. Pomoc si³om prawa i porz¹dku zas³u¿y³a ciê na nagrodê w wysokoœci 2500 kredytów.
+#L_D30_ans00			= Cieszê siê, ¿e mog³em pomóc, ale wasi ludzie powinni byæ bardziej grzeczni wobec cywili.
+#L_D30_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D30_ans10			= (Nastêpne)
+#L_D30_msg20			= I co teraz? Myœlê, ¿e powinieneœ pos³uchaæ rady swojego przyjaciela i zarobiæ tyle gotówki, ile siê da, szybko. Partnerze, te 75 grands seem like a gift!
+#L_D30_ans20			= Dammit! Why haven't he waited for me?! Now that we have a mothership, we could have helped him.
+#L_D30_msg30			= Nie tym, co mamy. Sprzêt jest niskiej klasy, broñ s³aba, tarcze pó³martwe. Dlaczego, mo¿emy zamieniæ to w decent ship, but I wouldn't risk getting into some systems right now. We would only burden your friend. Let's fleece corporators of that cash instead! It'll be both funnier and safer! We don't have much to do anyway.
+#L_D30_ans30			= All right, we'll do it. First, we need to get to Corrino and meet those USS representatives. Let's go.
+#L_D30_ans31			= Sorry, but those meager 75,000 credits are just a waste of time. Besides, those corporate missions are more trouble than revenue.
+#L_D30_msg41			= Partnerze, pewnie nie zauwa¿y³eœ, ¿e nie masz nawet tych "skromnych 75 000 kredytów". Chyba ¿e masz coœ better in mind.
+#L_D30_ans41			= We'll go to Beta Lethera 1, where my convoy has gone missing, and find out what's happened.
+#L_D30_msg51			= Tak, chyba. Przez ca³e ¿ycie marzy³em o bezcelowym wêdrowaniu bez grosza przy duszy. Co zrobi³em w swoim younger years to partner a militant altruist? Ah, to hell with you, let's go to Beta Lethera. I'll also visit my old friend in New Jerusalem 3.
+#L_D30_ans51			= (Nastêpne)

@@ -4,9 +4,9 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_01=Portal do Debris (Strefa 2)
-#L_nav_06=Nielegalny magazyn uranu
-#L_nav_03=Stacja wydobywcza uranu "InoCo-1"
-#L_nav_04=Stacja wydobywcza uranu "InoCo-2"
-#L_nav_05=Stacja wydobywcza uranu "InoCo-3"
-#L_nav_02=Stacja patrolu Triady
+#L_nav_01			= Konwój Aleksa
+#L_nav_06			= Magazyn piratów
+#L_nav_03			= By³y Akademik InoCo w Shula
+#L_nav_04			= Mg³awica
+#L_nav_05			= Si³y uderzeniowe MSF
+#L_nav_02			= Zniszczona stacja piratów

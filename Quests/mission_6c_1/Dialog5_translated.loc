@@ -1,0 +1,15 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m6c_GuardVKS
+#L_D5_msg00			= Handlarzy, jesteœcie niesamowici! Nie spodziewa³em siê tego! Poka¿eliœcie im!
+#L_D5_ans00			= Ja te¿ siê cieszê, ale co z naszymi transportami?
+#L_D5_msg10			= Bezpiecznie i ca³o, jak obiecywa³em!
+#L_D5_ans10			= Doskonale. Wiêc mo¿emy kontynuowaæ?
+#L_D5_msg20			= By³ zaszczyt walczyæ u Waszego boku! Powodzenia, wolni handlarze.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30			= Oczywiœcie. Transporty, pod¹¿ajcie za nami.

@@ -1,0 +1,29 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksISAce
+#L_D1_msg00			= Przepraszam, czy jesteœcie z zespo³u major?
+#L_D1_ans00			= Mog³oby siê tak wydawaæ. Przybyliœmy z Viper.
+#L_D1_msg10			= Przepraszam za ciekawoœæ, ale co tu siê dzieje?
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Co masz na myœli, ¿o³nierzu?
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Tylko ¿e... S³uchy g³osz¹, ¿e NESF przeprowadzi³ pe³noskalowy atak i zdoby³ Corrino oraz Tira. Mówi¹ te¿, ¿e widziano du¿¹ flotê nieznanego pochodzenia w Prien. Ponadto nie mo¿emy skontaktowaæ siê z centralnym HQ. Kurier z Ziemi by³ tu niedawno — tylko po to, by pobraæ dane i wyjechaæ. Nie zrozum mnie Ÿle, walczymy za Cesarstwo, ale chcielibyœmy wiedzieæ, czego siê spodziewaæ.
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= Dlaczego nie zapytasz swojego mi³ego szefa?
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Czy to powa¿ne? Major ca³kowicie zwariowa³a od swojego przyjazdu, szczekaj¹c na ka¿dego w polu widzenia. A gdy Viper jest wœciek³a, lepiej siê trzymaæ.
+#L_D1_ans50			= Przepraszam, kolego, ale my te¿ niczego nie wiemy. S³ysza³am o tym wiêkszoœci po raz pierwszy.
+#L_D1_msg60			= To szkoda... Przepraszam za opóŸnienie.
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Wszyscy tu gotowi s¹ sraæ w spodnie. Cudownie!
+#L_D1_ans70			= (Nastêpne)
+#L_D1_msg80			= O, admira³ mia³ racjê co do Azara i jego stronników. ¯adne porwanie nie œciœnie szczytu imperium i nie utrzyma nawet si³ bezpieczeñstwa na g³odowej diecie wywiadowczej.
+#L_D1_ans80			= (Nastêpne)
+#L_D1_msg90			= Czy to znaczy, ¿e cesarz faktycznie podda³ siê?
+#L_D1_ans90			= (Nastêpne)
+#L_D1_msg100			= Na razie nie. Ale, przyjaciele, myœlê, ¿e powinniœmy siê zaopatrzyæ do pe³na. Kto wie, kiedy zrobi siê tu naprawdê gor¹co.
+#L_D1_ans100			= (Nastêpne)

@@ -1,0 +1,10 @@
+LOCALE_FILE
+FILETYPE STANDART
+
+#M_spec_Name_boost_1		= Dopalenie (1)
+#M_spec_Desk_boost_1		= If you disable the onboard computer and take manual control of the ship, you can really boost engine power. This makes engines moan, ship chatter, and it seems like everything is going to rack and ruin... And it usually is, if the pilot is a rookie. However, a veteran will feel the limit and know when it's enough. Usually engines can work like that for about 20 seconds, no more. And you can't repeat the trick more than 2 times. However, during this time your ship will fly three or four times faster.
+
+#M_spec_Name_boost_2		= Intensywne dopalenie (2)
+#M_spec_Desk_boost_2		= If you disable the onboard computer and take manual control of the ship, you can really boost engine power. This makes engines moan, ship chatter, and it seems like everything is going to rack and ruin... And it usually is, if the pilot is a rookie. However, a veteran will feel the limit and know when it's enough. Usually engines can work like that for about 30 seconds, no more. And you can't repeat the trick more than 4 times. However, during this time your ship will fly three or four times faster.
+
+#M_spec_Name_burst_1		= Nag

@@ -1,0 +1,12 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= Nie mogê siê bardziej zgodziæ. Turn back.
+#L_D4_ans01			= Mia³eœ racjê, nie powinienem by³ odwiedzaæ tego miejsca. Dobra, od³ó¿my œledztwo na chwilê i poprawmy nasz status finansowy. Mój przyjaciel Alex oferuje dobrze p³atn¹ misjê. PojedŸmy do XT-54.
+#L_D4_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10			= (Nastêpne)

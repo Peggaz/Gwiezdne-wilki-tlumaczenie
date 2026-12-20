@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Tramp
-#L_D9_msg00=Nice work! Just nice! Thanks to your very professionally conducted operation we know both army size and location or separatists. The pilot is being interrogated now. He seems to know the destination of the previous ships and who was onboard.
-#L_D9_ans00=Glad to be of help, but speaking of our agreement-
-#L_D9_msg10=Sure, sure. My men reported about a tight cluster of vessels of the needed color near the XT-23 system. Those ships are moving in groups of 2-3 teams, avoiding any contact. Besides, we can't identify them with our databases.
-#L_D9_ans10=Those can be pirates.
-#L_D9_msg20=That's a negative. For some reason, pirates try to stay away from the route from XT-05 to XT-93. But those systems are independent. Here's what I've looked up in the old imperial archives. Long before the civil war, the Empire built a military base in XT-24. I couldn't find its coordinates, but found an engineer team report stating that the base was completely functional and equipped with a working reactor. If your enemies needed a hideout, there would be no place better than XT-24. Unfortunately, I cannot risk my men and initiate a thorough checkup of the system.
-#L_D9_ans20=Thank you, admiral. We'll now be on our way, if you don't mind. Our partner needs to be saved. We hope she's still alive.
+#L_D9_msg00=Œwietna robota! Po prostu œwietna! Dziêki twojej bardzo profesjonalnie przeprowadzonej operacji znamy zarówno rozmiar armii, jak i lokacjê séparatystów. Pilot jest teraz przes³uchiwany. Wydaje siê, ¿e zna cel poprzednich statków i kto by³ na pok³adzie.
+#L_D9_ans00=Mi³o pomóc, ale mówi¹c o naszej umowie-
+#L_D9_msg10=Jasne, jasne. Moi ludzie donieœli o ciasnym skupisku statków wymaganego koloru w pobli¿u systemu XT-23. Te statki poruszaj¹ siê w grupach po 2-3 zespo³y, unikaj¹c kontaktu. Poza tym, nie mo¿emy ich zidentyfikowaæ w naszych bazach danych.
+#L_D9_ans10=Mog¹ to piraci.
+#L_D9_msg20=To nie. Z jakiegoœ powodu piraci staraj¹ siê trzymaæ z dala od trasy z XT-05 do XT-93. Ale te systemy s¹ niezale¿ne. Oto co znalaz³em w starych archiwach imperium. Dawniej, przed wojn¹ domow¹, Imperium wybudowa³o bazê wojskow¹ w XT-24. Nie mog³em znaleŸæ jej wspó³rzêdnych, ale znalaz³em raport zespo³u in¿ynierów, który stwierdzi³, ¿e baza by³a w pe³ni sprawna i wyposa¿ona w dzia³aj¹cy reaktor. Jeœli wasi wrogowie potrzebowaliby kryjówki, nie by³oby lepszego miejsca ni¿ XT-24. Niestety, nie mogê ryzykowaæ swoich ludzi i rozpocz¹æ szczegó³owej kontroli systemu.
+#L_D9_ans20=Dziêkujê, admirale. Teraz ruszamy dalej, jeœli nie masz nic przeciwko. Nasz partner musi zostaæ uratowany. Mamy nadziejê, ¿e wci¹¿ ¿yje.

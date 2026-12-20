@@ -1,0 +1,10 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Sprobujmy uzyskaæ jakieœ informacje od MSF. Udajmy siê do Nowego Jerozolimy 2.
+#L_D5_ans01			= Moj przyjaciel poprosi³ mnie o pomoc w eskolcie konwoju. OdwiedŸmy go w XT-54 i zarobmy trochê gotowki.

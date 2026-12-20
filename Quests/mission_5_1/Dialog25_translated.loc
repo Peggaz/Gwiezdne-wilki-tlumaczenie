@@ -1,0 +1,13 @@
+;*****************************
+;Dialog25.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D25_msg00			= Wreszcie! Co tak d³ugo trwa³o? Przygotowujê siê do roz³adunku.
+#L_D25_ans00			= Nastêpnie
+#L_D25_msg10			= Wys³a³a ciê Nataly?
+#L_D25_ans10			= Co w ogóle siê dzieje?! Nie prosi³em o roz³adunek!
+#L_D25_msg20			= Huh? Nie jesteœ z systemu Kruger z ³adunkiem proszku mlecznego?
+#L_D25_ans20			= (Nastêpne)

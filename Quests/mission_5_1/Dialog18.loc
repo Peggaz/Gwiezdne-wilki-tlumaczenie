@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;USSOfficer
-#L_D18_msg00=You seem to be the ones we're expecting. I hope the cargo is safe and sound.
-#L_D18_ans00=The cargo is safe, but I got into trouble on the way here.
-#L_D18_msg10=May I wonder what's happened to our convoy?
-#L_D18_ans10=Your convoy was the source of trouble. First, your people were seriously past the deadline. Then they left us unprotected. Finally, it turned out they had been working along with pirates.
-#L_D18_msg20=All our employees are carefully selected and thoroughly trained. Cooperation with pirates is out of the question. Thus, I have to ask you once again: what's happened to our convoy?
-#L_D18_ans20=We had to shoot it down. As for "out of the question", here's a recording of a conversation with your employees. I'm sure you'll find it very informative.
+;USSBiuror
+#L_D18_msg00=Statku transportowym, natychmiast wy³¹cz silniki i leñ do bocie. Zostajesz aresztowany.
+#L_D18_ans00=Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D18_msg10=Próba przemytu.
+#L_D18_ans10=Jaki przemyt? Mój ³adowniczek jest pusty!
+#L_D18_msg20=Widzia³em, jak próbowa³eœ wyrzuciæ ³adunek! Cokolwiek to by³o, by³o to bardzo, bardzo nielegalne. Mog³y to byæ narkotyki! Wiesz, kiedy szefowie wstrzymuj¹ trzy-miesiêczne wyp³aty, wzrok patrolantów staje siê naprawdê ostry! Wiêc umiarkowana kara, powiedzmy 500 kredytów, pozwoli nam utrzymaæ prawo i zrekompensuje szkody, jakie wyrz¹dzi³eœ spo³eczeñstwu. I unikniesz k³opotów. Rozumiesz moje znaczenie?
+#L_D18_ans20=Hmm, tak. Oto 500 kredytów. Cieszê siê, ¿e mog³em byæ, eee, pomocny i tym podobne.

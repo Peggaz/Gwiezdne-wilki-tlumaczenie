@@ -1,0 +1,16 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Heretic
+#L_D5_msg00			= Powiedzia³em, ¿e mogê zap³aciæ 5000 kredytów, ale mam inny pomys³. Co ty na to, aby wzi¹æ dwie lasery Berserker? Te maleñstwa naprawdê ciosuj¹. I s¹ doœæ trudne do zdobycia.
+#L_D5_ans00			= Lasery s¹ dobre, ale teraz potrzebujê pieniêdzy.
+#L_D5_ans01			= Myœlê, ¿e lasery bêd¹ dla mnie lepsze teraz.
+#L_D5_msg10			= Œwietnie. Pozwól, ¿e podziêkujê w imieniu Nowego Imperium i ca³ej floty handlowej. O, i nie powinieneœ zbli¿aæ siê do stacji - bez tego ³adunku.
+#L_D5_ans10			= Do licha, powinienem wynaj¹æ jakichœ najemników, ¿eby poradziæ sobie z problemem zwi¹zanym z piratami. Co mam teraz zrobiæ?
+#L_D5_msg20			= O których piratach mówisz?
+#L_D5_ans20			= Nastêpnie
+#L_D5_msg30			= O, ci. Maj¹ wroga - klan Dzika Koty. OdwiedŸ Kotów i powiedz im, ¿e znalaz³eœ s³aby punkt Psów, kupi¹ to. Powodzenia i nie martw siê o ³adunek. Zrobi³eœ dobrze.
+#L_D5_ans30			= (Nastêpne)

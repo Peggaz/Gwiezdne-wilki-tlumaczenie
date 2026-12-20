@@ -1,0 +1,21 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka2
+#L_D11_msg00			= To ty! Przez Wielk¹ Przestrzeñ, jak bardzo siê cieszê, ¿e ciê widzê! Prawie straciliœmy nadziejê.
+#L_D11_ans00			= Wszystko w porz¹dku? Kto to z tob¹?
+#L_D11_msg10			= Ju¿ ca³kiem dobrze. Partnerze, to Kalem. To technik, którego pojma³y piraci. To on wy³¹czy³ dzia³a na tym transportcie i pomóg³ mi wyjœæ.
+#L_D11_ans10			= (Nastêpne)
+#L_D11_msg20			= Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20			= (Nastêpne)
+#L_D11_msg30			= S³ucham.
+#L_D11_ans30			= (Nastêpne)
+#L_D11_msg40			= Czy ³adunek jest nadal tam?
+#L_D11_ans40			= Nie wiem, nie sprawdza³em.
+#L_D11_msg50			= Jasne. Hmm... Chwilkê... No, mogê coœ zrobiæ, ale bêdê potrzebowa³ mnóstwa czêœci zapasowych i sporo czasu. Wszystka elektronika spali³a siê. Nie ryzykowa³bym te¿ uruchamiania reaktora, bior¹c pod uwagê wyniki.
+#L_D11_ans50			= Kurwa! Wygl¹da na to, ¿e bêdziemy musieli polecieæ twoim transportem.
+#L_D11_msg60			= Dobra, przydzielê ci niezawodn¹ eskortê. Poza tym, mogê zagwarantowaæ, ¿e ¿aden pirat ciê nie dotknie. Coœ jeszcze?
+#L_D11_ans60			= (Nastêpne)

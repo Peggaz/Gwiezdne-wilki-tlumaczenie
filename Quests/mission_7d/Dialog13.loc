@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Trader
-#L_D13_msg00=Thanks, I've started praying already.
-#L_D13_ans00=You're welcome. But heed my advice, buddy, don't hang around these systems alone.
-#L_D13_msg10=I wasn't alone, I had a mercenary escort, but we stumbled upon a large group of pirates - a few dozen ships. The escort engaged in combat and told me to run for it. Good guys, it would be a pity, if they died.
-#L_D13_ans10=(Dalej)
-#L_D13_msg20=Where did it take place?
-#L_D13_ans20=(Dalej)
-#L_D13_msg30=In XT-93, I'll mark it on your map. The pirates might have left already, but I'd better stay away from that place.
-#L_D13_ans30=Thanks, we'll think about it.
-#L_D13_msg40=Listen, if you are headed for an imperial sector, please take me with you. I won't make it on my own.
-#L_D13_ans40=Sorry, pal, but we have other things to do now. But there's a trade convoy behind us led by my friend. I'll ask him to let you join.
-#L_D13_msg50=Oh it would be great! Thanks again.
-#L_D13_ans50=(Dalej)
-#L_D13_msg60=Dozens of pirates... Either the trader was too scared to count or we're in deep trouble. That would mean a few clans united for a joint attack. And I think our convoy is their target.
-#L_D13_ans60=(Dalej)
-#L_D13_msg70=I agree. What should we do, boss?
-#L_D13_ans70=Let's get to ÕÒ-93 and see.
+#L_D13_msg00=Hej, po co taki poœpiech?
+#L_D13_ans00=S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10=Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10=Nastêpnie
+#L_D13_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D13_ans20=Nastêpnie
+#L_D13_msg30=Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D13_ans30=Nastêpnie
+#L_D13_msg40=Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D13_ans40=Nastêpnie
+#L_D13_msg50=Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D13_ans50=Nastêpnie
+#L_D13_msg60=Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D13_ans60=Nastêpnie
+#L_D13_msg70=Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D13_ans70=Nastêpnie

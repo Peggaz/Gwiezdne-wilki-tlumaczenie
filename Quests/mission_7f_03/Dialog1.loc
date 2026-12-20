@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;USSOfficer
-#L_D1_msg00=We have an order to take you to the portal. Please stick to the designated route.
-#L_D1_ans00=(Dalej)
-#L_D1_msg10=What if I badly need to take a leak at one of your stations that has a store?
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=I repeat, proceed to the portal.
-#L_D1_ans20=(Dalej)
+;USSBiuror
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Nastêpnie
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie

@@ -4,10 +4,10 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;RecruitOfficer
-#L_D10_msg00=Boss, you should've told us there would be a whole gang of pirates involved. Instead, you tricked us with nonsense about debts of honor.
-#L_D10_ans00=Sorry, but I couldn't reveal everything back then.
-#L_D10_msg10=I don't care. Formally, we've executed our contract. We can take you to the portal, if you wish.
-#L_D10_ans10=Hey, wait, I have another small mission to offer you. I'll pay!
-#L_D10_msg20=I'm sure you do, But we don't work with customers who treat us like tin soldiers. So right after the portal we split. Daredevils out.
-#L_D10_ans20=(Dalej)
+;RecruitBiuror
+#L_D10_msg00=Dok¹d teraz, partnerze?
+#L_D10_ans00=Nie mieliœmy szczêœcia z MSF, wiêc spróbujemy Triady. Musimy dostaæ siê do Candeli.
+#L_D10_msg10=Ach, wiêc nie masz absolutnie nic. Wyt³umaczê to tak, ¿e i kamieñ zrozumie: twoja misja to dotrzeæ do stacji handlowej, gdzie przebywa emisariusz Triady. Jego nieszczêsny ty³ek jest chroniony immunitetem dyplomatycznym, wiêc nie mo¿emy go ruszyæ. Ale! Powiesz mu o dryfuj¹cym tutaj ³adunku i obiecasz go odebraæ, jeœli zapewni ci eskortê.
+#L_D10_ans10=Hej, poczekaj, mam kolejn¹ ma³¹ misjê do zaoferowania. Zap³acê!
+#L_D10_msg20=Nie masz myœleæ, masz wykonywaæ rozkazy! Wiêc zamknij siê i weŸ siê do roboty. Zabierz eskortê z powrotem tutaj, nie kontaktuj siê z nikim, zebrañ ³adunek. Potem zlikwidujemy Triadê i wrócimy do siedziby MSF. Myœlê, ¿e jest teraz jasne. Jeœli boisz siê s³abych korporatów próbuj¹cych zemsty, nie wspomnê o tobie w raporcie, jakbyœ nigdy nie by³ w Corrino. Ale zapamiêtam, kim jesteœ i co zrobi³eœ. Rozumiesz? Wiêc jeœli zrobisz coœ g³upiego, ciê znajdê. Lepiej pod¹¿aj za planem. Teraz ruszaj.
+#L_D10_ans20=Nastêpnie

@@ -8,27 +8,27 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_18d_01a=Get to Zebos.
-#L_Quest_18d_01b=You must get to Zebos as soon as possible, before SAM has time to pull in all forces to the portal.
+#L_Quest_18d_01a			= Get to Zebos.
+#L_Quest_18d_01b			= You must get to Zebos as soon as possible, before SAM has time to pull in all forces to the portal.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=Partner, what the hell?!
-#L_Natali_01=That was very stupid!
-#L_Sedoy_01=Have you decided to cross the front line, boss? No way.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Natali_01			= Nie b¹dŸ g³upi, Alex. Berserki wylewaj¹ce siê z Vaudille oznacza, ¿e nikogo nie pozostawiono przy ¿yciu tam. Musimy uciekaæ.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_Ranolds_01=This is Oliver Reynolds, the Chairman of the Board of Directors. All InoCo ships, stop the attack. I repeat, stop attacking! You are following an illegitimate order.
+#L_Ranolds_01			= To Oliver Reynolds, Prezes Zarz¹du. Wszystkie statki InoCo, przerwij atak. Powtarzam, przerwij ataking! You are following an illegitimate order.
 
-#L_Corsair_01=The answer is obvious.
-#L_Ranolds_02=Corsair, Alex, are you there? Jump into the portal, I'll try to cover you!
-#L_Cleric_01=Yeah, let's retreat. There are only machines on the other side. I shall do my best and the universe will see the meaning of the True Hack!
+#L_Corsair_01			= Wygl¹da na to, ¿e tego nie bêdziemy potrzebowaæ. Uwaga, wszystkie zespo³y! Ogólny alarm! Aktywowaæ zag³uszacze!
+#L_Ranolds_02			= Corsair, Alex, are you there? Jump into the portal, I'll try to cover you!
+#L_Cleric_01			= Yeah, let's retreat. There are only machines on the other side. I shall do my best and the universe will see the meaning of the True Hack!
 
-#L_grey_01=Alex, are you there?
-#L_Alex_01=You're on time. Don't shoot Reynolds' ships, I'll give you new signatures.
-#L_grey_02=Affirmative.
+#L_grey_01			= Jesteœmy zaatakowani!
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_grey_02			= Affirmative.
 
-#L_sys_01=Main character died.
-#L_sys_02=Game over.
+#L_sys_01			= G³ówny bohater nie ¿yje.
+#L_sys_02			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
 
-#L_sys_03=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_03			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

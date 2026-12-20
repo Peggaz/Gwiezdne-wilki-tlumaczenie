@@ -1,0 +1,10 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D5_ans01			= Mia³eœ racjê, nie powinienem by³ odwiedzaæ tego miejsca. Dobra, od³ó¿my œledztwo na chwilê i poprawmy nasz status finansowy. Mój przyjaciel Alex oferuje dobrze p³atn¹ misjê. PojedŸmy do XT-54.

@@ -1,0 +1,71 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?
+#L_D1_msg20			= Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30			= Nastêpnie
+#L_D1_msg40			= W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40			= Nastêpnie
+#L_D1_msg50			= Pomóc w czym?
+#L_D1_ans50			= Nastêpnie
+#L_D1_msg60			= Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60			= Nastêpnie
+#L_D1_msg70			= Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70			= Nastêpnie
+#L_D1_msg80			= Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80			= Nie martw siê, mam go teraz. Srebrzyku, czy mamy czas?
+#L_D1_msg90			= Wszystki czas na œwiecie, szefie! Nikt od Wielkiego Wybuchu nie mia³ tyle czasu co my teraz.
+#L_D1_ans90			= Nastêpnie
+#L_D1_msg100			= I'm the same Alex Koshevoy you had traveled around the Outer Worlds with before you decided to change a cockpit to an office on some ball of dust. But I'm not into trade anymore. Prowadzê organizacjê, która chroni handlarzy zarówno prawnie, jak i fizycznie. Pierwsze zapewnia FTU, drugie realizuje nasza flota bojowa - szare myœliwce, które ju¿ spotkaliœcie. Zanim mnie zapytacie, nie, nie mam nic wspólnego z uprowadzeniem Ternie ani incydentem z waszym konwojem.
+#L_D1_ans100			= Nastêpnie
+#L_D1_msg110			= Nie próbuj byæ sarkastyczny, nie wychodzi ci to zbyt dobrze. Co do naszej organizacji i floty... Ile czasu nie by³eœ w kosmosie? Oko³o trzech lat, zgadza siê? Wiele siê zmieni³o. Berserki i obcy dawali w koœæ Œwiatom Zewnêtrznym, ale prawdziwe k³opoty começaram siê wraz z przeklêt¹ wojn¹ domow¹. Okaza³o siê, ¿e jest zbyt du¿o broni wokó³ i wystarczaj¹co ludzi chêtnych jej u¿yæ. Maklerzy w³adzy nie mieli zasobów, aby zapewniæ bezpieczeñstwo handlarzy. Mêczyliœmy cesarskich biurokratów, dyrektorów korporacji. Mówiliœmy im, ¿e Œwiaty Zewnêtrzne przestan¹ istnieæ, jeœli nie ustanowimy niezawodnych szlaków handlowych. Wiele systemów by³o ju¿ na skraju, bez niezbêdnych zasobów i sprzêtu. Biurkraci zgadzali siê, ale trzymali rêce do góry, jakby ju¿ robili co mogli. Myœlê, ¿e tylko dyrektor generalny InoCo Oliver Reynolds i patrollanci obieca³y nam rzeczywiœcie pomóc. Ale Reynolds by³ zwi¹zany przez zarz¹d dyrektorów, a wiêkszoœæ patrollantów by³a biedna jak szczury z ³adowni. Wiêc musieliœmy wyposa¿yæ flotê maj¹c¹ chroniæ handlarzy i walczyæ z piratami ca³kiem sami.
+#L_D1_ans110			= Ale dlaczego taka tajemnica? Nie robi³eœ niczego z³ego, prawda?
+#L_D1_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D1_ans120			= (Nastêpne)
+#L_D1_msg130			= Cayer by³ wyj¹tkowy. By³ jednym z za³o¿ycieli FTU i koordynowa³ Sektor Capricorn. Przy okazji, rozwi¹za³ równie¿ problem with Triada and USS. But then... You see, we have completely forgotten about one thing. The level we operated on not only allowed access to other somebody else's funds, but also gave real power to those who controlled agents. Just one order and they would left their workplaces, destroyed all the data, compromised management chains and documents circulation. No empire or corporation would pick up after such a blow. Most likely, Cayer considered that a chance to establish his own empire or something. When we got to know that, it was already too late. As a result, we lost all agents in the Capricorn, Centaur and Sagittarius sectors. But worst of all was that Cayer befriended Min Imu, the current Triada leader, and Kane, USS top manager. It seems Emperor Azar joined their gang as well. Who knows what that alliance is capable of.
+#L_D1_ans130			= (Nastêpne)
+#L_D1_msg140			= Bardzo mi przykro, ale twoi piloci nie ¿yj¹... Zostali zestrzeleni przez stronników Min Imu, którzy zamordowali te¿ moich œledczych. Musieliœmy zmuszyæ niemal wszystkich agentów do pracy jak szaleni, ale znaleŸliœmy ³adunek. Jest przechowywany w centrali FTU w New Kyoto.
+#L_D1_ans140			= Nastêpnie
+#L_D1_msg150			= I co mo¿e kosztowaæ ¿ycie tak wielu ludzi?
+#L_D1_ans150			= Nastêpnie
+#L_D1_msg160			= Neurochipy. Urz¹dzenia maj¹ce ³¹czyæ ludzi w jedn¹ sieæ i, jak zapewne siê domyœlacie, nimi kontrolowaæ. Pomys³ nale¿y do nowej sztucznej inteligencji InoCo lub SAM - Zaawansowanej Sztucznej Osobowoœci - jak j¹ nazywaj¹. Tym razem InoCo naprawdê przewy¿szy³o samo siebie i SAM okaza³ siê potê¿niejszy ni¿ wszystkie poprzednie modele. Ale, niestety, igualmente szalony. Chce zbudowaæ spo³eczeñstwo przysz³oœci, u¿ywaj¹c nas jako elementów budowlanych. I, naturalnie, jest gotowy na pewne ofiary, jeœli ktoœ siê nie zgadza. Mój przyjaciel haker uzyska³ informacjê, ¿e w ostatnich miesi¹cach SAM secretory - ale mimo wszystko aktywnie - buduje ca³¹ flotê Berserków. I jest gotowy zaatakowaæ w ka¿dym momencie.
+#L_D1_ans160			= Nastêpnie
+#L_D1_msg170			= Dowiedzia³em siê o ³adunku i jego losach nie dawno temu. Co do planów SAM i rzeczywistej zawartoœci ³adunku, dowiedzia³em siê tego dopiero godzinê temu, gdy Cleric - ten haker - w³ama³ siê do bazy danych SAM.
+#L_D1_ans170			= Nastêpnie
+#L_D1_msg180			= Pomóc w czym?
+#L_D1_ans180			= (Nastêpne)
+#L_D1_msg190			= Gdzie to siê sta³o?
+#L_D1_ans190			= (Nastêpne)
+#L_D1_msg200			= Right wherein? That we deserve to have chips in our heads, full of some mad scientists' programs? That everyone who thinks different has to be eliminated? Or that it's ready to realize its plan by force? The machine didn't say that your convoy was wrecked poniewa¿ of neurochips, did it? It was done by Min Imu who badly wanted to get a mass mind control technology. And Imu knows about these things much more than we do!
+#L_D1_ans200			= Znasz lokalizacjê ich bazy?!
+#L_D1_msg210			= Oczywiœcie, ¿e tak, przecie¿ kierujê specjalnym dzia³em bezpieczeñstwa. I choæ "specjalny" dla niektórych wysokich szefów oznacza "wtr¹caj¹cy siê", to i tak jestem pierwszym, który dostaje najciekawsze wieœci. A ci Szare s¹ naprawdê ciekawi.
+#L_D1_ans210			= (Nastêpne)
+#L_D1_msg220			= Nie tak szybko. Ta informacja ma cenê - przys³ugê, któr¹ mi oddasz. I zrobisz to teraz, jeœli czas gra rolê. Chcê zabiæ Lee Imu.
+#L_D1_ans220			= (Nastêpne)
+#L_D1_msg230			= Syn Min Imu, przewodnicz¹cego Tryumwiratu? Jesteœ szalony!
+#L_D1_ans230			= (Nastêpne)
+#L_D1_msg240			= Uwa¿aj, Alice, moje powody s¹ dobrze przemyœlane. Klan Imu zmieni³ Triadê w syndykat przestêpczy, zniszczy³ osi¹gniêcia mojego ojca, który marzy³ o uratowaniu korporacji przed wstydliw¹ reputacj¹ piratów rzeŸwi. By³a tylko jedna rzecz, której mój ojciec nie móg³ zrobiæ - wyeliminowaæ Imusów. Ale zda³ sobie sprawê, ¿e bêdzie to trzeba zrobiæ. Niestety, nie mia³ czasu... Pod kontrol¹ Imu Triada zmieni³a siê w organizacjê przestêpcz¹, która nie tylko wynajmowa³a piratów do jednorazowych kontraktów, ale kontrolowa³a ich i stawia³a przeciw s³abo chronionym œwiatom. Jeœli zale¿y ci na stronie moralnej, nie martw siê, Imu jest mój. Wystarczy, ¿e wyczyœcisz drogê do XT-45, gdzie Lee i banda jego zabójców mieszkaj¹ teraz.
+#L_D1_ans240			= Nastêpnie
+#L_D1_msg250			= Trudno bêdzie zniszczyæ w³adzê Imu w Triadzie, zabijaj¹c jego syna.
+#L_D1_ans250			= (Nastêpne)
+#L_D1_msg260			= Och, Lee Imu to tylko pierwszy krok. Pewnego dnia rozprawiê siê ze statkiem Mina w drobny mak. Ale najpierw musi cierpieæ... Co o tym mówisz? Na razie czas gra na twoj¹ korzyœæ.
+#L_D1_ans260			= (Nastêpne)
+#L_D1_msg270			= M¹dry wybór. Pamiêtaj, ¿e bêdziesz musia³ odci¹gn¹æ stra¿ników stacji. Nie obchodzi mnie, jak to zrobisz, potrzebujê wyniku. Œmia³o wywo³aj ma³¹ wojnê lub u¿yj piratów. Po drodze jest odpowiednia banda w XT-45. Spotkam siê z tob¹ na stacji i do³¹czê, jak tylko stra¿nicy odejd¹. Powodzenia.
+#L_D1_ans270			= (Nastêpne)
+#L_D1_msg280			= Fine with me. But don't be angry at me. I swear I tried to help you, though I had no idea about what happened to Ternie. When we arrived to XT-24, we only found the debris of Cayer's station. But you're right, this is not the time to discuss it.
+#L_D1_ans280			= (Nastêpne)
+#L_D1_msg290			= Sign me in too. Don't worry, I learned to handle a fighter, when I was in the Amazons.
+#L_D1_ans290			= (Nastêpne)
+#L_D1_msg300			= Good. Let's dock with the station, grab what we need and be off. I'm afraid our Grey brotherhood will have to step out of shadows, poniewa¿ we'll need all the help we can get. Damn, I hate explanations. As my friend Watchmaker says, "Oh woe".
+#L_D1_ans300			= O jakiej pomocy mówisz?
+#L_D1_msg310			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D1_ans310			= (Nastêpne)

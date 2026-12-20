@@ -1,0 +1,21 @@
+;*****************************
+;Dialog17.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D17_msg00			= Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00			= (Nastêpne)
+#L_D17_msg10			= No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10			= (Nastêpne)
+#L_D17_ans11			= (Nastêpne)
+#L_D17_ans12			= Let's go together and leave the base here.
+#L_D17_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20			= (Nastêpne)
+#L_D17_msg21			= Sure thing, boss. We'll be there in no time. So, Ternie, shall do a bit of tricking?
+#L_D17_ans21			= (Nastêpne)
+#L_D17_msg31			= That's what I've been doing since I met you.
+#L_D17_ans31			= (Nastêpne)
+#L_D17_msg22			= Twoja decyzja, partnerze, ale to zbyt ryzykowne.
+#L_D17_ans22			= (Nastêpne)

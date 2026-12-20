@@ -1,0 +1,23 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D3_msg00			= Hej tam, ch³opcze, czy wszystko w porz¹dku?
+#L_D3_ans00			= Myœlê, ¿e tak.
+#L_D3_msg10			= Dobrze, to us³ysz z³¹ wiadomoœæ: twoje ¿ycie dobiega koñca, a twoja œmieræ bêdzie bolesna.
+#L_D3_ans10			= S³uchaj, jeœli to o pieni¹dze-
+#L_D3_msg20			= Chodzi o twoje mózgi! Czy w ogóle ich s³ucha³eœ? Ktoœ wystawi³ kontrakt na twoje ¿ycie, kolego. Nie pytaj mnie, kto to, nie wiem. Ale jestem twoj¹ jedyn¹ szans¹, ¿eby wyjœæ z tego ba³aganu.
+#L_D3_ans20			= O naprawdê?
+#L_D3_msg30			= O tak. Pracuj¹c razem, nie tylko wyeliminujemy klan, który ciê poluje, ale tak¿e przechwycimy ich statek macierzysty. To œwietny, dobrze opancerzony transport. Co ty na to?
+#L_D3_ans30			= Jesteœ pewien, ¿e jesteœ przy zdrowych zmys³ach?
+#L_D3_msg40			= Dlaczego, jesteœ lekarzem? Nie wygl¹dasz na jednego. Naprawdê wygl¹dasz na nieboszczyka. Ch³opcze, nie mam czasu, aby t³umaczyæ ci podstawy, wiêc s³uchaj uwa¿nie. Mo¿emy wyeliminowaæ klan Breakneck, którego ktoœ zap³aci³, aby pomóg³ ci przekroczyæ Great Divide. Ale tylko jeœli bêdziemy pracowaæ razem. Pierwszy etap: wracam i mówiê im, ¿e natrafiliœmy na eskortowany transport zamiast samotnego klienta. Jakbyœ zabi³ moich partnerów, a ja uda³o mi siê uciec, ale mia³em czas, aby nadaæ ci sygna³. Piraci wiedz¹, ¿e jestem tylko zwiadowc¹, dostarczaj¹cym wywiad i takie tam. Sami wyci¹gaj¹ statki, wiêc uwierz¹. To, czego potrzebujesz, to znaleŸæ najemników, którzy nas os³oni¹ i zniszcz¹ g³ówne si³y klana. Przy okazji, jest gdzieœ wokó³ centralnej stacji dru¿yna.
+#L_D3_ans40			= Nastêpnie
+#L_D3_msg50			= Dokoñczmy najpierw pierwszy, a potem porozmawiamy o reszcie. Spotkaj mnie w wyznaczonym miejscu, podam ci wspó³rzêdne. Dobra, ch³opcze, czas ucieka. Do zobaczenia.
+#L_D3_ans50			= Nastêpnie
+#L_D3_msg60			= Szansê, aby zmyæ brud i zacz¹æ nowe ¿ycie. Wystarczy ci?
+#L_D3_ans60			= Byæ mo¿e. Kolejne pytanie: jak masz na imiê?
+#L_D3_msg70			= Jee¿, ju¿ ¿a³ujê, ¿e ciê pozna³em. Nazywam siê Ternie, ch³opcze. Nadawa³em ten znak wywo³awczy przez ca³¹ nasz¹ rozmowê. Teraz przejdŸmy do rzeczy, zanim bêdê naprawdê rozczarowany i wystrzelê twój wrak rakiet¹.
+#L_D3_ans70			= (Nastêpne)

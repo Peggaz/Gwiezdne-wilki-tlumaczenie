@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D1_msg00=Where to now, partner?
-#L_D1_ans00=Beta Lethera. And no delays this time, or I will never find out what's happened to my convoy.
-#L_D1_msg10=Fine, let's go there. I'll also visit my old friend in New Jerusalem 3. I haven't seen him for ages. Besides, he can be of help.
-#L_D1_ans10=(Dalej)
+#L_D1_msg00=Dok¹d teraz, partnerze?
+#L_D1_ans00=Beta Lethera. I tym razem bez zw³oki, inaczej nigdy nie dowiem siê, co sta³o siê z moim konwojem.
+#L_D1_msg10=Dobrze, ruszamy tam. Wpadnê te¿ do mojego starego przyjaciela w New Jerusalem 3. Nie widzia³em go od wieków. Poza tym, mo¿e pomóc.
+#L_D1_ans10=Nastêpnie

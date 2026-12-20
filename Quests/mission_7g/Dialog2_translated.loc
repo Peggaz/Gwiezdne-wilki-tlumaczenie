@@ -1,0 +1,45 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;GreenRecruitBiuror
+#L_D2_msg00			= Dok¹d teraz, partnerze?
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Nie zrozumia³eœ? Ka¿ê ci pod¹¿aæ za nami. Nie martw siê, bêdziesz bezpieczny, jeœli zrobisz to, co mówimy. Mo¿esz nawet dostaæ nagrodê.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_ans11			= Przyda³yby mi siê dodatkowe pieni¹dze... Ale to nie sposób na z³o¿enie oferty pracy. Czego od mnie chcesz?
+#L_D2_ans14			= Oh, don't bother already. We've been looking for you. Lieutenant Ternie, call in the reinforcements. Corporal Greyhair, get the handcuffs ready. Gentlemen, you are under arrest in the name of the Empire. And don't try to resist.
+#L_D2_msg20			= Chroni go tarcza energetyczna. Nie mo¿emy przez ni¹ skoczyæ.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg21			= Wiêc wybacz moje szorstkie podejœcie, ale pilnie potrzebujê transportu. Nasz zepsu³ siê nie st¹d daleko, a jego ³adunek dryfuje teraz niechroniony.
+#L_D2_ans21			= Zepsu³ siê?
+#L_D2_msg31			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D2_ans31			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D2_ans32			= (Nastêpne)
+#L_D2_msg41			= Nic zbyt cennego, tylko niektóre papiery z archiwum korporacji. Ale musimy siê ruszaæ. Przesy³am teraz wspó³rzêdne celu.
+#L_D2_ans41			= (Nastêpne)
+#L_D2_msg42			= It's not. This birdie has a price and you've heard it. Wait a second... this way we're going to lose our only mothership! Man, it's good I thought of this. You know what, the price has just grown to 450,000. And that's final, no haggling.
+#L_D2_ans42			= You sure know how to trade. You could be a banker or something. Now listen to what I say. I agree to pay you 250,000 plus my old base. This is the best deal you can hope for, considering that you won't get far in the imperial space with an MSF mothership on hands.
+#L_D2_msg52			= Dobra, do roboty.
+#L_D2_ans52			= Powinniœmy ich omin¹æ.
+#L_D2_msg62			= Dlaczego? Jesteœmy lepsi ni¿ oni! Ale to twoja decyzja. Oto koordynaty punktu odwrotu. Miejsce powinno byæ puste, s¹dzê.
+#L_D2_ans62			= (Nastêpne)
+#L_D2_msg24			= Tak panie, tak panie!
+#L_D2_ans24			= (Nastêpne)
+#L_D2_msg34			= Too bad, skipper!
+#L_D2_ans34			= (Nastêpne)
+#L_D2_msg44			= What the hell?! Who are you?
+#L_D2_ans44			= Wywiad Wojskowy, Specjalna Jednostka. Nie powinniœcie ukraœæ czegoœ tak widocznego jak eksperymentalny statek-matka z MSF. You've trapped yourselves. Lieutenant, what's the reinforcements status?
+#L_D2_msg54			= Tak panie! Piêæ grup uderzeniowych i transport kosmicznej piechoty morskiej! Tak panie!
+#L_D2_ans54			= Dobrze. Wiêc panowie? Jesteœmy wszyscy pokojowymi ludŸmi, prawda? Powinniœmy tak zostaæ?
+#L_D2_msg64			= Peace would be better for sure... But you threw this ship out by yourselves and then lost the junkyard along with the whole system. From the legal angle, the base is our trophy. You can't just arrive and claim it back.
+#L_D2_ans64			= But we're here, claiming it, as you can see.
+#L_D2_msg74			= I see, but I generally don't care. And don't try to threaten me with your goons that side of the portal. We don't want any trouble with the MSF, but we won't give you the base just like that as well.
+#L_D2_ans74			= What do you want, may I wonder?
+#L_D2_msg84			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D2_ans84			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D2_ans86			= Pal, your assessment of the tactical situation is wrong. For a mercenary this is equal to suicide. Beyond the portal I have a team of veterans ready to get in here on my call. But I really want to settle this peacefully. I offer you 150,000 and my old base. Not poniewa¿ I'm that generous, but poniewa¿ I'll have to report about spent ammo.
+#L_D2_msg96			= Sir!
+#L_D2_ans96			= Quiet, lieutenant. So, what do you say?

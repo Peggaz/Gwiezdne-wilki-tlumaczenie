@@ -4,7 +4,7 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_01=Punkt spotkania Alicji Grant
-#L_universal_station=Stacja Handlowa "Hanoi"
-#L_base=Baza MSF
-#L_USS_Garbage=Zrujnowana stacja USS
+#L_nav_01			= Konwój Aleksa
+#L_universal_station			= Stacja Handlowa "Szkar³at"
+#L_base			= Baza MSF
+#L_USS_Garbage			= Zrujnowana stacja USS

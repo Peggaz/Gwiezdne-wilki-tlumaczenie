@@ -1,0 +1,34 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSOperative
+#L_D2_msg00			= Wzywamy wolnych handlarzy. Dobrze, ¿e wci¹¿ jesteœcie w systemie. Nasza korporacja chcia³aby z³o¿yæ ma³e zamówienie. Zadanie jest proste: esortowaæ dwa statki ³adunkowe FTU do naszej stacji w systemie Al-Ariash.
+#L_D2_ans00			= Dziwne, ¿e tak martwicie siê o statki FTU...
+#L_D2_msg10			= Martwimy siê o ³adunek wewn¹trz tych statków. Nie ma innego sposobu, by dostarczyæ go do naszej stacji w Al-Ariash, ni¿ statkami FTU.
+#L_D2_ans10			= Ale dlaczego nie najmiecie najemników do ochrony? S¹ przyzwyczajeni do tego typu zleceñ.
+#L_D2_msg20			= Nasza korporacja nie wspó³pracuje z najemnikami. Ale wy jesteœcie inn¹ spraw¹. Jesteœcie cz³onkiem FTU, udowodniliœcie siê w akcji i macie wystarczaj¹co broni, by odstraszyæ piratów. Zanim odpowiecie, wspomnê jeszcze o czymœ. Po pierwsze, wkrótce z Corrino ma wyruszyæ konwój handlowy eskortowany przez myœliwce MSF. Musicie siê do niego do³¹czyæ, a Wasza podró¿ bêdzie ca³kowicie bezpieczna. Po drugie, nasza korporacja oferuje Wam 100 000 kredytów jako nagrodê.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= Przyjaciele?! Ci bastardy mnie uprowadzili i narkotyzowali w jakimœ dziurze! Ci "przyjaciele" s¹ tak nie ¿ywi!
+#L_D2_ans30			= Jaki to ³adunek?
+#L_D2_msg40			= Partnerze, czy Ciê to naprawdê obchodzi? To 100 tysiêcy!
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg50			= Nic niebezpiecznego ani nielegalnego, tylko nieco wyposa¿enie stacyjne. Ale musi zostaæ dostarczone jak najszybciej. Czas gra rolê.
+#L_D2_ans50			= Co o tym s¹dzisz, Ternie?
+#L_D2_msg60			= Partnerze, 100 tysiêcy to ca³kiem nieŸle! Co mam powiedzieæ? Dziêkujê za tê hojnoœæ. Poza tym, to niemal po naszej drodze!
+#L_D2_ans60			= Nie wiem, to wszystko coœ pachnie. Przepraszam, ale musimy odmówiæ.
+#L_D2_ans61			= Dobrze, zgadzamy siê.
+#L_D2_msg70			= No, to ca³kiem szkoda. Bêdziemy musieli znaleŸæ pomoc gdzie indziej. Koñczymy.
+#L_D2_ans70			= (Nastêpne)
+#L_D2_msg80			= Stracisz rozum?! "Pachnie..." Jeœli nie zauwa¿y³eœ, wojna to same "pachn¹ce" interesy. I rozrzucanie pieniêdzy, jak ty robisz, jest niesamowicie g³upie. Ach, nie wa¿ne. OdwiedŸmy mojego przyjaciela w New Jerusalem 3. Mo¿e ma dla nas jakieœ ³atwe zlecenia, by zrekompensowaæ utracone 100 tysiêcy. Pos³uchaj tylko tego, "Sto tysiêcy kredytów!"
+#L_D2_ans80			= (Nastêpne)
+#L_D2_msg71			= Œwietnie! Ale proszê nie zostawiajcie transportów bez nadzoru i trzymajcie siê z dala od k³opotów. Wyœlemy wiadomoœæ, wiêc bêdziecie mieli wsparcie, jeœli coœ siê stanie.
+#L_D2_ans71			= (Nastêpne)
+#L_D2_msg81			= £atwe pieni¹dze! Uwielbiam ³atwe pieni¹dze!
+#L_D2_ans81			= Nie licz na to, czego nie masz. Jeszcze nie jesteœmy na miejscu.
+#L_D2_msg91			= Jesteœcie nasz¹ esort¹? Jesteœmy gotowi ustaliæ kurs.
+#L_D2_ans91			= Chwileczkê. Ternie, jeszcze nie zdecydowaliœmy siê na trasê.
+#L_D2_msg101			= Jest zasadniczo tylko jedna trasa: Wrak 1, Corrino, Tira, New Jerusalem 1 i 3, Prien, Cadi, Hanoi. Jest te¿ objazdowa, ale nie ryzykowa³bym - te systemy s¹ albo pod kontrol¹ Triady, albo po prostu zbyt niebezpieczne. Poczekaj, wyœlê Ci wiadomoœæ.
+#L_D2_ans101			= Rozumiem. No dobrze, spróbujemy do³¹czyæ do tamtego konwoju.

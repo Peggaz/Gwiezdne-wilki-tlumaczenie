@@ -1,0 +1,33 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;GreenRecruitBiuror
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= Nie mogê siê bardziej zgodziæ. Turn back.
+#L_D4_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_ans11			= Zatrzymajmy œledztwo na chwilê i poprawmy nasz status finansowy. Moj przyjaciel Alex oferuje jedno-time well-paid mission. Let's go to XT-54.
+#L_D4_ans14			= Oh, don't bother already. We've been looking for you. Lieutenant Ternie, call in the reinforcements. Corporal Greyhair, get the handcuffs ready. Gentlemen, you are under arrest in the name of the Empire. And don't try to resist.
+#L_D4_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg21			= Szkoda, ale to oczywisty opór przy aresztowaniu.
+#L_D4_ans21			= Nie powiedzieli mi tego. Tylko grozili, ¿e postrzel¹ mnie, jeœli siê opierê. I muszê powiedzieæ, ¿e nie podoba mi siê ba³agan, który macie w tym systemie! Lojalny handlarz p³ac¹cy podatki, wed³ug których ¿yjecie, nie mo¿e ju¿ bezpiecznie podró¿owaæ!
+#L_D4_msg31			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D4_ans31			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D4_msg41			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans41			= (Nastêpne)
+#L_D4_msg24			= Tak panie, tak panie!
+#L_D4_ans24			= (Nastêpne)
+#L_D4_msg34			= Too bad, skipper!
+#L_D4_ans34			= (Nastêpne)
+#L_D4_msg44			= What the hell?! Who are you?
+#L_D4_ans44			= Wywiad Wojskowy, Specjalna Jednostka. Nie powinniœcie ukraœæ czegoœ tak widocznego jak eksperymentalny statek-matka z MSF. You've trapped yourselves. Lieutenant, what's the reinforcements status?
+#L_D4_msg54			= Tak panie! Piêæ grup uderzeniowych i transport kosmicznej piechoty morskiej! Tak panie!
+#L_D4_ans54			= Dobrze. Wiêc panowie? Jesteœmy wszyscy pokojowymi ludŸmi, prawda? Powinniœmy tak zostaæ?
+#L_D4_msg64			= Peace would be better for sure... But you threw this ship out by yourselves and then lost the junkyard along with the whole system. From the legal angle, the base is our trophy. You can't just arrive and claim it back.
+#L_D4_ans64			= But we're here, claiming it, as you can see.
+#L_D4_msg74			= I see, but I generally don't care. And don't try to threaten me with your goons that side of the portal. We don't want any trouble with the MSF, but we won't give you the base just like that as well.
+#L_D4_ans74			= What do you want, may I wonder?

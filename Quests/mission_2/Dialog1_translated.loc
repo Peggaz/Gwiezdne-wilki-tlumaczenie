@@ -1,0 +1,29 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alice
+#L_D1_msg00			= Witam na Stacji Handlowej Prometeus. Mówi Alice, w czym mogê pomóc?
+#L_D1_ans00			= Dzieñ dobry, muszê porozmawiaæ z Pablem Filine.
+#L_D1_msg10			= Jasne, chwilê.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Hola, panie! Nazywam siê Pablo Filine. Sprzedaje? A mo¿e kupuje? Tylko Pablo Filine mo¿e zaoferowaæ najlepsze ceny w tym systemie!
+#L_D1_ans20			= W³aœciwie jestem tu w sprawie umowy transportowej.
+#L_D1_msg30			= O, umowa. Czy pan wie, ¿e siê spóŸnia? Czy Pablo Filine ma czekaæ w wiecznoœæ, zanim ktoœ raczy odebraæ jego ³adunek?
+#L_D1_ans30			= SpóŸniam siê tylko o piêæ minut - przez MSF!
+#L_D1_msg40			= Czy pan s¹dzi, ¿e Pablo Filine obchodz¹ jego wymówki? SpóŸnia siê pan. I ka¿da minuta bezczynnego oczekiwania to strata pieniêdzy, rozumie? Teraz proszê mnie wymówiæ, jestem bardzo, bardzo zajêty.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Widzê, ¿e spotkanie nie posz³o tak, jak pan oczekiwa³.
+#L_D1_ans50			= Przegra³em umowê. Przez 5-minutowe spóŸnienie.
+#L_D1_msg60			= Czy to powiedzia³? Niech to nie obchodzi pana. Najprawdopodobniej to by³a tylko wymówka, bo umowa zosta³a ju¿ sprzedana. Filine chcia³ siê tylko pan pozbyæ. I zrobi³by to - za pomoc¹ innej wymówki.
+#L_D1_ans60			= Ten ³ajdak. Zas³uguje na solidnego kopniaka w ty³ek.
+#L_D1_msg70			= Nie powinien pan tego robiæ, mo¿e zostaæ aresztowany. Czy pan s¹dzi, ¿e jest pierwsz¹ osob¹, która ma problemy z Filine?
+#L_D1_ans70			= S¹dzê, ¿e straci³em szansê na kupno porz¹dnego statku. W ogóle nie powinienem odwiedzaæ tego miejsca. Zupe³na strata czasu.
+#L_D1_msg80			= Przypuszczam, ¿e nie. Mój z s¹siedniej Stacji Typhoon szuka³ kogoœ do jednorazowej umowy. Jakaœ dostawa lub coœ. Nie znam szczegó³ów, wiêc powinien pan porozmawiaæ z ni¹ osobiœcie.
+#L_D1_ans80			= Œwietnie! Odwiedzê j¹ natychmiast.
+#L_D1_msg90			= Skoro i tak pan tam jedzie, czy móg³by pan zabraæ ze sob¹ ma³¹ paczkê? Zap³acê, oczywiœcie. 50 kredytów.
+#L_D1_ans90			= O, to nie jest kwota, o któr¹ warto siê martwiæ.
+#L_D1_msg100			= Ca³a praca musi byæ zap³acona, to zasada. Gdy pan tam bêdzie, zapytaæ o dyspozytorkê Nataly. Wyp³aci ona panu za dostawê, przy okazji. Powodzenia, wpadnij ponownie.
+#L_D1_ans100			= (Nastêpne)

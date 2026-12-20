@@ -1,0 +1,28 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Viper
+#L_D4_msg00			= Doskona³e. Teraz schwycimy Triadê za gard³o. Poruczniku, eskortuj ten transport na stacjê. Skontaktujê siê z prokuratorem.
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20			= Nie mia³em nic w ³adowni, ale wspomnieli o niektórych dokumentach dryfuj¹cych w pobli¿u. Oto, dali mi wspó³rzêdne!
+#L_D4_ans21			= Nie powiedzieli mi tego. Tylko grozili, ¿e postrzel¹ mnie, jeœli siê opierê. I muszê powiedzieæ, ¿e nie podoba mi siê ba³agan, który macie w tym systemie! Lojalny handlarz p³ac¹cy podatki, wed³ug których ¿yjecie, nie mo¿e ju¿ bezpiecznie podró¿owaæ!
+#L_D4_msg30			= Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30			= Hej, jaki proces?! Jestem zwyk³ym handlarzem, a ci goœcie trzymali mnie na lufê. To nie moja wina. I muszê powiedzieæ, ¿e nie podoba mi siê ba³agan, który macie w tym systemie! Lojalny handlarz p³ac¹cy podatki, wed³ug których ¿yjecie, nie mo¿e ju¿ bezpiecznie podró¿owaæ!
+#L_D4_msg40			= Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40			= (Nastêpne)
+#L_D4_msg50			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50			= (Nastêpne)
+#L_D4_msg60			= Dobra. Teraz przyjrzyj siê bli¿ej, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych z ocala³ymi korporatowcami w œrodku. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans60			= (Nastêpne)
+#L_D4_msg31			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D4_ans31			= (Nastêpne)
+#L_D4_msg41			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans41			= (Nastêpne)
+#L_D4_msg51			= Dobra. Teraz s³uchaj uwa¿nie, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych, w których ocala³y korporatowiec. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans51			= (Nastêpne)

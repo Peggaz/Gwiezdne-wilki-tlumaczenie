@@ -5,18 +5,18 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;PirateTough
-#L_D4_msg00=Will you look at that. Money's falling into our hands!
-#L_D4_ans00=Shut your gob and get your boss on the line. I have a business proposal for him.
-#L_D4_msg10=Yes, what the hell?! Who's there? Who are you morons? I don't know you, beat it.
-#L_D4_ans10=We can scatter your gang in a second, so shut up and listen. I need somebody to kick up a fuss with a Triada patrol somewhere far from the central station. Nothing special, just a distraction. I'm willing to pay handsomely.
-#L_D4_msg20=Yeah, you'd better pay well! We're going to strain relations with Triada, which means no more work for us.
-#L_D4_ans20=Judging by the junk you fly on, you haven't had much work before anyway. Just tell me your price to save time.
-#L_D4_msg30=We have enough work, but right now we're on vacation! All right, you have a deal. A fuss will cost you 100,000. No haggling.
-#L_D4_ans30=How much?! Now I see why you're stuck in here - because of your overblown imagination. We'll manage without your help.
-#L_D4_ans31=Agreed. You'll be paid by the job.
-#L_D4_msg40=It's your call. We won't risk for a smaller sum. Now get lost, we're having a rest here.
-#L_D4_ans40=(Dalej)
-#L_D4_msg50=So, boss, let's visit the station?
-#L_D4_ans50=Yeah, we'll do without helpers like those.
-#L_D4_msg41=Shame on you for being so distrustful. We're honest businessmen.
-#L_D4_ans41=For real? This goes straight into my Ridiculous Saying collection. Stop wasting time and get a job.
+#L_D4_msg00=Popatrzcie tylko. Pieni¹dze wpadaj¹ nam w rêce!
+#L_D4_ans00=Zamknij dziób i pod³¹cz swojego szefa. Mam dla niego propozycjê biznesow¹.
+#L_D4_msg10=Tak, co to cholerna?! Kto tam? Kto wy jesteœcie, debilu? Nie znam was, wynosiæ siê.
+#L_D4_ans10=Rozproszyæ wasz¹ bandê mo¿emy w sekundê, wiêc zamknij siê i s³uchaj. Potrzebujê kogoœ, kto porobi ha³as z patrolem Triady gdzieœ daleko od centralnej stacji. Nic specjalnego, tylko odprê¿acz. Jestem gotów hojnie zap³aciæ.
+#L_D4_msg20=Jasne, lepiej dobrze zap³aæ! Zniszczymy stosunki z Triad¹, co oznacza brak wiêcej pracy dla nas.
+#L_D4_ans20=Oceniwszy szrot, na którym latajecie, i tak nie mieliœcie du¿o pracy. Podaj swoj¹ cenê, ¿eby zaoszczêdziæ czas.
+#L_D4_msg30=Mamy wystarczaj¹co pracy, ale teraz jesteœmy na urlopie! Dobra, masz umowê. Ha³as bêdzie kosztowa³ 100 000. Bez targowania.
+#L_D4_ans30=Ile?! Teraz widzê, dlaczego utknêliœcie tutaj - przez wasz¹ bujn¹ wyobraŸniê. Damy radê bez waszej pomocy.
+#L_D4_ans31=Umówione. Zap³acone zostanie za pracê.
+#L_D4_msg40=To twoja decyzja. Nie ryzykujemy za mniejsz¹ sumê. Teraz wypadŸ, odpoczywamy tutaj.
+#L_D4_ans40=Nastêpnie
+#L_D4_msg50=Wiêc szefie, odwiedzimy stacjê?
+#L_D4_ans50=Tak, damy radê bez pomocników takich jak ci.
+#L_D4_msg41=WstydŸ siê za tak¹ nieufnoœæ. Jesteœmy uczciwymi biznesmenami.
+#L_D4_ans41=Naprawdê? To trafia prosto do mojej kolekcji œmiesznych powiedzonek. Przestañ marnowaæ czas i weŸ siê do roboty.

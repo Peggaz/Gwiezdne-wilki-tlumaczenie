@@ -1,0 +1,17 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Phantom
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= Dlaczego mamy siê tym przejmowaæ?
+#L_D4_msg10			= To mo¿e byæ nasza st¹d ucieczka. O, kurczê!
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= Chroni go tarcza energetyczna. Nie mo¿emy przez ni¹ skoczyæ.
+#L_D4_ans20			= To wy³¹cz to, jak zrobi³eœ wczeœniej!
+#L_D4_msg30			= Obawiam siê, ¿e obwody urz¹dzenia sp³onê³y.
+#L_D4_ans30			= To wybijmy sobie drogê na si³ê! Przygotuj dzia³ania!
+#L_D4_msg40			= Chwila, spróbujmy innego podejœcia.
+#L_D4_ans40			= (Nastêpne)

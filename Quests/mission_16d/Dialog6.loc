@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D6_msg00=What a fight!
-#L_D6_ans00=(Dalej)
-#L_D6_msg10=I guess. But I don't want another.
-#L_D6_ans10=(Dalej)
-#L_D6_msg20=There won't be another - like this. Because every time it gets worse. You'll see.
-#L_D6_ans20=(Dalej)
-#L_D6_msg30=I liked it! You can't get this amount of adrenaline even if you're hacking MSF Security's central server right under thick skulls' noses!
-#L_D6_ans30=(Dalej)
-#L_D6_msg40=I wouldn't be so overjoyed, if I were you. There's still a station to deal with.
-#L_D6_ans40=(Dalej)
+#L_D6_msg00=Jak¹ walkê!
+#L_D6_ans00=Nastêpnie
+#L_D6_msg10=S¹dzê. Ale nie chcê kolejnej.
+#L_D6_ans10=Nastêpnie
+#L_D6_msg20=Nie bêdzie kolejnej - takiej. Bo za ka¿dym razem jest gorzej. Zobaczysz.
+#L_D6_ans20=Nastêpnie
+#L_D6_msg30=Spodoba³o mi siê! Nie da siê nabraæ tej iloœci adrenaliny, nawet jak hakowa³byœ centralny serwer Bezpieczeñstwa MSF Ğ¿Ñ€ÑĞ¼Ğ¾ pod nosami gruboskórców!
+#L_D6_ans30=Nastêpnie
+#L_D6_msg40=Nie by³bym tak zachwycony, gdybym by³ tob¹. Wci¹¿ jest stacja do za³atwienia.
+#L_D6_ans40=Nastêpnie

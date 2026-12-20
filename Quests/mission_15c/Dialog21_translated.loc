@@ -1,0 +1,13 @@
+;*****************************
+;Dialog21.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Tramp
+#L_D21_msg00			= Hej, stacji. Przyjmujê dostawê dla Triady.
+#L_D21_ans00			= (Nastêpne)
+#L_D21_msg10			= Œwietna robota! Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Mam nadziejê, ¿e nasza wspó³praca bêdzie siê rozwijaæ w przysz³oœci.
+#L_D21_ans10			= (Nastêpne)
+#L_D21_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D21_ans20			= (Nastêpne)

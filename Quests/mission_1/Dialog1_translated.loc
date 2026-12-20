@@ -1,0 +1,25 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D1_msg00			= Uwaga, transporcie. Wy³¹cz silniki i przygotuj siê do kontroli.
+#L_D1_ans00			= S³uchaj panie oficerze, mój ³adowniczek jest pusty jak wybite. Nie traæ czasu.
+#L_D1_msg10			= A dlaczego ka¿dy lichy lotnik obchodzi siê tak z moim czasem? Na pañskie uszy, ³atwiej mi wcisn¹æ spust ni¿ t³umaczyæ rozkazy kontroli. Raporty amunicji to jedyne co powstrzymuje mnie przed tym. Wiêc, wci¹¿ chcesz mi ¿ycie uprzyjemniæ?
+#L_D1_ans10			= O, oczywiœcie ¿e nie! SprawdŸ ³adowniê, proszê bardzo.
+#L_D1_msg20			= Dobra. Skoro by³eœ tak mi³y i pozwoli³eœ mi sprawdziæ swoj¹ ³adowniê, nie zapomnij te¿ zapoznaæ siê z dokumentem, który za chwilê przeœlê.||"Fragment manifestu prawa militairego Imperium|Akapit 2.4. Pobywaj¹c w przestrzeni Imperium, obywatele s¹ zobowi¹zani przestrzegaæ prawa Imperium i pomagaæ organom egzekwuj¹cym prawo, zg³aszaj¹c wszelkie nielegalne lub podejrzane dzia³ania.
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Akapit 2.5. Odmowa wspó³pracy z organami egzekwuj¹cymi prawo Imperium jest równoznaczna z sabota¿em i propagand¹ i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= Akapit 2.6. Ukrywanie informacji przed organami egzekwuj¹cymi prawo Imperium jest równoznaczne ze szpiegostwem, spiskiem i podwa¿aniem w³adzy i bêdzie karane zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70			= Wolê, ¿ebyœ nie robi³. Rozumiem.
+#L_D1_msg80			= Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80			= (Nastêpne)

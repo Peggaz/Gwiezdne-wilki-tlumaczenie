@@ -1,0 +1,17 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D2_msg00			= Dok¹d teraz, partnerze?
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Nie zrozumia³eœ? Ka¿ê ci pod¹¿aæ za nami. Nie martw siê, bêdziesz bezpieczny, jeœli zrobisz to, co mówimy. Mo¿esz nawet dostaæ nagrodê.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Chroni go tarcza energetyczna. Nie mo¿emy przez ni¹ skoczyæ.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= Przyjaciele?! Ci bastardy mnie uprowadzili i narkotyzowali w jakimœ dziurze! Ci "przyjaciele" s¹ tak nie ¿ywi!
+#L_D2_ans30			= (Nastêpne)
+#L_D2_msg40			= Szefie, to siê robi napiête.
+#L_D2_ans40			= (Nastêpne)

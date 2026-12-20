@@ -1,0 +1,31 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m9b_Kane
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= (Nastêpne)
+#L_D5_msg10			= O naprawdê? Then why don't you tell us which department it belongs to?
+#L_D5_ans10			= (Nastêpne)
+#L_D5_msg20			= Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30			= (Nastêpne)
+#L_D5_msg40			= Co siê zmieni, Aja? Twoi ludzie nagle stan¹ siê grzecznymi ch³opcami?
+#L_D5_ans40			= (Nastêpne)
+#L_D5_msg50			= Mój ojciec przygotowa³ pu³apkê dla Imu, ale nie mia³ czasu go z³apaæ. Przysiêgam, ¿e jeœli pomog¹ ci uporaæ siê z tym ba³wanem, ka¿dy pirat Triady, którego zobaczysz, bêdzie jak martwy!
+#L_D5_ans50			= (Nastêpne)
+#L_D5_msg60			= S³ysza³em o Kim Shumovie i celach, jakie stara³ siê osi¹gn¹æ. FTU nie ma nic przeciwko takiemu podejœciu Triady. Jeœli korporacja mo¿e tak postêpowaæ, oczywiœcie.
+#L_D5_ans60			= (Nastêpne)
+#L_D5_msg70			= Jestem w waszym d³ugu: wyci¹gnêliœcie mnie z mojej nory i z powrotem do ¿ycia. Przetrz¹snê wszystkie systemy tego sektora, ka¿dy kamieñ. Jeœli te szare bastardy s¹ tutaj, je znajdê i dam znaæ.
+#L_D5_ans70			= (Nastêpne)
+#L_D5_msg80			= To samo co zawsze. Przeniesiemy nasz¹ flotê bojow¹ na patrole systemowe i wycofaæ naszych ludzi z waszych struktur zarz¹dczych. FTU bêdzie nadal dzia³aæ jako organizacja, dzia³aj¹c w ramach prawa.
+#L_D5_ans80			= (Nastêpne)
+#L_D5_msg90			= Nie, kolego, masz swoje cele, ja swoje, które s¹ zupe³nie inne. Powodzenia.
+#L_D5_ans90			= (Nastêpne)
+#L_D5_msg100			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D5_ans100			= (Nastêpne)
+#L_D5_msg110			= Niewystarczaj¹ce dane.
+#L_D5_ans110			= (Nastêpne)

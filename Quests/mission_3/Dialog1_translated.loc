@@ -1,0 +1,19 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alex
+#L_D1_msg00			= Nie z tob¹ igraszki, co? Wyruszy³eœ na lichym wraku, a wróci³eœ na porz¹dnym statku.
+#L_D1_ans00			= Mia³em szczêœcie. W przeciwieñstwie do poprzedniego w³aœciciela tego statku, niech spoczywa w pokoju.
+#L_D1_msg10			= Tak, s³ysza³em wieœci. Przepraszam, ¿e wci¹gn¹³em ciê w to.
+#L_D1_ans10			= To nie twoja wina. Có¿, gdybyœ dowodzi³ ca³¹ flot¹ i postanowi³ mnie w ten sposób zaskoczyæ, by³bym ura¿ony. Ale w¹tpiê, ¿ebyœ mia³ flotê, wiêc zostawmy to przy tym. Napisa³eœ do mnie w sprawie umowy.
+#L_D1_msg20			= O, powinno byæ proste jak drut. Dostarczyæ tylko sprzêt do centralnej stacji w Achilles. Nagroda jest pokaŸna. Nawet zbyt pokaŸna jak na tak¹ pracê, co mnie niepokoi.
+#L_D1_ans20			= Jaki haczyk, co s¹dzisz?
+#L_D1_msg30			= Chcia³bym wiedzieæ... Formalnie ten system nale¿y do Nowego Imperium, ale tak naprawdê rz¹dzi nim klan Laszlo, nasz klient. Nie s¹ piratami, ale wiêkszoœæ ich zysków pochodzi z czegoœ, o czym nie rozmawia siê otwarcie.
+#L_D1_ans30			= Nastêpnie
+#L_D1_msg40			= Mo¿e byæ. Wed³ug dokumentów i szybkiego skanu, ³adunkiem jest elektronika. Ale co ta skrzynia naprawdê zawiera, jest nieznane. Jest ca³kowicie zapieczêtowana, a mój skaner to kie³basa. Wiêc jeœli zgadzasz siê na tê misjê, b¹dŸ bardzo ostro¿ny, nie zbaczaj ze szlaków handlowych i b¹dŸ ca³y czas czujny.
+#L_D1_ans40			= Jasne. W ka¿dym razie, dam radê. Zacznij ³adowaæ swoj¹ elektronikê.
+#L_D1_msg50			= Jestem na to. Szczegó³y dostaniesz tak¿e w wiadomoœci. Powodzenia, przyjacielu.
+#L_D1_ans50			= (Nastêpne)

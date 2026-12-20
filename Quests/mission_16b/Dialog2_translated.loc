@@ -1,0 +1,23 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Aia
+#L_D2_msg00			= Wiedzia³em na pewno, ¿e siê spotkamy ponownie.
+#L_D2_ans00			= To mo¿e byæ powód, dla którego przygotowa³eœ nasz statek, co?
+#L_D2_msg10			= To zwyk³y œrodek ostro¿noœci. Nie chcia³em, byœ u¿y³ mojego statku do robienia awantur w miejscach, gdzie by³em szanowany. Ale teraz zdezaktywujê uk³ad autodestrukcji.
+#L_D2_ans10			= Bardzo mi³o z twojej strony. Mimochodem, w drodze do Savay mieliœmy bardzo ciekawe spotkanie. Oto nagranie, chcia³bym wiedzieæ, co o tym s¹dzisz.
+#L_D2_msg20			= Dobra. O, a to Blade, mój przyjaciel i doskona³y ¿o³nierz. On ciê wtajemniczy w operacjê.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= S³uchajcie. Plan jest nastêpuj¹cy: nasz cel bêdzie siê porusza³ z Al-Ariash do Candela z uzbrojon¹ eskort¹ - elitarnymi wojskami Triada i USS. Nie damy rady im siê przeciwstawiæ, nawet jeœli Savay poœle posi³ki na czas. Ale i nie bêdziemy musieli. Nasz przyjaciel Ethan Fry powiedzia³, ¿e w Dalled eskorta USS odszed³, wiêc Imu bêdzie chroniony tylko przez Triada stronników.
+#L_D2_ans30			= (Nastêpne)
+#L_D2_msg40			= Do Candela prowadz¹ co najmniej dwie drogi. Któr¹ wybierze Imu?
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg50			= Nie wiemy i bêdziemy musieli zgadywaæ. Choæ Ethan obieca³ poinformowaæ nas o ruchach konwoju. W ka¿dym razie, Imu nie mo¿e dotrzeæ do Candela. Ten system nale¿y do jego klanu i zostaniemy pokonani w mgnieniu oka.
+#L_D2_ans50			= Wci¹¿ nie rozumiem. Obejrza³aœ nagranie, Aja?
+#L_D2_msg60			= Tak, przejrza³em to. Muszê powiedzieæ, ¿e masz mi³ych przyjació³ - tajne towarzystwa, sieci agentów, hakerzy, inteligentne maszyny. Ale jestem bardzo wdziêczny za jego objaœnienia dotycz¹ce Triada. Wygl¹da na to, ¿e nie chc¹, by nasza korporacja przetrwa³a w ¿adnych okolicznoœciach. Jakieœ œmieszne!
+#L_D2_ans60			= Rzeczy, które powiedzia³ o finansach Triada, to prawda?
+#L_D2_msg70			= O tak. Ale twój przyjaciel nie wie, ¿e Imu ma tyle œrodków na swoich tajnych kontach, ¿e zrekompensuj¹ wszystkie szkody, jakie kiedykolwiek wyrz¹dzi³. Nie ma znaczenia, jak to wszystko zgromadzi³. Najwa¿niejsze jest to, ¿e mamy pieni¹dze, musimy tylko wytrz¹sn¹æ je z Imu. Wiêc, ruszamy? Nauczmy Imu lekcji! Cel: Deosis.
+#L_D2_ans70			= (Nastêpne)

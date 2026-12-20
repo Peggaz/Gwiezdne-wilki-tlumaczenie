@@ -1,0 +1,20 @@
+;*****************************
+;Dialog14.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m8a_Pirate
+#L_D14_msg00			= Zdarzy³y siê nieprzewidziane okolicznoœci. Korporaci nie mogli mi zapewniæ eskorty. Wszystkie ich statki wojskowe zosta³y przypisane do jakiegoœ grubego ryba, który wyp³yn¹³ ze stacji.
+#L_D14_ans00			= (Nastêpne)
+#L_D14_msg10			= Jaki grubý ryba? Jaki jest jego cel? Ile statków jest w eskodarze? Odpowiedz szybko!
+#L_D14_ans10			= Daj spokój, nie wiem! Widzia³em jakieœ dziesiêæ myœliwców albo tak, i coœ du¿ego, wyp³ywaj¹cego. Korporaci nie chcieli mi wyjaœniæ wszystkiego.
+#L_D14_msg20			= Do licha! Uwaga, wszyscy! Rozpocznijcie natychmiast skanowanie szerokopasmowe. Szukajcie du¿ego skumulowania statków.
+#L_D14_ans20			= (Nastêpne)
+#L_D14_ans21			= I have more important things to do than to argue with you here. Transferring the money.
+#L_D14_msg31			= Great. I knew you were a respected businessman.
+#L_D14_ans31			= Now that we're past the formalities, there's something I want to know. I need a man by the name of Aylon. Where can I find him?
+#L_D14_msg41			= Why do respected guests like you need that pain in the butt? He's still alive only poniewa¿ Marco is too kind!
+#L_D14_ans41			= I'm waiting...
+#L_D14_msg51			= Hey, buddy, it's just a warning. Stay away from the local riffraff, it would cost you dearly. Oh, and Aylon is at the Hamish Station.
+#L_D14_ans51			= (Nastêpne)

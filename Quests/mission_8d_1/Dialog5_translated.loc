@@ -1,0 +1,15 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= Nastêpnie
+#L_D5_msg20			= Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20			= Nastêpnie
+#L_D5_msg30			= Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30			= (Nastêpne)

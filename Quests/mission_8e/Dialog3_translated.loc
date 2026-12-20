@@ -1,0 +1,14 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m7f_Dikkens
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_ans01			= Mia³eœ racjê, nie powinienem by³ odwiedzaæ tego miejsca. Dobra, od³ó¿my œledztwo na chwilê i poprawmy nasz status finansowy. Mój przyjaciel Alex oferuje dobrze p³atn¹ misjê. PojedŸmy do XT-54.
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg11			= Zgadzam siê. Uwaga, wszyscy! Kierujcie siê do portalu XT-52. Macie miny w ³adowni, jeœli zdecydujecie siê wy³¹czyæ Dosis portal.
+#L_D3_ans11			= (Nastêpne)

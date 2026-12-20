@@ -1,0 +1,13 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D11_msg00			= S³uchaj, partnerze, dosta³em wiadomoœæ o twoim przyjacielu. Mowi, ¿e zosta³ zaatakowany przez piratow.
+#L_D11_ans00			= Czy Alex ¿yje?
+#L_D11_msg10			= Nie mam pojêcia. Wiadomoœæ mowi, ¿e grube czaszki podnios³y kilka kapsu³ ratunkowych i zaoferowa³y wizytê the regional MSF headquarters for information. So Alex might as well be alive.
+#L_D11_ans10			= Wyœlê im proœbê. Nie ma sensu tam iœæ osobiœcie. Poza tym, jeœli Alex jest calutki, he'll give me a good dressing-down. Let's focus on other matters for now.
+#L_D11_msg20			= Dla mnie w porz¹dku. Co powinniœmy zrobiæ?
+#L_D11_ans20			= Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.

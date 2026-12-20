@@ -1,0 +1,32 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m12_Samir
+#L_D5_msg00			= Wiêc to wy jesteœcie tymi niepowo³anymi osobami, o których donosili? Jestem Samir, miejscowy przywódca.
+#L_D5_ans00			= Od kiedy dostarczanie zapasów jest przestêpstwem, co? Nie wiem nic o waszych sprawach, ale Koordynacyjny Komitet FTU z³o¿y³ mi ofertê kontraktu, którego u¿y³em. Niektóre grube czaszki próbowali wlaæ azbest do naszych dysz statku, ale udalo nam siê ich przekupiæ. Szczerze mówi¹c, gdybym wiedzia³, jak nas przyjmiecie, nie zajmowa³bym siê t¹ robot¹.
+#L_D5_ans10			= Przebaczcie moim ludziom, spodziewaliœmy siê imperialnego ataku i to nas zdenerwowa³o. Próbowali zuvor zaatakowaæ nasz system wczeœniej. Trzymamy siê, ale wielu z naszych ¿o³nierzy jest rannych, wiêc wasz ³adunek jest mile widziany. Sprawdzi³em wasze dokumenty, wydaj¹ siê byæ w porz¹dku.
+#L_D5_msg20			= Oczywiœcie, moje dokumenty s¹ w porz¹dku. Po co bym w ogóle siê tu fatygowa³, gdyby nie? Ale szczerze mówi¹c, myœlê, ¿e prowokujecie Imperium do u¿ycia si³y.
+#L_D5_ans20			= Prowokowanie? Ha! Powinniœcie przestaæ s³uchaæ ich propagandy. Ca³a ta "prowokacja" to w rzeczywistoœci wysi³ek, by podnieœæ warunki ¿ycia górników i ich rodzin do minimalnie w³aœciwego poziomu. Imperium zawsze uwa¿a³o nas za zwyk³e z³o¿e surowców, które nale¿y wyczerpaæ do ostatniego kredytu. Nie mieliœmy szkó³, szpitali ani ochrony, tylko niewolnicz¹ pracê w kopalniach dla mê¿czyzn i marnowanie ¿ycia w ciasnych stacjach dla kobiet i dzieci. Ale teraz chcemy do³¹czyæ do Nowego Imperium. Ludzie mówi¹, ¿e Astra, legalna cesarzowa, przywraca prawo, porz¹dek i sprawiedliwoœæ, podczas gdy ten bastard siedz¹cy na tronie ojca wci¹¿ wype³nia kieszenie.
+#L_D5_msg30			= Do was nale¿y decyzja, co zrobiæ. Myœlê, ¿e zbyt pochopnie wydaliœcie Imperium marsz rozkazu. Skoñczyliœcie ju¿ roz³adowywaæ?
+#L_D5_ans30			= Tak, ale jedyny problem polega na tym, ¿e nie mo¿emy wam zap³aciæ. Pieni¹dze, które zarobiliœmy sprzedaj¹c osmu-190, wydaliœmy na przekupienie imperialnych patroli, by przepuœci³y nasze statki uchodŸcze.
+#L_D5_msg40			= Zap³acone w pe³ni. I hojnie przy tym.
+#L_D5_ans40			= Oho! Mi³o wiedzieæ, ¿e macie jeszcze przyjació³. S³uchajcie, mo¿ecie mi przys³u¿yæ wielk¹ przys³ugê: mo¿ecie pomóc mi wyprowadziæ moich st¹d? Tylko kobiety, dzieci i starcy. Jeœli MSF zdecyduje siê zaatakowaæ, powinni byæ daleko od walki.
+#L_D5_msg50			= Moja ³adownia nie nadaje siê do przewo¿enia ludzi.
+#L_D5_ans50			= Nie potrzebujemy ³adowni, mamy kilka statków cywilnych klasy Tern - wiêcej ni¿ wystarczaj¹co, by wywieŸæ wszystkich niebójców z systemu.
+#L_D5_msg60			= Statki Tern?! To szrot. Prêdkoœæ jest w porz¹dku, przyznajê, ale obrona jest s³aba. Nie powinieneœ siê na to zgadzaæ, szefie! Ryzykujemy ¿ycie nasze i innych.
+#L_D5_ans60			= (Nastêpne)
+#L_D5_msg70			= Gdybyœmy mieli lepsze statki, moglibyœmy przewoziæ ludzi na nich. Ok, mamy umowê z Imperialnym Patrolem, Triada te¿ nas zostawi w spokoju. Moim jedynym zmartwieniem s¹ piraci. Wiêc, zabierzecie naszych ludzi do XT-93?
+#L_D5_ans70			= Przepraszam, przyjacielu, ale to nie. Co jeœli twój facet w MSF dawno odjecha³? Co jeœli twoja ma³a afera zosta³a odkryta? Te grube czaszki zabij¹ wszystkich. A twoi ludzie umr¹ jako pierwsi, mój partner ma racjê. Nie, nie mogê podj¹æ takiego ryzyka.
+#L_D5_msg80			= Cholera, nie wiesz nawet, o co prosisz... Dobra. Jeœli chodzi tylko o uchodŸców, jestem w. Ale jeœli bêdzie choæ jeden ¿o³nierz...
+#L_D5_ans80			= No, szkoda. W ka¿dym razie, dziêkujê za pomoc i powodzenia. Zleczê stra¿nikom portalu, by was przepuœcili.
+#L_D5_msg90			= Nie, kolego, masz swoje cele, ja swoje, które s¹ zupe³nie inne. Powodzenia.
+#L_D5_ans90			= Spróbujmy zeskanowaæ ten obszar. Ale bardzo ostro¿nie.
+#L_D5_msg101			= Nie bêdzie ¿o³nierzy, przysiêgam! Dziêkujê, przyjacielu, by³eœ bardzo pomocny! Gdy nasi rodziny bêd¹ bezpieczne, ³atwiej bêdzie nam walczyæ. Daj mi tylko trochê czasu, by przygotowaæ ludzi do ewakuacji.
+#L_D5_ans101			= Jasne, zostanê tutaj.
+#L_D5_msg111			= O, nie musisz. OdwiedŸ nasze stacje, mo¿esz znaleŸæ jakieœ przydatny sprzêt. Mieliœmy czas, by przej¹æ magazyn lokalnego gubernatora. Nie potrzebujemy du¿o, ale wy prawdopodobnie tak. Oznaczê nasze stacje na waszej mapie. Powodzenia!
+#L_D5_ans111			= (Nastêpne)
+#L_D5_msg121			= Szefie?
+#L_D5_ans121			= Tak, Siwow³osy, masz racjê. Odpal rejestratory i przetrz¹snijmy ten system. Mamy teraz formalny powód.

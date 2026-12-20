@@ -1,0 +1,9 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D9_msg00			= Dok¹d teraz, partnerze?
+#L_D9_ans00			= No có¿, na pewno nic nie uzyskaliœmy od MSF. Myœlê, ¿e musimy siê dowiedzieæ o tych szcz¹tkach, na które trafiliœmy. Udajmy siê na Rynek Najemników w Cassily.

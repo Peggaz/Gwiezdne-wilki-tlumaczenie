@@ -1,0 +1,10 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D7_msg00			= Zespó³, it is done.
+#L_D7_ans00			= (Nastêpne)
+#L_D7_ans01			= To ten. Wróæmy do Muscovy i poczekamy po tamtej stronie portalu.

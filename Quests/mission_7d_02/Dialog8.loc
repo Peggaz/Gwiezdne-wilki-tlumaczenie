@@ -5,12 +5,12 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D8_msg00=Partner, I've got a message from your friend.
-#L_D8_ans00=(Dalej)
-#L_D8_msg10=Listen, if you didn't need this job, you could just tell me. But running away like this, hoping you wouldn't be noticed... It's not serious. But I took your hint, thanks. I'll manage on my own. Bye.
-#L_D8_ans10=(Dalej)
-#L_D8_msg20=Seems like we flushed the contract down the drain. Sorry for saying this, boss.
-#L_D8_ans20=Well, it's not the first and won't be the last. Let's move on.
-#L_D8_msg30=Where to, partner?
-#L_D8_ans30=Right now I'm concerned with the debris of that grey fighter we've found. It would be reasonable to find something out at the Mercenary Market in Cassily.
-#L_D8_ans31=We're invited to the InoCo headquarters, aren't we? It would be unwise to refuse, so let's go to Lidau.
+#L_D8_msg00=Partnerze, dosta³em wiadomoœæ od twojego przyjaciela.
+#L_D8_ans00=Nastêpnie
+#L_D8_msg10=S³uchaj, jeœli nie potrzebujesz tej pracy, mo¿esz po prostu mi powiedzieæ. Ale uciekanie w ten sposób, maj¹c nadziejê, ¿e nie zostaniesz zauwa¿ony... To niepowa¿ne. Ale wzi¹³em podpowiedŸ, dziêkujê. Dam sobie radê sam. Do widzenia.
+#L_D8_ans10=Nastêpnie
+#L_D8_msg20=Wygl¹da na to, ¿e sp³ukaliœmy kontrakt w kanale. Przepraszam za to, szefu.
+#L_D8_ans20=No có¿, to nie pierwsze i nie ostatnie. Ruszajmy dalej.
+#L_D8_msg30=Dok¹d, partnerze?
+#L_D8_ans30=Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.
+#L_D8_ans31=Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.

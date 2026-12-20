@@ -1,0 +1,9 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D4_msg00			= Oho! That was quite impressive! It's a pity we can't buy at InoCo stations anymore. Dok¹d teraz, szefu?
+#L_D4_ans00			= Sprobujmy siê czegoœ dowiedzieæ o tych szcz¹tkach myœliwcow, ktore znaleŸliœmy. Siwy, wspomnia³eœ o Mercenary Market. Is it in Cassily? We're going there.

@@ -1,0 +1,11 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSBiuror
+#L_D12_msg00			= Dok¹d teraz, partnerze?
+#L_D12_ans00			= Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.
+#L_D12_msg10			= Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D12_ans10			= O, to jeszcze lepiej. Eskorta mog³aby siê przydaæ.

@@ -1,0 +1,15 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSOperative
+#L_D1_msg00			= W imieniu naszej korporacji pozwolê sobie podziêkowaæ Wam za skuteczn¹ ochronê ³adunku. Mam nadziejê, ¿e Wasz lot by³ spokojny.
+#L_D1_ans00			= Nie powiedzia³bym tak. Wasz w³asny agent próbowa³ ukraœæ ³adunek. Zastanawiam siê, dlaczego partia standardowego wyposa¿enia stacyjnego sk³oni³a go do takiego ryzyka?
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?
+#L_D1_msg20			= Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D1_ans20			= Ale Wasz agent powiedzia³, ¿e-
+#L_D1_msg30			= To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy dwa razy bardziej wdziêczni za dostawê. Dwa razy oznacza, ¿e podwajam Wam p³acê. Korporacja jest w Waszym d³ugu. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D1_ans30			= (Nastêpne)

@@ -5,6 +5,6 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D10_msg00=Aha. Boss, I see a transport.
-#L_D10_ans00=No, that's not the one. Let's wait.
-#L_D10_ans01=That's the one. Let's get back to Muscovy and wait for it that side of the portal.
+#L_D10_msg00=Dok¹d teraz, partnerze?
+#L_D10_ans00=Nie mieliœmy szczêœcia z MSF, wiêc spróbujemy Triady. Musimy dostaæ siê do Candeli.
+#L_D10_ans01=To ten. Wróæmy do Muscovy i poczekamy po tamtej stronie portalu.

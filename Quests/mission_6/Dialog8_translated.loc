@@ -1,0 +1,15 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D8_msg00			= Do licha, sk¹d siê wziê³y?!
+#L_D8_ans00			= (Nastêpne)
+#L_D8_msg10			= Zapytaj, czy jest jakieœ miejsce, którego nie odwiedzaj¹.
+#L_D8_ans10			= (Nastêpne)
+#L_D8_msg20			= Partnerze, jesteœmy w wielkich k³opotach! Nadchodz¹ tu kilka du¿ych jednostek MSF. Bardzo, bardzo du¿ych jednostek!
+#L_D8_ans20			= (Nastêpne)
+#L_D8_msg30			= Próbuj¹ nas odci¹æ od portalu New Jerusalem 3!
+#L_D8_ans30			= Damy radê. Greyhair, trzymaj siê w linii!

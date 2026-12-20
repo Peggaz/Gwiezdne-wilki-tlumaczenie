@@ -1,0 +1,15 @@
+;*****************************
+;Dialog18.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D18_msg00			= Statku transportowym, natychmiast wy³¹cz silniki i leñ do bocie. Zostajesz aresztowany.
+#L_D18_ans00			= Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D18_msg10			= Ogólny alarm! The intruding mothership has been detected! Detain all ships and question the pilots.
+#L_D18_ans10			= (Nastêpne)
+#L_D18_msg20			= Widzia³em, jak próbowa³eœ wyrzuciæ ³adunek! Cokolwiek to by³o, by³o to bardzo, bardzo nielegalne. Mog³y to byæ narkotyki! Wiesz, kiedy szefowie wstrzymuj¹ trzy-miesiêczne wyp³aty, wzrok patrolantów staje siê naprawdê ostry! Wiêc umiarkowana kara, powiedzmy 500 kredytów, pozwoli nam utrzymaæ prawo i zrekompensuje szkody, jakie wyrz¹dzi³eœ spo³eczeñstwu. I unikniesz k³opotów. Rozumiesz moje znaczenie?
+#L_D18_ans20			= (Nastêpne)
+#L_D18_msg30			= Stop right there! This is Zespó³ Zeta, our visitors are here. I repeat: our visitors are here! Engaging, send backup.
+#L_D18_ans30			= (Nastêpne)

@@ -1,0 +1,55 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D9_msg00			= Dok¹d teraz, partnerze?
+#L_D9_ans00			= (Nastêpne)
+#L_D9_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10			= (Nastêpne)
+#L_D9_msg20			= USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D9_ans20			= (Nastêpne)
+#L_D9_msg30			= U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D9_ans30			= (Nastêpne)
+#L_D9_msg40			= Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D9_ans40			= (Nastêpne)
+#L_D9_msg50			= Musimy zniszczyæ SAM. Ale nie mo¿emy zrobiæ tego sami. Obawiam siê, ¿e nasze szare bractwo bêdzie musia³o wyjœæ z cieni, bo bêdziemy potrzebowaæ ca³ej pomocy, jak¹ mo¿emy dostaæ. Do diab³a, nienawidzê wyjaœnieñ. Jak mówi mój przyjaciel Watchmaker, "O biada ".
+#L_D9_ans50			= (Nastêpne)
+#L_D9_msg60			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D9_ans60			= (Nastêpne)
+#L_D9_msg70			= Jesteœ na pewno ob³¹kany. Zaczn¹ strzelaæ, jak tylko nas zobacz¹ w Eridan!
+#L_D9_ans70			= (Nastêpne)
+#L_D9_msg80			= Uruchom silnik hipernapêdowy, Cleric, wychodzimy.
+#L_D9_ans80			= (Nastêpne)
+#L_D9_msg90			= To s³aba pociecha, ale mam jeszcze trochê œrodków z ekspedycji. Proszê, przyjmij je.
+#L_D9_ans90			= (Nastêpne)
+#L_D9_msg100			= Powinienem. Kup porz¹dne bronie, zap³aæ informatorom i porz¹dnie daæ po ³apach porywaczom.
+#L_D9_ans100			= (Nastêpne)
+#L_D9_msg110			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D9_ans110			= (Nastêpne)
+#L_D9_msg120			= Hej! Co robisz, partnerze? Ledwo prze¿yliœmy z grubymi czaszkami tam z ty³u, a ty wyzion¹æ to wszystko do puszki tak po prostu?
+#L_D9_ans120			= (Nastêpne)
+#L_D9_msg130			= Zbyt wiele idiomów. Proszê sformu³owaæ bardziej precyzyjne zapytanie.
+#L_D9_ans130			= (Nastêpne)
+#L_D9_msg140			= Jest dobrym hakierem, ale w moim ocenie osobowoœci znajduje siê gdzieœ miêdzy œlimakiem a nabrzmia³ym ropuch¹.
+#L_D9_ans140			= (Nastêpne)
+#L_D9_msg150			= Jak¹ treœæ informacyjn¹ ma twój œwiadek?
+#L_D9_ans150			= (Nastêpne)
+#L_D9_msg160			= Ona jest jedyn¹ ocala³¹ spoœród ca³ego personelu stacji. Jano, czy masz jakieœ kody, sygnaturê elektroniczn¹ lub cokolwiek, czego u¿ywasz jako identyfikator?
+#L_D9_ans160			= (Nastêpne)
+#L_D9_msg170			= Tak, chyba, kilka szarych statków widzianych przez paru prostaków, którzy nawet nie powiedzieli niczego wartego. Tak powa¿nie!
+#L_D9_ans170			= (Nastêpne)
+#L_D9_msg180			= ID potwierdzone. Koszty uznane za rozs¹dne, kredyty transferred. Oczekujemy na informacje.
+#L_D9_ans180			= (Nastêpne)
+#L_D9_msg190			= Hej, puszko, na pewno nie targujesz siê. Podoba mi siê to!
+#L_D9_ans190			= (Nastêpne)
+#L_D9_msg200			= Mi³o mi pomóc. Oczekujemy na informacje.
+#L_D9_ans200			= (Nastêpne)
+#L_D9_msg210			= Nie wiem wiele. Zosta³em przeniesiony na stacjê szeœæ miesiêcy temu jako m³odszy technik. Nied³ugo przed atakiem otrzymaliœmy rozkaz przygotowaæ ca³y sprzêt do transportu. Potem przyby³y statki, aby zabraæ wszystkich wy¿szych rang¹ i sprzêt. A nas zostawili... Zostawili do œmierci!
+#L_D9_ans210			= (Nastêpne)
+#L_D9_msg220			= Kto wyda³ rozkaz? Dok¹d zabrano starszych pracowników i sprzêt? Proszê podaæ wiêcej danych.
+#L_D9_ans220			= Wtedy zróbmy to. It was nice meeting you, Patriarch. Very educational.
+#L_D9_msg230			= Nie wiem! Czy myœlisz, ¿e ktoœ do mnie doniós³ czy coœ?! Po prostu zabrali ich i nas zostawili!
+#L_D9_ans230			= (Nastêpne)

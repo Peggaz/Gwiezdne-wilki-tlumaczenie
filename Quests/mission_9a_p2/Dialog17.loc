@@ -5,18 +5,18 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m9a_Gorbatenko
-#L_D17_msg00=Hey, pencil pushers, you're good. We've assaulted the station and are dealing with the saboteurs we've been looking for. My men reported about seizing a hangar with nearly two dozen almost completed fighters. Those birds would sure cause trouble, if given a bit more time.
-#L_D17_ans00=I told you we could be useful.
-#L_D17_msg10=And you were! I wish more pencil pushers were like you. You helped us hold this system, so I'm in your debt and would like you to accept a small token of gratitude, this Wyvern Mk 2 fighter. They tried to smuggle it to Angarsk from Danstag. Oh, damn, an incoming call... I beg your pardon, but I can't talk to you anymore. Good luck, visit us some day. You're welcome here.
-#L_D17_ans10=(Dalej)
-#L_D17_msg20=Some reward it is! Partner, just look at its specs!
-#L_D17_ans20=We'll have time to do that. I'm glad we've helped the locals, but time's running out.
-#L_D17_msg30=I suggest we visit Solncevka and find Aylon's friend first.
-#L_D17_ans30=(Dalej)
-#L_D17_msg40=Nah, it's a long way round. Besides, that system is not a pleasant one.
-#L_D17_ans40=(Dalej)
-#L_D17_msg50=The system? But we just need one man, and I doubt he's a scoundrel. Aylon despises their type.
-#L_D17_ans50=All right, Ternie, I give up. Let's find that Aylon's friend and see what we can do.
-#L_D17_ans51=First, let's deal with the mission, then see about Aylon's friend.
-#L_D17_msg61=Then we're going to New Donbass. Just one piece of advice, boss. People there are real hotheads, so mind what you're saying.
-#L_D17_ans61=I know, don't worry. Let's go.
+#L_D17_msg00=Pilocie transportu, zatrzymaj siê natychmiast. Jaki masz ³adunek i cel?
+#L_D17_ans00=O, nic cennego, panie oficerze. Tylko artyku³y piœmiennicze i inne biurowe œmieci. Mam to dostarczyæ na stacjê Taihon.
+#L_D17_msg10=No dobrze, skan potwierdza twoje s³owa. Mo¿esz przejœæ.
+#L_D17_ans10=Nastêpnie
+#L_D17_msg20=USS Corporation jest w Waszym d³ugu. Bêdziemy zadowoleni, jeœli nasza wspó³praca bêdzie kontynuowana. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D17_ans20=(Nastêpne)
+#L_D17_msg30=Do licha, zastanów siê nad moimi s³owami na chwilê! Twoi klienci to lokalny klan bandytów gotowy zacz¹æ produkowaæ ciê¿k¹ broñ. Aby sprzedaæ j¹ piratom! Kogo wed³ug ciebie zaatakuj¹ Ð¿ÐµÑ€Ð²Ñ‹Ð¼Ð¸? Handlarzy!
+#L_D17_ans30=Nastêpnie
+#L_D17_msg40=Do licha! Mia³em nadziejê, ¿e wys³uchasz logicznych argumentów. Mo¿esz mnie nazywaæ Heretyk. Jestem tutaj, aby dopilnowaæ, ¿e piraci nie dostan¹ ¿adnej potê¿nej broni. S³uchaj, mój bud¿et jest ograniczony, ale jestem gotów zap³aciæ ci 12500 kredytów za twój ³adunek.
+#L_D17_ans40=Nastêpnie
+#L_D17_msg50=Gdybym by³ piratem, dawno by ciê rozp³ata³. Albo s¹dzisz, ¿e silniki to wszystko, co mogê wy³¹czyæ? Jeœli chodzi o cenê, twoja s³uszna decyzja uratuje tysi¹ce istnieñ i przywróci prawo i porz¹dek w systemach zagruntowanych piratami i innymi odpadkami.
+#L_D17_ans50=(Nastêpne)
+#L_D17_ans51=Brzmi rozs¹dnie, ale nie rozs¹dnie wystarczaj¹co, ¿eby wystawiæ mojego przyjaciela. On postawi³ na kartê ten ³adunek. Bardzo mi przykro, panie Heretyku, ale to nie do zrobienia.
+#L_D17_msg61=To g³upie. Ale przemoc nie jest w moim stylu. Nie ¿yczê ci powodzenia.
+#L_D17_ans61=(Nastêpne)

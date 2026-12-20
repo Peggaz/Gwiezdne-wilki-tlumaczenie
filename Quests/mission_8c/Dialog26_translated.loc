@@ -1,0 +1,27 @@
+;*****************************
+;Dialog26.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D26_msg00			= Doskona³y, obywatelu. Twój ³adunek zosta³ przyjêty zgodnie z inwentarzem. Dziêkujemy za wspó³pracê. Pomoc si³om prawa i porz¹dku zas³u¿y³a ciê na nagrodê w wysokoœci 1250 kredytów.
+#L_D26_ans00			= (Nastêpne)
+#L_D26_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D26_ans10			= (Nastêpne)
+#L_D26_msg20			= Co ciê powstrzyma³o przed wynajêciem najemników? Jest tu wiele godnych dru¿yn, gotowych pracowaæ za umiarkowan¹ op³at¹. W ka¿dym razie, teraz bêdziemy musieli siêgn¹æ po paragraf karny. Twoja nagroda to 20000 kredytów. Szkoda, ¿e Ray nie móg³ tu przyjechaæ. On jest naprawdê punktualny. Koñczê ³¹cznoœæ.
+#L_D26_ans20			= (Nastêpne)
+#L_D26_msg30			= Lieutenat Elm Easter, you should really cut the clowning. Given your reference and training results, I'd sooner believe those civilians saved your butts in a scrape you had got into yourselves.
+#L_D26_ans30			= (Nastêpne)
+#L_D26_msg40			= No, masz g³ównie racjê.
+#L_D26_ans40			= (Nastêpne)
+#L_D26_msg50			= I knew that. On behalf of the MSF I'd like to thank you for helping against pirates and saving our men, even if they are dolts like these. We have a special fund for such occasions, and I guess 150,000 credits won't hurt.
+#L_D26_ans50			= They sure won't.
+#L_D26_msg60			= But sir!
+#L_D26_ans60			= (Nastêpne)
+#L_D26_msg70			= And you, lieutenant, will head straight for the officer in charge and tell him you're in for triple extra duty. Until you learn how to carry out orders precisely without getting into trouble you, Elm Easter, will be cleaning latrines with a toothbrush.
+#L_D26_ans70			= (Nastêpne)
+#L_D26_msg80			= Yes, sir...
+#L_D26_ans80			= (Nastêpne)
+#L_D26_msg90			= Gentlemen, you may leave. Thanks again.
+#L_D26_ans90			= (Nastêpne)

@@ -1,0 +1,9 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D9_msg00			= InoCo nie pozwala zwyk³ym œmiertelnikom na swoj¹ przestrzeñ. Szefu, stoi za tym wszystkim coœ naprawdê wielkiegoss.
+#L_D9_ans00			= Masz racjê. Chcia³bym te¿ wiedzieæ, czego InoCo od nas chce. PojedŸmy do Lidau.

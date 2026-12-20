@@ -1,0 +1,37 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= O, moi starzy przyjaciele! Ju¿ siê doczeka³em.
+#L_D4_ans10			= Zrobiliœmy objazd, by zabraæ przewodnika. Poznajcie Josepha.
+#L_D4_msg20			= Dobra, dobra, bardzo mi³o was widzieæ. No to, przyjaciele, przejdŸmy do sedna, tak? Uda³o mi siê zdobyæ pamiêtnik Jakuba Cust, s³ynnego odkrywcy dalekiej przestrzeni.
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg30			= Pamiêtnik Jakuba?! Oj, on ¿yje?
+#L_D4_ans30			= (Nastêpne)
+#L_D4_msg40			= Niestety, nic o tym nie mówi.
+#L_D4_ans40			= (Nastêpne)
+#L_D4_msg50			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50			= (Nastêpne)
+#L_D4_msg60			= Przeczytam wam to. "Nie mogê spaæ. Sprawdzam moje obliczenia w kó³ko. Joseph œmieje siê, ¿e..." Chwila, to wy jesteœ tym Josephem, o którym mówi?
+#L_D4_ans60			= (Nastêpne)
+#L_D4_msg70			= Niestety, mu uciek³.
+#L_D4_ans70			= (Nastêpne)
+#L_D4_msg80			= Tak, oczywiœcie. "...¿e dostanê zawa³u serca z tego powodu i nie bêdê musia³ nigdzie lecieæ. Ha, œnij dalej, Joseph! Jutro wyruszymy do X213, gdzie, moim zdaniem, znajduje siê Portal Precursorów."
+#L_D4_ans80			= (Nastêpne)
+#L_D4_msg90			= Nie ma co czytaæ dalej. No có¿, wydaje siê, ¿e Jakub nie wróci³. Zrobi³ to nagranie przed naszym wyjazdem do Portalu Precursorów, w którym znikn¹³. Biedna dusza...
+#L_D4_ans90			= (Nastêpne)
+#L_D4_msg100			= No to, przyjacielu, mamy szansê poznaæ losy waszego partnera. Wyruszymy do X213 natychmiast. Mam pewien eksperymentalny sprzêt, który, wierzê, otworzy nam portal. ChodŸcie, przyjaciele, Sesame czeka!
+#L_D4_ans100			= (Nastêpne)
+#L_D4_msg110			= Nie tak szybko. W X213 nie ma portalu. Znajduje siê w X220.
+#L_D4_ans110			= (Nastêpne)
+#L_D4_msg120			= Co? Ale pamiêtnik-
+#L_D4_ans120			= (Nastêpne)
+#L_D4_msg130			= Pamiêtnik zawiera przypuszczenia i domys³y, a ja mam fakty. Portal znajduje siê w X220. Powiedzcie, czy naprawdê potraficie go otworzyæ?
+#L_D4_ans130			= (Nastêpne)
+#L_D4_msg140			= Przynajmniej mam nadziejê. No to, przyjaciele, nie traæmy czasu. Do X220!
+#L_D4_ans140			= (Nastêpne)

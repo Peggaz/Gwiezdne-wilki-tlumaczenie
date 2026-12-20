@@ -1,0 +1,23 @@
+;*****************************
+;Dialog16.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D16_msg00			= Stacja Taihon. Mogê ci pomóc?
+#L_D16_ans00			= Muszê skontaktowaæ siê z przedstawicielem Triady.
+#L_D16_msg10			= Proszê chwileczkê.
+#L_D16_ans10			= (Nastêpne)
+#L_D16_msg20			= Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D16_ans20			= Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D16_msg30			= S³ucham.
+#L_D16_ans30			= Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.
+#L_D16_msg40			= Czy ³adunek jest nadal tam?
+#L_D16_ans40			= Nie wiem, nie sprawdza³em.
+#L_D16_msg50			= Wiêc bêdziesz musia³. I dostarczyæ go tutaj. Wtedy uznamy twój d³ug wobec Triady za sp³acony w pe³ni.
+#L_D16_ans50			= (Nastêpne)
+#L_D16_msg60			= Prawdopodobnie mnie Ÿle zrozumia³eœ. Bez w¹tpienia twoje informacje s¹ cenne i mo¿esz byæ pewien, ¿e nasza ma³a sprawa zosta³a uregulowana. Ale widzisz, w tej chwili nie mamy wolnego transportu. Jeœli chodzi o piratów, nie martw siê, nie dotkn¹ ciê. Triada rzadko prosi wolnych handlarzy o us³ugi, ale ka¿da dobra czynnoœæ jest nagradzana.
+#L_D16_ans60			= Wierzê ci, ale wci¹¿ muszê odmówiæ.
+#L_D16_msg70			= No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D16_ans70			= (Nastêpne)

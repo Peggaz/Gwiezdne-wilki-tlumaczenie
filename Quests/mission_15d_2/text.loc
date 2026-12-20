@@ -8,14 +8,14 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_15d_01a=Reach the rendezvous point.
-#L_Quest_15d_01b=Reach the rendezvous point to join the force that is going to attack Vulcan.
+#L_Quest_15d_01a			= Dotrzyj do punktu zbiórki.
+#L_Quest_15d_01b			= Dotrzyj do punktu zbiórki, aby do³¹czyæ do si³y, która ma zaatakowaæ Vulcan.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Cleric_01=Here we are.
-#L_Alex_01=So where's that help you've promised?
-#L_Cleric_02=They will be waiting at the Vulcan portal, I'll mark it on the map. I just thought... There's a pirate station along the way. We could buy some equipment there.
+#L_Cleric_01			= Here we are.
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_Cleric_02			= Bêd¹ czekaæ na portalu Vulcan, zaznaczê go na mapie. W³aœnie pomyœla³em... Na trasie jest stacja piracka. Moglibyœmy kupiæ tam sprzêt.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

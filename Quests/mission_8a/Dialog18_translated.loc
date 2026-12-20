@@ -1,0 +1,44 @@
+;*****************************
+;Dialog18.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Noise_Station
+#L_D18_msg00			= Statku transportowym, natychmiast wy³¹cz silniki i leñ do bocie. Zostajesz aresztowany.
+#L_D18_ans00			= Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D18_msg10			= Próba przemytu.
+#L_D18_ans10			= Jaki przemyt? Mój ³adowniczek jest pusty!
+#L_D18_msg20			= Widzia³em, jak próbowa³eœ wyrzuciæ ³adunek! Cokolwiek to by³o, by³o to bardzo, bardzo nielegalne. Mog³y to byæ narkotyki! Wiesz, kiedy szefowie wstrzymuj¹ trzy-miesiêczne wyp³aty, wzrok patrolantów staje siê naprawdê ostry! Wiêc umiarkowana kara, powiedzmy 500 kredytów, pozwoli nam utrzymaæ prawo i zrekompensuje szkody, jakie wyrz¹dzi³eœ spo³eczeñstwu. I unikniesz k³opotów. Rozumiesz moje znaczenie?
+#L_D18_ans20			= (Nastêpne)
+#L_D18_msg30			= Dobra. I mam nadziejê, ¿e szczerze skruchowa³eœ siê za swój czyn i nie spróbujesz ju¿ wiêcej przemytu. Powodzenia.
+#L_D18_ans30			= (Nastêpne)
+#L_D18_msg40			= Do licha! Mia³em nadziejê, ¿e wys³uchasz logicznych argumentów. Mo¿esz mnie nazywaæ Heretyk. Jestem tutaj, aby dopilnowaæ, ¿e piraci nie dostan¹ ¿adnej potê¿nej broni. S³uchaj, mój bud¿et jest ograniczony, ale jestem gotów zap³aciæ ci 25000 kredytów za twój ³adunek.
+#L_D18_ans40			= (Nastêpne)
+#L_D18_msg50			= Gdybym by³ piratem, dawno by ciê rozp³ata³. Albo s¹dzisz, ¿e silniki to wszystko, co mogê wy³¹czyæ? Jeœli chodzi o cenê, twoja s³uszna decyzja uratuje tysi¹ce istnieñ i przywróci prawo i porz¹dek w systemach zagruntowanych piratami i innymi odpadkami.
+#L_D18_ans50			= (Nastêpne)
+#L_D18_msg60			= Mam transport w pobli¿u, zaznaczê jego wspó³rzêdne na mapie.
+#L_D18_ans60			= Nastêpnie
+#L_D18_msg70			= Nie wiele, ale wystarczaj¹co, by zaskoczyæ ca³e Bezpieczeñstwo Nowego Imperium. Wydaje siê, ¿e MSF i korporacje nie s¹ najgorszymi wrogami we're going to zaanga¿owa³ siê. I described the investigation results in a message. Read it in your spare time. Now please excuse me, but I need to make sure the InoCo's cargo makes it to the destination. See you soon. Good luck.
+#L_D18_ans70			= Nastêpnie
+#L_D18_msg80			= And here we have a problem. Not long before your arrival, pirates, who claim to be the local government, took it from me along with an old transport. As a penalty for instigation to uprising, as Marco put it. The bastard thinks he's the local treasury secretary.
+#L_D18_ans80			= (Nastêpne)
+#L_D18_msg90			= Did you instigate?
+#L_D18_ans90			= (Nastêpne)
+#L_D18_msg100			= Well... I hate it that honest people are being bled white.
+#L_D18_ans100			= (Nastêpne)
+#L_D18_msg110			= It's strange they've only taken the junk instead of punching another hole in your skin.
+#L_D18_ans110			= (Nastêpne)
+#L_D18_msg120			= They had nothing but rumors, so they didn't dare mess with me. I'm too well-known in this system to vanish into thin air. A lot of people have disappeared already, so if it goes even further beyond endurance, the inhabitants will revolt. Pirates know that.
+#L_D18_ans120			= Do they also know about the bomb?
+#L_D18_msg130			= I have no idea. Marco resides at a former trade station, usually guarded by a large gang. But he has just sent his thugs away to collect "taxes".
+#L_D18_ans130			= So Marco is unguarded now?
+#L_D18_msg140			= That guy is never unguarded. But right now the security is not as tight. However, if you attack the station, other teams will move in quickly. So the plan of action is up to you.
+#L_D18_ans140			= Dziêki, to zawsze coœ.
+#L_D18_msg150			= Powodzenia. Ternie, mam nadziejê, ¿e siê spotkamy.
+#L_D18_ans150			= (Nastêpne)
+#L_D18_msg160			= So what should we do, boss? Negotiate or attack without further ado?
+#L_D18_ans160			= (Nastêpne)
+#L_D18_msg170			= I'd stay away from this at all. Let Viper sort this out herself, if she needs that container so bad.
+#L_D18_ans170			= Let's go on a recon for starters. Perhaps, we'll be able to negotiate with that Marco. But have your guns ready.
+#L_D18_ans171			= Ternie's right. All this working for the MSF has been a bad idea since the very beginning. Let's get away and try to get the information some other way.

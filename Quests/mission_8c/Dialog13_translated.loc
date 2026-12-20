@@ -1,0 +1,9 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= InoCo chce od nas czegoœ. Powinniœmy siê dowiedzieæ co dok³adnie. Pojedziemy do Lidau.

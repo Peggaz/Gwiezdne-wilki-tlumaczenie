@@ -4,6 +4,6 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_Shron=Kryjówka przemytników
-#L_universal_station=Stacja Handlowa "Feniks"
-#L_STO=Stacja konserwacyjna
+#L_Shron			= Kryjówka przemytników
+#L_universal_station			= Stacja Handlowa "Szkar³at"
+#L_STO			= Stacja konserwacyjna

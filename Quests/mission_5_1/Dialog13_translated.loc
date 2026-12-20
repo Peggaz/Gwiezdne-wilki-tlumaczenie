@@ -1,0 +1,11 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSBiuror
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10			= Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10			= Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?

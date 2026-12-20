@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m3_Recruit
-#L_D10_msg00=We're Dashing Riders, the best mercenary team of this sector. Welcome. What do you need? Armed escort, fire support?
-#L_D10_ans00=I need help in a delicate anti-pirate mission. Here's the deal: I set myself out as bait and we whack those who becomes interested. And they will, believe me. Then we head for the pirates' mothership and kill the rest. My ally will be waiting onboard the mothership.
-#L_D10_msg10=This is sure risky. Eliminating a pirate clan, huh? Well, it's a good idea. Ok, we shall help you, but that'll cost 10,000 credits.
-#L_D10_ans10=This is stiff... But it's a deal!
-#L_D10_msg20=Great. Give us some time to equip the ships and we'll be good to go.
-#L_D10_ans20=All right, let's meet at the designated spot, I'll send you the coordinates.
+#L_D10_msg00=Jesteœmy Dashing Riders, najlepszym zespo³em najemników w tym sektorze. Witaj. Czego potrzebujesz? Uzbrojonej eskorty, wsparcia ogniowego?
+#L_D10_ans00=Potrzebujê pomocy w delikatnej misji antypirackiej. Oto umowa: wystawiam siê jako przynêta i wykañczamy tych, którzy siê zainteresuj¹. I bêd¹, wierz mi. Nastêpnie udajemy siê do statku macierzystego piratów i zabijamy resztê. Mój sojusznik bêdzie czeka³ na pok³adzie statku macierzystego.
+#L_D10_msg10=To na pewno ryzykowne. Wyeliminowaæ klan piratów, eh? No có¿, to dobry pomys³. Dobra, pomogliœmy ci, ale bêdzie to kosztowaæ 10000 kredytów.
+#L_D10_ans10=(Nastêpne)
+#L_D10_msg20=Œwietnie. Dajcie nam trochê czasu na wyposa¿enie statków i bêdzie mo¿na ruszaæ.
+#L_D10_ans20=Dobra, spotkajmy siê w wyznaczonym miejscu, przeœlê ci wspó³rzêdne.

@@ -1,0 +1,12 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D4_msg00			= Byæ mo¿e powinniœmy siê zgodziæ, partnerze. Spêdziliœmy tyle czasu na poszukiwaniu tego przeklêtego ³adunku. To's such a pity.
+#L_D4_ans00			= Zbyt wiele mglistoœci i zbyt wiele sekretow ze strony InoCo.
+#L_D4_msg10			= Zgadzam siê, szefu. Nie lubiê skakaæ w ciemno. Co teraz?
+#L_D4_ans10			= (Nastêpne)
+#L_D4_ans11			= Zatrzymajmy œledztwo na chwilê i poprawmy nasz status finansowy. Moj przyjaciel Alex oferuje jedno-time well-paid mission. Let's go to XT-54.

@@ -1,0 +1,21 @@
+;*****************************
+;Dialog20.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D20_msg00			= Wolny handlarz wzywa stacjê. Oferujê us³ugi transportowe. Umiarkowane stawki.
+#L_D20_ans00			= (Nastêpne)
+#L_D20_msg10			= Stacja do handlarza. Obawiam siê, ¿e twoje umiejêtnoœci nie spe³niaj¹ naszych wymagañ. Koñczê ³¹cznoœæ.
+#L_D20_ans10			= Dziêki za pieni¹dze. Co do reszty, czas poka¿e.
+#L_D20_msg20			= Hej, to wolny handlarz Ray. Powiedz mi, czy naprawdê próbowa³eœ podwajaæ cenê za umowê za szeœæ pensów?
+#L_D20_ans20			= Nie do koñca. Myœla³em o czymœ innym i wyba³amoci³em to na g³os. le mnie zrozumieli!
+#L_D20_msg30			= Rozumiem, siê zdarza. Myœlê, ¿e mam dla ciebie nieco pracy.
+#L_D20_ans30			= Œwietnie! Zgadzam siê!
+#L_D20_msg40			= Widzisz, zaoferowali mi piln¹ umowê, ale mia³em ten wypadek zaledwie kilka dni temu. Nie zabezpieczy³em niektórych skrzyñ w ³adowni i jedna spad³a mi prosto na kark. Lekarz za³o¿y³ mi gorset i powiedzia³, ¿e muszê spêdziæ miesi¹c w niewa¿koœci, aby nie przeci¹¿aæ pleców. Zlekciewa³em jego receptê, ale mogê poruszaæ tylko rêkami i nogami, nie wspominaj¹c o lataniu statkiem. Mo¿esz mi pomóc? Zabierz mój statek na Stacjê Copernicus, to nie daleko. Zap³acê ci 10000 teraz i kolejne 10 tysiêcy, gdy oddasz statek.
+#L_D20_ans40			= Ale nie jesteœmy ¿o³nierzami, jesteœmy handlarzami!
+#L_D20_msg50			= Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Czas gra tu rolê, jeœli siê spóŸnisz, nie zapomn¹ o karach.
+#L_D20_ans50			= Nie martw siê, to nie mój pierwszy dzieñ w otwartej przestrzeni. Nie boisz siê powierzyæ swój statek obcemu cz³owiekowi tak po prostu?
+#L_D20_msg60			= Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D20_ans60			= Tylko z ciekawoœci, jestem tego pewien.

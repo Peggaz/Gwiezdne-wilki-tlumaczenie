@@ -5,22 +5,22 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alexandra
-#L_D8_msg00=Well, well, well. Aren't these those stranger who like to use secret frequencies. I have good news for you: you're in deep, deep trouble.
-#L_D8_ans00=For real? That's fun, because Samuel Fletcher, Mercenary Market Commander, assured us you would be glad if I used this frequency. He said that my case would interest you as well.
-#L_D8_msg10= Fletcher you say... Samuel doesn't do things just for fun. All right, how can I help you? But please give me only the facts.
-#L_D8_ans10=About a year ago, I lost my transport convoy when the MSF attacked a Triada station in Beta Lethera 1. I managed to sneak into that system and found the remains of a fighter. We thoroughly examined it - let me share the data - but found nothing about its owners.
-#L_D8_msg20=Oh my, another one... Your case is truly interesting. You know, I have seen messages about those ships before. But I've never seen any actual ships. These vessels have excellent cloaking devices, weaponry, speed and maneuverability, but nothing else is known. There are a few more mysteries, which I'm not going to tell you this time. Let me underline one thing though: these ships do not seem to belong to a corporation or the MSF.
-#L_D8_ans20=Not much. I hoped for something more significant.
-#L_D8_msg30=I'm sorry for not justifying your expectations. But there's that will suit us both - a joint investigation. You have a ship with clean FTU license plates, so you can get to places that are off-limits for me.
-#L_D8_ans30=In other words, you need us as office boys, am I right?
-#L_D8_msg40=You are not. The term "field agent" is way better. In return, I guarantee you the complete access to information about this case.
-#L_D8_ans40=I have a strange feeling that now you're going to say, "And to make sure I can trust you, you must..."
-#L_D8_msg50=Well, the wording is slightly different, but you get the idea. I'm glad your mind is so acute.
-#L_D8_ans50=Let's omit the unnecessary flattery. What do we need to do?
-#L_D8_msg60=You must pick up a package from a certain person in the Torr system and take it to the space of the Old Empire. The package is a usual storage device with data that is related to our case as well. Can you handle this?
-#L_D8_ans60=Ok, Alexandra, we have a deal.
-#L_D8_ans61=Thanks but no thanks. What you're asking me to do is called espionage with all the ensuing consequences. And I greatly doubt that the information you have is worth the risk.
-#L_D8_msg70=I'm sure our cooperation will benefit both of us! You need to get to the Oxygen Station in Torr. There my agent will give you the storage device and further instructions. Now I'll give you a map with a safe route through Gideon to the Solpugae portal. Try not to wander off the route. Patrols won't hurt you, but we also have many surprises for unwanted guests. Good luck.
-#L_D8_ans70=(Dalej)
+#L_D8_msg00=Dok¹d teraz, partnerze?
+#L_D8_ans00=(Nastêpne)
+#L_D8_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D8_ans10=(Nastêpne)
+#L_D8_msg20=Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D8_ans20=(Nastêpne)
+#L_D8_msg30=To wszystko by³o k³amstwem, by Was wytr¹ciæ z równowagi, jestem pewien. Jesteœmy wdziêczni za dostawê. I, bior¹c pod uwagê Wasze decyzyjne dzia³anie w obronie konwoju, chêtnie oferujê Wam podwójn¹ p³acê. Teraz proszê mnie wymówiæ, mam inne interesy do za³atwienia. Jeszcze raz dziêkujê, koñczymy.
+#L_D8_ans30=(Nastêpne)
+#L_D8_msg40=Ha, bu³ka z mas³em. Nawet lamer poradzi³by sobie tak samo. Portale nadal wysy³aj¹ raporty o przep³ywaj¹cych strumieniach danych. Wiêc musia³em tylko zapytaæ parê bram i voila. Co robimy dalej?
+#L_D8_ans40=(Nastêpne)
+#L_D8_msg50=Widzia³em, jak zabrali kapsu³ê. Oznacza to, ¿e potrzebuj¹ naszego przyjaciela przy ¿yciu. Skontaktowa³em siê ju¿ z facetami przy portalu, by powstrzymaæ wszystkie statki. Ale bior¹c pod uwagê ich ukryte podejœcie, nic nie stoi na przeszkodzie, by odeszli t¹ sam¹ drog¹.
+#L_D8_ans50=(Nastêpne)
+#L_D8_msg60=Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D8_ans60=(Nastêpne)
+#L_D8_ans61=O, to inna para butów, dziêkujê! Nie martw siê o ma³¹ nagrodê - grosz do grosza a bêdzie ³apka.
+#L_D8_msg70=Jesteœ na pewno ob³¹kany. Zaczn¹ strzelaæ, jak tylko nas zobacz¹ w Eridan!
+#L_D8_ans70=Nastêpnie
 #L_D8_msg71=Well, it's your call. Patrols will take you to the portal. Be sure not to wander off or I won't be able to guarantee your safety. Over and out.
-#L_D8_ans71=(Dalej)
+#L_D8_ans71=Nastêpnie

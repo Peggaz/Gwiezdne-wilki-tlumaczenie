@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D3_msg00=Myœla³em, ¿e brama Przodków bêdzie wygl¹da³a bardziej... egzotycznie.
-#L_D3_ans00=(Nastêpnie)
-#L_D3_msg10=Nie rozumiejê. To definitywny Ÿród³o emisji! Ale mo¿e jest wzmocniane od s¹siedniego systemu.
-#L_D3_ans10=(Nastêpnie)
-#L_D3_msg20=Nastêpnie jest ju¿ czas, aby uderzyæ. Maj¹ nam naprawdê du¿y zbiór tynków przybywaæ.
-#L_D3_ans20=(Nastêpnie)
+#L_D3_msg00			= Myœla³em, ¿e brama Przodków bêdzie wygl¹daæ bardziej... egzotycznie.
+#L_D3_ans00			= ((Nastêpne))
+#L_D3_msg10			= Nie rozumiem. Definitelly jest Ÿród³em emisji! Ale mo¿e jest odwzorowywane z s¹siednim systemem.
+#L_D3_ans10			= ((Nastêpne))
+#L_D3_msg20			= (Nastêpne) jest ju¿ czas, aby uderzyæ. Maj¹ nam naprawdê du¿y zbiór tynków przybywaæ.
+#L_D3_ans20			= ((Nastêpne))

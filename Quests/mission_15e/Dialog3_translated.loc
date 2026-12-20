@@ -1,0 +1,43 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alex
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= (Nastêpne)
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= Nastêpnie
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= (Nastêpne)
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= (Nastêpne)
+#L_D3_msg60			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60			= O jakiej pomocy mówisz?
+#L_D3_msg70			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D3_ans70			= (Nastêpne)
+#L_D3_msg80			= Szkoda, ¿e nie chcecie zrozumieæ kluczowej zasady tworzenia konwoju - wzajemnego wsparcia. Obawiam siê, ¿e ju¿ nie jesteœcie tu mile widziani. I co teraz, panie oficerze?
+#L_D3_ans80			= (Nastêpne)
+#L_D3_msg90			= Jesteœmy zbyt daleko od najbli¿szych stacji patrolowych i dalekiej ³¹cznoœæ jest zag³uszona. Co oznacza, ¿e nie wiemy, kiedy nadejd¹ posi³ki. Ale nie mo¿emy siê te¿ wycofaæ, wiêc zostaje tylko jedno: zaatakowaæ tym, co mamy.|A ty nie wtr¹caj siê.
+#L_D3_ans90			= (Nastêpne)
+#L_D3_msg100			= Nie mogê k³amaæ. To jest przeciwko moim imperatywom.
+#L_D3_ans100			= Nastêpnie
+#L_D3_msg110			= No to, admira³o, co mamy? S³owa maszyny, która nigdy jeszcze nie k³ama³a. I s³owa cz³owieka, który stworzy³ tajne towarzystwo, ukrad³ obu imperiom i wszystkim korporacjom i dosta³ w rêce technologiê obiecuj¹c¹ ogromny fortunê. Ach, i on te¿ zyskuje czas, podczas gdy jego flota zbli¿a siê do naszej lokalizacji.
+#L_D3_ans110			= (Nastêpne)
+#L_D3_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D3_ans120			= (Nastêpne)
+#L_D3_msg130			= Nie œmiesz na mnie umieraæ! Sam pobijê z ciebie te przeprosiny!
+#L_D3_ans130			= Nastêpnie
+#L_D3_msg140			= Ludzie, pope³niacie b³¹d!
+#L_D3_ans140			= (Nastêpne)
+#L_D3_msg150			= Sêdzia wyrazi³ siê. Twoja kolej, Corsairze.
+#L_D3_ans150			= (Nastêpne)
+#L_D3_msg160			= No, doœæ szkoda, nieprawda¿... Wiêc, admira³o, wrogowie do koñca, prawda?
+#L_D3_ans160			= (Nastêpne)
+#L_D3_msg170			= Powiedzia³em, ¿e rozmowy nic nie dadz¹. S¹ wszystkie takie same.
+#L_D3_ans170			= (Nastêpne)

@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Heretic
-#L_D7_msg00=Finally. What took you so long?
-#L_D7_ans00=We got here as fast as we could.
-#L_D7_msg10=All right, let's not waste time now. I managed to get a diary of Jacob Cust. It's full of uninteresting details, but the last recording is what we need. "I can't sleep. I'm rechecking my calculations over and over. Joseph laughs, saying that I'll have a heart attack because of this and won't need to fly anywhere. Hah, dream on, Joseph! Tomorrow we'll set out to X213 where I believe the Precursor portal is to be found." No need to continue, I believe you get the idea.
-#L_D7_ans10=What about portal coordinates?
-#L_D7_msg20=Nothing. But I've stolen a smart device from some old crackpot. It detects hyperspace hardware emission, so we'll have no problems finding the portal ourselves. But enough talking, let's set out to X213.
-#L_D7_ans20=(Dalej)
+#L_D7_msg00=W koñcu. Co tak d³ugo trwa³o?
+#L_D7_ans00=Dotarliœmy tak szybko, jak tylko mogliœmy.
+#L_D7_msg10=Dobra, nie traæmy czasu. Uda³o mi siê zdobyæ pamiêtnik Jakuba Cust. Pe³en nieciekawych szczegó³ów, ale ostatnie nagranie jest tym, czego potrzebujemy. "Nie mogê spaæ. Sprawdzam moje obliczenia w kó³ko. Joseph œmieje siê, ¿e dostanê zawa³u serca z tego powodu i nie bêdê musia³ nigdzie lecieæ. Ha, œnij dalej, Joseph! Jutro wyruszymy do X213, gdzie, moim zdaniem, znajduje siê Portal Precursorów." Nie ma co czytaæ dalej, wierzê, ¿e rozumiecie o co chodzi.
+#L_D7_ans10=A co z wspó³rzêdnymi portalu?
+#L_D7_msg20=Nic. Ale ukrad³em inteligentne urz¹dzenie jakiemuœ starym wariatom. Wykrywa emisjê sprzêtu hiperspatialnego, wiêc nie bêdziemy mieli problemów ze znalezieniem portalu sami. Ale doœæ gadania, wyruszamy do X213.
+#L_D7_ans20=Nastêpnie

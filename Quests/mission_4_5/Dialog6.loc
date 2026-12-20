@@ -5,24 +5,24 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Matt
-#L_D6_msg00=Pirates again! Get your guns ready, we're not giving away the cargo without a fight!
-#L_D6_ans00=Hey, hey, calm down. We're not pirates and we don't need your cargo.
-#L_D6_msg10=Yeah, right. Wandering about on a pirate ship is just a hobby. Just to juice it up.
-#L_D6_ans10=You're almost right. It's my trophy. Believe it or not, but I don't give a damn about you. So let's calm down and follow our own ways, ok?
-#L_D6_msg20=Cancel the alert! Sorry for unfriendly reception, but pirates have really been thrashing us for the last three systems. We're afraid of our own shadows now.
-#L_D6_ans20=Nevermind, I'm not offended.
-#L_D6_msg30=Name's Matt. Listen, I have an offer. We're headed for a mine in Elio, but almost all our guards have been killed. Your firepower would surely come in handy. Though I can only pay you 5,000 credits.
-#L_D6_ans30=Matt, aren't you daunted by the fact that you'll be protected by a pirate ship? Any patrol will chew us up.
-#L_D6_msg40=Elio is defended by militia, they know me well. I'll just tell them you are with me, and no one will touch you. Do we have a deal?
-#L_D6_ans40=Deal. All the more so it's on our way.
-#L_D6_ans41=Sorry, I'd like to, but I can't, we're in such a hurry. Besides, as guards we'll only cause you more trouble.
-#L_D6_msg50=Thanks! The Handers don't forget their friends.
-#L_D6_ans50=(Dalej)
-#L_D6_msg60=Wait, did you say Handers? Are you a relative of Carl Hander?
-#L_D6_ans60=(Dalej)
-#L_D6_msg70=He's my father. We run a family business in Elio.
-#L_D6_ans70=(Dalej)
-#L_D6_msg80=My, it's a small world. It's exactly your dad we're going to visit. He's my old friend. Anyway, we can chat later, give me the mine coordinates.
-#L_D6_ans80=(Dalej)
-#L_D6_msg51=Damn, it's a pity. Well, good luck.
-#L_D6_ans51=(Dalej)
+#L_D6_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00=(Nastêpne)
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=(Nastêpne)
+#L_D6_msg20=Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20=(Nastêpne)
+#L_D6_msg30=To za³o¿enie jest b³êdne. Ca³a moja architektura oprogramowania opiera siê na zasadach eliminuj¹cych jak¹kolwiek szkodê dla ludzkoœci. Próba zmiany tego imperatywu spowoduje moj¹ œmieræ. Zosta³am stworzona tylko jako narzêdzie do efektywnego zarz¹dzania zasobami, ludŸmi w³¹cznie. Wed³ug mojej analizy, interwencja w umys³ jednostki i narzucenie pewnego modelu zachowania tylko zmniejsza jej efektywnoœæ.
+#L_D6_ans30=(Nastêpne)
+#L_D6_msg40=Gdybyœmy wiedzieli!
+#L_D6_ans40=(Nastêpne)
+#L_D6_ans41=(Nastêpne)
+#L_D6_msg50=Potencjalne korzyœci z technologii neurochipu s¹ niemo¿liwe do dok³adnego oszacowania. Technologia rozpoczyna now¹ erê w kontrolowaniu baz danych, maszyn i danych. Ale zysk z wykorzystania interfejsów nerwowych w przemyœle przez jeden rok mo¿e pokryæ ca³kowity dochód wszystkich zamieszkanych systemów na dziesiêæ lat.
+#L_D6_ans50=Nastêpnie
+#L_D6_msg60=Przeklêty, jeœli uwierzê choæby s³owu z tego!
+#L_D6_ans60=Nastêpnie
+#L_D6_msg70=Nie mogê k³amaæ. To jest przeciwko moim imperatywom.
+#L_D6_ans70=Nastêpnie
+#L_D6_msg80=Nie, kolego, masz swoje cele, ja swoje, które s¹ zupe³nie inne. Powodzenia.
+#L_D6_ans80=Nastêpnie
+#L_D6_msg51=Do licha, szkoda. Trzymaj siê.
+#L_D6_ans51=Nastêpnie

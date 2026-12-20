@@ -1,0 +1,13 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Nie mogê po³¹czyæ siê z portalem. Wygl¹da na ca³kowicie roz³adowane. Cholera, drzwi siê dla nas nie otworz¹. Chwila! Jest s³abe Ÿród³o emisji hiperspatialnej. Mo¿e to kolejny portal.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= I dok¹d teraz? Do nory Obcych?
+#L_D1_ans20			= Nie mamy nic do stracenia. Wycofywaæ siê do nowego portalu!

@@ -1,0 +1,43 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;GreenRecruitBiuror
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= Nastêpnie
+#L_D5_ans11			= No, czemu nie skorzystaæ z ³atwych pieniêdzy. Idê z wami.
+#L_D5_ans14			= Oh, don't bother already. We've been looking for you. Lieutenant Ternie, call in the reinforcements. Corporal Greyhair, get the handcuffs ready. Gentlemen, you are under arrest in the name of the Empire. And don't try to resist.
+#L_D5_msg20			= Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg21			= Zgodzi³eœ siê zbyt szybko.
+#L_D5_ans21			= Mia³em inny powód. Ktoœ z MSF obieca³, ¿e obierze mnie ze skóry. I nie lubiê insomnia³ych, bezmózg³ych ¿o³nierzy, którzy myœl¹, ¿e mog¹ zastraszaæ ka¿dego, na komu przyjdzie im ochota.
+#L_D5_msg31			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D5_ans31			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D5_ans33			= All right, I agree. The price seems fair to me.
+#L_D5_msg41			= You made your choice, so it's nothing personal. Attack!
+#L_D5_ans41			= (Nastêpne)
+#L_D5_msg52			= Dobra, do roboty.
+#L_D5_ans52			= Good. Transferring the money now. Now tell me where the base is.
+#L_D5_msg62			= Not far from here. We'll show you.
+#L_D5_ans62			= (Nastêpne)
+#L_D5_msg43			= Wait a second... this way we're going to lose our only mothership! Man, it's good I thought of this. You know what, the price has just grown to 450,000. And that's final, no haggling.
+#L_D5_ans43			= If everyone changes the deal as he pleases, no one is going to benefit. Let's do it this way: I pay you 300,000, like we've agreed, and give you my old base. You won't get a better deal.
+#L_D5_msg24			= Tak panie, tak panie!
+#L_D5_ans24			= (Nastêpne)
+#L_D5_msg34			= Too bad, skipper!
+#L_D5_ans34			= (Nastêpne)
+#L_D5_msg44			= What the hell?! Who are you?
+#L_D5_ans44			= Wywiad Wojskowy, Specjalna Jednostka. Nie powinniœcie ukraœæ czegoœ tak widocznego jak eksperymentalny statek-matka z MSF. You've trapped yourselves. Lieutenant, what's the reinforcements status?
+#L_D5_msg54			= Tak panie! Piêæ grup uderzeniowych i transport kosmicznej piechoty morskiej! Tak panie!
+#L_D5_ans54			= Dobrze. Wiêc panowie? Jesteœmy wszyscy pokojowymi ludŸmi, prawda? Powinniœmy tak zostaæ?
+#L_D5_msg64			= Peace would be better for sure... But you threw this ship out by yourselves and then lost the junkyard along with the whole system. From the legal angle, the base is our trophy. You can't just arrive and claim it back.
+#L_D5_ans64			= But we're here, claiming it, as you can see.
+#L_D5_msg74			= I see, but I generally don't care. And don't try to threaten me with your goons that side of the portal. We don't want any trouble with the MSF, but we won't give you the base just like that as well.
+#L_D5_ans74			= What do you want, may I wonder?
+#L_D5_msg84			= No có¿, wydaliœmy czêœæ œrodków na zdobycie tego ptaszka... Plus ryzyko... Myœlê, ¿e 300 000 kredytów to sprawiedliwa cena.
+#L_D5_ans84			= To po prostu œmieszne. Nic ci nie zap³acê.
+#L_D5_ans85			= All right, I agree. The price seems fair to me.

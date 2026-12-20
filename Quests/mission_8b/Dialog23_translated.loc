@@ -1,0 +1,25 @@
+;*****************************
+;Dialog23.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m7b_8b_Roem
+#L_D23_msg00			= Hej, co ty w ogóle robisz? Jakie by³y twoje rozkazy?!
+#L_D23_ans00			= Pomyœla³em, ¿e mo¿e pokazanie ³adunku na stacji sprawi, ¿e Triada bêdzie bardziej sk³onna do wspó³pracy.
+#L_D23_msg10			= Ktoœ, zrób ludzkoœci przys³ugê. Zabij tego idiota.
+#L_D23_ans10			= (Nastêpne)
+#L_D23_msg20			= Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Nie zwlekaj, jeœli przegapimy kolejny termin, jego prawnicy nas rozszarpi¹.
+#L_D23_ans20			= (Nastêpne)
+#L_D23_msg30			= Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D23_ans30			= (Nastêpne)
+#L_D23_msg40			= Rumor has it that there's some kind of an ancient portal in XT-54. We haven't found out who it belongs to and where it is. Neither we know which systems it connects and how many such portals there are. What we know is that using them can be dangerous.
+#L_D23_ans40			= (Nastêpne)
+#L_D23_msg50			= True enough. It may be effective, but we can't risk our pilots or ships just like that. And it would be stupid to rely on pirates' intel.
+#L_D23_ans50			= (Nastêpne)
+#L_D23_msg60			= Sure, sure, you may leave now. I'd like our cooperation to continue in the future.
+#L_D23_ans60			= We'll see about that.
+#L_D23_msg70			= Zak³adam siê o buty, ¿e ten typ z Triady k³amie jak-
+#L_D23_ans70			= Spare your boots. And breath. I can see that myself.
+#L_D23_msg80			= What now, boss?
+#L_D23_ans80			= He intrigued me with that mysterious portal. We should visit XT-54 and look for that magic door leading to other worlds.

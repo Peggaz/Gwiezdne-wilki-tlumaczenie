@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D20_msg00=Hey, station. Take delivery for Triada.
-#L_D20_ans00=(Dalej)
-#L_D20_msg10=Please accept these humble 2,000 credits as a token of our gratitude. If you ever need a corporate job, do tell. A man of your talent and loyalty to customers is bound to succeed in Triada.
-#L_D20_ans10=Thanks for the money. As for the rest, time will tell.
+#L_D20_msg00=Hej, stacji. Przyjmujê dostawê dla Triady.
+#L_D20_ans00=Nastêpnie
+#L_D20_msg10=Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Jeœli kiedykolwiek bêdziesz potrzebowa³ korporackiej pracy, daj znaæ. Cz³owiek o twoim talencie i lojalnoœci wobec klientów ma zapewniony sukces w Triadzie.
+#L_D20_ans10=Dziêki za pieni¹dze. Co do reszty, czas poka¿e.

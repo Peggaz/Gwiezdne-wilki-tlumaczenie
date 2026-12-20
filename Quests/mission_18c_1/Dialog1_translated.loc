@@ -1,0 +1,43 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksAce
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70			= (Nastêpne)
+#L_D1_msg80			= Naprawdê mi mi³o to s³yszeæ. Podczas kontroli nie znaleziono ¿adnego zabronionego ³adunku. Mo¿esz przejœæ. I jeszcze jedna rada: jeœli zobaczysz coœ podejrzanego, wezwij MSF. To Twoja najlepsza opcja. Koñczê ³¹cznoœæ.
+#L_D1_ans80			= (Nastêpne)
+#L_D1_msg90			= To brzmi za ³atwo. Jakby: "Czeœæ, pracujê na ³adowni, gdzie trzymacie swoje fundusze?"
+#L_D1_ans90			= (Nastêpne)
+#L_D1_msg100			= Nie mamy wielu agentów. G³ównie rekrutowaliœmy osoby ju¿ pracuj¹ce na stanowiskach, których potrzebowaliœmy. Reynolds pomóg³ nam w InoCo. Nowego Imperium gladly accepts any competent managers - they have a deficit of government employees, given the amount of work. As for the Old Empire, we mainly had to bribe the bureaucrats. Triada and USS had been hard nuts, but we won them over in the end, having promised peace to some and careers to others.
+#L_D1_ans100			= (Nastêpne)
+#L_D1_msg110			= Nie próbuj byæ sarkastyczny, nie wychodzi ci to zbyt dobrze. Co do naszej organizacji i floty... Ile czasu nie by³eœ w kosmosie? Oko³o trzech lat, zgadza siê? Wiele siê zmieni³o. Berserki i obcy dawali w koœæ Œwiatom Zewnêtrznym, ale prawdziwe k³opoty começaram siê wraz z przeklêt¹ wojn¹ domow¹. Okaza³o siê, ¿e jest zbyt du¿o broni wokó³ i wystarczaj¹co ludzi chêtnych jej u¿yæ. Maklerzy w³adzy nie mieli zasobów, aby zapewniæ bezpieczeñstwo handlarzy. Mêczyliœmy cesarskich biurokratów, dyrektorów korporacji. Mówiliœmy im, ¿e Œwiaty Zewnêtrzne przestan¹ istnieæ, jeœli nie ustanowimy niezawodnych szlaków handlowych. Wiele systemów by³o ju¿ na skraju, bez niezbêdnych zasobów i sprzêtu. Biurkraci zgadzali siê, ale trzymali rêce do góry, jakby ju¿ robili co mogli. Myœlê, ¿e tylko dyrektor generalny InoCo Oliver Reynolds i patrollanci obieca³y nam rzeczywiœcie pomóc. Ale Reynolds by³ zwi¹zany przez zarz¹d dyrektorów, a wiêkszoœæ patrollantów by³a biedna jak szczury z ³adowni. Wiêc musieliœmy wyposa¿yæ flotê maj¹c¹ chroniæ handlarzy i walczyæ z piratami ca³kiem sami.
+#L_D1_ans110			= (Nastêpne)
+#L_D1_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D1_ans120			= (Nastêpne)
+#L_D1_msg130			= Cayer by³ wyj¹tkowy. By³ jednym z za³o¿ycieli FTU i koordynowa³ Sektor Capricorn. Przy okazji, rozwi¹za³ równie¿ problem with Triada and USS. But then... You see, we have completely forgotten about one thing. The level we operated on not only allowed access to other somebody else's funds, but also gave real power to those who controlled agents. Just one order and they would left their workplaces, destroyed all the data, compromised management chains and documents circulation. No empire or corporation would pick up after such a blow. Most likely, Cayer considered that a chance to establish his own empire or something. When we got to know that, it was already too late. As a result, we lost all agents in the Capricorn, Centaur and Sagittarius sectors. But worst of all was that Cayer befriended Min Imu, the current Triada leader, and Kane, USS top manager. It seems Emperor Azar joined their gang as well. Who knows what that alliance is capable of.
+#L_D1_ans130			= (Nastêpne)
+#L_D1_msg140			= Bardzo mi przykro, ale twoi piloci nie ¿yj¹... Zostali zestrzeleni przez stronników Min Imu, którzy zamordowali te¿ moich œledczych. Musieliœmy zmuszyæ niemal wszystkich agentów do pracy jak szaleni, ale znaleŸliœmy ³adunek. Jest przechowywany w centrali FTU w New Kyoto.
+#L_D1_ans140			= (Nastêpne)
+#L_D1_msg150			= I co mo¿e kosztowaæ ¿ycie tak wielu ludzi?
+#L_D1_ans150			= (Nastêpne)
+#L_D1_msg160			= Neurochipy. Urz¹dzenia maj¹ce ³¹czyæ ludzi w jedn¹ sieæ i, jak zapewne siê domyœlacie, nimi kontrolowaæ. Pomys³ nale¿y do nowej sztucznej inteligencji InoCo lub SAM - Zaawansowanej Sztucznej Osobowoœci - jak j¹ nazywaj¹. Tym razem InoCo naprawdê przewy¿szy³o samo siebie i SAM okaza³ siê potê¿niejszy ni¿ wszystkie poprzednie modele. Ale, niestety, igualmente szalony. Chce zbudowaæ spo³eczeñstwo przysz³oœci, u¿ywaj¹c nas jako elementów budowlanych. I, naturalnie, jest gotowy na pewne ofiary, jeœli ktoœ siê nie zgadza. Mój przyjaciel haker uzyska³ informacjê, ¿e w ostatnich miesi¹cach SAM secretory - ale mimo wszystko aktywnie - buduje ca³¹ flotê Berserków. I jest gotowy zaatakowaæ w ka¿dym momencie.
+#L_D1_ans160			= (Nastêpne)
+#L_D1_msg170			= Dowiedzia³em siê o ³adunku i jego losach nie dawno temu. Co do planów SAM i rzeczywistej zawartoœci ³adunku, dowiedzia³em siê tego dopiero godzinê temu, gdy Cleric - ten haker - w³ama³ siê do bazy danych SAM.
+#L_D1_ans170			= (Nastêpne)

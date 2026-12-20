@@ -5,9 +5,9 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D28_msg00=I take it we've lost the contract.
-#L_D28_ans00=Ah, don't be sorry. It promised more troubles than benefits anyway. We shouldn't have taken it in the first place.
-#L_D28_msg10=Oh really? What should we have done then?
-#L_D28_ans10=I should initially have focused on what I've started traveling for - on getting to know what's happened to my convoy. So now we're going to Beta Lethera 1 and that's beyond question.
-#L_D28_msg20=Sure, sure. But we'll still visit my friend in New Jerusalem 3. All the more it's along the way.
-#L_D28_ans20=(Dalej)
+#L_D28_msg00=Doskona³y, obywatelu. Twój ³adunek zosta³ przyjêty zgodnie z inwentarzem. Dziêkujemy za wspó³pracê. Pomoc si³om prawa i porz¹dku zas³u¿y³a ciê na nagrodê w wysokoœci 1250 kredytów.
+#L_D28_ans00=Cieszê siê, ¿e mog³em pomóc, ale wasi ludzie powinni byæ bardziej grzeczni wobec cywili.
+#L_D28_msg10=Naprawdê? What should we have done then?
+#L_D28_ans10=Nastêpnie
+#L_D28_msg20=Ka¿dy ma problemy z piratami. Ale to nie oznacza, ¿e ca³y Wszechœwiat musi na ciebie czekaæ. W ka¿dym razie, teraz bêdziemy musieli siêgn¹æ po paragraf karny. Twoja nagroda to 15000 kredytów. Szkoda, ¿e Ray nie móg³ tu przyjechaæ. On jest naprawdê punktualny. Koñczê ³¹cznoœæ.
+#L_D28_ans20=Nastêpnie

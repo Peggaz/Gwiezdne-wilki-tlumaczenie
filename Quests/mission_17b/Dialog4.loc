@@ -5,25 +5,25 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m10_Hunter
-#L_D4_msg00=Hey, old buddies! Found your friend? Hey, Aja.
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=More like I have found them.
-#L_D4_ans10=As you can see, Zurab, we have. How is it going?
-#L_D4_msg20=Not good. We repelled a couple of Berserk attacks, but that was only recon in force. They've been silent ever since, probably getting ready for one big dirty trick. What are you doing here?
-#L_D4_ans20=(Dalej)
-#L_D4_msg30=We're hunters. Dumb, but brave kamikaze hunters.
-#L_D4_ans30=(Dalej)
-#L_D4_msg40=That's original. What are you hunting?
-#L_D4_ans40=(Dalej)
-#L_D4_msg50=Berserks and SAM. We decided to strike first and wipe those bastards out before they attack inhabited systems.
-#L_D4_ans50=(Dalej)
-#L_D4_msg60=SAM?
-#L_D4_ans60=(Dalej)
-#L_D4_msg70=Another artificial intelligence from InoCo. Did you think Berserks bred all by themselves?
-#L_D4_ans70=(Dalej)
-#L_D4_msg80=So that's how it is. This isn't going to be easy. So where is that SAM hiding?
-#L_D4_ans80=(Dalej)
-#L_D4_msg90=In X220, most likely. But we need to get there first.
-#L_D4_ans90=(Dalej)
-#L_D4_msg100=So you've chosen a large target, huh... All right, we'll help you. Nevermind that there are few of us, we're all hardened veterans and we'll give those tincans hell. The most important thing is to move fast and don't let yourselves be distracted. Berserks are crawling beyond that portal. We'll engage and bind them, and you rush to X220 at top speed. Whack SAM and we'll deal with the rest of the junkyard. Are you ready? Then jump into the portal. This is going to be one hell of a fight!
-#L_D4_ans100=(Dalej)
+#L_D4_msg00=Dok¹d teraz, partnerze?
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10=(Nastêpne)
+#L_D4_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20=Nastêpnie
+#L_D4_msg30=Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30=Nastêpnie
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=Nastêpnie
+#L_D4_msg50=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50=Nastêpnie
+#L_D4_msg60=Dobra. Teraz przyjrzyj siê bli¿ej, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych z ocala³ymi korporatowcami w œrodku. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans60=Nastêpnie
+#L_D4_msg70=Niestety, mu uciek³.
+#L_D4_ans70=Nastêpnie
+#L_D4_msg80=Puste wiadomoœci nic nie znacz¹ dla mnie, nawet jeœli s¹ oznaczone ró¿nymi kodami bezpieczeñstwa. Ka¿êby moim ludziom otworzyæ ogieñ dawno temu, gdyby nie dziwne wydarzenia maj¹ce tu miejsce w Vulcanie. Niestety, wasze informacje doskonale je wyjaœniaj¹, wiêc nie mogê ich zignorowaæ.
+#L_D4_ans80=Nastêpnie
+#L_D4_msg90=Dotycz¹ tylko korporacji, nie obcych. Rozumiesz o co chodzi? Mogê tylko powiedzieæ to: jesteœmy jedynym personelem ludzkim w tym systemie. Stra¿nicy portali to tylko boty, stacja jest ca³kowicie niedostêpna. Ponadto du¿a formacja Berserków dotar³a tutaj, a Astrolabs odciê³a nas od g³ównej kwatery InoCo.
+#L_D4_ans90=Nastêpnie
+#L_D4_msg100=Kapcie, zapomnia³eœ o zombie.
+#L_D4_ans100=Nastêpnie

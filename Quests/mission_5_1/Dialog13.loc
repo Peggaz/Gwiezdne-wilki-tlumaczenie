@@ -4,8 +4,8 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;USSOfficer
-#L_D13_msg00=May I wonder what's happened to our convoy? And who are those gentlemen?
-#L_D13_ans00=Your convoy was the source of trouble. First, your people were seriously past the deadline. Then they left us unprotected. Finally, it turned out they had been working along with pirates.
-#L_D13_msg10=All our employees are carefully selected and thoroughly trained. Cooperation with pirates is out of the question. Thus, I have to ask you once again: what's happened to our convoy?
-#L_D13_ans10=We had to shoot it down. As for "out of the question", here's a recording of a conversation with your employees. I'm sure you'll find it very informative.
+;USSBiuror
+#L_D13_msg00=Hej, po co taki poœpiech?
+#L_D13_ans00=S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10=Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10=Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?

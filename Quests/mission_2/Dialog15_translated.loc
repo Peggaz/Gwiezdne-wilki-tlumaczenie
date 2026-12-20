@@ -1,0 +1,11 @@
+;*****************************
+;Dialog15.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D15_msg00			= O, klient! Szanowny panie, wie pan, ¿e korzystanie z tego portalu jest us³ug¹ p³atn¹, prawda?
+#L_D15_ans00			= Nigdy o tym nie s³ysza³em.
+#L_D15_msg10			= Czasami wieœci rozchodz¹ siê zbyt wolno, choæ to nic nie znaczy. Op³ata za portal wynosi 2000 kredytów, nasz interes jest uczciwy. Wiêc albo p³aci... albo p³aci. Tylko dwie opcje.
+#L_D15_ans10			= (Nastêpne)

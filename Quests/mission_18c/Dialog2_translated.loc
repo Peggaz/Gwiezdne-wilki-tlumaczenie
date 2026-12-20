@@ -1,0 +1,85 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Corsair
+#L_D2_msg00			= Skoro wszyscy jesteœmy w przestrzeni Nowego Imperium, mam nadziejê, ¿e nie macie nic przeciwko, jeœli poprowadzê nasze ma³e spotkanie. Znamy siê, choæ nigdy nie spotkaliœmy siê osobiœcie. Mimo to, w imiê grzecznoœci, przedstawmy siê. Nie macie nic przeciwko, prawda? Dobrze. Jestem Red Corsair, Szef Operacji Bezpieczeñstwa Nowego Imperium.
+#L_D2_ans00			= (Nastêpne)
+#L_D2_msg10			= Alex Trump, Admiral Si³ Kosmicznych MSF.
+#L_D2_ans10			= (Nastêpne)
+#L_D2_msg20			= Aja Shumova, Korporacji Triada. Prawdziwa Triada, nie ta traîca, któr¹ rz¹dzi Imu.
+#L_D2_ans20			= (Nastêpne)
+#L_D2_msg30			= Przyjaciele?! Ci bastardy mnie uprowadzili i narkotyzowali w jakimœ dziurze! Ci "przyjaciele" s¹ tak nie ¿ywi!
+#L_D2_ans30			= (Nastêpne)
+#L_D2_msg40			= Szefie, to siê robi napiête.
+#L_D2_ans40			= (Nastêpne)
+#L_D2_msg50			= Nie powinniœmy im daæ w koœæ? ¯eby nas zostawili w spokoju nastêpnym razem.
+#L_D2_ans50			= (Nastêpne)
+#L_D2_msg60			= Wszystki czas na œwiecie, szefie! Nikt od Wielkiego Wybuchu nie mia³ tyle czasu co my teraz.
+#L_D2_ans60			= (Nastêpne)
+#L_D2_msg70			= I'm the same Alex Koshevoy you had traveled around the Outer Worlds with before you decided to change a cockpit to an office on some ball of dust. But I'm not into trade anymore. Prowadzê organizacjê, która chroni handlarzy zarówno prawnie, jak i fizycznie. Pierwsze zapewnia FTU, drugie realizuje nasza flota bojowa - szare myœliwce, które ju¿ spotkaliœcie. Zanim mnie zapytacie, nie, nie mam nic wspólnego z uprowadzeniem Ternie ani incydentem z waszym konwojem.
+#L_D2_ans70			= (Nastêpne)
+#L_D2_msg80			= Nie próbuj byæ sarkastyczny, nie wychodzi ci to zbyt dobrze. Co do naszej organizacji i floty... Ile czasu nie by³eœ w kosmosie? Oko³o trzech lat, zgadza siê? Wiele siê zmieni³o. Berserki i obcy dawali w koœæ Œwiatom Zewnêtrznym, ale prawdziwe k³opoty começaram siê wraz z przeklêt¹ wojn¹ domow¹. Okaza³o siê, ¿e jest zbyt du¿o broni wokó³ i wystarczaj¹co ludzi chêtnych jej u¿yæ. Maklerzy w³adzy nie mieli zasobów, aby zapewniæ bezpieczeñstwo handlarzy. Mêczyliœmy cesarskich biurokratów, dyrektorów korporacji. Mówiliœmy im, ¿e Œwiaty Zewnêtrzne przestan¹ istnieæ, jeœli nie ustanowimy niezawodnych szlaków handlowych. Wiele systemów by³o ju¿ na skraju, bez niezbêdnych zasobów i sprzêtu. Biurkraci zgadzali siê, ale trzymali rêce do góry, jakby ju¿ robili co mogli. Myœlê, ¿e tylko dyrektor generalny InoCo Oliver Reynolds i patrollanci obieca³y nam rzeczywiœcie pomóc. Ale Reynolds by³ zwi¹zany przez zarz¹d dyrektorów, a wiêkszoœæ patrollantów by³a biedna jak szczury z ³adowni. Wiêc musieliœmy wyposa¿yæ flotê maj¹c¹ chroniæ handlarzy i walczyæ z piratami ca³kiem sami.
+#L_D2_ans80			= (Nastêpne)
+#L_D2_msg90			= S³uchaj... FTU mia³a pieni¹dze tylko na kilka nowoczesnych myœliwców. By³o nierzeczywiste zebraæ niezbêdne œrodki przez podniesienie podatków zwi¹zkowych, poniewa¿ wiêkszoœæ handlarzy ¿yje z kontraktów i wydaje wolne pieni¹dze na naprawy i konserwacjê. Wiêc musieliœmy infiltrowaæ cesarskie rz¹dy i zarz¹dy korporacji, aby zorganizowaæ ma³y, ale sta³y wyciek œrodków i sprzêtu. W koñcu, jeœli rz¹dy nie dbaj¹ o zwyk³ych ludzi, niech przynajmniej zap³ac¹ tym, którzy dbaj¹. Ka¿da ma³a kwota siê liczy.
+#L_D2_ans90			= (Nastêpne)
+#L_D2_msg100			= Jestem pewien, ¿e ani Korsarz, ani Astra nie odmówi³aby dostarczenia wam sprzêtu.
+#L_D2_ans100			= (Nastêpne)
+#L_D2_msg110			= Zachowaj swoj¹ pewnoœæ na lepsze czasy. Wielokrotnie oferowaliœmy rozpoczêcie wielkiej kampanii przeciw piratom. Przynajmniej w Nowym Cesarstwie. I za ka¿dym razem spotkaliœmy siê z odmow¹ od waszych biurokratów.
+#L_D2_ans110			= (Nastêpne)
+#L_D2_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D2_ans120			= (Nastêpne)
+#L_D2_msg130			= Dziêkujê Imu za taki brudny numer!
+#L_D2_ans130			= (Nastêpne)
+#L_D2_msg140			= Za co dziêkowaæ? Za to, ¿e uciek³ z swoim chimierami i zostawi³ armiê bez kontroli? Tak, MSF jest naszym wrogiem, ale przynajmniej utrzymali jakiœ ³ad w swoich systemach. Admira³zie, jeœli twoi ludzie przejm¹ funkcje policyjne i nie bêd¹ agresywni wobec statków NESF, Cesarzowa Astra osobiœcie zagwarantuje brak przeœladowañ. Co wiêcej, wszyscy chêtni bêd¹ mogli nadal s³u¿yæ w naszej flocie. Naturalnie, jeœli nie maj¹ kryminalnej przesz³oœci. Czy mo¿esz rozpowszechniæ tê wiadomoœæ wœród wojsk MSF?
+#L_D2_ans140			= (Nastêpne)
+#L_D2_msg150			= Nie mogê zagwarantowaæ, ¿e ka¿dy to otrzyma. Na tyle, wiem, ³añcuch dowodzenia jest sparali¿owany. Nie mamy ju¿ nikogo, kto by zast¹pi³ tych, którzy wypadli.
+#L_D2_ans150			= (Nastêpne)
+#L_D2_msg160			= To i tak jest w porz¹dku. My z naszej strony zatrzymamy wszystkie operacje militarne przeciwko MSF. Niech twoi ludzie skupi¹ siê na utrzymaniu porz¹dku w systemach, jak ju¿ zasugerowa³em.
+#L_D2_ans160			= (Nastêpne)
+#L_D2_msg170			= Nie, cesarz zrobi³ to z w³asnej inicjatywy i popsu³ wszystkim szyki przy tym.
+#L_D2_ans170			= (Nastêpne)
+#L_D2_msg180			= Nie mogê siê z tym nie zgodziæ. Naprawdê da³ z siebie wszystko tym razem. Tak, MSF jest naszym wrogiem, ale przynajmniej utrzymali jakiœ ³ad w swoich systemach. Teraz gruboskórzy s¹ zdezorganizowani, zarz¹dzanie armi¹ jest sparali¿owane. Nie potrafiê nawet wyobraziæ sobie, jakie problemy to spowoduje.
+#L_D2_ans180			= (Nastêpne)
+#L_D2_msg190			= Przecie¿ mam teoriê. Niektórzy gruboskórzy zdezerteruj¹ i zaczn¹ grabowaæ, klany piratów spróbuj¹ przej¹æ najs³absze systemy, a ludzie bêd¹ gin¹æ w setkach. To optymistyczna prognoza. Dlatego zdecydowaliœmy siê wyjœæ na jaw i skontaktowaliœmy siê z Korsarzem. Niestety, w administracji Starego Cesarstwa nie ma z kim siê skontaktowaæ. Wszystko, co maj¹, to komitet zarz¹dzania kryzysowego, który ledwie daje radê.
+#L_D2_ans190			= (Nastêpne)
+#L_D2_msg200			= Harry Cayer. By³ jednym z za³o¿ycieli FTU i koordynowa³ Sektor Kozioro¿ca. Ale potem... S³uchaj, zupe³nie zapomnieliœmy o jednej rzeczy. Poziom, na którym dzia³aliœmy, nie tylko pozwala³ na dostêp do cudzych œrodków, ale tak¿e dawa³ realn¹ w³adzê tym, którzy kontrolowali agentów. Jeden rozkaz i opuœcili swoje stanowiska, zniszczyli wszystkie dane, skompromitowali ³añcuchy zarz¹dzania i obieg dokumentów. ¯adne imperium ani korporacja nie podnios³oby siê po takim ciosie. Najprawdopodobniej Cayer uzna³ to za szansê na za³o¿enie w³asnego imperium lub coœ w tym rodzaju. Gdy siê o tym dowiedzieliœmy, by³o ju¿ za póŸno. W wyniku straciliœmy wszystkich agentów w sektorach Kozioro¿ca, Centaura i Strzelca. Ale najgorsze by³o to, ¿e Cayer zaprzyjaŸni³ siê z Min Imu, obecnym przywódc¹ Triada, i Kane, highest mened¿erem USS. Wygl¹da na to, ¿e cesarz Azar do³¹czy³ tak¿e do ich banda. Kto wie, na co jest zdolny ten sojusz.
+#L_D2_ans200			= (Nastêpne)
+#L_D2_msg210			= Wszystkie zasoby wojskowe korporacji s¹ obecnie skupione na ochronie zarz¹du InoCo, departamentów badawczych i banków danych. Uda³o nam siê zapobiec aktowi sabota¿u zorganizowanemu przez Szarych, maj¹cemu na celu zniszczenie danych niezbêdnych dla cywilizacji. Jednak istnieje silne prawdopodobieñstwo, ¿e mo¿e nast¹piæ kolejny atak.
+#L_D2_ans210			= (Nastêpne)
+#L_D2_msg220			= I co mo¿e kosztowaæ ¿ycie tak wielu ludzi?
+#L_D2_ans220			= (Nastêpne)
+#L_D2_msg230			= Neurochipy. Urz¹dzenia maj¹ce ³¹czyæ ludzi w jedn¹ sieæ i, jak zapewne siê domyœlacie, nimi kontrolowaæ. Pomys³ nale¿y do nowej sztucznej inteligencji InoCo lub SAM - Zaawansowanej Sztucznej Osobowoœci - jak j¹ nazywaj¹. Tym razem InoCo naprawdê przewy¿szy³o samo siebie i SAM okaza³ siê potê¿niejszy ni¿ wszystkie poprzednie modele. Ale, niestety, igualmente szalony. Chce zbudowaæ spo³eczeñstwo przysz³oœci, u¿ywaj¹c nas jako elementów budowlanych. I, naturalnie, jest gotowy na pewne ofiary, jeœli ktoœ siê nie zgadza. Mój przyjaciel haker uzyska³ informacjê, ¿e w ostatnich miesi¹cach SAM secretory - ale mimo wszystko aktywnie - buduje ca³¹ flotê Berserków. I jest gotowy zaatakowaæ w ka¿dym momencie.
+#L_D2_ans230			= (Nastêpne)
+#L_D2_msg240			= Dowiedzia³em siê o ³adunku i jego losach nie dawno temu. Co do planów SAM i rzeczywistej zawartoœci ³adunku, dowiedzia³em siê tego dopiero godzinê temu, gdy Cleric - ten haker - w³ama³ siê do bazy danych SAM.
+#L_D2_ans240			= (Nastêpne)
+#L_D2_msg250			= InoCo Security has also managed to find Greys' agent network that was on a lookout for innovations. As for the structure, the intel I have allows me to suggest with the probability of 92% that the Greys have been divided into two conflicting parties.
+#L_D2_ans250			= (Nastêpne)
+#L_D2_msg260			= Tak. Ale obieca³am mu, ¿e wycofam wszystkie zarzuty w zamian za jego pomoc w zhakowaniu mózgu maszyny.
+#L_D2_ans260			= (Nastêpne)
+#L_D2_msg270			= Ale jest winien w³amania siê do co najmniej dziesiêciu tajnych baz danych!
+#L_D2_ans270			= (Nastêpne)
+#L_D2_msg280			= Uwa¿am, ¿e liczba jest wiêksza, ale SAM jest naszym g³ównym problemem teraz. Muszê przyznaæ, kiedy Alex przys³a³ mi dane o jego organizacji i SAM, pomyœla³am, ¿e Greys mnie nabieraj¹. Ale potem Oliver Reynolds przyby³ do Llanowar na statku przesyconym wszelkiego rodzaju pociskami. Powtórzy³_historiê, któr¹ w³aœnie us³yszeliœmy niemal s³owo w s³owo. Poza tym, wydaje siê, ¿e SAM czeka³ na w³aœciwy moment - gdy my i MSF jesteœmy sobie w gard³o. I wydaje siê, ¿e go doczeka³.
+#L_D2_ans280			= (Nastêpne)
+#L_D2_msg290			= Wiêc co robimy dalej?
+#L_D2_ans290			= (Nastêpne)
+#L_D2_msg300			= Nie wiem. Cleric przegl¹da pliki, które ukrad³ z InoCo. Mo¿e znaleŸæ lokalizacjê kryjówki SAM. Na razie, cumuj do stacji i uzupe³nij zapasy. Mam przeczucie, ¿e bêdziemy potrzebowali mnóstwa ognia.
+#L_D2_ans300			= (Nastêpne)
+#L_D2_msg310			= Mówiê o Nowym Cesarstwie i innych znakomitych stronach, które zbieraj¹ siê w Eridan. Zaczniesz siê œmiaæ, ale jeœli nasi agenci maj¹ racjê, nasi przyszli sojusznicy dyskutuj¹ teraz sposobami wysadzenia centrali FTU.
+#L_D2_ans310			= (Nastêpne)
+#L_D2_msg320			= Exactly! Damn, it's a perfect cover. Go wherever you want, deliver whatever you want, and no one will ask you too many questions. This also allows them to recruit agents, conduct recon and exchange information easily.
+#L_D2_ans320			= (Nastêpne)
+#L_D2_msg330			= Los hijos de perra! I have to admit, they are smart.
+#L_D2_ans330			= (Nastêpne)
+#L_D2_msg340			= No one is arguing with that. That's why we cannot waste time, it's either them or us. Admiral, Aja, SAM, what do you say?
+#L_D2_ans340			= (Nastêpne)
+#L_D2_msg350			= You can count on me. I'd like to ask the Greys a few questions.
+#L_D2_ans350			= (Nastêpne)
+#L_D2_msg360			= I'm in and I don't care which party was connected with Imu. They are all the same.
+#L_D2_ans360			= (Nastêpne)
+#L_D2_msg370			= You can rely on fire support my ship can provide.
+#L_D2_ans370			= (Nastêpne)
+#L_D2_msg380			= Great. Then dock with the station. I have some equipment you will find useful.
+#L_D2_ans380			= (Nastêpne)

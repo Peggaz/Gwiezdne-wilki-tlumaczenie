@@ -1,0 +1,11 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D2_msg00			= Hmm, to wygl¹da na naszego klienta. Hej, handlarzu, chcesz ¿yæ? Ale nie ¿yjesz! Ha ha ha!
+#L_D2_ans00			= S³uchaj, czemu by nie negocjowaæ?
+#L_D2_msg10			= I tak ju¿ to za³atwiono bez ciebie. Wiêc dajê ci 15 sekund - na modlitwê do w co wierzysz. Nie traæ czasu.
+#L_D2_ans10			= (Nastêpne)

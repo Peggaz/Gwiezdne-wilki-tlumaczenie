@@ -5,14 +5,14 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;VksAce
-#L_D2_msg00=Attention, civilian ships, the system is under martial law. A special pass is required to move around freely.
-#L_D2_ans00=I'm a free trader and I go where I please. Got it?
-#L_D2_ans01=That's strange. I thought the emperor issued a decree, allowing free passage to vessels with humanitarian cargo. Or am I wrong?
-#L_D2_msg10=Quite so. General alert, intruders!
-#L_D2_ans10=(Dalej)
-#L_D2_msg11=What's your route?
-#L_D2_ans11=Corrino to XT-41.
-#L_D2_msg21=Why haven't you chosen another?
-#L_D2_ans21=Sheesh... It would be longer and, besides, we'd have to deal with Triada. Why, we can turn around, but I'll surely report that the cargo required by the Empire is delayed because of you.
-#L_D2_msg31=All right, dammit, you may pass. But I'll inform all the posts, and if you fly anywhere but the XT-81 portal, blame yourself.
-#L_D2_ans31=We already have a destination. Good luck, officer.
+#L_D2_msg00=Dok¹d teraz, partnerze?
+#L_D2_ans00=(Nastêpne)
+#L_D2_ans01=No có¿, na pewno nic nie uzyskaliœmy od MSF. Myœlê, ¿e musimy siê dowiedzieæ o tych szcz¹tkach, na które trafiliœmy. Udajmy siê na Rynek Najemników w Cassily.
+#L_D2_msg10=Nie zrozumia³eœ? Ka¿ê ci pod¹¿aæ za nami. Nie martw siê, bêdziesz bezpieczny, jeœli zrobisz to, co mówimy. Mo¿esz nawet dostaæ nagrodê.
+#L_D2_ans10=Nastêpnie
+#L_D2_msg11=Jaka twoja trasa?
+#L_D2_ans11=Przyda³yby mi siê dodatkowe pieni¹dze... Ale to nie sposób na z³o¿enie oferty pracy. Czego od mnie chcesz?
+#L_D2_msg21=Wiêc wybacz moje szorstkie podejœcie, ale pilnie potrzebujê transportu. Nasz zepsu³ siê nie st¹d daleko, a jego ³adunek dryfuje teraz niechroniony.
+#L_D2_ans21=Zepsu³ siê?
+#L_D2_msg31=Nie bez pomocy z zewn¹trz, oczywiœcie. Cieszê siê, ¿e w ogóle dotar³ st¹d z miejsca potyczki. Prawdopodobnie nikt jeszcze nie znalaz³ ³adunku.
+#L_D2_ans31=Jaki to ³adunek?

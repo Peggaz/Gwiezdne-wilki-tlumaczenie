@@ -1,0 +1,65 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D9_msg00			= Dok¹d teraz, partnerze?
+#L_D9_ans00			= (Nastêpne)
+#L_D9_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10			= (Nastêpne)
+#L_D9_msg20			= Twoje dane biometryczne s¹ identyczne z danymi zespo³u, który zaatakowa³ stacjê Triady w XT-45.
+#L_D9_ans20			= (Nastêpne)
+#L_D9_msg30			= U Triada? To ciekawe. Mimochodem, naprawdê szybko go namierzy³eœ i tak dalej. Dobra robota.
+#L_D9_ans30			= (Nastêpne)
+#L_D9_msg40			= OdpowiedŸ nie rozpoznana. Stacja Hapha nie odpowiada na nasze wezwania. Nie mogê zlokalizowaæ mobilnych si³ bezpieczeñstwa korporacji. ¯¹dam wiêcej danych.
+#L_D9_ans40			= Jeœli to by³o pytanie, mogê powiedzieæ, ¿e twoja stacja zosta³a rozebrana. Rzecz¹ istotn¹ jest to, ¿e to dok³adnie-
+#L_D9_msg50			= Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D9_ans50			= (Nastêpne)
+#L_D9_msg60			= Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D9_ans60			= (Nastêpne)
+#L_D9_msg70			= Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D9_ans70			= (Nastêpne)
+#L_D9_msg80			= Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D9_ans80			= (Nastêpne)
+#L_D9_msg90			= To porównanie nie ma sensu. Co sta³o siê ze stacj¹ i mobilnymi si³ami bezpieczeñstwa korporacji?
+#L_D9_ans90			= Kiedy weszliœmy do systemu, nie by³o mobilnych si³. A twoja stacja by³a rozbierana przez MSF.
+#L_D9_msg100			= Powinienem. Kup porz¹dne bronie, zap³aæ informatorom i porz¹dnie daæ po ³apach porywaczom.
+#L_D9_ans100			= Sk¹d ja mam wiedzieæ?!
+#L_D9_msg110			= Niewystarczaj¹ce dane.
+#L_D9_ans110			= (Nastêpne)
+#L_D9_msg120			= Hej! Co robisz, partnerze? Ledwo prze¿yliœmy z grubymi czaszkami tam z ty³u, a ty wyzion¹æ to wszystko do puszki tak po prostu?
+#L_D9_ans120			= (Nastêpne)
+#L_D9_msg130			= Zbyt wiele idiomów. Proszê sformu³owaæ bardziej precyzyjne zapytanie.
+#L_D9_ans130			= (Nastêpne)
+#L_D9_msg140			= Oh, I'll arrange it in orderly symmetrical pigeonholes, just you wait. Need information? Buy it! Pay us 1,250,000 credits and we'll let you talk to the witness and apprehend that grey guy.
+#L_D9_ans140			= (Nastêpne)
+#L_D9_msg150			= Jak¹ treœæ informacyjn¹ ma twój œwiadek?
+#L_D9_ans150			= (Nastêpne)
+#L_D9_msg160			= Ona jest jedyn¹ ocala³¹ spoœród ca³ego personelu stacji. Jano, czy masz jakieœ kody, sygnaturê elektroniczn¹ lub cokolwiek, czego u¿ywasz jako identyfikator?
+#L_D9_ans160			= (Nastêpne)
+#L_D9_msg170			= O, pewnie, oto masz...
+#L_D9_ans170			= (Nastêpne)
+#L_D9_msg180			= ID potwierdzone. Koszty uznane za rozs¹dne, kredyty transferred. Oczekujemy na informacje.
+#L_D9_ans180			= (Nastêpne)
+#L_D9_msg190			= Hej, puszko, na pewno nie targujesz siê. Podoba mi siê to!
+#L_D9_ans190			= (Nastêpne)
+#L_D9_msg200			= Mi³o mi pomóc. Oczekujemy na informacje.
+#L_D9_ans200			= (Nastêpne)
+#L_D9_msg210			= Nie wiem wiele. Zosta³em przeniesiony na stacjê szeœæ miesiêcy temu jako m³odszy technik. Nied³ugo przed atakiem otrzymaliœmy rozkaz przygotowaæ ca³y sprzêt do transportu. Potem przyby³y statki, aby zabraæ wszystkich wy¿szych rang¹ i sprzêt. A nas zostawili... Zostawili do œmierci!
+#L_D9_ans210			= (Nastêpne)
+#L_D9_msg220			= Kto wyda³ rozkaz? Dok¹d zabrano starszych pracowników i sprzêt? Proszê podaæ wiêcej danych.
+#L_D9_ans220			= (Nastêpne)
+#L_D9_msg230			= Nie wiem! Czy myœlisz, ¿e ktoœ do mnie doniós³ czy coœ?! Po prostu zabrali ich i nas zostawili!
+#L_D9_ans230			= (Nastêpne)
+#L_D9_msg240			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku. Hand over the pod with the second object.
+#L_D9_ans240			= (Nastêpne)
+#L_D9_msg250			= Ewakuacja stacji nie by³a autoryzowana. Strata m³odszego personelu nie jest czêœci¹ zasad efektywnego zarz¹dzania.
+#L_D9_ans250			= Kurwa, ale kto móg³ to wszystko urz¹dziæ?
+#L_D9_msg260			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku.
+#L_D9_ans260			= (Nastêpne)
+#L_D9_msg270			= Dobra, SAM, czuj siê swobodnie, analizuj i tak dalej, i bêdziemy w drodze. Powiedzieliœmy ci wszystko, co wiemy, i ju¿ nas nie potrzebujesz, prawda?
+#L_D9_ans270			= (Nastêpne)
+#L_D9_msg280			= Koniecznoœæ waszej osobistej obecnoœci jest obecnie minimalna. Jesteœcie wolni, aby odejœæ. Mo¿ecie byæ skontaktowani w przysz³oœci, przepustki do przestrzeni InoCo pozostan¹ wa¿ne.
+#L_D9_ans280			= (Nastêpne)

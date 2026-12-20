@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D15_msg00=Hey, you're going to let him go. He ran this place!
-#L_D15_ans00=(Dalej)
-#L_D15_msg10=We don't care about him. But what were you doing by a pirate station?
-#L_D15_ans10=We are free traders and those pirates robbed us. We just want our cargo back!
-#L_D15_msg20=And this forced you to risk getting into the very pirate den? I can hardly believe it.
-#L_D15_ans20=We had been doing quite well before you came. So what about our stuff?
-#L_D15_msg30=It's not in my power to decide on this issue. Supply a list of what has been stolen to the Imperial Chancellery. For now you should leave this system as soon as possible. I'll let the portal patrol know to let you through. Over and out.
-#L_D15_ans30=But-
-#L_D15_msg40=Boss, we have a problem! Station reactor is going to explode any minute!
-#L_D15_ans40=(Dalej)
-#L_D15_msg50=All ships, get away from the station immediately! Move it!
-#L_D15_ans50=That's it, kiss our loot goodbye...
+#L_D15_msg00=Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00=Nastêpnie
+#L_D15_msg10=Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10=Hmm, pomyœlê...
+#L_D15_msg20=Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20=Rozumiem twoje zdanie, ale wci¹¿ muszê odmówiæ.
+#L_D15_msg30=No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D15_ans30=Nastêpnie
+#L_D15_msg40=Szefie, mamy problem! Reaktor stacji wybuchnie za chwilê!
+#L_D15_ans40=Nastêpnie
+#L_D15_msg50=Wszystkie statki, oddalcie siê od stacji natychmiast! Ruszajcie!
+#L_D15_ans50=Nastêpnie

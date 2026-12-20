@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;PirateTough
-#L_D7_msg00=The boss sent me. He says the mission is complete and asks for the promised reward.
-#L_D7_ans00=Sure, let me transfer the money.
-#L_D7_msg10=Great, thanks a lot. Come visit us again, we're eager to work.
-#L_D7_ans10=(Dalej)
+#L_D7_msg00=Zespó³, it is done.
+#L_D7_ans00=(Nastêpne)
+#L_D7_msg10=O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D7_ans10=Nastêpnie

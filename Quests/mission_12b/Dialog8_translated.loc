@@ -1,0 +1,16 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D8_msg00			= Dok¹d teraz, partnerze?
+#L_D8_ans00			= (Nastêpne)
+#L_D8_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Teraz przepraszam, muszê siê zaj¹æ swoimi sprawami. Nasze statki zapewni¹ ci eskortê do celu.
+#L_D8_ans10			= (Nastêpne)
+#L_D8_ans11			= Dziêki, ale muszê najpierw za³atwiæ swoje sprawy.
+#L_D8_msg20			= Doskonale. Nasza s³u¿ba bezpieczeñstwa musi zadaæ mu kilka pytañ. Jeœli chodzi o ³adunek, trwa wojna, a niektóre urz¹dzenia sta³y siê doœæ drogie. Zw³aszcza te potrzebne wrogom. Czyli nie powinniœcie byæ zaskoczeni, ¿e pragnienie pieniêdzy sprawia, ¿e ktoœ zapomina o lojalnoœci?
+#L_D8_ans20			= (Nastêpne)
+#L_D8_msg21			= No to ¿yczê ci szczêœcia, obywatelu. Zawsze mile widziany na tej imperialnej stacji!
+#L_D8_ans21			= (Nastêpne)

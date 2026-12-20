@@ -1,0 +1,11 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSAgent
+#L_D4_msg00			= Wiêc, co z Twoj¹ przyjació³k¹?
+#L_D4_ans00			= Nadal próbuje zlokalizowaæ zasadzkê.
+#L_D4_msg10			= Myœlê, ¿e jest ju¿ wystarczaj¹co daleko. Z³apcie handlarza, ch³opcy.
+#L_D4_ans10			= (Nastêpne)

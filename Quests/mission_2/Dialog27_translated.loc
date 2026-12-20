@@ -1,0 +1,13 @@
+;*****************************
+;Dialog27.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D27_msg00			= Wzywam Stacjê Copernicus. Dostarczy³em ³adunek, kto go odbierze?
+#L_D27_ans00			= (Nastêpne)
+#L_D27_msg10			= Wreszcie! Dlaczego tak d³ugo? Ka¿da minuta przestoju sprzêtu naukowego, czêœci którego dostarczy³eœ, spowalnia pracê ca³ej stacji!
+#L_D27_ans10			= Co? By³oby lepiej, gdybym w ogóle nie dostarczy³ sprzêtu? Twój system jest zagruntowany piratami, musia³em objechaæ.
+#L_D27_msg20			= Co ciê powstrzyma³o przed wynajêciem najemników? Jest tu wiele godnych dru¿yn, gotowych pracowaæ za umiarkowan¹ op³at¹. W ka¿dym razie, teraz bêdziemy musieli siêgn¹æ po paragraf karny. Twoja nagroda to 40000 kredytów. Szkoda, ¿e Ray nie móg³ tu przyjechaæ. On jest naprawdê punktualny. Koñczê ³¹cznoœæ.
+#L_D27_ans20			= Chciwi ³ajdaki. W ka¿dym razie musimy oddaæ statek.

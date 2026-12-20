@@ -1,0 +1,10 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D12_msg00			= Dok¹d teraz, partnerze?
+#L_D12_ans00			= Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.
+#L_D12_ans01			= To ten. Wróæmy do Muscovy i poczekamy po tamtej stronie portalu.

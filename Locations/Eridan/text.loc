@@ -4,13 +4,13 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_01=Portal do Shula
-#L_nav_02=Portal do Hapha
-#L_nav_03=Portal Prekursorów
-#L_nav_04=Zniszczona stacja Patrolu
-#L_nav_07=Stacja naukowa "Horyzont"
-#L_trade=Stacja "Wyspa Skarbów"
-#L_KFNI=Kwatera g³ówna NESF, Sektor Centaur
-#L_lab=Laboratorium Widma
-#L_comm=Zag³uszacz sygna³u
-#L_hyper=Zag³uszacz hiperprzestrzeni
+#L_nav_01			= Konwój Aleksa
+#L_nav_02			= Zniszczona stacja piratów
+#L_nav_03			= Portal Prekursorów
+#L_nav_04			= Mg³awica
+#L_nav_07			= G³owica Raymonda
+#L_trade			= Stacja "Wyspa Skarbów"
+#L_KFNI			= Kwatera g³ówna NESF, Sektor Centaur
+#L_lab			= Laboratorium Widma
+#L_comm			= Zag³uszacz sygna³u
+#L_hyper			= Zag³uszacz hiperprzestrzeni

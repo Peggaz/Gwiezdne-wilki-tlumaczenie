@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D4_msg00=Validol.
-#L_D4_ans00=(Dalej)
-#L_D4_msg10=Vladimir Bykov. Only friends may call me Validol, and you're not on the list.
-#L_D4_ans10=All right. Vladimir, you mentioned some sin.
-#L_D4_msg20=Are you a priest or something?
-#L_D4_ans20=No, just curious.
-#L_D4_msg30=Other people's sins are always more interesting that your own, huh? But I'm not in the mood for a confession. So let's just head for New Donbass with out traps shut. This place is so reeking of thick skulls, the stench even gets throught the space suit.
-#L_D4_ans30=Do you have issues with the MSF?
-#L_D4_msg40=No, I don't. I just don't want to meet any of them, that's all. As I don't like to talk about this anymore. Get it?
-#L_D4_ans40=I just asked...
-#L_D4_msg50=Inquired.
-#L_D4_ans50=What?
-#L_D4_msg60=People I used to deal with used the word "inquired". I think it's more correct. Now I'm out, I'm not in the chatting mood.
-#L_D4_ans60=(Dalej)
+#L_D4_msg00=Dok¹d teraz, partnerze?
+#L_D4_ans00=Nastêpnie
+#L_D4_msg10=Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10=(Nastêpne)
+#L_D4_msg20=Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20=(Nastêpne)
+#L_D4_msg30=Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30=(Nastêpne)
+#L_D4_msg40=Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40=(Nastêpne)
+#L_D4_msg50=Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50=(Nastêpne)
+#L_D4_msg60=Dobra. Teraz przyjrzyj siê bli¿ej, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych z ocala³ymi korporatowcami w œrodku. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans60=Nastêpnie

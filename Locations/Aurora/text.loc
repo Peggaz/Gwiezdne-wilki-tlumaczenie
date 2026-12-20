@@ -4,5 +4,5 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_Alex=Stacja "Spokojne doki"
-#L_Patrol=Stacja Patrolu
+#L_nav_Alex			= Stacja "Spokojne doki"
+#L_Patrol			= Stacja Patrolu

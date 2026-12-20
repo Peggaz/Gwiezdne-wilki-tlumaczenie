@@ -4,14 +4,14 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;PatrolOfficer
-#L_D3_msg00=Attention, civilian vessels, you are trying to get into a closed system.
-#L_D3_ans00=You need an order from Admiral Trump.
-#L_D3_msg10=Hah! I set the rules here! Here's the deal: pay us a standard fee of 20,000 per transport and you can go wherever you want.
-#L_D3_ans10=(Dalej)
-#L_D3_msg20=Let's put an end to this business, guys.
-#L_D3_ans20=(Dalej)
-#L_D3_msg30=Oops! Let's scram!
-#L_D3_ans30=(Dalej)
-#L_D3_msg40=Where do you think you're going?! Stop the traitors!
-#L_D3_ans40=(Dalej)
+;PatrolBiuror
+#L_D3_msg00=Uwaga, statki cywilne, próbujecie dostaæ siê do zamkniêtego systemu.
+#L_D3_ans00=Potrzebujecie rozkazu od admira³a Trumpa.
+#L_D3_msg10=Ha! Ja tu ustalam zasady! Oto umowa: zap³aæcie nam standardow¹ op³atê 20 000 za transport i mo¿ecie iœæ dok¹d chcecie.
+#L_D3_ans10=Nastêpnie
+#L_D3_msg20=Po³ó¿my kres temu interesowi, faceci.
+#L_D3_ans20=Nastêpnie
+#L_D3_msg30=Oups! Wyrywajmy st¹d!
+#L_D3_ans30=Nastêpnie
+#L_D3_msg40=Dok¹d wy myœlicie, ¿e idziecie?! Zatrzymaæ zdrajców!
+#L_D3_ans40=Nastêpnie

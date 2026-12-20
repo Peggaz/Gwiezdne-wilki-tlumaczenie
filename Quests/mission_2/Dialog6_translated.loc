@@ -1,0 +1,20 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Donneli
+#L_D6_msg00			= Panie, to wstydliwe, ale czy mogê pochwaliæ siê chwil¹ pañskiego cennego czasu?
+#L_D6_ans00			= S³ucham.
+#L_D6_msg10			= Widzisz, jestem w tarapatach. Pilnie muszê z³o¿yæ rodowód naszej rodziny, licz¹c¹ ponad dwadzieœcia pokoleñ, do S¹du Imperium, aby zapobiec temu, by garœæ nikczemnych renegatów przejê³a mój dziedziczny system. Ponadto otrzyma³am audiencjê u cesarza. Termin siê pokrywa i nie mogê byæ w dwóch miejscach naraz. Jeœli nie z³o¿ê rodowodu, nasza rodzina straci dziedziczny system. Ale jeœli spóŸniê siê na audiencjê u naszego zwierzchnika, stracê g³owê, dos³ownie.
+#L_D6_ans10			= Nie widzê, jak mogê pomóc...
+#L_D6_msg20			= O, tylko proszê pana, aby spotka³ siê ze moim kuzynem nie st¹d daleko i odda³ mu tê paczkê. Widzê, ¿e pan siê spieszy, wiêc jestem gotów zap³aciæ panu 25000 kredytów, aby zrekompensowaæ to.
+#L_D6_ans20			= Suma dobra, ale muszê odmówiæ. Czas gra tu rolê.
+#L_D6_ans21			= To brzmi dobrze. Daj mi swój rodowód.
+#L_D6_msg30			= Ale, panie, proszê zrozumieæ-
+#L_D6_ans30			= Pan Donelly, naprawdê mi przykro, ale nie mogê panu pomóc. Powodzenia.
+#L_D6_msg31			= O, ma pan wielkie serce! Ca³a nasza rodzina jest panu winna. Jeszcze jedna rzecz. Ten dokument jest bardzo cenny, i ciertas osoby zrobi¹ wszystko, aby go zniszczyæ. Razem z kurierem, uwaga! Wiêc proszê nikomu nie opowiadaæ o naszym interesie, dla w³asnego dobra.
+#L_D6_ans31			= Rozumiem. A co z pieniêdzmi?
+#L_D6_msg41			= Mój kuzyn zap³aci panu przy dostawie. Jest teraz na jachcie o nazwie "Illumino". Powodzenia i staraj siê unikaæ niepotrzebnych rozmów.
+#L_D6_ans41			= (Nastêpne)

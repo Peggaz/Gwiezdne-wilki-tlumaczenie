@@ -4,6 +4,6 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_Trade=Stacja "Styks"
-#L_Pirate_Station=Stacja "Cherubin"
-#L_sobor=Katedra Templariusza
+#L_Trade			= Magazyn prze³adunkowy "Hipodrom-3"
+#L_Pirate_Station			= Stacja "Cherubin"
+#L_sobor			= Katedra Templariusza

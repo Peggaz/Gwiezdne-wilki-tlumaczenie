@@ -5,19 +5,19 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D10_msg00=I don't like platitudes, but great news, team!
-#L_D10_ans00=(Dalej)
-#L_D10_msg10=Are we to shoot, blow up or smuggle someone? Or is someone going to do all that to us?
-#L_D10_ans10=Yeah, go on being spiteful. Ternie, do you remember that old crackpot we met in Achilles? When we seized our base from the Dogs?
-#L_D10_msg20=Yes, I do.
-#L_D10_ans20=So, he still thinks he owes us. He's offering a spot in his expedition to one of the border sectors. He wrote he calculated the location of a portal leading to a Precursor system. But above all he understood how to get that portal up and running.
-#L_D10_msg30=Yeah, and court a freaking disaster.
-#L_D10_ans30=Come on, Precursors died thousands of years ago, they can't harm you. As for the remains of their civilizations... Do you get my drift, Ternie?
-#L_D10_msg40=Artifacts! Oh Space! Mounds, hoards, even mountains of artifacts!
-#L_D10_ans40=Right!
-#L_D10_msg50=Oh, now I get it. You're both cracked. Bags, Ternie's fighter is mine!
-#L_D10_ans50=(Dalej)
-#L_D10_msg60=A big fat zero for you! Listen, Greyhair, of all Precursor artifacts only junk has been found, but even it costs zillions. Now imagine our clunker full of those thingamajigs to the brim!
-#L_D10_ans60=(Dalej)
-#L_D10_msg70=Well, the image is nice, I can't argue with that. Besides, helping people get rid of money is surely worth it! Where to, boss?
-#L_D10_ans70=X203. But remember, we're posing as bijouterie salesmen. When asked about artifacts, look blank and round-eyed.
+#L_D10_msg00=Dok¹d teraz, partnerze?
+#L_D10_ans00=Nastêpnie
+#L_D10_msg10=Ach, wiêc nie masz absolutnie nic. Wyt³umaczê to tak, ¿e i kamieñ zrozumie: twoja misja to dotrzeæ do stacji handlowej, gdzie przebywa emisariusz Triady. Jego nieszczêsny ty³ek jest chroniony immunitetem dyplomatycznym, wiêc nie mo¿emy go ruszyæ. Ale! Powiesz mu o dryfuj¹cym tutaj ³adunku i obiecasz go odebraæ, jeœli zapewni ci eskortê.
+#L_D10_ans10=(Nastêpne)
+#L_D10_msg20=Nie masz myœleæ, masz wykonywaæ rozkazy! Wiêc zamknij siê i weŸ siê do roboty. Zabierz eskortê z powrotem tutaj, nie kontaktuj siê z nikim, zebrañ ³adunek. Potem zlikwidujemy Triadê i wrócimy do siedziby MSF. Myœlê, ¿e jest teraz jasne. Jeœli boisz siê s³abych korporatów próbuj¹cych zemsty, nie wspomnê o tobie w raporcie, jakbyœ nigdy nie by³ w Corrino. Ale zapamiêtam, kim jesteœ i co zrobi³eœ. Rozumiesz? Wiêc jeœli zrobisz coœ g³upiego, ciê znajdê. Lepiej pod¹¿aj za planem. Teraz ruszaj.
+#L_D10_ans20=(Nastêpne)
+#L_D10_msg30=Dok¹d, partnerze?
+#L_D10_ans30=(Nastêpne)
+#L_D10_msg40=OdpowiedŸ nie rozpoznana. Stacja Hapha nie odpowiada na nasze wezwania. Nie mogê zlokalizowaæ mobilnych si³ bezpieczeñstwa korporacji. ¯¹dam wiêcej danych.
+#L_D10_ans40=(Nastêpne)
+#L_D10_msg50=Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D10_ans50=Nastêpnie
+#L_D10_msg60=Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D10_ans60=Nastêpnie
+#L_D10_msg70=Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D10_ans70=(Nastêpne)

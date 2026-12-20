@@ -8,45 +8,45 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_20a_01a=Get close to the FTU headquarters.
-#L_Quest_20a_01b=Try to get as close to the FTU headquarters as possible.
-#L_Quest_20a_02a=Destroy SAM.
-#L_Quest_20a_02b=Shoot down SAM before he destroys the FTU headquarters.
-#L_Quest_20a_03a=Finish off the Berserks.
-#L_Quest_20a_03b=Kill all the remaining Berserks.
-#L_Quest_20a_04a=Destroy the station.
-#L_Quest_20a_04b=Protect SAM from the grey fighters. Destroy the FTU headquarters.
-#L_Quest_20a_05a=Reach the portal.
-#L_Quest_20a_05b=The Berserks are going to block all system exits. Don't waste time, run for it!
+#L_Quest_20a_01a			= Zbli¿ siê do kwatery g³ównej FTU.
+#L_Quest_20a_01b			= Spróbuj zbli¿yæ siê tak blisko kwatery g³ównej FTU, jak to mo¿liwe.
+#L_Quest_20a_02a			= Zniszcz SAM.
+#L_Quest_20a_02b			= Zestrzel SAM przed zniszczeniem kwatery g³ównej FTU.
+#L_Quest_20a_03a			= Wykoñcz Berserków.
+#L_Quest_20a_03b			= Zabij wszystkich pozosta³ych Berserków.
+#L_Quest_20a_04a			= Zniszcz stacjê.
+#L_Quest_20a_04b			= Chroniæ SAM przed szarymi myœliwcami. Zniszczyæ kwaterê g³ówn¹ FTU.
+#L_Quest_20a_05a			= Dotrzyj do portala.
+#L_Quest_20a_05b			= Berserki zablokuj¹ wszystkie wyjœcia z systemu. Nie traæ czasu, uciekaj!
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Tramp_01=I suggest we should head straight for the station.
-#L_Sedoy_01=Straight for it? Not by any devious paths?
-#L_Tramp_02=The straight path is the best path. Besides, they'll detect us anyway sooner or later.
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Tramp_02			= Zespo³y do aborda¿u, zabezpieczyæ kluczowe punkty stacji, wyl¹dowaæ i zatrzymaæ wrogie statki.
 
-#L_Corsair_01=Cleric? So the bastard is somewhere around here?!
+#L_Corsair_01			= Wygl¹da na to, ¿e tego nie bêdziemy potrzebowaæ. Uwaga, wszystkie zespo³y! Ogólny alarm! Aktywowaæ zag³uszacze!
 
-#L_Sedoy_02=Damn, boss. Now we have to fight the whole gang!
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Natali_01=Alex, how are you there?
-#L_Alex_01=Still alive. Nataly, take care of SAM! And somebody please pick me up.
-#L_Alex_02=Still alive. Nataly, take care of SAM!
+#L_Natali_01			= Nie b¹dŸ g³upi, Alex. Berserki wylewaj¹ce siê z Vaudille oznacza, ¿e nikogo nie pozostawiono przy ¿yciu tam. Musimy uciekaæ.
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
 
-#L_Uel_01=Activating additional protection.
+#L_Uel_01			= Aktywowanie dodatkowej ochrony.
 
-#L_Sedoy_03=Boss, the conductor is off the stage and the orchestra has shut up. Time to put an end to this!
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
 
-#L_Alex_03=That's it, the station won't hold out for much longer. Bye, friend. Don't think ill of me.
-#L_Uel_02=The cargo has been reclaimed. We can proceed to the final stage of the humanity evolution plan.
-#L_Sedoy_04=Boss, let's scram!
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...
+#L_Uel_02			= £adunek zosta³ odzyskany. Mo¿emy przejœæ do koñcowego etapu planu ewolucji ludzkoœci.
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
 
-#L_Aia_01=By Space, where are they hiding?
-#L_Alex_04=Nevermind, to protect the station is vital now!
+#L_Aia_01			= Nie trzeba nikogo szukaæ. Wiêc Alice, co robisz tutaj?
+#L_Alex_04			= Przyjaciele, bardzo dziêkujê za esortê, nigdy byœmy nie dali rady bez Was. By³o dziwne, ¿e nie poczekaliœcie na mnie przy portalu. A by³em jeszcze bardziej zaskoczony, ¿e nie by³o Was w XT-41. Dok¹d poszliœcie? No, pewnie mieliœcie jakieœ sprawy do za³atwienia. W ka¿dym razie, spe³niliœcie kontrakt w pe³ni, i przelejê pieni¹dze. Mam teraz inne interesy, ale skontaktujê siê z Wami wkrótce. Powodzenia.
 
-#L_Corsair_02=Damn, he got away!
-#L_Hero_01=Don't worry. Now that we know of him, it's only a matter of time.
-#L_Corsair_03=Only if we have this time...
+#L_Corsair_02			= Co to... Alexandra, twój przyjaciel jest szalony?
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Corsair_03			= Œwietnie! Come on, let's give them hell!
 
-#L_sys_01=You fled from combat. Mission failed.
+#L_sys_01			= Uciek³eœ z walki. Misja nieudana.

@@ -1,0 +1,11 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Bêdziemy szukaæ Ternie.
+#L_D3_msg10			= Jasne, ale dok³adnie gdzie?
+#L_D3_ans10			= Gdybym wiedzia³, Siwow³osy. Gdybym wiedzia³... Jedyna moja wskazówka to Alexandra Sukhova z NESF. Wys³a³em jej wiadomoœæ i poprosi³a, by spotkaæ siê z ni¹ w Cadi. Wiêc mamy cel podró¿y.

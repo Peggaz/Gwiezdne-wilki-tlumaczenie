@@ -1,0 +1,33 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m10_Hunter
+#L_D1_msg00			= Czy wszystko w porz¹dku?
+#L_D1_ans00			= Mniej wiêcej. Dziêki za pomoc!
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Sk¹d siê wziêli Berserki?
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Przedostaj¹ siê z dalekich granic ju¿ od roku. Ale nie mam pojêcia, co tam siê dzieje.
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= Oj, ca³y rok... W imperialnych wiadomoœciach nie by³o o tym ani s³owa.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Imperialne wiadomoœci udaj¹, ¿e tego sektora w ogóle nie zauwa¿aj¹. Ci bastardowie zostawili nas do walki o ¿ycie bez pomocy ani sprzêtu.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= No, widzê to po wygl¹dzie waszych statków. Przepraszam, sk¹d wziêliœcie ca³y ten szrot?
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Szrot?! Jezu, o takim "szrocie" mo¿na tylko pomarzyæ. Ca³kowicie przerobione, wzmocnione, zmodyfikowane, dopracowane i œmigaj¹ce jak zegarek. Szrot, ha! Przy okazji, jeœli potrzebujecie powa¿nych jednostek, mogê zaznaczyæ nasz¹ stacjê na waszej mapie. Jesteœmy bardziej ni¿ zainteresowani handlem. Poza tym, nasze ceny s¹ ca³kiem przystêpne.
+#L_D1_ans70			= Wpadniemy, jeœli pozwol¹ na to nasze sprawy.
+#L_D1_msg80			= Przy okazji spraw, jaki jest wasz cel? Jesteœcie kolejn¹ grup¹ ³owców minera³ów? Zapomnijcie, to bezcelowe. Zbyt wiele wypraw ju¿ zaginê³o w dalekich granicach.
+#L_D1_ans80			= Nie, musimy spotkaæ siê z pewnym cz³owiekiem w X203.
+#L_D1_msg90			= O, rozumiem. Widzia³em faceta przechodz¹cego obok. Myœla³em, ¿e wybiera siê do Josepha - to jego typ.
+#L_D1_ans90			= Nastêpnie
+#L_D1_msg100			= Tylko jakiœ wariat-eremita. Za³o¿y³ bazê na asteroidzie w X203. Przebywa tam non stop. Ale by³ czas, gdy b³¹ka³ siê po tym sektorze bez przerwy, badaj¹c ka¿dy kamieñ. Jeœli potrzebujecie przewodnika, Joseph jest najlepszym wyborem.
+#L_D1_ans100			= Dziêki za radê.
+#L_D1_msg110			= To tylko rekomendacja. A rada brzmi: zapomnijcie o X203, tam ostatnio wybuch³ piekie³. Jakiœ miejscowy facet opowiada historie strachu odk¹d stamt¹d wróci³. No, na pewno pijak, ale wiemy, ¿e coœ tam widzia³. Trzymajcie siê z daleka od X203.
+#L_D1_ans110			= Dziêkujemy, weŸmiemy to pod uwagê.
+#L_D1_msg120			= Zostaliœcie ostrze¿eni. Jeœli zdecydujecie siê odwiedziæ Josepha, powiedzcie mu, ¿e Zurab Adjani przesy³a pozdrowienia. Powodzenia.
+#L_D1_ans120			= (Nastêpne)

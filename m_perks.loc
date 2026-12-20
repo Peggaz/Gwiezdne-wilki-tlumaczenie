@@ -11,196 +11,196 @@ FILETYPE STANDART
 ;2.NIE TLUMACZYC NAZW SYSTEMOW ORAZ SEKTOROW
 ;3.NIE TLUMACZYC NAZW STACJI
 
-#M_perk_Name_Tactics			= Taktyk
-#M_perk_Desk_Tactics			= Each team leader should be a good tactician so that he can plan his own actions and react to counteractions of the enemy. The team as a whole will be more efficient in maneuver combat. This includes about 20% more attacking, and dodging enemy attacks more often.
+#M_perk_Name_Tactics=Taktyk
+#M_perk_Desk_Tactics=Każdy przywódca zespołu powinien być dobrym taktykiem, aby mógł planować własne działania i reagować na kontrataki wroga. Zespół jako całość będzie bardziej skuteczny w walce manewrowej. Obejmuje to około 20% więcej ataków i częstsze unikanie ataków wroga.
 
-#M_perk_Name_Tactics_Exp		= Mistrz taktyki
-#M_perk_Desk_Tactics_Exp		= Tactical skills honed in many fights are a crucial element which allow to win under any circumstances. Not many leaders can be considered tactical experts. However, if you are one, then you will significantly improve the odds of your flight in maneuver combat. This includes about 40% more attacking, and dodging enemy attacks more often.
+#M_perk_Name_Tactics_Exp=Mistrz taktyki
+#M_perk_Desk_Tactics_Exp=Umiejętności taktyczne wyćwiczone w wielu walkach są kluczowym elementem pozwalającym wygrać w każdych okolicznościach. Nie wielu przywódców można uznać za ekspertów od taktyki. Jednak jeśli nim jesteście, znacząco poprawicie szanse swojego oddziału w walce manewrowej. Obejmuje to około 40% więcej ataków i częstsze unikanie ataków wroga.
 
-#M_perk_Name_R_Wingman			= Dobry skrzydlowy
-#M_perk_Desk_R_Wingman			= Every fighter pilot dreams about a reliable partner that would be able to protect him in combat, if anything. Such a partner will improve the odds of his team, especially in defense, reducing chances of a successful enemy attack by about 30%.
+#M_perk_Name_R_Wingman=Dobry skrzydlowy
+#M_perk_Desk_R_Wingman=Każdy pilot myśliwca marzy o niezawodnym partnerze, który będzie w stanie go chronić w walce, gdyby coś się stało. Taki partner poprawi szanse jego zespołu, zwłaszcza w obronie, zmniejszając szanse na udany atak wroga o około 30%.
 	
-#M_perk_Name_Elite			= Elita
-#M_perk_Desk_Elite			= You don't have to prove anything, you're elite. You're capable of doing much on your own. Enemies fear you, brothers in arms respect you. Numerous battles have improved your piloting, shooting and missile skills by 25%. 
+#M_perk_Name_Elite=Elita
+#M_perk_Desk_Elite=Nie musicie niczego udowadniać, jesteście elitą. Jesteście zdolni do wielu rzeczy sami. Wrogi was się boją, bracia w broni was szanują. Liczne bitwy poprawiły wasze umiejętności pilotowania, strzelania i obsługi pocisków o 25%.
 
-#M_perk_Name_Hard_to_Kill		= Sztuka przetrwania
-#M_perk_Desk_Hard_to_Kill		= There are people that can live through the most hopeless of situations. Some call it luck, others call it a sixth sense, the rest refer to experience. Either way, such a character avoids damage in 25% of situations.
+#M_perk_Name_Hard_to_Kill=Sztuka przetrwania
+#M_perk_Desk_Hard_to_Kill=Są ludzie, którzy potrafią przeżyć najbardziej beznadziejne sytuacje. Niektórzy nazywają to szczęściem, inni szóstym zmysłem, a pozostali doświadczeniem. Niezależnie od tego, taka postać unika obrażeń w 25% sytuacji.
 
-#M_perk_Name_Fearless			= Nieustraszony
-#M_perk_Desk_Fearless			= A fearless character will intrepidly attack any foe and won't turn off even under heaviest fire. This will undoubtedly improve his combat rating, but might greatly shorten his life.
+#M_perk_Name_Fearless=Nieustraszony
+#M_perk_Desk_Fearless=Postać nieustraszona będzie niesłusznie atakować każdego wroga i nie odwróci się nawet pod największym ogniem. To niezaprzeczalnie poprawi jej ocenę bojową, ale może bardzo skrócić jej życie.
 
-#M_perk_Name_AI				= Sztuczna inteligencja
-#M_perk_Desk_AI				= Not all ships have pilots of flesh and blood. Some are controlled by artificiel intelligence. It doesn't have to be a computer in the true sense of this word. Actually, and this has been proven by many Berserks, even a relatively simple program will suffice. The good news is that a character won't have to worry about his wellbeing, while his backup copy is safe. If an AI-controlled fighter is wrecked, its "pilot" doesn't have to bale out, it just needs to restore the backup.
+#M_perk_Name_AI=Sztuczna inteligencja
+#M_perk_Desk_AI=Nie wszystkie statki mają pilotów z krwi i kości. Niektóre są kontrolowane przez sztuczną inteligencję. Nie musi to być komputer w prawdziwym znaczeniu tego słowa. Właściwie, i to zostało udowodnione przez wielu Berserków, nawet stosunkowo prosty program wystarczy. Dobrą wiadomością jest to, że postać nie będzie musiała martwić się o swoje bezpieczeństwo, dopóki jej kopia zapasowa jest bezpieczna. Jeśli myśliwiec kontrolowany przez AI zostanie zniszczony, jego "pilot" nie musi się ratować, wystarczy przywrócić kopię zapasową.
 
-#M_perk_Name_Alien			= Obcy
-#M_perk_Desk_Alien			= This character is not a human, but an alien being matured under a different sky. Who knows what's going on inside his head?
+#M_perk_Name_Alien=Obcy
+#M_perk_Desk_Alien=Ta postać nie jest człowiekiem, ale istotą obcą dojrzałą pod innym niebem. Kto wie, co się dzieje w jego głowie?
 
-#M_perk_Name_Learner			= Dobry uczen
-#M_perk_Desk_Learner			= The ability to analyze events and make necessary conclusions helps the pilot perfect his skills and better prepare for future combat. Thanks to this perk, the character learns 10% faster.
+#M_perk_Name_Learner=Dobry uczen
+#M_perk_Desk_Learner=Umiejętność analizowania wydarzeń i wyciągania niezbędnych wniosków pomaga pilotowi doskonalić swoje umiejętności i lepiej przygotować się do przyszłych walk. Dzięki tej percie postać uczy się o 10% szybciej.
 
-#M_perk_Name_Learner_Exp		= Doskonaly uczen
-#M_perk_Desk_Learner_Exp		= The ability to learn from your own, as well as others', mistakes. Furthermore, detailed analysis of past fights, and dedication of your free time to learning. Thanks to this perk, the character learns 20% faster.
+#M_perk_Name_Learner_Exp=Doskonaly uczen
+#M_perk_Desk_Learner_Exp=Umiejętność uczenia się z własnych, jak i cudzych błędów. Ponadto, szczegółowa analiza minionych walk oraz poświęcenie wolnego czasu na naukę. Dzięki tej percie postać uczy się o 20% szybciej.
 
-#M_perk_Name_Instructor			= Instruktor
-#M_perk_Desk_Instructor			= This perk means that all teammates will learn 5% faster. The effect of this perk doesn't stack up.
+#M_perk_Name_Instructor=Instruktor
+#M_perk_Desk_Instructor=Ta perk oznacza, że wszyscy koledzy z zespołu będą się uczyć o 5% szybciej. Skutek tej perk się nie sumuje.
 
-#M_perk_Name_Instructor_Exp		= Doswiadczony instruktor
-#M_perk_Desk_Instructor_Exp		= This perk means that all teammates will learn 10% faster. The effect of this perk doesn't stack up.
+#M_perk_Name_Instructor_Exp=Doswiadczony instruktor
+#M_perk_Desk_Instructor_Exp=Ta perk oznacza, że wszyscy koledzy z zespołu będą się uczyć o 10% szybciej. Skutek tej perk się nie sumuje.
 
-#M_perk_Name_Lone_Wolf			= Indywidualista
-#M_perk_Desk_Lone_Wolf			= A character that has only himself to depend on can use his skills better, when others stay out of his way. A pilot with this perk gets a 20% advantage in piloting and shooting, when he's alone in the team.
+#M_perk_Name_Lone_Wolf=Indywidualista
+#M_perk_Desk_Lone_Wolf=Postać, która może polegać tylko na sobie, potrafi lepiej wykorzystać swoje umiejętności, gdy inni nie stoją na jej drodze. Pilot z tą percią zyskuje 20% przewagę w pilotowaniu i strzelaniu, gdy jest sam w zespole.
 
-#M_perk_Name_Pilot_1 			= Pilot trzeciej klasy
-#M_perk_Desk_Pilot_1 			= The days when the Empire conducted harsh exams before issuing pilot licenses are over, and nearly everyone can fly a fighter or a transport. However, pilots are still distinguished by piloting and combat skills, as well as the ability to quickly assess their circumstances. Pilot 3rd Grade is the lowest rank, meaning that the pilot has mastered basic piloting, maneuvering and combat skills. This is enough to handle a simple second-generation fighter or a large transport with an AI that will prevent a fatal mistake.
+#M_perk_Name_Pilot_1=Pilot trzeciej klasy
+#M_perk_Desk_Pilot_1=Czasy, gdy Imperium Conductowało surowe egzaminy przed wydaniem licencji pilota, minęły, a niemal każdy może latać myśliwcem lub transportowcem. Jednak piloci nadal są wyróżniani przez umiejętności pilotowania i walki, a także zdolność do szybkiej oceny sytuacji. Pilot 3 klasy to najniższy stopień, co oznacza, że pilot opanował podstawowe umiejętności pilotowania, manewrowania i walki. Wystarczy to do obsługi prostego myśliwca drugiej generacji lub dużego transportowca z AI, która zapobiegnie śmiertelnemu błędom.
 
-#M_perk_Name_Pilot_2 			= Pilot drugiej klasy
-#M_perk_Desk_Pilot_2 			= The days when the Empire conducted harsh exams before issuing pilot licenses are over, and nearly everyone can fly a fighter or a transport. However, pilots are still distinguished by piloting and combat skills, as well as the ability to quickly assess their circumstances. Pilot 2nd Grade is a battle-hardened veteran that easily handles engines, weapons and systems of third-generation ships, leaving scarce chances to a less experienced foe.
+#M_perk_Name_Pilot_2=Pilot drugiej klasy
+#M_perk_Desk_Pilot_2=Czasy, gdy Imperium Conductowało surowe egzaminy przed wydaniem licencji pilota, minęły, a niemal każdy może latać myśliwcem lub transportowcem. Jednak piloci nadal są wyróżniani przez umiejętności pilotowania i walki, a także zdolność do szybkiej oceny sytuacji. Pilot 2 klasy to zahartowany weteran walk, który bez problemu obsługuje silniki, broń i systemy statków trzeciej generacji, pozostawiając nieliczne szanse mniej doświadczonemu wrogowi.
 	
-#M_perk_Name_Pilot_3 			= Pilot pierwszej klasy
-#M_perk_Desk_Pilot_3 			= The days when the Empire conducted harsh exams before issuing pilot licenses are over, and nearly everyone can fly a fighter or a transport. However, pilots are still distinguished by piloting and combat skills, as well as the ability to quickly assess their circumstances. Pilot 1st Grade is a professional capable of making a deadly weapon both out of a fourth-generation fighter or even some old flying tub, if needed.
+#M_perk_Name_Pilot_3=Pilot pierwszej klasy
+#M_perk_Desk_Pilot_3=Czasy, gdy Imperium Conductowało surowe egzaminy przed wydaniem licencji pilota, minęły, a niemal każdy może latać myśliwcem lub transportowcem. Jednak piloci nadal są wyróżniani przez umiejętności pilotowania i walki, a także zdolność do szybkiej oceny sytuacji. Pilot 1 klasy to profesjonalista zdolny do stworzenia śmiertelnej broni zarówno z myśliwca czwartej generacji, jak i ze starego latającego trumna, jeśli będzie to konieczne.
 
-#M_perk_Name_Pilot_4			= Pilot najlepszej klasy
-#M_perk_Desk_Pilot_4 			= A true ace pilot capable of piloting ships of any type and design. His weapon and system skills are close to art, his vast experience turns any tactically lost case into a confident victory, and his knowledge of ship design lets him instantly learn to control vessels he sees for the first time.
+#M_perk_Name_Pilot_4=Pilot najlepszej klasy
+#M_perk_Desk_Pilot_4=Prawdziwy as pilotażu zdolny do latania statkami każdego typu i budowy. Jego umiejętności obsługi broni i systemów graniczą ze sztuką, jego ogromne doświadczenie zamienia każdy taktycznie przegrany przypadek w pewne zwycięstwo, a jego znajomość konstrukcji statków pozwala mu natychmiast nauczyć się sterować okrętami, którymi widzi po raz pierwszy.
 
-#M_perk_Name_Piloting_1			= Podstawy pilotazu
-#M_perk_Desk_Piloting_1			= The main thing that they teach at flight school is how to pilot a ship, perform basic maneuvers, and navigate. One can still pilot a ship without these skills - thanks to automated navigation systems - but the ship's combat efficiency will be severely decreased, and maneuverability will be reduced by 20%.
+#M_perk_Name_Piloting_1=Podstawy pilotazu
+#M_perk_Desk_Piloting_1=Główną rzeczą, której uczą w szkole lotów, jest pilotowanie statku, wykonywanie podstawowych manewrów i nawigacja. Nadal można pilotować statek bez tych umiejętności - dzięki zautomatyzowanym systemom nawigacji - ale efektywność bojowa statku będzie znacznie obniżona, a zwrotność zmniejszona o 20%.
 
-#M_perk_Name_Piloting_2			= Doswiadczony pilot 
-#M_perk_Desk_Piloting_2			= This pilot has a right to call himself a true fighter. Thanks to maneuver combat experience, his attacks and ship maneuverability are 10% better. 
+#M_perk_Name_Piloting_2=Doswiadczony pilot
+#M_perk_Desk_Piloting_2=Ten pilot ma prawo nazywać się prawdziwym wojownikiem. Dzięki doświadczeniu w walce manewrowej, jego ataki i zwrotność statku są o 10% lepsze.
 
-#M_perk_Name_Piloting_3			= Pilot weteran
-#M_perk_Desk_Piloting_3			= It's a rule that better pilots win. A more experienced fighter seizes the initiative, prevents his enemy from counteracting, and, eventually, finishes him off. A piloting expert can reverse the course of action even when fighting against heavy odds. Not many foes can avoid his attacker, or outmaneuver him. In fact, his ship maneuvers 20% better.
+#M_perk_Name_Piloting_3=Pilot weteran
+#M_perk_Desk_Piloting_3=Zasadą jest, że wygrywają lepsi piloci. Bardziej doświadczony wojownik przejmuje inicjatywę, uniemożliwia wrogowi kontratak i ostatecznie go unicestwia. Ekspert od pilotowania może odwrócić bieg wydarzeń nawet walcząc przeciwko ogromnej przewadze. Nieliczni wrogowie są w stanie uniknąć jego ataku, lub go wymanewrować. Właściwie, jego statek manewruje o 20% lepiej.
 
-#M_perk_Name_Piloting_4			= Mistrz pilotazu
-#M_perk_Desk_Piloting_4			= No one is born a master, but he can become one. Masters are feared and admired. They become leaders and have movies made about them. However, that's just a public persona. An ace is a warrior that has dedicated his life to fighting. He squeezes everything from his ship and can outplay the enemy in the most hopeless case. His ship maneuvers 35% better.
+#M_perk_Name_Piloting_4=Mistrz pilotazu
+#M_perk_Desk_Piloting_4=Nikt nie rodzi się mistrzem, ale może nim zostać. Mistrzowie są crainti i podziwiani. Stają się przywódcami i kręci się o nich filmy. Jednak to tylko publiczna persona. As to wojownik, który poświęcił swoje życie walce. Wycisza wszystko ze swojego statku i może przechytrzyć wroga w najbardziej beznadziejnych przypadkach. Jego statek manewruje o 35% lepiej.
 
-#M_perk_Name_Piloting_5			= Legendarny pilot
-#M_perk_Desk_Piloting_5			= Some pilots become living legends. Unsurpassed in the art of piloting, they increase the ship's maneuverability by 50%, surprising even its designers. In combat they paralyze the enemy's will, and easily gain advantage over less experienced foes.
+#M_perk_Name_Piloting_5=Legendarny pilot
+#M_perk_Desk_Piloting_5=Niektórzy piloci stają się żywymi legendami. Nieosiągalni w sztuce pilotowania, zwiększają zwrotność statku o 50%, zaskakując nawet jego projektantów. W walce paraliżują wolę wroga i łatwo zyskują przewagę nad mniej doświadczonymi wrogami.
 
-#M_perk_Name_Gunnery_1			= Podstawy ostrzalu
-#M_perk_Desk_Gunnery_1			= The basic shooting skills learned at flight school allow for using all weapon types with limited efficiency. Without these basic skills, the character's accuracy will be 20% lower than that of an average trainee. Pilots who have mastered these skills usually prefer rapid fire weapons, hoping that at least some projectiles will hit the target.
+#M_perk_Name_Gunnery_1=Podstawy ostrzalu
+#M_perk_Desk_Gunnery_1=Podstawowe umiejętności strzelania nauczone w szkole lotów pozwalają na używanie wszystkich typów broni z ograniczona efektywnością. Bez tych podstawowych umiejętności, celność postaci będzie o 20% niższa niż u przeciętnego słuchacza. Piloci, którzy opanowali te umiejętności, zazwyczaj preferują broń szybkostrzelną, mając nadzieję, że przynajmniej niektóre pociski trafią w cel.
 
-#M_perk_Name_Gunnery_2			= Strzelec
-#M_perk_Desk_Gunnery_2			= To accurately hit a moving target one has to constantly train with all weapon types. His reputation of an accurate gunner is well-deserved. This perk allows the character to use weapons with higher efficiency and increases his accuracy by 20%.
+#M_perk_Name_Gunnery_2=Strzelec
+#M_perk_Desk_Gunnery_2=Aby dokładnie trafić w ruchomy cel, trzeba ciągle trenować z każdym typem broni. Jego reputacja dokładnego strzelca jest w pełni zasłużona. Ta perk pozwala postaci używać broni z większą efektywnością i zwiększa jej celność o 20%.
 
-#M_perk_Name_Gunnery_3			= Celny strzelec
-#M_perk_Desk_Gunnery_3			= Vast experience of fighting in the most difficult situations and a long list of victories makes everyone acknowledge that the character is an expert gunner whatever the weapon type is. This perk allows him to use weapons with much higher efficiency and increases his accuracy by 40%. 
+#M_perk_Name_Gunnery_3=Celny strzelec
+#M_perk_Desk_Gunnery_3=Ogromne doświadczenie w walce w najtrudniejszych sytuacjach i długa lista zwycięstw sprawia, że każdy uznaje postać za eksperta od strzelania bez względu na typ broni. Ta perk pozwala mu używać broni z znacznie większą efektywnością i zwiększa jej celność o 40%.
 
-#M_perk_Name_Gunnery_4			= Snajper
-#M_perk_Desk_Gunnery_4			= Incredible accuracy allows the character to eliminate foes with a few hits. On the standard scale his accuracy increases by 65%.|The character becomes most efficient with average and low-dispersion weapons, which, due to their nature, hit targets nearly in an instant, leaving no chances to defend.
+#M_perk_Name_Gunnery_4=Snajper
+#M_perk_Desk_Gunnery_4=Niesamowita celność pozwala postaci eliminować wrogów po kilku trafieniach. W skali standardowej jej celność wzrasta o 65%.|Postać staje się najbardziej skuteczna przy broń średniej i niskiej rozrzutu, które ze swojej natury trafiają w cele niemal natychmiast, nie dając szans na obronę.
 
-#M_perk_Name_Gunnery_5			= Legendarny snajper
-#M_perk_Desk_Gunnery_5			= They tell unbelievable stories about characters with this perk. They say that armed with a laser they can hit not only an enemy fighter cockpit, but the very head of the enemy pilot.|These rumors are probably exaggerated, but the accuracy of such gunners is estimated as 95% higher.
+#M_perk_Name_Gunnery_5=Legendarny snajper
+#M_perk_Desk_Gunnery_5=Opowiadają niesamowite historie o postaciach z tą percią. Mówią, że uzbrojeni w laser mogą trafić nie tylko w kokpit wrogiego myśliwca, ale w samą głowę wrogiego pilota.|Te plotki są prawdopodobnie przesadzone, ale celność takich strzelców szacowana jest na 95% wyższą.
 
-#M_perk_Name_F_Weapon_Laser		= Lasery
-#M_perk_Desk_F_Weapon_Laser		= The character is an expert in handling lasers. Each time he uses a laser he gets a 30% bonus to accuracy and 10% to inflicted damage.
+#M_perk_Name_F_Weapon_Laser=Lasery
+#M_perk_Desk_F_Weapon_Laser=Postać jest ekspertem w obsłudze laserów. Każde użycie lasera daje premię 30% do celności i 10% do zadawanych obrażeń.
 
-#M_perk_Name_F_Weapon_HC		= Ciezkie dziala
-#M_perk_Desk_F_Weapon_HC		= The character is an expert in handling heavy cannons. Every time he uses a heavy, or plasma cannon, he gets a 30% bonus to accuracy, and 10% to inflicted damage.
+#M_perk_Name_F_Weapon_HC=Ciezkie dziala
+#M_perk_Desk_F_Weapon_HC=Postać jest ekspertem w obsłudze ciężkich dział. Za każdym razem, gdy używa ciężkiego lub plazmowego działa, otrzymuje premię 30% do celności i 10% do zadawanych obrażeń.
 
-#M_perk_Name_F_Weapon_AC		= Lekkie dziala
-#M_perk_Desk_F_Weapon_AC		= The character is an expert in handling light weapons. Each time he uses a light or a rapid-fire heavy weapon he gets a 30% bonus to accuracy and 10% to inflicted damage.
+#M_perk_Name_F_Weapon_AC=Lekkie dziala
+#M_perk_Desk_F_Weapon_AC=Postać jest ekspertem w obsłudze lekkiej broni. Każde użycie lekkiej lub szybkostrzelnej ciężkiej broni daje premię 30% do celności i 10% do zadawanych obrażeń.
 
-#M_perk_Name_Criticals_1		= Szczesliwe trafienia krytyczne
-#M_perk_Desk_Criticals_1		= Thanks to inborn accuracy and acquired knowledge, the character occasionally hits the enemy's weak spot, inflicting considerable damage. The gunner with this perk has a 5% better chance to inflict a critical.
+#M_perk_Name_Criticals_1=Szczesliwe trafienia krytyczne
+#M_perk_Desk_Criticals_1=Dzięki wrodzonej celności i nabytej wiedzy, postać od czasu do czasu trafia w słaby punkt wroga, zadając znaczne obrażenia. Strzelec z tą percią ma o 5% większą szansę na zadanie obrażeń krytycznych.
 
-#M_perk_Name_Criticals_2		= Rzadkie trafienia krytyczne
-#M_perk_Desk_Criticals_2		= Many hours of training, and thorough studying of ship designs provide for better results in firing at weak spots. The gunner with this perk has a 10% better chance to inflict a critical.
+#M_perk_Name_Criticals_2=Rzadkie trafienia krytyczne
+#M_perk_Desk_Criticals_2=Wiele godzin treningu i dokładne studiowanie konstrukcji statków zapewnia lepsze wyniki przy strzelaniu w słabe punkty. Strzelec z tą percią ma o 10% większą szansę na zadanie obrażeń krytycznych.
 
-#M_perk_Name_Criticals_3		= Czeste trafienia krytyczne
-#M_perk_Desk_Criticals_3		= The character knows all of the weak spots of all the existing ships, and can easily pinpoint a weak spot of an unknown ship. Being capable of hitting the bull's eye, he becomes a true killing machine, a sniper feared by enemies and respected by friends. The gunner with this perk has a 15% better chance to inflict a critical.
+#M_perk_Name_Criticals_3=Czeste trafienia krytyczne
+#M_perk_Desk_Criticals_3=Postać zna wszystkie słabe punkty wszystkich istniejących statków i łatwo może wskazać słaby punkt nieznanego statku. Umiejąc trafić w sedno, staje się prawdziwą maszyną do zabijania, snajperem craintym przez wrogów i szanowanym przez przyjaciół. Strzelec z tą percią ma o 15% większą szansę na zadanie obrażeń krytycznych.
 
-#M_perk_Name_Missiles_Rockets		= Podstawy walki pociskami
-#M_perk_Desk_Missiles_Rockets		= To handle missiles correctly, one has to go through piles of technical documentation, combat employment papers, and pilot manuals. However, at least he can be sure that the missiles which he fires will fly in the right direction. With this perk, the character can use all missile types without reducing their noise immunity and damage.
+#M_perk_Name_Missiles_Rockets=Podstawy walki pociskami
+#M_perk_Desk_Missiles_Rockets=Aby poprawnie obsługiwać pociski, trzeba przejrzeć stosy dokumentacji technicznej, papiery dotyczące wykorzystania w walce i instrukcje dla pilotów. Jednak przynajmniej można być pewnym, że wystrzelone pociski polecą we właściwym kierunku. Dzięki tej perci postać może używać wszystkich typów pocisków bez obniżania ich odporności na zakłócenia i obrażeń.
 
-#M_perk_Name_Missiles_2			= Specjalista walki pociskami
-#M_perk_Desk_Missiles_2			= Handling self-guided missiles becomes a complex task, when one has to consider the enemy's antimissile defenses. This perk makes missiles 10% less susceptible to interference and increases their damage by 5% due to higher hit accuracy.
+#M_perk_Name_Missiles_2=Specjalista walki pociskami
+#M_perk_Desk_Missiles_2=Obsługa samokierujących się pocisków staje się zadaniem złożonym, gdy trzeba wziąć pod uwagę obrony przeciwrakietowe wroga. Ta perk sprawia, że pociski są o 10% mniej podatne na zakłócenia i zwiększa ich obrażenia o 5% dzięki wyższej celności trafień.
 
-#M_perk_Name_Missiles_3			= Ekspert w walce pociskami
-#M_perk_Desk_Missiles_3			= Studying long-range missile engagement takes three terms in the advanced flying school. However, not everyone has a chance to get this invaluable knowledge in quiet classrooms. Many have to learn right in combat. This perk makes missiles 40% less susceptible to interference and increases their damage by 25%.
+#M_perk_Name_Missiles_3=Ekspert w walce pociskami
+#M_perk_Desk_Missiles_3=Studiowanie walki pocisków dalekiego zasięgu trwa trzy semestry w zaawansowanej szkole lotów. Jednak nie każdy ma szansę zdobyć tę nieocenioną wiedzę w cichych salach klasowych. Wielu musi się uczyć wprost w walce. Ta perk sprawia, że pociski są o 40% mniej podatne na zakłócenia i zwiększa ich obrażenia o 25%.
 
-#M_perk_Name_Missiles_4			= Mistrz w walce pociskami
-#M_perk_Desk_Missiles_4			= Long-range missile engagement is tightly bound to electronic warfare, so one has to study them in parallel. This is a complex science with lots of nuances and intricacies. Combat invisible to an outside observer takes place in radio frequency ranges. However, the winning condition is simple: you either hit the target, or you don't. A master is distingushed from the rest by that he usually hits his targets. This perk makes missiles 65% less susceptible to interference and increases their damage by 50% due to higher hit accuracy.
+#M_perk_Name_Missiles_4=Mistrz w walce pociskami
+#M_perk_Desk_Missiles_4=Walka pociskami dalekiego zasięgu jest ściśle powiązana z walką elektroniczną, więc trzeba je studiować równolegle. To złożona nauka z wieloma niuansami i zawiłościami. Niewidoczna dla zewnętrznego obserwatora walka toczy się w zakresie częstotliwości radiowych. Jednak warunkiem wygranej jest prosty: albo trafiasz w cel, albo nie. Mistrz wyróżnia się na tle innych tym, że zazwyczaj trafia w swoje cele. Ta perk sprawia, że pociski są o 65% mniej podatne na zakłócenia i zwiększa ich obrażenia o 50% dzięki wyższej celności trafień.
 
-#M_perk_Name_Missiles_5			= Guru pociskow
-#M_perk_Desk_Missiles_5			= The character has arrived at the utmost perfection in missile engagement. His missiles fly where he wants them to fly, avoiding any interference and ignoring the target's maneuvers. However, they say that at nights, when everyone else is asleep, he descends to the armory and talks to his precious projectiles... This perk makes missiles 75% less susceptible to interference and increases their damage by 45% due to higher hit accuracy.
+#M_perk_Name_Missiles_5=Guru pociskow
+#M_perk_Desk_Missiles_5=Postać osiągnęła najwyższą doskonałość w walce pociskami. Jego pociski lecą tam, gdzie chce, aby leciały, unikając jakichkolwiek zakłóceń i ignorując manewry celu. Jednak mówią, że w nocy, gdy wszyscy inni śpią, schodzi do zbrojowni i rozmawia ze swoimi cennymi pociskami... Ta perk sprawia, że pociski są o 75% mniej podatne na zakłócenia i zwiększa ich obrażenia o 45% dzięki wyższej celności trafień.
 	
-#M_perk_Name_Rockets_1			= Specjalista walki rakietami
-#M_perk_Desk_Rockets_1			= Unguided missiles have a low launch accuracy, and cannot pursue a maneuvring target. Thus, to handle them correctly, one must be well-trained and have a good eye. Affecting the pilot's accuracy, this perk increases the inflicted damage by unguided missiles by 20%.
+#M_perk_Name_Rockets_1=Specjalista walki rakietami
+#M_perk_Desk_Rockets_1=Pociski niekierowane mają niską celność startu i nie mogą ścigać manewrującego celu. Dlatego, aby obsługiwać je poprawnie, trzeba być dobrze wyszkolonym i mieć dobre oko. Wpływając na celność pilota, ta perk zwiększa obrażenia zadawane przez pociski niekierowane o 20%.
 
-#M_perk_Name_Rockets_2			= Ekspert walki rakietami
-#M_perk_Desk_Rockets_2			= Unguided missiles are much cheaper than their higher-technology counterparts. For this reason, some fighter pilots hone their skills of handling this archaic weaponry. Affecting pilot accuracy, this perk increases resulting damage inflicted by unguided missiles by 35%.
+#M_perk_Name_Rockets_2=Ekspert walki rakietami
+#M_perk_Desk_Rockets_2=Pociski niekierowane są znacznie tańsze niż ich wyżej technologiczne odpowiedniki. Z tego powodu niektórzy piloci myśliwców doskonalą swoje umiejętności obsługi tej archaicznej broni. Wpływając na celność pilota, ta perk zwiększa wynikowe obrażenia zadawane przez pociski niekierowane o 35%.
 
-#M_perk_Name_Systems_1			= Podstawy obslugi systemow
-#M_perk_Desk_Systems_1			= The pilot profession requires diverse technical knowledge for full-fledged ship handling. This perk allows you to use any fighter system without the usual limitations. The pilot can also perform basic engine tuning (5% higher top speed).
+#M_perk_Name_Systems_1=Podstawy obslugi systemow
+#M_perk_Desk_Systems_1=Zawód pilota wymaga zróżnicowanej wiedzy technicznej do pełnego obsługiwania statku. Ta perk pozwala używać każdego systemu myśliwca bez zwykłych ograniczeń. Pilot może również wykonywać podstawową regulację silników (o 5% wyższą prędkość maksymalną).
 
-#M_perk_Name_Systems_2			= Specjalista obslugi systemow
-#M_perk_Desk_Systems_2			= Skilful handling of ship systems during combat can significantly improve the odds of the entire team. This perk increases efficiency of certain systems: 20% faster repairs, 20% faster shield regeneration, 10% better antimissile protection, 10% higher top speed.
+#M_perk_Name_Systems_2=Specjalista obslugi systemow
+#M_perk_Desk_Systems_2=Zręczna obsługa systemów statku podczas walki może znacząco poprawić szanse całego zespołu. Ta perk zwiększa efektywność niektórych systemów: o 20% szybsze naprawy, o 20% szybsza regeneracja osłon, o 10% lepsza ochrona przeciwrakietowa, o 10% wyższa prędkość maksymalna.
 		
-#M_perk_Name_Systems_3			= Ekspert obslugi systemow
-#M_perk_Desk_Systems_3			= Every pilot would hug such an excellent mechanic, even if he would be soaked in engine oil. The character perfectly knows the hardware which allows him to boost fighter engines, and get 15% higher top speed. This perk also increases the efficiency of certain systems: 45% faster repairs, 45% faster shield regeneration, and 30% better antimissile protection.
+#M_perk_Name_Systems_3=Ekspert obslugi systemow
+#M_perk_Desk_Systems_3=Każdy pilot przytuliłby tak doskonałego mechanika, nawet gdyby był przesiąknięty olejem silnikowym. Postać doskonale zna sprzęt, co pozwala mu zwiększyć moc silników myśliwca i uzyskać o 15% wyższą prędkość maksymalną. Ta perk zwiększa również efektywność niektórych systemów: o 45% szybsze naprawy, o 45% szybsza regeneracja osłon i o 30% lepsza ochrona przeciwrakietowa.
 
-#M_perk_Name_Systems_4			= Mistrz techniki
-#M_perk_Desk_Systems_4			= Only a few can challenge this master in the knowledge of ship systems. He can dismantle any fighter down to its smallest parts (under time constraints and with his eyes closed). His skills boost the efficiency of all systems: 75% faster repairs, 50% better antimissile protection, 75% better shields, and 25% higher engine power.
+#M_perk_Name_Systems_4=Mistrz techniki
+#M_perk_Desk_Systems_4=Niewielu potrafi dorównać temu mistrzowi w znajomości systemów statków. Potrafi rozebrać dowolny myśliwiec na części pierwsze (w ramach ograniczeń czasowych i z zamkniętymi oczami). Jego umiejętności zwiększają efektywność wszystkich systemów: o 75% szybsze naprawy, o 50% lepsza ochrona przeciwrakietowa, o 75% lepsze osłony i o 25% większa moc silników.
 
-#M_perk_Name_Tech_Adaptation		= Adaptacja technologii Berserkow
-#M_perk_Desk_Tech_Adaptation		= Not all existing guns and equipment are standardized and interchangeable. Berserks, for example, use own technologies and don't give a damn about imperial standards. To be able to use their equipment, at least one team member must know how to adapt Berserk technologies.
+#M_perk_Name_Tech_Adaptation=Adaptacja technologii Berserkow
+#M_perk_Desk_Tech_Adaptation=Nie wszystkie istniejące działa i wyposażenie są standaryzowane i wymienne. Berserki, na przykład, używają własnych technologii i nie dbają o imperialne standardy. Aby móc używać ich wyposażenia, przynajmniej jeden członek zespołu musi wiedzieć, jak dostosować technologie Berserków.
 
-#M_perk_Name_Tech_Adaptation_Alien 	= Adaptacja technologii Obcych
-#M_perk_Desk_Tech_Adaptation_Alien 	= Though outward appearance of any Alien device can make any technician nervous, they still can be installed onto almost any fighter. Of course, this will require special adapters and whatnot. To be able to use their equipment, at least one team member must know how to adapt Alien technologies.
+#M_perk_Name_Tech_Adaptation_Alien=Adaptacja technologii Obcych
+#M_perk_Desk_Tech_Adaptation_Alien=Chociaż zewnętrzny wygląd każdego urządzenia Obcych może sprawić, że każdy technik sięenerwuje, wciąż można je zainstalować na niemal każdym myśliwcu. Oczywiście, będzie to wymagać specjalnych adapterów i tak dalej. Aby móc używać ich wyposażenia, przynajmniej jeden członek zespołu musi wiedzieć, jak dostosować technologie Obcych.
 
-#M_perk_Name_Tech_Adaptation_Prec	= Adaptacja technologii Prekursorow
-#M_perk_Desk_Tech_Adaptation_Prec 	= The Precursor race is considered to have been dead for many centuries, despite (or maybe owing to) its advanced technologies. Many weaponry samples of those ancient warriors are still in perfect shape despite venerable age, and thus can be used as intended. To be able to use their equipment, at least one team member must know how to adapt Precursor technologies.
+#M_perk_Name_Tech_Adaptation_Prec=Adaptacja technologii Prekursorow
+#M_perk_Desk_Tech_Adaptation_Prec=Rasa Prekursorów uważana jest za wymarłą od wielu wieków, pomimo (lub być może dzięki) swoim zaawansowanym technologiom. Wiele próbek broni tych starożytnych wojowników jest wciąż w doskonałym stanie mimo podeszłego wieku, i można ich używać zgodnie z przeznaczeniem. Aby móc używać ich wyposażenia, przynajmniej jeden członek zespołu musi wiedzieć, jak dostosować technologie Prekursorów.
 
-#M_perk_Name_Repairman			= Zlota raczka
-#M_perk_Desk_Repairman			= To make repair systems work with the highest performance one has to handle them correctly and timely. This would be impossible without the comprehensive knowledge and correct use of diagnostics. This perk improves the performance of all repair systems by 50%.
+#M_perk_Name_Repairman=Zlota raczka
+#M_perk_Desk_Repairman=Aby systemy naprawcze pracowały z najwyższą wydajnością, trzeba nimi zarządzać poprawnie i na czas. To byłoby niemożliwe bez wszechstronnej wiedzy i poprawnego stosowania diagnostyki. Ta perk poprawia wydajność wszystkich systemów naprawczych o 50%.
 
-#M_perk_Name_Repairman_Exp		= Wybitna zlota raczka
-#M_perk_Desk_Repairman_Exp		= Some specialists can control hordes of nanobots with one hand, and handle the fighter in combat with the other. This perk improves the performance of all repair systems by 75%.
+#M_perk_Name_Repairman_Exp=Wybitna zlota raczka
+#M_perk_Desk_Repairman_Exp=Niektórzy specjaliści potrafią kontrolować hordy nanobotów jedną ręką, a drugą obsługiwać myśliwiec w walce. Ta perk poprawia wydajność wszystkich systemów naprawczych o 75%.
 
-#M_perk_Name_Countermeasures		= Dobra obsluga AMS
-#M_perk_Desk_Countermeasures		= Electronic warfare is a critical part of space combat. This is especially true in the case of antimissile defense. Setting up active and passive jammers, performing defensive maneuvers - all of this is vital in the high-technology combat of today. The character with this perk increases the antimissile system efficiency by 25%, considerably improving the odds of avoiding enemy missiles.
+#M_perk_Name_Countermeasures=Dobra obsluga AMS
+#M_perk_Desk_Countermeasures=Walka elektroniczna jest krytycznym elementem walki kosmicznej. Jest to szczególnie prawdziwe w przypadku obrony przeciwrakietowej. Konfigurowanie aktywnych i pasywnych zagłuszarek, wykonywanie manewrów obronnych - to wszystko jest kluczowe we współczesnej walce wysokich technologii. Postać z tą percią zwiększa efektywność systemu przeciwrakietowego o 25%, znacząco poprawiając szanse na uniknięcie pocisków wroga.
 
-#M_perk_Name_Countermeasures_Exp	= Ekspert obslugi AMS
-#M_perk_Desk_Countermeasures_Exp	= After thoroughly studying intricacies of all existing antimissile systems and missile warheads you stop relying on equipment and luck. In combat one may often have to manually fine-tune jammers and guide active antimissile systems like the Boxer. The character with this perk increases antimissile system efficiency by 50%, greatly improving the odds of avoiding enemy missiles.
+#M_perk_Name_Countermeasures_Exp=Ekspert obslugi AMS
+#M_perk_Desk_Countermeasures_Exp=Po dogłębnym zbadaniu zawiłości wszystkich istniejących systemów przeciwrakietowych i głowic bojowych pocisków przestajesz polegać na sprzęcie i szczęściu. W walce często trzeba ręcznie dopasować zagłuszarki i kierować aktywnymi systemami przeciwrakietowymi, takimi jak Bokser. Postać z tą percią zwiększa efektywność systemu przeciwrakietowego o 50%, znacznie poprawiając szanse na uniknięcie pocisków wroga.
 
-#M_perk_Name_Shields_Op			= Operator oslon
-#M_perk_Desk_Shields_Op			= Most pilots use shields without thinking about how they work. However, the thorough study of shields allows to speed up their regeneration by 35%.
+#M_perk_Name_Shields_Op=Operator oslon
+#M_perk_Desk_Shields_Op=Większość pilotów używa osłon bez myślenia o tym, jak działają. Jednak dogłębne studiowanie osłon pozwala przyspieszyć ich regenerację o 35%.
 
-#M_perk_Name_Shields_Exp		= Ekspert od oslon
-#M_perk_Desk_Shields_Exp		= The character has mastered the art of fine-tuning and handling ship shields. This allows to speed up their regeneration by 75%.
+#M_perk_Name_Shields_Exp=Ekspert od oslon
+#M_perk_Desk_Shields_Exp=Postać opanowała sztukę dopasowywania i obsługi osłon statku. Pozwala to przyspieszyć ich regenerację o 75%.
 	
-#M_perk_Name_Engine_Op			= Tuning silnika
-#M_perk_Desk_Engine_Op			= Fighter engines are tested, tuned and adjusted, before each sortie. An experienced mechanic can tune engines so well, that their output will be 10% higher. Unfortunately, this procedure is so complex that he can perform it only on his own ship.
+#M_perk_Name_Engine_Op=Tuning silnika
+#M_perk_Desk_Engine_Op=Silniki myśliwców są testowane, dopasowywane i regulowane przed każdym wylotem. Doświadczony mechanik potrafi tak dobrze dopasować silniki, że ich moc będzie o 10% wyższa. Niestety, ta procedura jest tak złożona, że może ją wykonać tylko na własnym statku.
 
-#M_perk_Name_Engine_Exp			= Ekspert od silnikow
-#M_perk_Desk_Engine_Exp			= The character works wonders. Manufacturer experts can only shake heads and unanimously say that it's impossible. The engine starts working stable at 125% performance. However, as no thorough tests have been conducted, who knows what can happen...
+#M_perk_Name_Engine_Exp=Ekspert od silnikow
+#M_perk_Desk_Engine_Exp=Postać czyni cuda. Eksperci producenta tylko potrząsają głowami i zgodnie twierdzą, że to niemożliwe. Silnik zaczyna pracować stabilnie przy wydajności 125%. Jednak, ponieważ nie przeprowadzono dogłębnych testów, kto wie, co może się stać...
 
-#M_perk_Name_Missile_Range		= Dostosowanie zasiegu pociskow
-#M_perk_Desk_Missile_Range		= The character adjusts firing controls so well that missile maximum range increases by 25%.
+#M_perk_Name_Missile_Range=Dostosowanie zasiegu pociskow
+#M_perk_Desk_Missile_Range=Postać tak dobrze reguluje sterowanie ostrzałem, że maksymalny zasięg pocisków zwiększa się o 25%.
 
-#M_perk_Name_Gun_Range			= Optymalizacja zasiegu dzial
-#M_perk_Desk_Gun_Range			= The character fine-tunes cannons so well that their effective range increases by 25%.
+#M_perk_Name_Gun_Range=Optymalizacja zasiegu dzial
+#M_perk_Desk_Gun_Range=Postać tak dobrze precyzyjnie dostrojuje działa, że ich efektywny zasięg zwiększa się o 25%.
 
-#M_perk_Name_Gun_Dispersion		= Blokada odrzutu
-#M_perk_Desk_Gun_Dispersion		= The character adjusts cannons so well that projectile dispersion is reduced greatly. Invaluable for a sniper.
+#M_perk_Name_Gun_Dispersion=Blokada odrzutu
+#M_perk_Desk_Gun_Dispersion=Postać tak dobrze dopasowuje działa, że rozrzut pocisków jest znacznie zmniejszony. Nieocenione dla snajpera.
 
-#M_perk_Name_Store_SST			= Czarny rynek
-#M_perk_Desk_Store_SST			= One advantage of being a trader is the access to the Free Trader Union warehouses. The FTU actively purchases ships, weapons and equipment from manufacturers. As a rule, such warehouses have products that never make it to the open market. However, only good reputation and FTU confidence will allow access to them. 
+#M_perk_Name_Store_SST=Czarny rynek
+#M_perk_Desk_Store_SST=Jedną z zalet bycia handlarzem jest dostęp do magazynów Unii Wolnych Handlowców. FTU aktywnie kupuje statki, broń i wyposażenie od producentów. Zazwyczaj takie magazyny mają produkty, które nigdy nie trafiają na wolny rynek. Jednak tylko dobra reputacja i zaufanie FTU pozwolą na dostęp do nich.
 
-#M_perk_Name_F_of_Merchant		= Przeczucie
-#M_perk_Desk_F_of_Merchant		= Extraordinary intuition, brilliant analytical skills, and the understanding of psychology allow you to prevent difficult situations, by sensing true intentions, and detecting hidden meanings. Be it business, or military negotiations, intuition will always target them correctly. Although overestimating your abilities might lead you into a trap.
+#M_perk_Name_F_of_Merchant=Przeczucie
+#M_perk_Desk_F_of_Merchant=Nadzwyczajna intuicja, błyszczące umiejętności analityczne i zrozumienie psychologii pozwalają zapobiegać trudnym sytuacjom, wyczuwając prawdziwe intencje i wykrywając ukryte znaczenia. Niezależnie od tego, czy to negocjacje biznesowe, czy wojskowe, intuicja zawsze wskazuje je właściwie. Chociaż przecenianie własnych zdolności może zaprowadzić was w pułapkę.
 
 ;--------------------------cut------------------------------------------
-#M_perk_Name_Imperial_Agent	= Imperial Agent
-#M_perk_Desk_Imperial_Agent	= 	... description ...
+#M_perk_Name_Imperial_Agent=Agent Imperium
+#M_perk_Desk_Imperial_Agent=... opis ...
 
-#M_perk_Name_Accountancy	= Accountant
-#M_perk_Desk_Accountancy	= 	... description ...
+#M_perk_Name_Accountancy=Księgowy
+#M_perk_Desk_Accountancy=... opis ...
 
-#M_perk_Name_Economics		= Economist
-#M_perk_Desk_Economics		= 	... description ...
+#M_perk_Name_Economics=Ekonomista
+#M_perk_Desk_Economics=... opis ...
 
-#M_perk_Name_Economics_Exp	= Expert Economist
-#M_perk_Desk_Economics_Exp	= 	... description ...
+#M_perk_Name_Economics_Exp=Ekspert ekonomista
+#M_perk_Desk_Economics_Exp=... opis ...
 

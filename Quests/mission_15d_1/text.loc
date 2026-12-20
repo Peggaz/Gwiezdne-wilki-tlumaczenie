@@ -12,7 +12,7 @@ FILETYPE MODDING
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Cleric_01=That's it, end of the line. Please disembark. If you want to die in vain, these are your lives. Cleric isn't going to risk his neck and ship. He has a more important task: to find people who will understand the danger of SAM and organize a strike force. So get the hell out and don't delay me.
-#L_Alex_01=Well, good luck, boy. Let's get on board the cruiser.
+#L_Cleric_01			= To koniec, koniec linii. Proszê wysi¹œæ. Jeœli chcecie umrzeæ na darmo, to Wasze ¿ycia. Cleric nie zamierza ryzykowaæ swojej szyi i statku. Ma wa¿niejsze zadanie: znaleŸæ osoby, które zrozumiej¹ niebezpieczeñstwo stwarzane przez SAM i zorganizowaæ grupê uderzeniow¹. Wiêc wychodŸcie do diab³a i nie zwlekaj mnie.
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

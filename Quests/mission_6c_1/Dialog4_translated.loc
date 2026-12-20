@@ -1,0 +1,13 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D4_msg00			= Twoi ludzie s¹ tam atakowani!
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Wiemy. Dru¿yny Alfa i Gamma, idŸcie w strefê walki. A my zajmiemy siê zdrajc¹.
+#L_D4_ans10			= Hej, co siê dzieje?
+#L_D4_msg20			= Powiedzia³em Wam, ¿e wiemy. Wiemy wszystko.
+#L_D4_ans20			= (Nastêpne)

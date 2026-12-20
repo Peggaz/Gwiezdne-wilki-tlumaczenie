@@ -1,0 +1,25 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D5_msg00			= Dok¹d teraz, partnerze?
+#L_D5_ans00			= Nastêpnie
+#L_D5_msg10			= To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10			= Nastêpnie
+#L_D5_msg20			= Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20			= Nastêpnie
+#L_D5_msg30			= Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30			= Jakbym mia³ wybór. Oczywiœcie, zgadzam siê...
+#L_D5_msg40			= Masz wybór, nie zmuszê ciê. Ale twoja odmowa uczyni³aby nasz¹ dalsz¹ wspó³pracê niemo¿liw¹. Zadanie nie jest ³atwe, ale uznasz je za akceptowalne od strony moralnej, jeœli ci zale¿y. Wszystkie szczegó³y otrzymasz w wiadomoœci, a taktyka nale¿y do ciebie. Teraz proszê mnie wymówiæ, jestem bardzo zajêty.
+#L_D5_ans40			= (Nastêpne)
+#L_D5_msg50			= Partnerze, zmieniamy strony polityczne jak rêkawiczki.
+#L_D5_ans50			= O, oszczêdŸ mój jad. Zostalibyœmy tutaj zabici. Albo, bardziej prawdopodobne, zostalibyœmy zabici w nastêpnej misji Vipra.
+#L_D5_msg60			= Gdyby moja ciotka by³a facetem, by³aby moim wujkiem. Co chc¹ od nas kochacze kwiatów?
+#L_D5_ans60			= Etykietujesz ka¿dego, kogo spotykasz?
+#L_D5_msg70			= Ja nie, inni tak. MSF to grube czaszki, NESF to kochacze kwiatów, USS to kuglarze. Tylko InoCo i Triada nie maj¹ jeszcze etykiet.
+#L_D5_ans70			= Œwietnie...
+#L_D5_msg80			= Ale to wygodne. Wiêc czego chc¹, partnerze? Albo czy mnie wyprowadzasz w pole?
+#L_D5_ans80			= (Nastêpne)

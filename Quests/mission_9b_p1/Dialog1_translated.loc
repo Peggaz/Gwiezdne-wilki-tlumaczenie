@@ -1,0 +1,13 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m7b_8b_Roem
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= Wtedy uwa¿am, ¿e to „pierwszy etap” operacji. Pamiêtasz, ¿e wspomnia³ o drugim etapie w New Jerusalem 2?
+#L_D1_msg20			= Œwietnie! I guess your friends remember about you. Ethan will await you at a USS military base in Al-Ariash. Good luck. It would be a pity, if our cooperation produced a negative impression.
+#L_D1_ans20			= (Nastêpne)

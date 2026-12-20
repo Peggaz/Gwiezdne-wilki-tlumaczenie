@@ -1,0 +1,13 @@
+;*****************************
+;Dialog33.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D33_msg00			= Mi³o ciê widzieæ, obywatelu. Nasze dowodzenie nagradza ciê 7500 kredytów.
+#L_D33_ans00			= Mi³o by³o z tob¹ interesowaæ siê.
+#L_D33_msg10			= Dopóki s¹ obywatele tacy jak ty, Imperium jest niezwyciê¿one! Nasze statki zapewni¹ ci eskortê do celu.
+#L_D33_ans10			= O, to jeszcze lepiej. Eskorta mog³aby siê przydaæ.
+#L_D33_msg20			= Mamy jakieœ wyjœcie? Ale s³uchaj, partnerze, ostrzegam: jeœli bêdziesz strzelaæ do wszystkiego wokó³, sam poradzê sobie z tob¹. Jasne? Now let's head for that Beta Lethera of yours. And visit my old friend in New Jerusalem 3 along the way.
+#L_D33_ans20			= (Nastêpne)

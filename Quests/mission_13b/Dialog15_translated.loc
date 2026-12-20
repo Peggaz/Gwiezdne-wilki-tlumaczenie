@@ -1,0 +1,35 @@
+;*****************************
+;Dialog15.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D15_msg00			= Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00			= (Nastêpne)
+#L_D15_msg10			= Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10			= Hmm, pomyœlê...
+#L_D15_msg20			= Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20			= (Nastêpne)
+#L_D15_msg30			= No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D15_ans30			= (Nastêpne)
+#L_D15_msg40			= Zak³adam siê o mój myœliwiec, ¿e Imperium chcia³oby, aby katapulta pozosta³a plotk¹. Ale skoro Savay zbiera i sprawdza plotki, I've managed to borrow some equipment from thick skulls. It's not very convenient actually. Why, it's great, of course, but too huge. Only a station can carry one. For ships there are hyper springs that only throw you across three or four systems. Besides, you have to recharge them at a catapult after each use. Kalem, where did you get the imperial guns?
+#L_D15_ans40			= (Nastêpne)
+#L_D15_msg50			= I don't know, they haven't reported to me. I just had to upgrade them or else...
+#L_D15_ans50			= (Nastêpne)
+#L_D15_msg60			= Dok¹d?! It was like hell: missiles, lasers, screams, swarms of Berserks. Besides, I had no ship. People... were dying there... Dying for real. I heard it all on the radio... Instead of saving their lives and families, they dispatched a team to pick me up from the asteroid I had the workshop on.
+#L_D15_ans60			= (Nastêpne)
+#L_D15_msg70			= Raczej powiedzia³bym, ¿e to ekspert. Te bronie nie wymagaj¹ specjalizacji. Ka¿dy mniej lub bardziej kompetentny technik sobie poradzi out how this thingamajig works in two days. You know, it seems they used legs, not hands, to assemble those. And were drunk at that. But, man, aren't there cool stickers all round instead! Advanced Multi Dynamics! Ridiculous...
+#L_D15_ans70			= (Nastêpne)
+#L_D15_msg80			= Advanced Multi Dynamics... We remelt their junk as soon as we get it.
+#L_D15_ans80			= (Nastêpne)
+#L_D15_msg90			= Not you alone. USS wouldn't do business with them either.
+#L_D15_ans90			= (Nastêpne)
+#L_D15_msg100			= Nie jest to zaskakuj¹ce. Ale jest jedna rzecz, o której siê zastanawiam. Dobrzy technicy s¹ rzadkoœci¹ nawet w korporacjach. Jak you end up with Greys, Kalem?
+#L_D15_ans100			= (Nastêpne)
+#L_D15_msg110			= I ended up with pirates first. A planetary raid, an offer you can't refuse. And the next moment you find yourself inside a pirate clunker with a bunch of tools in your hands. They handed me over to Greys later.
+#L_D15_ans110			= (Nastêpne)
+#L_D15_msg120			= Those dolts would never think much of an expert. Idiocy and poverty of intellect is in their blood. But just you wait, we'll clean the space of that riffraff.
+#L_D15_ans120			= (Nastêpne)
+#L_D15_msg130			= Obawiam siê, ¿e jest zbyt wiele do posprz¹tania. Wystarczy dla naszych wnuków.
+#L_D15_ans130			= (Nastêpne)

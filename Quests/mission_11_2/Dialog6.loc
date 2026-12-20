@@ -5,23 +5,23 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D6_msg00=Ternie!
-#L_D6_ans00=(Dalej)
-#L_D6_msg10=Boss, I've got nothing on my radar!
-#L_D6_ans10=(Dalej)
-#L_D6_msg20=Scanning... Scanning... No signs.
-#L_D6_ans20=By Great Space! Then how should we find her?
-#L_D6_msg30=Can anyone tell me what's going on here? What were those grey ships?
-#L_D6_ans30=(Dalej)
-#L_D6_msg40=I wish we knew!
-#L_D6_ans40=(Dalej)
-#L_D6_msg50=I saw how they picked up the pod. This means they need our friend alive. I've already contacted the guys by the portal to stop all ships. But considering their cloaking, they may have left the system already.
-#L_D6_ans50=Or hid somewhere near.
-#L_D6_msg60=If this is the case, we'll find them.
-#L_D6_ans60=(Dalej)
-#L_D6_msg70=These Greys surely mean business. I'm sorry for your girl. She's hot-tempered, but an excellent fighter. If I ever get to know something about the Greys or your friend, I'll contact you immediately. But for now good luck in your search.
-#L_D6_ans70=Aren't you willing to help?
-#L_D6_msg80=No, pal, you have your goals, I have mine, which are totally different. Good luck.
-#L_D6_ans80=(Dalej)
-#L_D6_msg90=I'll keep you informed as well. Let me escort you to the portal. Who knows, these Greys may still be lurking here. We have to survive to find her.
-#L_D6_ans90=(Dalej)
+#L_D6_msg00=Pope³niasz b³¹d. Moje imperatywy implikuj¹ najwy¿sze priorytetowe pragnienie dobra ogó³u ludzkoœci w ogóle i the development of every individual. My objectives are not hostile. They will let people unite to achieve common goals. Such consolidation is inevitable. Your destructive actions may only delay it - for another period of wars and bloodshed.
+#L_D6_ans00=Nastêpnie
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=Nastêpnie
+#L_D6_msg20=Skanowanie... Skanowanie... Brak znaków.
+#L_D6_ans20=Przez Wielk¹ Przestrzeñ! To jak mamy j¹ znaleŸæ?
+#L_D6_msg30=Ktoœ mo¿e mi powiedzieæ, co tu siê dzieje? Co to by³y za szare statki?
+#L_D6_ans30=Nastêpnie
+#L_D6_msg40=Gdybyœmy wiedzieli!
+#L_D6_ans40=Nastêpnie
+#L_D6_msg50=Widzia³em, jak zabrali kapsu³ê. Oznacza to, ¿e potrzebuj¹ naszego przyjaciela przy ¿yciu. Skontaktowa³em siê ju¿ z facetami przy portalu, by powstrzymaæ wszystkie statki. Ale bior¹c pod uwagê ich maskowanie, mog¹ ju¿ opuœciæ system.
+#L_D6_ans50=Albo ukryli siê gdzieœ w pobli¿u.
+#L_D6_msg60=Jeœli tak, to ich znajdziemy.
+#L_D6_ans60=Nastêpnie
+#L_D6_msg70=Te Szare na pewno nie ¿artuj¹. Przepraszam za twoj¹ dziewczynê. Jest gor¹c¹ krwi¹, ale doskona³¹ wojowniczk¹. Jeœli kiedykolwiek dowiem siê coœ o Szarych lub waszym przyjacielu, skontaktujê siê z wami natychmiast. Ale na razie powodzenia w poszukiwaniach.
+#L_D6_ans70=Nie chcesz pomóc?
+#L_D6_msg80=Nie, kolego, masz swoje cele, ja swoje, które s¹ zupe³nie inne. Powodzenia.
+#L_D6_ans80=Nastêpnie
+#L_D6_msg90=Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D6_ans90=Nastêpnie

@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alexandra
-#L_D23_msg00=We failed the mission, dammit!
-#L_D23_ans00=Or completed it alternatively by destroying the very project.
-#L_D23_msg10=But Corsair wanted to negotiate with Trump. We should've interfered.
-#L_D23_ans10=This is just an old divide and rule tactics. Alexandra, you heard them. Trump is an old imperial attack dog. If he grappled with his brother in arms, we never even had a chance to come to an agreement.
-#L_D23_msg20=And I think all is gas and gaiters. What should we do now?
-#L_D23_ans20=(Dalej)
-#L_D23_msg30=Let's get back to Eridan. There's nothing else we can do here.
-#L_D23_ans30=(Dalej)
+#L_D23_msg00=Hej, co ty w ogóle robisz? Jakie by³y twoje rozkazy?!
+#L_D23_ans00=Pomyœla³em, ¿e mo¿e pokazanie ³adunku na stacji sprawi, ¿e Triada bêdzie bardziej sk³onna do wspó³pracy.
+#L_D23_msg10=Ktoœ, zrób ludzkoœci przys³ugê. Zabij tego idiota.
+#L_D23_ans10=(Nastêpne)
+#L_D23_msg20=Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Nie zwlekaj, jeœli przegapimy kolejny termin, jego prawnicy nas rozszarpi¹.
+#L_D23_ans20=Nastêpnie
+#L_D23_msg30=Wi¹¿e siê to z pewnym ryzykiem, ale czy cokolwiek jest dzisiaj bezpieczne? Poza tym, nie powinno siê próbowaæ opuszczaæ systemu moim starym tr¹b¹. Jak tylko wjdzie w portal, pok³ad komputera da mi znaæ, a ja z kolei zainicjujê sekwencjê autodestrukcji. Pytasz z ciekawoœci, nieprawda¿?
+#L_D23_ans30=Nastêpnie
 #L_D23_msg40=By Space, it'll take us half a year to get to Eridan from here.
-#L_D23_ans40=(Dalej)
+#L_D23_ans40=Nastêpnie
 #L_D23_msg50=I can't help you, the device is discharged.
-#L_D23_ans50=(Dalej)
+#L_D23_ans50=Nastêpnie

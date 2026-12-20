@@ -1,0 +1,15 @@
+;*****************************
+;Dialog14.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alex
+#L_D14_msg00			= Zdarzy³y siê nieprzewidziane okolicznoœci. Korporaci nie mogli mi zapewniæ eskorty. Wszystkie ich statki wojskowe zosta³y przypisane do jakiegoœ grubego ryba, który wyp³yn¹³ ze stacji.
+#L_D14_ans00			= (Nastêpne)
+#L_D14_msg10			= Jaki grubý ryba? Jaki jest jego cel? Ile statków jest w eskodarze? Odpowiedz szybko!
+#L_D14_ans10			= (Nastêpne)
+#L_D14_msg20			= Do licha! Uwaga, wszyscy! Rozpocznijcie natychmiast skanowanie szerokopasmowe. Szukajcie du¿ego skumulowania statków.
+#L_D14_ans20			= (Nastêpne)
+#L_D14_msg30			= Major, zespó³ patrolowy Gamma wykry³ s³aby sygna³ zbli¿aj¹cy siê do portalu Odpadków.
+#L_D14_ans30			= (Nastêpne)

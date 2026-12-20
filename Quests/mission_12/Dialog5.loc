@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D5_msg00=What's next, boss?
-#L_D5_ans00=We'll search for Ternie.
-#L_D5_msg10=Sure thing, but where exactly?
-#L_D5_ans10=(Dalej)
-#L_D5_msg20=Let's try our luck with InoCo, perhaps?
-#L_D5_ans20=You mean corporators might be involved in this?
-#L_D5_msg30=No, of course not! It's just... You see, our group was to create a mathematical model to optimize corporate trade routes. So, the company let us access the trade vessel monitoring system. You entered engine signature and it showed us which portals that ship had jumped through.
-#L_D5_ans30=Jana, spare me the details. I need results, not methods. You said it required engine signatures. Do you have them?
-#L_D5_msg40=Well, I had time to read a few, but not all of them. You know, it has just become a habit since that project and-
-#L_D5_ans40=Excellent! And don't ever try to get out of it! Team, we'll going to pay InoCo a visit. I believe our passes are still valid.
-#L_D5_msg50=Aw, we'll have to drag through Hanoi again...
-#L_D5_ans50=Not again, but once more. And not to drag, but to sail through. Besides, I'm in the right mood to tan a few hides. Pirates'd better leave us alone. Off we go!
+#L_D5_msg00=Dok¹d teraz, partnerze?
+#L_D5_ans00=Bêdziemy szukaæ Ternie.
+#L_D5_msg10=Jasne, ale dok³adnie gdzie?
+#L_D5_ans10=Nastêpnie
+#L_D5_msg20=Mo¿e spróbujmy szczêœcia z InoCo?
+#L_D5_ans20=Chcesz powiedzieæ, ¿e korpo mog¹ byæ w to zamieszani?
+#L_D5_msg30=Nie, oczywiœcie, ¿e nie! Chodzi o to... Wiesz, nasza grupa mia³a stworzyæ model matematyczny do optymalizacji korporacyjnych tras handlowych. Wiêc firma pozwoli³a nam uzyskaæ dostêp do systemu monitorowania statków handlowych. Wpisa³eœ sygnaturê silnika i pokazywa³o, przez jakie portale statek siê przeskoczy³.
+#L_D5_ans30=Janno, oszczêdŸ mi szczegó³ów. Potrzebujê wyników, nie metod. Powiedzia³aœ, ¿e wymaga to sygnatur silników. Masz je?
+#L_D5_msg40=No có¿, mia³em czas przeczytaæ kilka, ale nie wszystkie. Wiesz, sta³o siê to nawykiem od tego projektu i-
+#L_D5_ans40=Doskona³e! I nigdy nie próbuj siê z tego wywin¹æ! Zespó³, odwiedzimy InoCo. S¹dzê, ¿e nasze przepustki s¹ nadal wa¿ne.
+#L_D5_msg50=Oj, znowu bêdziemy musieli siê wlec przez Hanoi...
+#L_D5_ans50=Nie znów, ale jeszcze raz. I nie wlec siê, tylko pop³yn¹æ przez. Poza tym, jestem w odpowiednim nastroju, ¿eby kilku skór opaliæ. Piraci lepiej niech nas zostawi¹ w spokoju. Ruszamy!

@@ -1,0 +1,10 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSAgent
+#L_D6_msg00			= Doskonale. £adunki skacz¹ pierwsze, my za nimi.
+#L_D6_ans00			= Nie ma mowy. Coœ jest nie tak!
+#L_D6_ans01			= Dobrze. Ale pamiêtaj, obserwujê Wasz ka¿dy ruch!

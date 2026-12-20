@@ -8,47 +8,47 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_18d_02a=Ensure the arrival of reinforcements from Fronn.
-#L_Quest_18d_02b=To ensure that Triada reinforcements arrive, you must eliminate the guards at the Fronn portal.
-#L_Quest_18d_03a=Destroy the station.
-#L_Quest_18d_03b=Destroy the station where SAM's server is located.
-#L_Quest_18d_04a=Ensure the arrival of reinforcements from Gaeon.
-#L_Quest_18d_04b=To ensure that reinforcements arrive, you must eliminate the guards at the Gaeon portal.
-#L_Quest_18d_05a=Ensure the arrival of reinforcements from hyperspace.
-#L_Quest_18d_05b=To ensure that reinforcements arrive, you must shoot down hyperspace jammers.
-#L_Quest_18d_06a=Find the mainframe station.
-#L_Quest_18d_06b=There are several stations in this system. One of them is SAM's mainframe. You must find it.
+#L_Quest_18d_02a			= Zapewnij przyjœcie posi³ków z Fronn.
+#L_Quest_18d_02b			= Aby zapewniæ przyjœcie posi³ków Triady, musisz wyeliminowaæ stra¿ników przy portalu Fronn.
+#L_Quest_18d_03a			= Zniszcz stacjê.
+#L_Quest_18d_03b			= Zniszcz stacjê, na której znajduje siê serwer SAM.
+#L_Quest_18d_04a			= Zapewnij przyjœcie posi³ków z Gaeon.
+#L_Quest_18d_04b			= To ensure that reinforcements arrive, you must eliminate the guards at the Gaeon portal.
+#L_Quest_18d_05a			= Zapewnij przyjœcie posi³ków z hiperspace.
+#L_Quest_18d_05b			= Aby zapewniæ przyjœcie posi³ków, musisz zestrzeliæ zak³ócacze hiperspace.
+#L_Quest_18d_06a			= Find the mainframe station.
+#L_Quest_18d_06b			= There are several stations in this system. One of them is SAM's mainframe. You must find it.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=Partner, what the hell?!
-#L_Natali_01=That was very stupid!
-#L_Sedoy_01=Have you decided to cross the front line, boss? No way.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Natali_01			= Nie b¹dŸ g³upi, Alex. Berserki wylewaj¹ce siê z Vaudille oznacza, ¿e nikogo nie pozostawiono przy ¿yciu tam. Musimy uciekaæ.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_Corsair_01=The bridges have been burned – the tincan has disabled the portal.
-#L_Tramp_01=Then we must not hang around here and move deeper into the system, where it's easier to maneuver.
+#L_Corsair_01			= Wygl¹da na to, ¿e tego nie bêdziemy potrzebowaæ. Uwaga, wszystkie zespo³y! Ogólny alarm! Aktywowaæ zag³uszacze!
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
 
-#L_Ranolds_01=I can see you can use our help.
-#L_Corsair_02=We can use anyone's help now, including shamans and gypsies!
+#L_Ranolds_01			= I can see you can use our help.
+#L_Corsair_02			= Co to... Alexandra, twój przyjaciel jest szalony?
 
-#L_Tramp_02=Excellent work! You should be proud of yourselves!
-#L_Corsair_03=I've seen better. I've never done better though. That's probably the reason I'm still alive. Enough compliments, we need to clear up this place.
-#L_Alex_01=Great! I'll message our reinforcements!
+#L_Tramp_02			= Zespo³y do aborda¿u, zabezpieczyæ kluczowe punkty stacji, wyl¹dowaæ i zatrzymaæ wrogie statki.
+#L_Corsair_03			= Œwietnie! Come on, let's give them hell!
+#L_Alex_01			= Œwietnie! I'll message our reinforcements!
 
-#L_Aia_01=I thought you decided to have all the fun for yourselves. All right, soldiers, let's show the tincans how we can fly!
+#L_Aia_01			= Nie trzeba nikogo szukaæ. Wiêc Alice, co robisz tutaj?
 
-#L_Sedoy_02=I hate this kind of tincans even more.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Lastochka_02=Why that bastard?! It should've blown to bits. An explosion would be nice too!
-#L_Natali_02=What was that?! Berserks have always fought to the death!
-#L_Kalem_01=Perhaps, this outcome is not suitable for all of them.
-#L_Cleric_01=I've located the exit signal. They are still here! Wait, I'll mark the coordinates.
+#L_Lastochka_02			= Wiêc, ruszamy?
+#L_Natali_02			= Co to by³o?! Berserks have always fought to the death!
+#L_Kalem_01			= To bêdzie trudne do ogarniêcia.
+#L_Cleric_01			= Wykry³em sygna³ wyjœcia. Wci¹¿ s¹ tutaj! Poczekaj, zaznaczê wspó³rzêdne.
 
-#L_Sedoy_03=So that's where they have motor oil changed! Who's eager to add some filings into their brake coils?
-#L_Sedoy_04=Hmm, it seems somebody has already been here. The debris looks like it was a dockyard.
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
 
-#L_sys_01=Main character died.
-#L_sys_02=Game over.
+#L_sys_01			= G³ówny bohater nie ¿yje.
+#L_sys_02			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
 
-#L_rep_fact=Maintenance dockyard
+#L_rep_fact			= Stacja konserwacyjna

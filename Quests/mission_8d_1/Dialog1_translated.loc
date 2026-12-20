@@ -1,0 +1,41 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30			= Nastêpnie
+#L_D1_msg40			= W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40			= Nastêpnie
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= Nastêpnie
+#L_D1_ans51			= Nastêpnie
+#L_D1_ans52			= No, pal, I'm not interested in barter. Settle this up with Alex yourself. But I'll tell him you tried to shake off the debt.
+#L_D1_msg60			= Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Mam nadziejê, ¿e da³em sobie jasno do zrozumienia. Czy mam dodaæ pocisk do moich argumentów?
+#L_D1_ans70			= Nastêpnie
+#L_D1_msg61			= Œwietnie. Za³adujê ten element do twojej ³adowni. Jeœli chodzi o pieni¹dze, jest taka misja dostarczenia sprzêtu górniczego do Debris 1. They've been expecting it for a long time, but all they can pay is 15,000 credits. Not much, I agree, but better than nothing.
+#L_D1_ans61			= O, to inna para butów, dziêkujê! Nie martw siê o ma³¹ nagrodê - grosz do grosza a bêdzie ³apka.
+#L_D1_ans63			= Thanks for the offer, but such missions are more hassle than they are worth.
+#L_D1_msg71			= Dziêkujê za zrozumienie. Za³adowa³em sprzêt i wys³a³em wiadomoœæ ze szczegó³ami misji. Przeka¿ moje pozdrowienia Alex. Tito out.
+#L_D1_ans71			= (Nastêpne)
+#L_D1_msg81			= Now I get it. We've established a society of altruists. Should we advertise ourselves? Like, "A team of experienced unmercenaries will deliver goods for free. In case of extreme need we shall pay you".
+#L_D1_ans81			= (Nastêpne)
+#L_D1_msg91			= Hej, Ternie kochanie. Pos³uchaj rady starego cz³owieka: z³ap tego m³odego i wprowadŸ go przed o³tarz. Napij go, jeœli trzeba, ale wyjdŸ za niego! M³odzieñcze, to by³ tylko test. Nie zamierzam pobieraæ op³at od przyjació³ mojej drobnej Ternie. Wgram dane na temat patroli MSF i lokalizacji jednostek na Twój komputer. Pos³uchaj mojej rady: unikaj tych militaryjnych grubasów. Maj¹ rozkaz strzelaæ primero i pytaæ póŸniej. Spotkasz si³y imperium, gdy wyjdziesz z portalu. Powiedz im, ¿e Watchmaker za³atwi³ ich sprawy i mog¹ znowu wysiadaæ. Niestety, to wszystko, co mogê zrobiæ w tej chwili.
+#L_D1_ans91			= Nastêpnie
+#L_D1_msg62			= Dziêkujê za pomoc, kolego, tego siê nie spodziewa³em. Jeœli chodzi o pieni¹dze, jest taka misja dostarczenia sprzêtu górniczego do Debris 1. They've been expecting it for a long time, but all they can pay is 15,000 credits. Not much, I agree, but better than nothing.
+#L_D1_ans62			= O, to inna para butów, dziêkujê! Nie martw siê o ma³¹ nagrodê - grosz do grosza a bêdzie ³apka.
+#L_D1_ans64			= Thanks for the offer, but such missions are more hassle than they are worth.
+#L_D1_msg72			= It's up to you do entsche. But thanks again for understanding. Give my regards to Alex. Tito out.
+#L_D1_ans72			= (Nastêpne)
+#L_D1_msg82			= Szefie, powinniœmy przyj¹æ misjê. By³a ³atwa.
+#L_D1_ans82			= Siwow³osy, ile ³atwych misji mo¿esz sobie przypomnieæ? Poza tym, zauwa¿y³em wzór: im ni¿sza nagroda, tym wiêcej troublesome the mission. So I suggest we focus on flying for the time being.

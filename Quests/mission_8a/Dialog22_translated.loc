@@ -1,0 +1,16 @@
+;*****************************
+;Dialog22.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m8a_Marko
+#L_D22_msg00			= To ten facet, który ciê oszuka³ w kasynie?
+#L_D22_ans00			= Nastêpnie
+#L_D22_msg10			= Wygl¹da na to.
+#L_D22_ans10			= Nastêpnie
+#L_D22_ans11			= Well, the price is all right. Let me transfer the money.
+#L_D22_msg21			= Œwietnie! Businessmen can always come to an agreement. The container is onboard of your ship. We hope to see you again in this land of stability, democracy and justice of the Phoenix Sector.
+#L_D22_ans21			= (Nastêpne)
+#L_D22_msg31			= Partner, I can't believe it. You gave them money so easily! There was my share as well. And Greyhair's! It was Greyhair's share too!
+#L_D22_ans31			= Calm down, Ternie. It was easier that way. Now we should head for Endoria and ask Viper a few questions.

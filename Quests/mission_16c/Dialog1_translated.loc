@@ -1,0 +1,27 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D1_msg00			= Do diab³a, Greys ju¿ tu s¹! Przygotujcie broñ!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Alexandra, uspokój siê. Nie widzisz, ¿e nie strzelaj¹? Na razie...
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Partnersze, co robi¹ Greys tutaj?
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Alexandra, pozwól, ¿e ich przedstawiê. Mo¿e to nasi nowi sojusznicy. Co z admira³em, mimochodem? Wys³a³eœ mu wiadomoœæ?
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= Admira³... Powiedzmy, ¿e nie bêdê w stanie zorganizowaæ z nim spotkania.
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Do diab³a, liczy³em na jego pomoc. Dobra, zbli¿ siê do stacji. Musimy omówiæ wiele problemów. Phantom, skoñczy³eœ demonta¿ sprzêtu?
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Potrzebujê przynajmniej godziny.
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Nie masz jej. Ewakuuj ludzi do Llanowar, zostaw sprzêt.
+#L_D1_ans70			= (Nastêpne)
+#L_D1_msg80			= O, tak? ¯eby znowu potem b³agaæ swoich szanta¿ystów o nie?
+#L_D1_ans80			= (Nastêpne)
+#L_D1_msg90			= Dlaczego jesteœ tak sk¹py? Có¿, spakuj siê i wyjedŸ, wiesz, co jest na szali.
+#L_D1_ans90			= (Nastêpne)

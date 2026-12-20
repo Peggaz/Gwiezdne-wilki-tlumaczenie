@@ -8,38 +8,38 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_16e_01a=Head for the station.
-#L_Quest_16e_01b=Reach SAM's mainframe to unload the neurochips.
-#L_Quest_16e_02a=Get back to the station.
-#L_Quest_16e_02b=Get back to the station to load additional equipment necessary for the operation and replenish ammo.
-#L_Quest_16e_03a=Destroy the NESF HQ.
-#L_Quest_16e_03b=Your primary goal is to destroy the NESF headquarters. Destroying communication or hyperspace jammers or portal guards will allow you to call for backup.
+#L_Quest_16e_01a			= Head for the station.
+#L_Quest_16e_01b			= Dotrzyj do mainframe SAM, aby roz³adowaæ neurochipy.
+#L_Quest_16e_02a			= Get back to the station.
+#L_Quest_16e_02b			= Wróæ do stacji, aby za³adowaæ dodatkowy sprzêt niezbêdny do operacji i uzupe³niæ amunicjê.
+#L_Quest_16e_03a			= Zniszcz kwaterê g³ówn¹ NESF.
+#L_Quest_16e_03b			= Twój g³ówny cel to zniszczenie kwatery g³ównej NESF. Zniszczenie zak³ótaczy komunikacyjnych lub hiperspacyjnych lub stra¿ników portalu pozwoli Ci wezwaæ posi³ki.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Hero_01=Heh, it was right - they don't fire back.
-#L_Yana_01=Why did you do that? SAM said we would need them.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Yana_01			= Nie mam sygna³ów z kapsu³y ratunkowej transportera.
 
-#L_Yana_02=Whoa! If only I could shoot like this before! I would pass my entrance exams for corporation security service.
-#L_Hero_02=Why, did you dream of serving in InoCo Security?
-#L_Yana_03=Not quite. But their uniform is so nice!
+#L_Yana_02			= Dok¹d powinniœmy iœæ teraz?
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_Yana_03			= A my nic nie zrobiliœmy!
 
-#L_sys_01=Your team is full.
+#L_sys_01			= G³ówny bohater nie ¿yje.
 
-#L_Uel_01=Initiating hyper jump. Get ready.
+#L_Uel_01			= Inicjowanie skoku hiper. Gotuj siê.
 
-#L_Uel_02=Activating wide-range scanner.
-#L_Uel_03=Communication jammer detected.
-#L_Uel_04=Hyperspace jammer detected.
-#L_Uel_05=Automatic security systems detected.
-#L_Uel_06=Several large vessels detected.
-#L_Uel_07=Significant enemy forces detected by the portal. The intersystem portal is deactivated.
-#L_Uel_08=Marking detected objects on the map. Outputting results to screen.
+#L_Uel_02			= Aktywowanie skanera dalekiego zasiêgu.
+#L_Uel_03			= Wykryto zak³ótacz komunikacyjny.
+#L_Uel_04			= Wykryto zak³ótacz hiperspacyjny.
+#L_Uel_05			= Wykryto automatyczne systemy bezpieczeñstwa.
+#L_Uel_06			= Wykryto kilka du¿ych statków.
+#L_Uel_07			= Wykryto znacz¹ce si³y wroga przy portalu. Portal miêdzygwiezdny jest zdezaktywowany.
+#L_Uel_08			= Oznaczanie wykrytych obiektów na mapie. Wyniki wyœwietlane na ekranie.
 
-#L_Hero_03=Yes! Buoys destroyed. SAM, call for backup!
-#L_Uel_09=Affirmative. Signal sent, backup on the way.
+#L_Hero_03			= O, ju¿.
+#L_Uel_09			= Twierdz¹ce. Sygna³ wys³any, posi³ki w drodze.
 
-#L_Hero_04=SAM, you said you could call for backup from here. Do it!
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
 
-#L_Uel_10=Mission accomplished. Nothing prevents us from creating the perfect society now.
+#L_Uel_10			= Misja zakoñczona. Nic nie stoi na przeszkodzie, aby stworzyæ teraz idealne spo³eczeñstwo.

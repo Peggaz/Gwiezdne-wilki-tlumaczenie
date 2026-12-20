@@ -1,0 +1,44 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m8d_Yanos
+#L_D4_msg00			= Dok¹d teraz, partnerze?
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg30			= Dobrze, ¿e zdecydowa³eœ siê rozmawiaæ. To zostanie wziête pod uwagê na procesie.
+#L_D4_ans30			= (Nastêpne)
+#L_D4_msg40			= Nie mówiê za du¿o. Rozmawiam o interesach. Dobra, dobra, lepiej siê wstrzymam. Albo znowu zaczniecie marudziæ. Nie tylko straci³em ca³¹ fortunê, muszê jeszcze s³uchaæ Waszego marudzenia.
+#L_D4_ans40			= (Nastêpne)
+#L_D4_msg50			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D4_ans50			= (Nastêpne)
+#L_D4_msg60			= Dobra. Teraz przyjrzyj siê bli¿ej, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych z ocala³ymi korporatowcami w œrodku. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans60			= (Nastêpne)
+#L_D4_msg70			= O naprawdê? After you've lost everything at a casino? Just whose idiotic brain came up with an idea of repaying a debt by means of dice?
+#L_D4_ans70			= (Nastêpne)
+#L_D4_msg80			= Puste wiadomoœci nic nie znacz¹ dla mnie, nawet jeœli s¹ oznaczone ró¿nymi kodami bezpieczeñstwa. Ka¿êby moim ludziom otworzyæ ogieñ dawno temu, gdyby nie dziwne wydarzenia maj¹ce tu miejsce w Vulcanie. Niestety, wasze informacje doskonale je wyjaœniaj¹, wiêc nie mogê ich zignorowaæ.
+#L_D4_ans80			= (Nastêpne)
+#L_D4_msg90			= Dotycz¹ tylko korporacji, nie obcych. Rozumiesz o co chodzi? Mogê tylko powiedzieæ to: jesteœmy jedynym personelem ludzkim w tym systemie. Stra¿nicy portali to tylko boty, stacja jest ca³kowicie niedostêpna. Ponadto du¿a formacja Berserków dotar³a tutaj, a Astrolabs odciê³a nas od g³ównej kwatery InoCo.
+#L_D4_ans90			= (Nastêpne)
+#L_D4_msg100			= Kapcie, zapomnia³eœ o zombie.
+#L_D4_ans100			= (Nastêpne)
+#L_D4_msg110			= Niczego nie zapomnia³em, i musisz uwa¿aæ na jêzyk. Na ile mogê stwierdziæ, niektórzy stra¿nicy stacji to zombie - ludzie odhibernowani i wsadzeni do kokpitów myœliwców. Ca³kowicie szaleni, ale bardzo dobrzy jako ¿o³nierze - widzieliœmy ich w akcji. Oznaczê miejsca, gdzie mo¿ecie napotkaæ wroga. Idziemy z wami.
+#L_D4_ans110			= (Nastêpne)
+#L_D4_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D4_ans120			= (Nastêpne)
+#L_D4_msg130			= Jeœli masz racjê i kolejne wiadro mikrochipów przejê³o kontrolê nad korporacj¹, ja i moi ch³opcy zostaniemy nagrodzeni. Ale jeœli to jakiœ sztuczek, po prostu ciê zabijê. Wiêc tak, jestem ca³kowicie pewien.
+#L_D4_ans130			= (Nastêpne)
+#L_D4_msg140			= Ludzie, pope³niacie b³¹d!
+#L_D4_ans140			= (Nastêpne)
+#L_D4_ans141			= (Nastêpne)
+#L_D4_msg150			= Sêdzia wyrazi³ siê. Twoja kolej, Corsairze.
+#L_D4_ans150			= (Nastêpne)
+#L_D4_msg160			= No, doœæ szkoda, nieprawda¿... Wiêc, admira³o, wrogowie do koñca, prawda?
+#L_D4_ans160			= (Nastêpne)
+#L_D4_msg151			= Alex, powinieneœ naprawdê siê poddaæ. Gwarantujê, ¿e choæbyœ zosta³ wys³uchany. A informacje o neurochipach zostan¹ dok³adnie sprawdzone.
+#L_D4_ans151			= (Nastêpne)

@@ -4,8 +4,8 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_contra=Stacja "Loris-453"
-#L_nav_06=Stacja "Gloria-42"
-#L_nav_07=Stacja "Gloria-41"
-#L_nav_02=Stacja Patrolu
-#L_RELAY=BAANG HQ
+#L_contra			= Stacja "Loris-453"
+#L_nav_06			= Magazyn piratów
+#L_nav_07			= G³owica Raymonda
+#L_nav_02			= Zniszczona stacja piratów
+#L_RELAY			= Kwatera G³ówna BAANG

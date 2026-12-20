@@ -1,0 +1,15 @@
+;*****************************
+;Dialog10.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D10_msg00			= Partnerze, dosta³em wiadomoœæ od twojego przyjaciela.
+#L_D10_ans00			= (Nastêpne)
+#L_D10_msg10			= S³uchaj, jeœli nie potrzebujesz tej pracy, mo¿esz po prostu mi powiedzieæ. Ale uciekanie w ten sposób, maj¹c nadziejê, ¿e nie zostaniesz zauwa¿ony... To niepowa¿ne. Ale wzi¹³em podpowiedŸ, dziêkujê. Dam sobie radê sam. Do widzenia.
+#L_D10_ans10			= (Nastêpne)
+#L_D10_msg20			= Wygl¹da na to, ¿e sp³ukaliœmy kontrakt w kanale. Przepraszam za to, szefu.
+#L_D10_ans20			= No có¿, to nie pierwsze i nie ostatnie. Ruszajmy dalej.
+#L_D10_msg30			= Dok¹d, partnerze?
+#L_D10_ans30			= Triada musi wiedzieæ coœ o ca³ym tym zamieszaniu. PojedŸmy do Candeli.

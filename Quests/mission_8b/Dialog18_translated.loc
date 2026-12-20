@@ -1,0 +1,10 @@
+;*****************************
+;Dialog18.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m7f_Dikkens
+#L_D18_msg00			= Statku transportowym, natychmiast wy³¹cz silniki i leñ do bocie. Zostajesz aresztowany.
+#L_D18_ans00			= Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D18_ans01			= I doubt you can be trusted as well. Attack!

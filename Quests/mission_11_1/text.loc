@@ -8,105 +8,105 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_11_1_01a=Inspect the points.
-#L_Quest_11_1_01b=Check emission sources found by Phantom.
-#L_Quest_11_1_02a=Return to the portal.
-#L_Quest_11_1_02b=Things are getting hotter in this system. We'd better return to the portal.
-#L_Quest_11_1_03a=Protect Phantom.
-#L_Quest_11_1_03b=Protect Phantom. He is the only one who knows how to use the hyperspace node scanner and how to get out of this system.
-#L_Quest_11_1_04a=Jump through the portal.
-#L_Quest_11_1_04b=You need to jump through the portal to leave the system.
-#L_Quest_11_1_05a=Return to X220.
-#L_Quest_11_1_05b=Aliens are showing patience, but you'd better return to the border systems.
-#L_Quest_11_1_06a=Escort Phantom.
-#L_Quest_11_1_06b=Take Phantom to inhabited systems.
-#L_Quest_11_1_07a=Leave for Al-Ariash.
-#L_Quest_11_1_07b=Zurab promises to ransack the entire systems in search of the grey ships, but they doesn't seem to be planning to stay here. We'd better leave far borders and find an ally who can help you track Ternie's kidnappers down.
+#L_Quest_11_1_01a			= Zbadaj punkty.
+#L_Quest_11_1_01b			= SprawdŸ Ÿród³a emisji znalezione przez Phantoma.
+#L_Quest_11_1_02a			= Wróæ do portalu.
+#L_Quest_11_1_02b			= W tym systemie robi siê coraz gorêcej. Lepiej wróæ do portalu.
+#L_Quest_11_1_03a			= Ochroniaj Photoma.
+#L_Quest_11_1_03b			= Ochroniaj Photoma. On jest jedynym, który wie, jak u¿ywaæ skanera wêz³ów hiperspatialnych i jak wyjœæ z tego systemu.
+#L_Quest_11_1_04a			= Skocz przez portal.
+#L_Quest_11_1_04b			= Musisz skoczyæ przez portal, by opuœciæ system.
+#L_Quest_11_1_05a			= Wróæ do X220.
+#L_Quest_11_1_05b			= Obcy wykazuj¹ cierpliwoœæ, ale lepiej wróæ do systemów granicznych.
+#L_Quest_11_1_06a			= Esortuj Photoma.
+#L_Quest_11_1_06b			= Zabierz Photoma do zamieszkanych systemów.
+#L_Quest_11_1_07a			= Wyrusz do Al-Ariash.
+#L_Quest_11_1_07b			= Zurab obiecuje, ¿e przetrz¹œnie ca³e systemy w poszukiwaniu szarych statków, ale nie wydaj¹ siê planowaæ tu zostaæ. Lepiej opuœciæ dalekie granice i znaleŸæ sojusznika, który pomo¿e ci namierzyæ porywaczy Ternie.
 
-#L_Quest_11_1_06b=Take Phantom to familiar inhabited systems.
+#L_Quest_11_1_06b			= Zabierz Photoma do znanych zamieszkanych systemów.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=My god...
-#L_Phantom_01=Congratulations, ladies and gentlemen, we've found a Precursor artefact.
-#L_Hero_01=Putting this on board will be problematic.
-#L_Phantom_02=I couldn't even imagine we would stumble upon something like this.
-#L_Lastochka_02=But what's this? Seems like a huge vessel.
-#L_Phantom_03=I believe we'll get to know it in time. For now let's focus on, umm, less global goals. The preliminary scan indicated three emission sources. I suggest that we split: I'll visit the strongest, you examine the remaining two. Contact me immediately, if you find anything interesting. Put smaller things on board right away.
-#L_Hero_02=All right.
+#L_Lastochka_01			= Mój Bo¿e...
+#L_Phantom_01			= Gratulacje, panowie i panie, znaleŸliœmy artefakt Precursorów.
+#L_Hero_01			= W³o¿enie tego na pok³ad bêdzie problematyczne.
+#L_Phantom_02			= Nie mogliœmy nawet przypuszczaæ, ¿e natrafimy na coœ takiego.
+#L_Lastochka_02			= Ale co to jest? Wygl¹da na ogromny statek.
+#L_Phantom_03			= Wierzê, ¿e dowiemy siê o nim w czasie. Na razie skupmy siê na, eee, mniej globalnych celach. Wstêpne skanowanie wskaza³o trzy Ÿród³a emisji. Sugerujê, byœmy siê rozdzielili: ja odwiedzê najsilniejsze, ty zbadasz pozosta³e dwa. Skontaktuj siê ze mn¹ natychmiast, jeœli znajdziesz coœ interesuj¹cego. WsadŸ mniejsze rzeczy na pok³ad od razu.
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
 
-#L_Hero_03=Let's collect everything we can. Auctioneer will sort them out.
-#L_Hero_04=Great, we're done here. Let's head for the second point.
+#L_Hero_03			= Zbierzmy wszystko, co mo¿emy. Aukcyjnik to pouk³ada.
+#L_Hero_04			= Œwietnie, skoñczyliœmy tutaj. Udajmy siê do drugiego punktu.
 
-#L_Sedoy_01=Hey, where did these come from?
-#L_Lastochka_03=I have no idea, but it seems we're not their first contact. Partner, let's scram out of harm's way. We have so many artifacts - enough for our grandchildren to be rich.
-#L_Hero_05=I'm afraid we can't. I've got weird radar readings.
-#L_Sedoy_02=Curses! Aliens!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Lastochka_03			= Nie mam pojêcia, ale wygl¹da na to, ¿e nie jesteœmy ich pierwszym kontaktem. Partnerze, wyrywajmy st¹d. Mamy tyle artefaktów, ¿e wystarczy, by nasze wnuki by³y bogate.
+#L_Hero_05			= Obawiam siê, ¿e nie mo¿emy. Mam dziwne odczyty radaru.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Phantom_04=...hear me? Aliens attacked us.
-#L_Phantom_05=...hear me? Aliens attacked me.
-#L_Hero_06=We can hear you. And we're also under attack.
-#L_Phantom_06=I see where you are. Stay there, I'll try to break through to you.
+#L_Phantom_04			= ...mnie s³ychaæ? Obcy zaatakowali nas.
+#L_Phantom_05			= ...mnie s³ychaæ? Obcy zaatakowali mnie.
+#L_Hero_06			= S³yszymy ciê. I nas te¿ atakuj¹.
+#L_Phantom_06			= Widzê, gdzie jesteœcie. Zostañcie tam, spróbujê przebiæ siê do was.
 
-#L_Hero_07=How did you manage to survive?
-#L_Phantom_07=I've loaded a few MIRVs on board before the flight. But friends, I'm afraid we shouldn't stay here for long. Let's return to the portal.
+#L_Hero_07			= Jak ci siê uda³o prze¿yæ?
+#L_Phantom_07			= Za³adowa³em kilka MIRV na pok³ad przed lotem. Ale przyjaciele, obawiam siê, ¿e nie powinniœmy zostaæ tutaj na d³ugo. Wróæmy do portalu.
 
-#L_Lastochka_04=Partner, we have visitors!
-#L_Hero_08=Head for the portal, Phantom, we'll cover you.
+#L_Lastochka_04			= Partnerze, mamy goœci!
+#L_Hero_08			= Phantom, zmierzaj do portalu, my ciê os³onimy.
 
-#L_Lastochka_05=Phew, we've repelled the attack.
-#L_Hero_09=We'll have time to rest on the other side of the portal.
-#L_Phantom_08=I've noticed an anomaly here. It's a powerful source of energy that grows every second. I don't know what that is, but I'm sure we shouldn't bother checking.
-#L_Sedoy_03=Step on it, boss!
+#L_Lastochka_05			= Uf, odparliœmy atak.
+#L_Hero_09			= Bêdziemy mieli czas odpocz¹æ po drugiej stronie portalu.
+#L_Phantom_08			= Zauwa¿y³em tu anomalie. To potê¿ne Ÿród³o energii, które roœnie co sekundê. Nie wiem, co to jest, ale jestem pewien, ¿e nie powinniœmy tego sprawdzaæ.
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
 
-#L_Sedoy_04=Boss, we're losing time!
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
 
-#L_Phantom_09=I didn't expect a field study to be that rich with events!
+#L_Phantom_09			= Nie spodziewa³em siê, ¿e badania terenowe bêd¹ takie bogate w wydarzenia!
 
-#L_Sedoy_05=We shouldn't stay here. Where was that signal you mentioned?
-#L_Phantom_10=I've marked it on the map.
-#L_Hero_10=Let's check it. It won't do us any harm.
+#L_Sedoy_05			= Nie powinniœmy tu zostaæ. Gdzie by³ ten sygna³, o którym wspomina³eœ?
+#L_Phantom_10			= Oznaczy³em go na mapie.
+#L_Hero_10			= SprawdŸmy to. Nie zaszkodzi nam.
 
-#L_Sedoy_06=So, where's the freaking portal?
-#L_Phantom_11=I said these were the probable coordinates. Just a second, I'll conduct another scan.
+#L_Sedoy_06			= Wiêc gdzie jest ten przeklêty portal?
+#L_Phantom_11			= Powiedzia³em, ¿e to prawdopodobne wspó³rzêdne. Chwileczkê, przeprowadzê kolejne skanowanie.
 
-#L_Sedoy_07=That's all we need. Get torpedoes ready. If we don't wreck the frigate quickly, we're doomed!
-#L_Phantom_12=I'll try using an old device of mine and disable frigate's shields.
-#L_Phantom_13=I did it! Don't lose your chance!
+#L_Sedoy_07			= To wszystko, czego nam potrzeba. Przygotuj torpedy. Jeœli szybko nie zniszczymy fregaty, jesteœmy skazani!
+#L_Phantom_12			= Spróbujê u¿yæ starego urz¹dzenia i wy³¹czyæ tarcze fregaty.
+#L_Phantom_13			= Uda³o siê! Nie zmarnujcie szansy!
 
-#L_Phantom_14=We can jump now.
+#L_Phantom_14			= Mo¿emy teraz skoczyæ.
 
-#L_Lastochka_06=Bastards! They shot the transport down!
-#L_Sedoy_08=We've got 2 more. Easier to protect.
-#L_Lastochka_07=But fewer artifacts to save! Hey, partner, be quicker with the guns!
+#L_Lastochka_06			= Ojej, ledwo uciekliœmy. Co teraz, partnerze?
+#L_Sedoy_08			= Mamy jeszcze 2. £atwiej chroniæ.
+#L_Lastochka_07			= Ale mniej artefaktów do uratowania! Hej, partnerze, szybciej z lufami!
 
-#L_Lastochka_08=We've lost 2 ships! Partner, have you forgotten your gunnery skills?!
-#L_Hero_11=Don't sleep at the rudder yourself.
-#L_Phantom_15=Take it easy, youngsters. Information is our goal, it's priceless.
-#L_Lastochka_09=We don't get paid for science.
+#L_Lastochka_08			= Straciliœmy 2 statki! Partnerze, nie zapomnia³eœ o swoich umiejêtnoœciach strzeleckich?!
+#L_Hero_11			= Nie œpij przy sterze sam.
+#L_Phantom_15			= Spokojnie, m³odzie¿. Informacja jest naszym celem, jest bezcenna.
+#L_Lastochka_09			= Nie p³ac¹ nam za naukê.
 
-#L_Lastochka_10=That's it... Our journey to this poky hole was in vain.
-#L_Hero_12=Enough. I've heard enough moaning about financial losses. We still have the mothership, its cargo bay is large enough. Besides, our hides are more valuable than all transports together.
-#L_Lastochka_11=But-
-#L_Hero_13=Enough I said! Let's focus on the current tasks.
+#L_Lastochka_10			= To koniec... Nasza podró¿ do tego nêdznego k¹cika by³a na nic.
+#L_Hero_12			= Doœæ. Wystarczy narzekania na straty finansowe. Wci¹¿ mamy matkê-statek, jego ³adownia jest wystarczaj¹co du¿a. Poza tym, nasze skóry s¹ cenniejsze ni¿ wszystkie transporty razem wziête.
+#L_Lastochka_11			= Czy jesteœ zwariowany?! Wychodzimy, œci¹gaj¹ si³y!
+#L_Hero_13			= Doœæ, powiedzia³em! Skupmy siê na obecnych zadaniach.
 
-#L_Sedoy_09=I wouldn't bluff these guys, boss.
-#L_Hero_14=And I won't. Let's scram.
+#L_Sedoy_09			= Nie blefowa³bym z tymi facetami, szefie.
+#L_Hero_14			= I nie bêdê. Wyrywajmy st¹d.
 
-#L_alien_01=You have what's not yours. Give our legacy back.
-#L_Lastochka_12=How I hate you, bastards...
+#L_alien_01			= Masz to, co nie twoje. Oddaj nasze dziedzictwo.
+#L_Lastochka_12			= Jak nienawidzê was, bastardy...
 
-#L_alien_02=The gates will close. Leave.
-#L_Lastochka_13=A fortune! They cost me a freaking fortune!
-#L_Sedoy_10=Be glad you're still alive.
-#L_Hero_15=Greyhair's right. Let's get out of here before someone else arrives to snatch us.
+#L_alien_02			= Bramy siê zamkn¹. WychodŸcie.
+#L_Lastochka_13			= Fortunê! Kosztowa³y mnie cholern¹ fortunê!
+#L_Sedoy_10			= B¹dŸ rád, ¿e wci¹¿ ¿yjesz.
+#L_Hero_15			= Siwow³ose ma racjê. WychodŸmy st¹d, zanim ktoœ inny przyjdzie nas z³apaæ.
 
-#L_grey_01=It's them.
-#L_hunter_01=Need help?
-#L_Hero_16=You bet!
+#L_grey_01			= Jesteœmy zaatakowani!
+#L_hunter_01			= Potrzebujecie pomocy?
+#L_Hero_16			= Oczywiœcie!
 
-#L_sys_01=This game is obviously not for you. Try playing Doom, Quake or Lineage. You might like them better.
-#L_sys_02=Land one of your team members at the base to unload the artifacts.
-#L_sys_03=The portal is open.
-#L_sys_04=Phantom is dead, you failed to protect him. That was a fatal mistake.
+#L_sys_01			= Ta gra oczywiœcie nie jest dla ciebie. Spróbuj zagraæ w Doom, Quake lub Lineage. Mo¿e ci siê bardziej spodobaæ.
+#L_sys_02			= Wyl¹duj jednego ze swoich cz³onków za³ogi na bazie, by roz³adowaæ artefakty.
+#L_sys_03			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.
+#L_sys_04			= Phantom nie ¿yje, nie uda³o ci siê go ochroniæ. To by³ b³¹d krytyczny.

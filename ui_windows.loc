@@ -5,103 +5,103 @@ FILETYPE STANDART
 ; TradeStation
 ;*******************************************
 
-#UI_TradeStationWndCaption      	= Stacja Handlowa
-#UI_TradeStationDockRequest     	= Initiate docking? 
-#UI_TradeStationUnDockRequest		= Initiate undocking?
+#UI_TradeStationWndCaption			= Stacja Handlowa
+#UI_TradeStationDockRequest			= Rozpocz¹æ dokowanie?
+#UI_TradeStationUnDockRequest			= Rozpocz¹æ odbijanie?
 
-#UI_FTrader_confirm 			= Wolny kupiec
-#UI_FTrader_dock 			= The trader offers his goods.
+#UI_FTrader_confirm			= Wolny kupiec
+#UI_FTrader_dock			= Handlarz oferuje swoje towary.
 
 ;*******************************************
 ; PatrolStation
 ;*******************************************
 
-#UI_PatrolStationWndCaption      	= Stacja Patrolu
-#UI_PatrolStationDockRequest    	= Initiate docking?
+#UI_PatrolStationWndCaption			= Stacja Patrolu
+#UI_PatrolStationDockRequest			= Rozpocz¹æ dokowanie?
 
 ;*******************************************
 ; STO Station
 ;*******************************************
 
-#UI_StationR_confirm = Dokowanie
-#UI_StationR_dock = Doki ze stacja obslugi technicznej?
-#UI_StationR_nodock = Nie udalo sie zadokowac do stacji serwisowej: niewystarczajaca ilosc kredytow.
-#UI_TradeStationNotChip     = Nie udalo sie uaktualnic firmware: niewystarczajaca ilosc kredytow.
-#UI_TradeStationOkChip     = Aktualizacja oprogramowania sprzetowego.
-#UI_TradeStationNotRepair     = Nie udalo sie naprawic: niewystarczajaca ilosc kredytow.
-#UI_TradeStationOkRepair     = Naprawa zakonczona.
+#UI_StationR_confirm			= Dokowanie
+#UI_StationR_dock			= Doki ze stacja obslugi technicznej?
+#UI_StationR_nodock			= Nie udalo sie zadokowac do stacji serwisowej: niewystarczajaca ilosc kredytow.
+#UI_TradeStationNotChip			= Nie udalo sie uaktualnic firmware: niewystarczajaca ilosc kredytow.
+#UI_TradeStationOkChip			= Aktualizacja oprogramowania sprzetowego.
+#UI_TradeStationNotRepair			= Nie udalo sie naprawic: niewystarczajaca ilosc kredytow.
+#UI_TradeStationOkRepair			= Naprawa zakonczona.
 
-#UI_StationC_confirm =Dokowanie
-#UI_StationC_dock = Dokowanie na stacji?
-#UI_StationC_nodock = Dokowanie do stacji zabronione.
-#UI_CStationOk = Relacje z %s zostaly przywrocone do normy.
-#UI_CStationNot = Nie udalo sie przywrocic stosunkow: niewystarczajace srodki.
+#UI_StationC_confirm			= Dokowanie
+#UI_StationC_dock			= Dokowanie na stacji?
+#UI_StationC_nodock			= Dokowanie do stacji zabronione.
+#UI_CStationOk			= Relacje z %s zostaly przywrocone do normy.
+#UI_CStationNot			= Nie udalo sie przywrocic stosunkow: niewystarczajace srodki.
 
 ;*******************************************
 ; Recruits
 ;*******************************************
 
-#UI_RecruitsWndCaption      = Prosba od najemnikow
-#UI_RecruitsPayRequest     = Zaplacic najemnikom %s?
+#UI_RecruitsWndCaption			= Prosba od najemnikow
+#UI_RecruitsPayRequest			= Zaplacic najemnikom %s?
 
-#UI_RecruitsNoCashWndCaption      = Prosba od najemnikow
-#UI_RecruitsNoCash		= Niewystarczajace kredyty.
+#UI_RecruitsNoCashWndCaption			= Prosba od najemnikow
+#UI_RecruitsNoCash			= Niewystarczajace kredyty.
 
-#UI_Fmerc_confirm = Najemnicy
-#UI_Fmerc_join1 = Najemnicy sa chetni do przylaczenia sie za|%d kredytow.|Czy zgadzasz sie na ich zatrudnienie?
+#UI_Fmerc_confirm			= Najemnicy
+#UI_Fmerc_join1			= Najemnicy sa chetni do przylaczenia sie za|%d kredytow.|Czy zgadzasz sie na ich zatrudnienie?
 
-#UI_Fmerc_joined = Przylaczyli sie do was najemnicy.
-#UI_Fmerc_nojoined = Najemnicy nie dolaczyli do was.
-#UI_Fmerc_nojoined2 = Najemnicy odmowili przylaczenia sie do was.
-#UI_Fmerc_nojoined3 = Najemnicy odmowili przylaczenia sie do ciebie: za malo kredytow.
+#UI_Fmerc_joined			= Przylaczyli sie do was najemnicy.
+#UI_Fmerc_nojoined			= Najemnicy nie dolaczyli do was.
+#UI_Fmerc_nojoined2			= Najemnicy odmowili przylaczenia sie do was.
+#UI_Fmerc_nojoined3			= Najemnicy odmowili przylaczenia sie do ciebie: za malo kredytow.
 
 ;*******************************************
 ; Mini-quests
 ;*******************************************
 
-#UI_PatrolGIBDD_confirm 		= Informacja
-#UI_PatrolGIBDD_cost 			= Patrol ukara³ ciê grzywn¹ w wysokoœci %d kredytów.
+#UI_PatrolGIBDD_confirm			= Informacja
+#UI_PatrolGIBDD_cost			= Patrol ukara³ ciê grzywn¹ w wysokoœci %d kredytów.
 
-#UI_Pmoney_confirm 			= Pirate demands
-#UI_Pmoney_cost 			= Pirates demands %d credits.|Do you agree to pay?
+#UI_Pmoney_confirm			= ¯¹dania piratów
+#UI_Pmoney_cost			= Piraci ¿¹daj¹ %d kredytów.|Zgadzasz siê zap³aciæ?
 
-#UI_Special_Intuition_message 		= You used intuition.
+#UI_Special_Intuition_message			= U¿y³eœ intuicji.
 
 ;*******************************************
 ; Custom teleportation
 ;*******************************************
 
-#UI_TeleportWndCaption      = Podroz dalekiego zasiegu
-#UI_TeleportRequest     = Masz zamiar rozpoczac daleka podroz.|Czy chcesz pokonac ten dystans jednym skokiem?
-#UI_TeleportDecline      = Zdecydowales sie na samodzielny lot.
+#UI_TeleportWndCaption			= Podroz dalekiego zasiegu
+#UI_TeleportRequest			= Masz zamiar rozpoczac daleka podroz.|Czy chcesz pokonac ten dystans jednym skokiem?
+#UI_TeleportDecline			= Zdecydowales sie na samodzielny lot.
 
 ;*******************************************
 ; main & ingame menu
 ;*******************************************
 
-#UI_MainMenu				= Menu g³ówne
-#UI_Settings				= Ustawienia
+#UI_MainMenu			= Menu g³ówne
+#UI_Settings			= Ustawienia
 
-#UI_ResumeGame				= Kontynuuj
+#UI_ResumeGame			= Kontynuuj
 #UI_ResumeGameHint			= Kontynuuj
 
 #UI_StartNewGame			= Rozpocznij now¹ grê
 #UI_StartNewGameHint			= Rozpocznij now¹ grê
 
-#UI_Tutorial				= Szkolenie
+#UI_Tutorial			= Szkolenie
 #UI_TutorialHint			= Szkolenie
 
-#UI_LoadGame				= Wczytaj grê
+#UI_LoadGame			= Wczytaj grê
 #UI_LoadGameHint			= Wczytaj grê
 
-#UI_Credits				= Twórcy gry
-#UI_CreditsHint				= Twórcy gry
+#UI_Credits			= Twórcy gry
+#UI_CreditsHint			= Twórcy gry
 
-#UI_Cinematics				= Filmy
+#UI_Cinematics			= Filmy
 #UI_CinematicsHint			= Filmy
 
-#UI_Quit				= Wyjœcie
-#UI_QuitHint				= Wyjœcie
+#UI_Quit			= Wyjœcie
+#UI_QuitHint			= Wyjœcie
 
 #UI_UserProfileChange			= Aktualny u¿ytkownik:
 #UI_UserProfileNone			= Aktualny u¿ytkownik: <nie wybrano>
@@ -109,24 +109,24 @@ FILETYPE STANDART
 #UI_UserProfileSelect			= Wybierz profil u¿ytkownika
 #UI_UserProfileHint			= Wybierz profil u¿ytkownika
 
-#UI_Options				= Ustawienia
-#UI_OptionsHint				= Ustawienia
+#UI_Options			= Ustawienia
+#UI_OptionsHint			= Ustawienia
 
 #UI_GameControls			= Sterowanie
 #UI_GameControlsHint			= Sterowanie
 
-#UI_InGameMenu				= 
+#UI_InGameMenu			= 
 
-#UI_SaveGame				= Zapisz grê
+#UI_SaveGame			= Zapisz grê
 #UI_SaveGameHint			= Zapisz grê
 
 #UI_ReturnToGame			= Wróæ do gry
 #UI_ReturnToGameHint			= Wróæ do gry
 
-#UI_QuitToMenu				= WyjdŸ do menu
+#UI_QuitToMenu			= WyjdŸ do menu
 #UI_QuitToMenuHint			= WyjdŸ do menu
 
-#UI_Version				= Wersja 1.12 (284.2331)
+#UI_Version			= Wersja 1.12 (284.2331)
 
 
 #UI_MMenuDialog_Apply			= Zastosowaæ zmiany?
@@ -136,92 +136,92 @@ FILETYPE STANDART
 ;*******************************************
 ; help window
 ;*******************************************
-#UI_HelpWindow				= Sterowanie
+#UI_HelpWindow			= Sterowanie
 
 ;*******************************************
 ; intermission menu
 ;*******************************************
-#UI_InterMissionMenu			= Menu przerwy
+#UI_InterMisjaMenu			= Menu przerwy
 
 #UI_IMSystemMenu			= Menu systemowe
 #UI_IMSystemMenuHint			= Menu systemowe
 
-#UI_IMNewsMissions			= Wiadomoœci i misje
-#UI_IMNewsMissionsHint			= Wiadomoœci i misje
+#UI_IMNewsMisjas			= Wiadomoœci i misje
+#UI_IMNewsMisjasHint			= Wiadomoœci i misje
 
-#UI_IMTeam				= Zespó³
-#UI_IMTeamHint				= Doœwiadczenie i rozwój zespo³u
+#UI_IMZespó³			= Zespó³
+#UI_IMZespó³Hint			= Doœwiadczenie i rozwój zespo³u
 
 #UI_IMMothership			= Statek-baza
 #UI_IMMothershipHint			= Statek-baza i hangary "B"
 
 #UI_IMMothershipUpgrade			= Ulepszenia statku-bazy
-#UI_IMMothershipUpgradeHint		= Montowanie wie¿yczek i innych systemów
+#UI_IMMothershipUpgradeHint			= Montowanie wie¿yczek i innych systemów
 
-#UI_IMShop				= Sklep
-#UI_IMShopHint				= Kupowanie myœliwców, uzbrojenia i systemów
+#UI_IMShop			= Sklep
+#UI_IMShopHint			= Kupowanie myœliwców, uzbrojenia i systemów
 
 #UI_IMBlackMarket			= Czarny rynek
 #UI_IMBlackMarketHint			= Podobnie jak w sklepie, ale z bogatszym asortymentem i wy¿szymi cenami.
 
-#UI_IMAftermath				= Podsumowanie misji
+#UI_IMAftermath			= Podsumowanie misji
 #UI_IMAftermathHint			= Informacje o nagrodzie i zdobytym doœwiadczeniu.
 
 ;*******************************************
 ; level up, pilot info, object info window
 ;*******************************************
 #UI_PilotInfoCaption			= Pilot
-#UI_TeamInfoCaption			= Zespó³
+#UI_Zespó³InfoCaption			= Zespó³
 #UI_ShipInfoCaption			= Statek
 #UI_ShipEquipCaption			= Informacje
 
 #UI_LUTabStatstic			= Statystyka
 #UI_LUTabSpeciality			= Specjalnoœæ
-#UI_LUTabPerks				= Umiejêtnoœci
+#UI_LUTabPerks			= Umiejêtnoœci
 
-#UI_Piloting				= Specjalizacja - pilota¿
-#UI_Gunnery				= Specjalizacja - strzelanie
-#UI_Missile				= Specjalizacja - pociski
+#UI_Piloting			= Specjalizacja - pilota¿
+#UI_Gunnery			= Specjalizacja - strzelanie
+#UI_Missile			= Specjalizacja - pociski
 #UI_ElectronicWarfare			= Specjalizacja - systemy
 #UI_UnspentPoints			= Wolne punkty doœwiadczenia
 
-#UI_PilotingDesc			= Pilot description
-#UI_GunneryDesc				= Gunner description
-#UI_MissileDesc				= Missiles description
-#UI_ElectronicWarfareDesc		= Systems description
-#UI_UnspentPointsDesc			= Unallocated experience
+#UI_PilotingDesc			= Opis pilota
+#UI_GunneryDesc			= Opis strzelca
+#UI_MissileDesc			= Opis pocisków
+#UI_ElectronicWarfareDesc			= Opis systemów
+#UI_UnspentPointsDesc			= Nieprzydzielone doœwiadczenie
 
 #UI_PilotInfoAbout			= Informacje o pilocie
-#UI_ShipInfoAbout			=
+#UI_ShipInfoAbout			= 
 
 #UI_ShipInfo1Captions			= Os³ony|Prêdkoœæ|Zwrotnoœæ
 #UI_ShipInfo1Values			= %d/%d|%s|%s
 #UI_ShipInfo2Captions			= Pancerz|Czujniki
 #UI_ShipInfo2Values			= %d/%d|%d
 
-#UI_PrevPilot				= Poprzedni pilot
-#UI_NextPilot				= Nastêpny pilot
-#UI_PrevShip				= Poprzedni statek
-#UI_NextShip				= Nastêpny statek
+#UI_PrevPilot			= Poprzedni pilot
+#UI_NextPilot			= Nastêpny pilot
+#UI_PrevShip			= Poprzedni statek
+#UI_NextShip			= Nastêpny statek
 
-#UI_PilotInfoShowAbout			= Show information
-#UI_PilotInfoShowStatus			= Show status
+#UI_PilotInfoShowAbout			= Poka¿ informacje
+#UI_PilotInfoShowStatus			= Poka¿ status
 
 #UI_PerkListSpeciality			= Specjalnoœæ
 #UI_PerkListPerks			= Umiejêtnoœci
 
-#UI_RestPoints				= Doœwiadczenie
+#UI_RestPoints			= Doœwiadczenie
 
-#UI_LevelUpHint				= Dodaj
+#UI_LevelUpHint			= Dodaj
 #UI_LevelDownHint			= Usuñ
 
 #UI_I_CarcassNames1			= Os³ony|Pancerz|Prêdkoœæ|Zwrotnoœæ|Czujniki
 #UI_I_CarcassValues1			= %d/%d|%d/%d|%s|%s|%s
 
-#UI_I_GunNames1				= %s|Rodzaj dzia³a||Uszkodzenia|Szybkostrzelnoœæ
+#UI_I_GunNames1			= %s|Rodzaj dzia³a||Uszkodzenia|Szybkostrzelnoœæ
 #UI_I_GunValues1			= |%s||%s|%s
 
-#UI_I_GunNames2				= |||Zasiêg|Celnoœæ
+#UI_I_GunNames2			= |||Zasiêg|Celnoœæ
 #UI_I_GunValues2			= |||%s|%s
 
 #UI_I_TurretNames2			= |||Zasiêg|Celnoœæ
@@ -232,7 +232,7 @@ FILETYPE STANDART
 #UI_I_TypeGunBig			= Ciê¿kie
 #UI_I_TypeGunSmall			= Lekkie
 #UI_I_TypeTurret			= Wie¿yczka
-#UI_I_TypeGKGun				= Bardzo ciê¿kie
+#UI_I_TypeGKGun			= Bardzo ciê¿kie
 #UI_I_TypeTurretGK			= Wie¿yczka
 	
 #UI_I_MIRVNames1			= %s||G³owice|Uszkodzenia
@@ -247,147 +247,147 @@ FILETYPE STANDART
 #UI_I_RocketNames2			= ||Zasiêg|Iloœæ
 #UI_I_RocketValues2			= ||%s|%d/%d
 
-#UI_I_LevelInfo				=
-#UI_I_ShipIndex				=
+#UI_I_LevelInfo			= 
+#UI_I_ShipIndex			= 
 
-#UI_PilotPoints				= Punkty %.1f
+#UI_PilotPoints			= Punkty %.1f
 #UI_LU_ApplyChanges			= Zastosowaæ zmiany dla pilota: %s?
 
-#UI_RC_CONFIRMCONTRACT			= Sign contract costing %i?
+#UI_RC_CONFIRMCONTRACT			= Podpisaæ kontrakt kosztuj¹cy %i?
 
-#UI_SelectTreeNote			= Musisz wybraæ schemat rozwoju swojego bohatera.| Do wyboru masz cztery specjalizacje:|pilota¿, strzelanie, pociski i systemy. 
-#UI_SelectTree				= Czy chcesz wybraæ ten schemat?
-#UI_SelectParams			= Now you can spend pilot's experience points
-#UI_StartGame				= Start a new game with parameters selected for pilot "%s"?|(Experience points can be spent later on the team screen.)
+#UI_SelectTreeNote			= Musisz wybraæ schemat rozwoju swojego bohatera.| Do wyboru masz cztery specjalizacje:|pilota¿, strzelanie, pociski i systemy.
+#UI_SelectTree			= Czy chcesz wybraæ ten schemat?
+#UI_SelectParams			= Teraz mo¿esz wydaæ punkty doœwiadczenia pilota
+#UI_StartGame			= Rozpocz¹æ now¹ grê z parametrami wybranymi dla pilota "%s"?|(Punkty doœwiadczenia mo¿na wydaæ póŸniej na ekranie zespo³u.)
 #UI_NeedNameInput			= Wpisz imiê swojego pilota w puste pole!
-#UI_FirstRunPerkWindowInfo		= The perk screen is read-only in flight.|You can only change perks at stations.
+#UI_FirstRunPerkWindowInfo			= Ekran perków jest tylko do odczytu podczas lotu.|Perki mo¿na zmieniaæ tylko na stacjach.
 
 ;*******************************************
 ; quest log
 ;*******************************************
-#UI_QuestLog				= Lista zadañ
-#UI_WorkLog				= Job log
+#UI_QuestLog			= Lista zadañ
+#UI_WorkLog			= Dziennik zleceñ
 
 #UI_QuestCompleted			= Wykonane
-#UI_QuestFailed				= Zawalone
+#UI_QuestFailed			= Zawalone
 #UI_QuestInProgress			= W trakcie
 
 #UI_QuestAddedStr			= DODANO ZADANIE: %s
 #UI_QuestCompletedStr			= WYKONANO ZADANIE: %s
 #UI_QuestFailedStr			= NIEPOWODZENIE: %s
-#UI_PilotRankUp				= Ranga zwiêkszona!
+#UI_PilotRankUp			= Ranga zwiêkszona!
 #UI_PilotRankDown			= Ranga zmniejszona!
 #UI_PilotRankNew			= Pilot uzyska³ now¹ rangê!
 
-#UI_NewsNewMail				= You have new mail.
-#UI_NewsNewHeader			= Fresh news available.
+#UI_NewsNewMail			= Masz now¹ pocztê.
+#UI_NewsNewHeader			= Dostêpne œwie¿e wiadomoœci.
 
-#UI_NewJournalEntry			= A new entry has been added to the journal.
-#UI_NewWorkAvaliable			= A new job is available.
+#UI_NewJournalEntry			= Do dziennika dodano nowy wpis.
+#UI_NewWorkAvaliable			= Dostêpne nowe zlecenie.
 
 ;*******************************************
 ; base, shop & inventory
 ;*******************************************
-#UI_TradePost				= Sklep
-#UI_BlackMarket				= Czarny rynek
-#UI_Trader				= Sklep
+#UI_TradePost			= Sklep
+#UI_BlackMarket			= Czarny rynek
+#UI_Trader			= Sklep
 
-#UI_B_Launch				= Launch the selected fighter
-#UI_B_ClearHangar			= Clear the selected hangar
+#UI_B_Launch			= Wystartuj wybrany myœliwiec
+#UI_B_ClearHangar			= Wyczyœæ wybrany hangar
 
 #UI_HangarCaption			= Hangary
-#UI_TeamCaption				= Zespó³
+#UI_Zespó³Caption			= Zespó³
 
 #UI_PilotInSpace			= (w kosmosie)
 #UI_PilotInRescue			= (w kapsule ratunkowej)
 
-#UI_PilotNewbie				= Novice pilot
-#UI_PilotThrdClass			= Pilot 3rd grade
-#UI_PilotScndClass			= Pilot 2nd grade
-#UI_PilotFrstClass 			= Pilot 1st grade
-#UI_PilotMaster				= Ace pilot
+#UI_PilotNewbie			= Pocz¹tkuj¹cy pilot
+#UI_PilotThrdClass			= Pilot 3 klasy
+#UI_PilotScndClass			= Pilot 2 klasy
+#UI_PilotFrstClass			= Pilot 1 klasy
+#UI_PilotMaster			= As pilota¿u
 
-#UI_H_PilotNewbie			= (novice pilot)
-#UI_H_PilotThrdClass			= (pilot 3rd grade)
-#UI_H_PilotScndClass			= (pilot 2nd grade)
-#UI_H_PilotFrstClass 			= (pilot 1st grade)
-#UI_H_PilotMaster			= (ace pilot)
+#UI_H_PilotNewbie			= (pocz¹tkuj¹cy pilot)
+#UI_H_PilotThrdClass			= (pilot 3 klasy)
+#UI_H_PilotScndClass			= (pilot 2 klasy)
+#UI_H_PilotFrstClass			= (pilot 1 klasy)
+#UI_H_PilotMaster			= (as pilota¿u)
 
-#UI_SHBuy				= Kup
-#UI_SHSell				= Sprzedaj
-#UI_SHTrade				= Handluj
-#UI_SHBuyAll				= Kup wszystko
-#UI_SHSellAll				= Sprzedaj wszystko
+#UI_SHBuy			= Kup
+#UI_SHSell			= Sprzedaj
+#UI_SHTrade			= Handluj
+#UI_SHBuyAll			= Kup wszystko
+#UI_SHSellAll			= Sprzedaj wszystko
 
-#UI_InvTabAll				= Wszystko
+#UI_InvTabAll			= Wszystko
 #UI_InvTabFighters			= Myœliwce
-#UI_InvTabGuns				= Dzia³a
+#UI_InvTabGuns			= Dzia³a
 #UI_InvTabMissiles			= Pociski
 #UI_InvTabSystems			= Systemy
-#UI_InvTabCargo				= £adunek
+#UI_InvTabCargo			= £adunek
 #UI_InvTabTurrets			= Wie¿yczki
 
-#UI_TextTurrets				= Wie¿yczka
+#UI_TextTurrets			= Wie¿yczka
 #UI_TextSmallGuns			= Lekkie dzia³ko
-#UI_TextBigGuns				= Cie¿kie dzia³o
-#UI_TextRockets				= Pociski
-#UI_TextSystems				= Systemy
+#UI_TextBigGuns			= Ciê¿kie dzia³o
+#UI_TextRockets			= Pociski
+#UI_TextSystems			= Systemy
 
 #UI_TextSystemModule			= System
 #UI_TextRocketModule			= Pocisk
 #UI_TextTurretModule			= Wie¿yczka
 #UI_TextSmallGun			= Lekkie dzia³ko
-#UI_TextBigGun				= Cie¿kie dzia³o
-#UI_TextGK				=
-#UI_TextTurretGK			=
+#UI_TextBigGun			= Ciê¿kie dzia³o
+#UI_TextGK			= 
+#UI_TextTurretGK			= 
 
 #UI_TextGunModule			= Dzia³o
 #UI_TextBaseCarcass			= Myœliwiec
 #UI_TextQuestObject			= Obiekt
 #UI_TextAbstractModule			= System
-#UI_TextMovingForceModule 		= Silniki
+#UI_TextMovingForceModule			= Silniki
 #UI_TextTradeObject			= £adunek
 
-#UI_B_ToggleHangars			= Do hangarów
-#UI_B_ToggleUpgrade			= Mothership upgrades
+#UI_B_ToggleHangary			= Do hangarów
+#UI_B_ToggleUpgrade			= Ulepszenia statku-bazy
 #UI_B_ToggleShop			= Sklep
 #UI_B_ToggleBlackMarket			= Czarny rynek
 
-#UI_B_Information 			= Informacje
+#UI_B_Information			= Informacje
 
-#UI_UseSystem				= U¿yj systemu
+#UI_UseSystem			= U¿yj systemu
 #UI_UseSystemProgress			= U¿ywane: %d%%
 
-#UI_GWF_Actions 			= Dzia³ania
-#UI_GWF_LeaveHangar 			= Opuœæ hangar
+#UI_GWF_Actions			= Dzia³ania
+#UI_GWF_LeaveHangar			= Opuœæ hangar
 
 ;*******************************************
 ; profile, save, load, news window
 ;*******************************************
 #UI_PRDialogCreateNew			= Utworzyæ nowy profil?
 #UI_PRDialogDelete			= Profil zostanie usuniêty. Kontynuowaæ?
-#UI_PRUser_Name                		= Nazwa u¿ytkownika
-#UI_PRUser_List                 	= Lista u¿ytkowników
+#UI_PRUser_Name			= Nazwa u¿ytkownika
+#UI_PRUser_List			= Lista u¿ytkowników
 
-#UI_SaveName                    	= Nazwa zapisu gry
-#UI_SaveList                  		= Lista zapisów gry
+#UI_SaveName			= Nazwa zapisu gry
+#UI_SaveList			= Lista zapisów gry
 
-#UI_LDialogError			= Failed to load the game.
+#UI_LDialogError			= Nie uda³o siê wczytaæ gry.
 #UI_LSDialogDelete			= Usun¹æ wybrany zapis gry?
 
-#UI_News				= Wiadomoœci
-#UI_Mail				= Listy
-#UI_Post				= Poczta
-#UI_Messages				= Messages
-#UI_Mission				= Mission
-#UI_Missions				= Missions
-#UI_Work				= Office
-#UI_Recruits				= Najemnicy
-#UI_Journal				= Dziennik
+#UI_News			= Wiadomoœci
+#UI_Mail			= Listy
+#UI_Post			= Poczta
+#UI_Wiadomoœci			= Wiadomoœci
+#UI_Misja			= Misja
+#UI_Misjas			= Misje
+#UI_Work			= Biuro
+#UI_Recruits			= Najemnicy
+#UI_Journal			= Dziennik
 
-#UI_StartMission			= Start
-#UI_StartMissionHint			= Rozpoczij misjê
-#UI_SDialogOverwrite			= Overwrite the old saved game?
+#UI_StartMisja			= Start
+#UI_StartMisjaHint			= Rozpoczij misjê
+#UI_SDialogOverwrite			= Nadpisaæ stary zapis gry?
 
 #UI_DeleteButtonHint			= Usuñ zapis gry
 
@@ -397,10 +397,10 @@ FILETYPE STANDART
 #UI_SelectProfileHint			= Wybierz profil
 #UI_DeleteProfileHint			= Skasuj profil
 
-#UI_DM_BreakMissionTitle		= Uwaga!
-#UI_DM_BreakMission			= Zmieniæ misjê?
+#UI_DM_BreakMisjaTitle			= Uwaga!
+#UI_DM_BreakMisja			= Zmieniæ misjê?
 
-#UI_DM_BreakRecruitTitle		= Uwaga!
+#UI_DM_BreakRecruitTitle			= Uwaga!
 #UI_DM_BreakRecruit			= Zmieniæ najemników?
 #UI_StartRecruitHint			= Potwierdzenie kontraktu
 
@@ -409,103 +409,103 @@ FILETYPE STANDART
 ;*******************************************
 #UI_HintGamePaused			= Gra zatrzymana
 #UI_HintGameRealTime			= Normalna prêdkoœæ
-#UI_HintGame2X				= Prêdkoœæ 2x
-#UI_HintGame4X				= Prêdkoœæ 4x
-#UI_HintGame8X				= Prêdkoœæ 8x
-#UI_HintGameMATRIX			= The Matrix has you!
+#UI_HintGame2X			= Prêdkoœæ 2x
+#UI_HintGame4X			= Prêdkoœæ 4x
+#UI_HintGame8X			= Prêdkoœæ 8x
+#UI_HintGameMATRIX			= Matrix ciê ma!
 
 #UI_HintGameError8X			= 
 
-#UI_PM_Caption				=
-#UI_PM_ToBase				= To base
-#UI_PM_CreateFlight			= Create team
+#UI_PM_Caption			= 
+#UI_PM_ToBase			= Do bazy
+#UI_PM_CreateFlight			= Stwórz zespó³
 
-#UI_PM_Leader				= Dowódca
-#UI_PM_Alone				= Bez wsparcia
-#UI_PM_Attack				= Atak
-#UI_PM_Defend				= Obrona
+#UI_PM_Leader			= Dowódca
+#UI_PM_Alone			= Bez wsparcia
+#UI_PM_Attack			= Atak
+#UI_PM_Defend			= Obrona
 #UI_PM_MissleDefence			= Obrona antyrakietowa
 #UI_PM_Cloacking			= Maskowanie
-#UI_PM_Repair				= Naprawa
+#UI_PM_Repair			= Naprawa
 
-#UI_PM_Hint				= Zadanie pilota: %s
-#UI_PM_Launch 				= Start
+#UI_PM_Hint			= Zadanie pilota: %s
+#UI_PM_Launch			= Start
 #UI_PM_LeaveHangar			= Opuœæ hangar
 
 
-#UI_GS_DockAll				= Dokuj wszystkie myœliwce "Z"
+#UI_GS_DockAll			= Dokuj wszystkie myœliwce "Z"
 #UI_GS_LaunchAll			= Start wszystkich myœliwców "CTRL+Z"
 
-#UI_GS_ModuleOn				= w³.
+#UI_GS_ModuleOn			= w³.
 #UI_GS_ModuleOff			= wy³.
 
-#UI_Camera				= kamera
-#UI_CameraFree				= swobodna
-#UI_CameraView				= pod¹¿aj¹ca
-#UI_CameraChase				= poœcigowa
+#UI_Camera			= kamera
+#UI_CameraFree			= swobodna
+#UI_CameraView			= pod¹¿aj¹ca
+#UI_CameraChase			= poœcigowa
 #UI_CameraFollow			= wycentrowana
-#UI_CameraToEnemy			= to enemy
-#UI_CameraMap				= Map
+#UI_CameraToEnemy			= do wroga
+#UI_CameraMapa			= Mapaa
 
 #UI_GS_MissileAttack			= Atak rakietowy "R"
-#UI_GS_Stop				= Stop "S"
-#UI_GS_Escort				= Eskorta "E"
-#UI_GS_Talk				= Dziennik rozmów "L"
+#UI_GS_Stop			= Stop "S"
+#UI_GS_Escort			= Eskorta "E"
+#UI_GS_Talk			= Dziennik rozmów "L"
 #UI_GS_SelectAll			= Zaznacz wszystko "CTRL+A"
-#UI_GS_Specials				= Panel dzia³añ specjalnych "X"
-#UI_GS_Radar				= Mapa "TAB" 
-#UI_GS_QuestLog				= Dziennik zadañ "Q"
-#UI_GS_NextTutorialStep			= Next step
-#UI_GS_Attack				= Atak "CTRL"
+#UI_GS_Specials			= Panel dzia³añ specjalnych "X"
+#UI_GS_Radar			= Mapaa "TAB"
+#UI_GS_QuestLog			= Dziennik zadañ "Q"
+#UI_GS_NextTutorialStep			= Nastêpny krok
+#UI_GS_Attack			= Atak "CTRL"
 #UI_GS_SendToBase			= Do bazy "D"
-#UI_GS_Move				= Ruch "M"
-#UI_GS_AgressiveMove            	= Ruch agresywny "CTRL+M"
-#UI_GS_Hold                   	 	= Utrzymywanie pozycji "C"
+#UI_GS_Move			= Ruch "M"
+#UI_GS_AgressiveMove			= Ruch agresywny "CTRL+M"
+#UI_GS_Hold			= Utrzymywanie pozycji "C"
 
-#UI_GS_InGameMenu 			= Menu "Esc"
-#UI_GS_PostMail 			= Poczta "I"
-#UI_GS_GlobalMap 			= Mapa galaktyki "Backspace"
-#UI_GS_WeightPointers 			= Znaczniki wysokoœci "Caps Lock"
+#UI_GS_InGameMenu			= Menu "Esc"
+#UI_GS_PostMail			= Poczta "I"
+#UI_GS_GlobalMapa			= Mapaa galaktyki "Backspace"
+#UI_GS_WeightPointers			= Znaczniki wysokoœci "Caps Lock"
 
 ;*******************************************
 ; hint box
 ;*******************************************
-#UI_HB_DynWindowMission 		= Here you can hire a few helpers.
-#UI_HB_DynWindowRecruit 		= Here you can hire mercenaries.
+#UI_HB_DynWindowMisja			= Tutaj mo¿esz zatrudniæ kilku pomocników.
+#UI_HB_DynWindowRecruit			= Tutaj mo¿esz zatrudniæ najemników.
 
-#UI_HB_GlobalMapWindow   		= The star system map provides descriptions of star systems and indicates your current location.
-#UI_HB_PostMail 	 		= You can browse incoming mail in the Mail section of the base menu.
+#UI_HB_GlobalMapaWindow			= Mapaa systemu gwiazdowego zawiera opisy systemów gwiazdowych i wskazuje twoj¹ aktualn¹ lokalizacjê.
+#UI_HB_PostMail			= Mo¿esz przegl¹daæ nadchodz¹c¹ pocztê w sekcji Poczta menu bazy.
 
-#UI_HB_Title 		 		= In-game hint
-#UI_HB_No_Hints 	 		= Disable hints
+#UI_HB_Title			= Wskazówka w grze
+#UI_HB_No_Hints			= Wy³¹cz wskazówki
 
-#UI_HB_Aftermath 	 		= This menu shows how much experience your pilots have gained and how much credits you have earned. It also provides information about pirates you have captured during the mission.
+#UI_HB_Aftermath			= To menu pokazuje ile doœwiadczenia zdobyli twoi piloci i ile kredytów zarobi³eœ. Zawiera równie¿ informacje o piratach, których z³apa³eœ podczas misji.
 
-#UI_HB_BaseWindow2 	 		= Here you can refit your mothership and fighters. In the bottom part of the screen you can see the contents of mothership cargo bays. To the left you can see hangars with fighters and pilots assigned to them.
-#UI_HB_StationWindow 	 		= From here you can go to the store or FTU warehouse to buy or sell weapons and systems. Or refit your mothership and fighters. In the bottom part of the screen you can see the contents of mothership cargo bays. To the left you can see hangars with fighters and pilots assigned to them.
+#UI_HB_BaseWindow2			= Tutaj mo¿esz przerobiæ swój statek-bazê i myœliwce. W dolnej czêœci ekranu mo¿esz zobaczyæ zawartoœæ ³adowni statku-bazy. Po lewej stronie mo¿esz zobaczyæ hangary z myœliwcami i przypisanymi do nich pilotami.
+#UI_HB_StationWindow			= St¹d mo¿esz pójœæ do sklepu lub magazynu FTU, aby kupowaæ lub sprzedawaæ broñ i systemy. Albo przerobiæ swój statek-bazê i myœliwce. W dolnej czêœci ekranu mo¿esz zobaczyæ zawartoœæ ³adowni statku-bazy. Po lewej stronie mo¿esz zobaczyæ hangary z myœliwcami i przypisanymi do nich pilotami.
 
-#UI_HB_CharacterSelect   		= First you must choose hero's name and specialty. You choice will affect hero's perks. The perk tree shows you possible ways of hero development. For successful actions performed during missions pilots gain experience that can be spent on developing their skills.
-#UI_HB_GameWindow2 	 		= The game screen is divided into three main zones: pilot panel, action panel and camera panel. The main interface elements allow you to control pilots, show character statuses, active missions and other important information.
-#UI_HB_HelpScreen 	 		= Here you can familiarize yourself with control keys. Use of hotkeys make the game a lot more easier.
-#UI_HB_Info 		 		= Info
-#UI_HB_InGameMenu 	 		= InGameMenu
-#UI_HB_InterMissionMenu2 		= InterMissionMenu2
-#UI_HB_LevelUp2 	 		= Perks can be changed only at universal stations. On this screen you can spend experience points to develop your characters. All characters have different perks, so heroes who join your team have their own perk trees. Perks you can develop are marked white. Right-click a perk to see its detailed description.
-#UI_HB_MainMenu2 	 		= MainMenu2
-#UI_HB_ObjectInfo 	 		= Right-clicking any object you can see its detailed description and specifications.
-#UI_HB_PilotInfo2 	 		= On this screen you can see the current pilot stats, specifications of the selected ship (shield power, armor, speed, maneuverability, etc.) as well as information about mounted weapons and installed equipment.
-#UI_HB_PMGame 				= PMGame
-#UI_HB_QuestLog 	 		= This list will show you which missions are completed and which are not.
-#UI_HB_ShopWindow 	 		= ShopWindow
-#UI_HB_SpinEditControls 		= SpinEditControls
-#UI_HB_TestWindow 			= TestWindow
-#UI_HB_TradeModuleWindow 		= TradeModuleWindow
-#UI_HB_WindowMission 	 		= Before you take on a new mission, be sure to carefully read its briefing, estimate the odds and prepare well.
-#UI_HB_WindowNews 	 		= News broadcasted on information channels can sometimes be very useful. These news may contain valuable hints for your future missions or can tell you about consequences of your actions performed in previous missions.
+#UI_HB_CharacterSelect			= Najpierw musisz wybraæ imiê i specjalnoœæ bohatera. Twój wybór wp³ynie na perki bohatera. Drzewo perków pokazuje mo¿liwe drogi rozwoju bohatera. Za pomyœlne dzia³ania podczas misji piloci zyskuj¹ doœwiadczenie, które mo¿na wydaæ na rozwijanie ich umiejêtnoœci.
+#UI_HB_GameWindow2			= Ekran gry podzielony jest na trzy g³ówne strefy: panel pilota, panel akcji i panel kamery. G³ówne elementy interfejsu pozwalaj¹ kontrolowaæ pilotów, pokazywaæ statusy postaci, aktywne misje i inne wa¿ne informacje.
+#UI_HB_HelpScreen			= Tutaj mo¿esz zapoznaæ siê z klawiszami sterowania. U¿ycie skrótów klawiszowych znacznie u³atwia grê.
+#UI_HB_Info			= Informacje
+#UI_HB_InGameMenu			= Menu w grze
+#UI_HB_InterMisjaMenu2			= Menu przerwy 2
+#UI_HB_LevelUp2			= Perki mo¿na zmieniaæ tylko na stacjach uniwersalnych. Na tym ekranie mo¿esz wydaæ punkty doœwiadczenia, aby rozwijaæ swoje postacie. Wszystkie postacie maj¹ ró¿ne perki, wiêc bohaterowie do³¹czaj¹cy do twojego zespo³u maj¹ w³asne drzewa perków. Perki, które mo¿esz rozwijaæ, s¹ oznaczone bia³ym. Kliknij prawym przyciskiem myszy na perk, aby zobaczyæ jego szczegó³owy opis.
+#UI_HB_MainMenu2			= Menu g³ówne 2
+#UI_HB_ObjectInfo			= Klikniêcie prawym przyciskiem myszy na dowolnym obiekcie pozwoli zobaczyæ jego szczegó³owy opis i specyfikacjê.
+#UI_HB_PilotInfo2			= Na tym ekranie mo¿esz zobaczyæ aktualne statystyki pilota, specyfikacjê wybranego statku (moc os³on, pancerz, prêdkoœæ, zwrotnoœæ, itp.) oraz informacje o zamontowanej broni i zainstalowanym wyposa¿eniu.
+#UI_HB_PMGame			= Gra PM
+#UI_HB_QuestLog			= Ta lista poka¿e które misje s¹ ukoñczone, a które nie.
+#UI_HB_ShopWindow			= Okno sklepu
+#UI_HB_SpinEditControls			= Kontrolki SpinEdit
+#UI_HB_TestWindow			= Okno testowe
+#UI_HB_TradeModuleWindow			= Okno modu³u handlowego
+#UI_HB_WindowMisja			= Przed podjêciem nowej misji, upewnij siê, ¿e uwa¿nie przeczyta³eœ jej briefing, oszacowa³eœ szanse i przygotowa³eœ siê dobrze.
+#UI_HB_WindowNews			= Wiadomoœci nadawane na kana³ach informacyjnych mog¹ czasem byæ bardzo przydatne. Te wiadomoœci mog¹ zawieraæ cenne wskazówki dla twoich przysz³ych misji lub powiedzieæ ci o konsekwencjach twoich dzia³añ wykonanych w poprzednich misjach.
 
-#UI_HB_WindowNewsMission 		= On this screen you can browse the flight log and read incoming mail. 
-#UI_HB_WindowWorkWindow 		= Here you can hire recruits and browse news.
-#UI_HB_ShipInfo 	 		= |This screen shows information about fighter equipment.|You can select one fighter, by holding CTRL+SHIFT and clicking it.|Or you can select several fighters by holding CTRL+SHIFT and drawing the rectangle over them.|If you select several fighters, you will see a hint with fighter list number in the upper right corner.
+#UI_HB_WindowNewsMisja			= Na tym ekranie mo¿esz przegl¹daæ dziennik lotów i czytaæ nadchodz¹c¹ pocztê.
+#UI_HB_WindowWorkWindow			= Tutaj mo¿esz zatrudniæ rekrutów i przegl¹daæ wiadomoœci.
+#UI_HB_ShipInfo			= |Na tym ekranie pokazano informacje o wyposa¿eniu myœliwca.|Mo¿esz wybraæ jeden myœliwiec, przytrzymuj¹c CTRL+SHIFT i klikaj¹c go.|Mo¿esz równie¿ wybraæ kilka myœliwców, przytrzymuj¹c CTRL+SHIFT i rysuj¹c prostok¹t nad nimi.|Jeœli wybierzesz kilka myœliwców, zobaczysz wskazówkê z numerem listy myœliwców w prawym górnym rogu.
 
 ;*******************************************
 ;Aftermath Window
@@ -515,27 +515,27 @@ FILETYPE STANDART
 
 #UI_AF_PREV_FINANCE			= Przed misj¹
 #UI_AF_ADD_FINANCE			= Przychód
-#UI_AF_PIRATES_ADD_FINANCE		= Nagrody za piratów
-#UI_AF_STOCKS_ADD_FINANCE		= Dywidendy
+#UI_AF_PIRATES_ADD_FINANCE			= Nagrody za piratów
+#UI_AF_STOCKS_ADD_FINANCE			= Dywidendy
 #UI_AF_CURRENT_FINANCE			= Suma
 #UI_AF_butMorePiratInfo			= O nagrodzie
 
-#UI_AF_toPatrol				= Handed over to Patrol:
-#UI_AF_Count				= Liczba
-#UI_AF_Cost				= Cena
-#UI_AF_Summ				= Suma
+#UI_AF_toPatrol			= Przekazano Patrolowi:
+#UI_AF_Count			= Liczba
+#UI_AF_Cost			= Cena
+#UI_AF_Summ			= Suma
 
 ;*******************************************
 ;Options Window
 ;*******************************************
-#UI_OP_Screen_resolution		= Rozdzielczoœæ
-#UI_OP_MipMap				= Mipmapping
-#UI_OP_MultiSam				= Multisampling
+#UI_OP_Screen_resolution			= Rozdzielczoœæ
+#UI_OP_MipMapa			= Mipmapping
+#UI_OP_MultiSam			= Multisampling
 #UI_OP_TexDetail			= Szczegó³owoœæ tekstur
 #UI_OP_Anisotropy			= Filtrowanie anizotropowe
-#UI_OP_FSAA				= Wyg³adzenie krawêdzi
+#UI_OP_FSAA			= Wyg³adzenie krawêdzi
 
-#UI_OP_GamePlay				= Gra
+#UI_OP_GamePlay			= Gra
 #UI_OP_SoundVolume			= G³oœnoœæ dŸwiêków
 #UI_OP_MusicVolume			= G³oœnoœæ muzyki
 #UI_OP_MouseSensitivity			= Czu³oœæ myszy
@@ -549,13 +549,13 @@ FILETYPE STANDART
 #UI_OP_MouseScrolling			= Obracaj kamerê za pomoc¹ kursora myszy
 #UI_OP_RocketsOn			= W³¹cz pociski na pocz¹tku misji
 #UI_OP_HealthBarsOn			= Poka¿ paski zdrowia
-#UI_OP_AutosaveOn 			= W³¹cz automatyczne zapisywanie
-#UI_OP_SaveCameraType 			= Zapisz aktualny tryb kamery
+#UI_OP_AutosaveOn			= W³¹cz automatyczne zapisywanie
+#UI_OP_SaveCameraType			= Zapisz aktualny tryb kamery
 #UI_OP_PilotIcons			= Poka¿ nieobecnych pilotów na ekranie statku bazy
 #UI_OP_ConfirmUnDock			= PotwierdŸ oddokowywanie
-#UI_OP_CamRock				= W³¹czanie/wy³¹czanie ko³ysania kamery
+#UI_OP_CamRock			= W³¹czanie/wy³¹czanie ko³ysania kamery
 
-#UI_OP_Camera				= Kamera
+#UI_OP_Camera			= Kamera
 
 #UI_OP_TexDetailVeryLow			= Bardzo niskia
 #UI_OP_TexDetailLow			= Niska
@@ -568,102 +568,102 @@ FILETYPE STANDART
 #UI_OP_Anisotropy_3			= Œrednie
 #UI_OP_Anisotropy_4			= Wysokie
 
-#UI_OP_FSAA_0				= Wy³¹czone
-#UI_OP_FSAA_1				= Bardzo niskie
-#UI_OP_FSAA_2				= Niskie
-#UI_OP_FSAA_3				= Œrednie
-#UI_OP_FSAA_4				= Wysokie
+#UI_OP_FSAA_0			= Wy³¹czone
+#UI_OP_FSAA_1			= Bardzo niskie
+#UI_OP_FSAA_2			= Niskie
+#UI_OP_FSAA_3			= Œrednie
+#UI_OP_FSAA_4			= Wysokie
 
 
-#UI_OP_AddOptions 			= Dodatkowe ustawienia
-#UI_OP_SysOptions 			= Ustawienia systemowe
-#UI_OP_GraphOptions 			= Ustawienia graficzne
+#UI_OP_AddOptions			= Dodatkowe ustawienia
+#UI_OP_SysOptions			= Ustawienia systemowe
+#UI_OP_GraphOptions			= Ustawienia graficzne
 
-#UI_OP_GamePause 			= Autopauza
-#UI_OP_Pause1 				= Wykryto wroga
-#UI_OP_Pause2 				= Zniszczono wroga
-#UI_OP_Pause3 				= Pancerz statku gracza poni¿ej 50%
-#UI_OP_Pause4 				= Pancerz statku-bazy poni¿ej 20%
-#UI_OP_Pause5 				= Statek gracza zniszczony
+#UI_OP_GamePause			= Autopauza
+#UI_OP_Pause1			= Wykryto wroga
+#UI_OP_Pause2			= Zniszczono wroga
+#UI_OP_Pause3			= Pancerz statku gracza poni¿ej 50%
+#UI_OP_Pause4			= Pancerz statku-bazy poni¿ej 20%
+#UI_OP_Pause5			= Statek gracza zniszczony
 
 ;*******************************************
 ;Object Info Window
 ;*******************************************
-#UI_OI_Slots				= 
+#UI_OI_Slots			= 
 
 ;*******************************************
 ;Perk Info Window
 ;*******************************************
 
-#UI_PI_Title				=
+#UI_PI_Title			= 
 
 ;*******************************************
 ;Flight Control Component 
 ;*******************************************
 
-#UI_FCC_ARMOR 				= Pancerz
-#UI_FCC_SHIELDS 			= Os³ony
+#UI_FCC_ARMOR			= Pancerz
+#UI_FCC_SHIELDS			= Os³ony
 
 ;*******************************************
 ; Òåêñò íà êíîïêå âïåðåä/íàçàä
 ;*******************************************
-#UI_Prev  				= Wstecz
-#UI_Next  				= Dalej
+#UI_Prev			= Wstecz
+#UI_Next			= Dalej
 
 #UI_CargoOnBoard			= £adunek na pok³adzie:
 
 ;*******************************************
 ; Ïðè÷èíû àâòîïàóçû
 ;*******************************************
-#UI_EnemyDetected     			= Wykryto wroga
+#UI_EnemyDetected			= Wykryto wroga
 #UI_EnemyDestroyed			= Zniszczono wroga
-#UI_ShipArmor50				= Pancerz statku gracza poni¿ej 50%
+#UI_ShipArmor50			= Pancerz statku gracza poni¿ej 50%
 #UI_MotherShipArmor20			= Pancerz statku-bazy poni¿ej 20%
 #UI_PlayerShipDestroyed			= Statek gracza zniszczony
 
 ;*******************************************
 ; óðîâåíü ñëîæíîñòè
 ;*******************************************
-#UI_GameDifficulty              	= Poziom trudnoœci
-#UI_Easy                      		= £atwy
-#UI_Normal                      	= Normalny
-#UI_Hard                        	= Trudny
-#UI_TitleQuery				=
+#UI_GameDifficulty			= Poziom trudnoœci
+#UI_Easy			= £atwy
+#UI_Normal			= Normalny
+#UI_Hard			= Trudny
+#UI_TitleQuery			= 
 
 ;*******************************************
 ; Ñèñòåìíûå ñîîáùåíèÿ
 ;*******************************************
 
 
-#SYS_Loading				= Wczytywanie...
+#SYS_Loading			= Wczytywanie...
 #SYS_LoadingLevel			= £adowanie poziomu..|Proszê czekaæ...
 #SYS_InitializingGame			= Inicjalizacja gry...|Proszê czekaæ...
 
-#SYS_FatalError				= B³¹d krytyczny
-#SYS_ErrorLoadingLevel			= Failed to read the saved game file!|Plik mo¿e byæ uszkodzony.
-#UI_SaveError				= Failed to write to the save game file!|Brak dostêpu do pliku.
+#SYS_FatalError			= B³¹d krytyczny
+#SYS_ErrorLoadingLevel			= Nie uda³o siê odczytaæ pliku zapisu gry!|Plik mo¿e byæ uszkodzony.
+#UI_SaveError			= Nie uda³o siê zapisaæ do pliku zapisu gry!|Brak dostêpu do pliku.
 
-#SYS_Profile				= Profil
+#SYS_Profile			= Profil
 #SYS_ProfileNotCreated			= Nie uda³o siê utworzyæ profilu!
 
 ;*******************************************
 ; Othersÿ
 ;*******************************************
 
-#UI_HDialogErrorFull				= Hangar zajêty przez inny myœliwiec!
-#UI_HDialogErrorFree				= You cannot assign a pilot without a fighter!
-#UI_HDialogErrorAttach				= This device cannot be installed into this socket!
-#UI_HDialogErrorAttachUnknown			= This device cannot be installed into this socket for an unknown reason!
+#UI_HDialogErrorFull			= Hangar zajêty przez inny myœliwiec!
+#UI_HDialogErrorFree			= Nie mo¿na przypisaæ pilota bez myœliwca!
+#UI_HDialogErrorAttach			= To urz¹dzenie nie mo¿e zostaæ zainstalowane w tym gnieŸdzie!
+#UI_HDialogErrorAttachUnknown			= To urz¹dzenie nie mo¿e zostaæ zainstalowane w tym gnieŸdzie z nieznanego powodu!
 #UI_HDialogErrorAttachAlien			= Nie mo¿na tu pod³¹czyæ modu³u - to technologia Obcych!!
 #UI_HDialogErrorAttachBerserk			= Nie mo¿na tu pod³¹czyæ modu³u - to technologia Berserków!
 #UI_HDialogErrorAttachPrecurser			= Nie mo¿na tu pod³¹czyæ modu³u - to technologia Prekursorów!
-#UI_HDialogErrorAttachAngor			= This device cannot be installed into this socket, that's an Angorian technology!
-#UI_HDialogErrorAutoDetach 			= Od³¹cz najpierw pierwszy modu³!
-#UI_ModuleCost					= -Koszt-
-#UI_HDialogPilotCantMount 			= This pilot isn't skilled enough to fly|fighters of this type.
-#UI_HDialogBasePilotCantMount			= This pilot doesn't have the skill required to fly fighters of this type.|The pilot has been sent to the bay.
-#UI_HDialogOtherPilotCantMount			= This pilot doesn't have the skill required to fly fighters of this type.|Transfer is not possible. The pilot has been sent to the bay.
-#UI_HDialogErrorMissionMotherShipMount 		= Nie mo¿na pod³¹czaæ modu³ów do statku-bazy podczas misji!
-#UI_HDialogErrorMissionMotherShipUnMount 	= Nie mo¿na od³¹czaæ modu³ów od statku-bazy podczas misji!
-#UI_HDialogErrorNoRoomForShip 			= Insufficient space in the cargo bay!
-#UI_HDialogErrorMotherShipMountInSpace 		= You cannot install devices into the mothership in the outer space!
+#UI_HDialogErrorAttachAngor			= To urz¹dzenie nie mo¿e zostaæ zainstalowane w tym gnieŸdzie, to technologia Angorian!
+#UI_HDialogErrorAutoDetach			= Od³¹cz najpierw pierwszy modu³!
+#UI_ModuleCost			= -Koszt-
+#UI_HDialogPilotCantMount			= Ten pilot nie ma wystarczaj¹cych umiejêtnoœci, aby lataæ|myœliwcami tego typu.
+#UI_HDialogBasePilotCantMount			= Ten pilot nie posiada wymaganych umiejêtnoœci, aby lataæ myœliwcami tego typu.|Pilot zosta³ wys³any do ³adowni.
+#UI_HDialogOtherPilotCantMount			= Ten pilot nie posiada wymaganych umiejêtnoœci, aby lataæ myœliwcami tego typu.|Przeniesienie nie jest mo¿liwe. Pilot zosta³ wys³any do ³adowni.
+#UI_HDialogErrorMisjaMotherShipMount			= Nie mo¿na pod³¹czaæ modu³ów do statku-bazy podczas misji!
+#UI_HDialogErrorMisjaMotherShipUnMount			= Nie mo¿na od³¹czaæ modu³ów od statku-bazy podczas misji!
+#UI_HDialogErrorNoRoomForShip			= Niewystarczaj¹ca iloœæ miejsca w ³adowni!
+#UI_HDialogErrorMotherShipMountInSpace			= Nie mo¿na instalowaæ urz¹dzeñ w statku-bazie w przestrzeni kosmicznej!

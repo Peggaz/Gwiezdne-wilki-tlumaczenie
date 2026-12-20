@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m14e_Ranolds
-#L_D1_msg00=Great, we made it! I shall personally energize the tincan with all the current I'll be able to get at InoCo stations.
-#L_D1_ans00=Glad to hear that... Damn, SAM had a pretty fine ship. And we lost it.
-#L_D1_msg10=This is nothing compared to what that crazy bag of bolts made by InoCo eggheads could have done to you. Feel free to reserve the transport  I've given you.
-#L_D1_ans10=(Dalej)
-#L_D1_msg20=This isn't enough...
-#L_D1_ans20=(Dalej)
-#L_D1_msg30=If you visit Alex Koshevoy, he'll find something more serious for you. I'll message him right away.
-#L_D1_ans30=You know Alex? How?
-#L_D1_msg40=This is a long story, so let him tell it. The message has been sent, and it's time to leave. Alex will be waiting in New Kyoto, try not to delay.
-#L_D1_ans40=(Dalej)
-#L_D1_msg50=Mister Reynolds, wait. Why did InoCo security try to kill you?
-#L_D1_ans50=(Dalej)
-#L_D1_msg60=Because I didn't deal with certain smart alecs from the science department in due time. As a result, the corporation has fallen victim to yet another electronic blockhead, and we all are in serious trouble. Now please excuse me, time is of the essence. And thanks again.
-#L_D1_ans60=(Dalej)
+#L_D1_msg00=Co tu cholernie siê sta³o?!
+#L_D1_ans00=Czy Hader wiedzia³ o projekcie?
+#L_D1_msg10=Oczywiœcie, ¿e tak. By³ jednym z jego za³o¿ycieli.
+#L_D1_ans10=Nastêpnie
+#L_D1_msg20=Pamiêtam... Ten ten ³ajdak ma jeszcze wiêcej do zap³acenia. Nie umrze po prostu, zrobi to w bólach i cierpieniu.
+#L_D1_ans20=Nastêpnie
+#L_D1_msg30=Mo¿e jest jeszcze jakiœ statek gdzieœ?
+#L_D1_ans30=Nastêpnie
+#L_D1_msg40=W¹tpiê w to bardzo. Nie zostawi³bym nic za sob¹, ¿adnych œladów.
+#L_D1_ans40=Nastêpnie
+#L_D1_msg50=Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50=Nastêpnie
+#L_D1_msg60=Akapit 2.8. Odmowa przestrzegania punktów niniejszego dokumentu jest równoznaczna ze wszystkimi wymienionymi powy¿ej dzia³aniami przêpnymi i bêdzie karana zgodnie z manifestem prawa militarego Imperium."
+#L_D1_ans60=Nastêpnie

@@ -5,17 +5,17 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Noise_Station
-#L_D2_msg00=Whatcha need?
-#L_D2_ans00=(Dalej)
-#L_D2_msg10=Slippy, is that you? That's surely your style of welcoming people.
-#L_D2_ans10=(Dalej)
-#L_D2_msg20=Oh, wow! I thought you, like, kicked the bucket.
-#L_D2_ans20=(Dalej)
-#L_D2_msg30=Not on your life. Slippy, we need license plates cleared up.
-#L_D2_ans30=(Dalej)
-#L_D2_msg40=Oh, that's easy as pie. Pay me 850 grands and become sinless like lambs again. And no haggling.
-#L_D2_ans41=How much?! 850 thousand?! You're insane.
-#L_D2_msg51=You're the boss. I'm here, if you change you mind.
-#L_D2_ans51=(Dalej)
-#L_D2_msg61=Where shall we go now, given our license plates have been spotted?
-#L_D2_ans61=No idea. But I'll come up with something.
+#L_D2_msg00=Dok¹d teraz, partnerze?
+#L_D2_ans00=Nastêpnie
+#L_D2_msg10=Nie zrozumia³eœ? Ka¿ê ci pod¹¿aæ za nami. Nie martw siê, bêdziesz bezpieczny, jeœli zrobisz to, co mówimy. Mo¿esz nawet dostaæ nagrodê.
+#L_D2_ans10=Nastêpnie
+#L_D2_msg20=Chroni go tarcza energetyczna. Nie mo¿emy przez ni¹ skoczyæ.
+#L_D2_ans20=Nastêpnie
+#L_D2_msg30=Przyjaciele?! Ci bastardy mnie uprowadzili i narkotyzowali w jakimœ dziurze! Ci "przyjaciele" s¹ tak nie ¿ywi!
+#L_D2_ans30=Nastêpnie
+#L_D2_msg40=Szefie, to siê robi napiête.
+#L_D2_ans41=(Nastêpne)
+#L_D2_msg51=Œwietnie! Wtedy wyruszamy natychmiast. Ale proszê nie zapomnij, ¿e choæ mamy dzia³a, transporty nie s¹ przeznaczone do powa¿nych walk. Wiêc nie oddalaj siê od nas.
+#L_D2_ans51=Nastêpnie
+#L_D2_msg61=£atwe pieni¹dze! Uwielbiam ³atwe pieni¹dze!
+#L_D2_ans61=Nie licz na to, czego nie masz. Jeszcze nie jesteœmy na miejscu. I jak w³aœciwie tam dotrzemy?

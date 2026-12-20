@@ -1,0 +1,11 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D3_msg00			= InoCo nie pozwala zwyk³ym œmiertelnikom na swoj¹ przestrzeñ. Szefu, stoi za tym wszystkim coœ naprawdê wielkiegoss.
+#L_D3_ans00			= Masz racjê. Chcia³bym te¿ wiedzieæ, czego InoCo od nas chce. PojedŸmy do Lidau.
+#L_D3_ans01			= InoCo to tajemnicza firma. Zanim ich odwiedzimy, powinniœmy spróbowaæ uzyskaæ informacje z alternatywnych Ÿróde³. Dowiedzmy siê o tych szcz¹tkach szarego myœliwca - do którego zespo³u najemników nale¿a³y. Udajmy siê na Rynek Najemników w Cassily.
+#L_D3_ans02			= To daleka droga, a nasz sprzêt to prawdziwy œmieæ. Lepiej go zmienimy zanim trouble zapuka do drzwi.t the cockpit. As I've already mentioned, my friend Alex is offering a good one-time contract. Let's visit him in XT-54. Besides, it's not far from here.

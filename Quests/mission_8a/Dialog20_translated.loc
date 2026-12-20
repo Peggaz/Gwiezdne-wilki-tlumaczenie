@@ -1,0 +1,18 @@
+;*****************************
+;Dialog20.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m8a_Marko
+#L_D20_msg00			= Hej, stacji. Przyjmujê dostawê dla Triady.
+#L_D20_ans00			= Nastêpnie
+#L_D20_msg10			= Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Jeœli kiedykolwiek bêdziesz potrzebowa³ korporackiej pracy, daj znaæ. Cz³owiek o twoim talencie i lojalnoœci wobec klientów ma zapewniony sukces w Triadzie.
+#L_D20_ans10			= Dziêki za pieni¹dze. Co do reszty, czas poka¿e.
+#L_D20_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D20_ans20			= Nie chcesz poznaæ prawdy?
+#L_D20_ans21			= Nastêpnie
+#L_D20_msg31			= Œwietnie! Businessmen can always come to an agreement. The container is onboard of your ship. We hope to see you again in this land of stability, democracy and justice of the Phoenix Sector.
+#L_D20_ans31			= (Nastêpne)
+#L_D20_msg41			= Partner, I can't believe it. You gave them money so easily! There was my share as well. And Greyhair's! It was Greyhair's share too!
+#L_D20_ans41			= Nastêpnie

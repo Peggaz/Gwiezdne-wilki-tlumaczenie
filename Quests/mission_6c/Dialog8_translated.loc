@@ -1,0 +1,11 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSAgent
+#L_D8_msg00			= Znowu proszê Was, abyœcie zostawili transporty tutaj i zaatakowali.
+#L_D8_ans00			= (Nastêpne)
+#L_D8_msg10			= To jedna g³upia decyzja. No dobra, zrobi³em co mog³em. Z³apcie handlarza, ch³opcy.
+#L_D8_ans10			= (Nastêpne)

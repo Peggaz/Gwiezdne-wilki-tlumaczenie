@@ -1,0 +1,10 @@
+;*****************************
+;Dialog37.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D37_msg00			= Dok¹d teraz, szefu?
+#L_D37_ans00			= Zostaliœmy zaproszeni do siedziby InoCo, prawda? By³oby nie roztropnie odmowiæ, wiêc pojedziemy do Lidau.
+#L_D37_ans01			= By³oby mi³o uzyskaæ jakieœ informacje od MSF. Dlaczego w ogole zaatakowali system Triady? We're going to New Jerusalem 2.

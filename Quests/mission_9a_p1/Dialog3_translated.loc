@@ -1,0 +1,58 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;DispetcherVKS
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= Nastêpnie
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= Nastêpnie
+#L_D3_msg40			= O naprawdê? And I was sitting here, reading reports on skirmishes with the NESF, on enemy forces in Angarsk and still couldn't realize what that could mean. So you say I have problems, huh? Now that you've opened my eyes, thanks to your aha factor, I'm really starting to notice there's something wrong going on here. Why, thank you! You've saved us all!
+#L_D3_ans40			= Nastêpnie
+#L_D3_msg50			= Cieszê siê, ¿e przepisy s¹ teraz spe³nione. Ale co mamy robiæ?
+#L_D3_ans50			= Nastêpnie
+#L_D3_ans52			= Powinniœmy ich omin¹æ.
+#L_D3_msg60			= Jest zarejestrowany w Wolnym Zwi¹zku Handlarzy. Patrol portalu potwierdzi³, ¿e przyby³ sam i pusty.
+#L_D3_ans60			= Nastêpnie
+#L_D3_ans61			= Powinniœcie by³y przetkaæ uszy i s³uchaæ, co mówi¹ inni! Dobrze, przeprowadzimy rozpoznanie, ale obiecujcie, ¿e zadbacie o nasze transporty.
+#L_D3_msg70			= Dobra. Teraz s³uchaj uwa¿nie, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych, w których ocala³y korporatowiec. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D3_ans70			= Nastêpnie
+#L_D3_msg80			= Szkoda, ¿e nie chcecie zrozumieæ kluczowej zasady tworzenia konwoju - wzajemnego wsparcia. Obawiam siê, ¿e ju¿ nie jesteœcie tu mile widziani. I co teraz, panie oficerze?
+#L_D3_ans80			= (Nastêpne)
+#L_D3_msg90			= Jesteœmy zbyt daleko od najbli¿szych stacji patrolowych i dalekiej ³¹cznoœæ jest zag³uszona. Co oznacza, ¿e nie wiemy, kiedy nadejd¹ posi³ki. Ale nie mo¿emy siê te¿ wycofaæ, wiêc zostaje tylko jedno: zaatakowaæ tym, co mamy.|A ty nie wtr¹caj siê.
+#L_D3_ans90			= (Nastêpne)
+#L_D3_msg71			= Jakby to by³y Wasze w³asne dzieci! Nie spodziewa³em siê od Was takiej odwagi. Pamiêtajcie, potrzebujemy tylko rozpoznania. Nie anga¿ujcie siê w pe³nowymiarow¹ wojnê. Bêdziemy trochê za Wami i do³¹czymy, jak tylko dostaniemy raport o wrogu.
+#L_D3_ans71			= Nastêpnie
+#L_D3_msg81			= Jesteœmy w tarapatach.
+#L_D3_ans81			= I tak byœmy w nich byli, ale teraz przynajmniej mamy niewielk¹ przewagê.
+#L_D3_msg91			= I couldn't agree more, but what about our destination? I suggest we visit Solncevka and find Aylon's friend first.
+#L_D3_ans91			= (Nastêpne)
+#L_D3_msg101			= Nah, to d³uga droga wokó³. Poza tym, ten system nie jest przyjemny.
+#L_D3_ans101			= (Nastêpne)
+#L_D3_msg111			= The system? But we just need one man, and I doubt he's a scoundrel. Aylon despises their type.
+#L_D3_ans111			= Nastêpnie
+#L_D3_ans112			= Nastêpnie
+#L_D3_msg122			= Then we're going to New Donbass. Just one piece of advice, boss. People there are real hotheads, so mind what you're saying.
+#L_D3_ans122			= Poczekaj chwilê! Nie popychaj mnie! SAM, nie wyjaœni³eœ jeszcze, jak dzia³aj¹ te neurochipy i jak dane bêd¹ komunikowane. Poza tym, chcê wiedzieæ, czy masz coœ wspólnego z hordami Berserków w œwiatach pogranicza? Twoje statki wygl¹daj¹ bardzo podobnie.
+#L_D3_msg62			= Dlaczego? Jesteœmy lepsi ni¿ oni! Ale to twoja decyzja. Oto koordynaty punktu odwrotu. Miejsce powinno byæ puste, s¹dzê.
+#L_D3_ans62			= Jeœli siê rozdzielimy, tylko os³abimy obronê konwoju. Myœlê, ¿e powinniœmy przesun¹æ statki bojowe na czele. I mo¿ecie liczyæ na nasze dzia³a.
+#L_D3_msg72			= No dobra, jest w tym jakaœ logika. Uwaga, konwoju, kontynuujcie ruch. Statki bojowe na czele.
+#L_D3_ans72			= Nastêpnie
+#L_D3_msg82			= I can't leave the disloyalty of one of my officers unattended, so I'll have to arrest Voronov. Unfortunately, he's one of our best, so thank you very much for helping the enemy breach our defenses.
+#L_D3_ans82			= Nastêpnie
+#L_D3_msg92			= I'm sure of it. I wonder if you, pencil pushers, are able to think at all or just follow your regulations blindly. Don't bother answering, I don't have time for that anyway. Over and out.
+#L_D3_ans92			= (Nastêpne)
+#L_D3_msg102			= So it's settled then. Now, partner, we have our own business, so let's see to it.
+#L_D3_ans102			= Nastêpnie
+#L_D3_msg100			= Nie mogê k³amaæ. To jest przeciwko moim imperatywom.
+#L_D3_ans100			= Nastêpnie
+#L_D3_msg110			= No to, admira³o, co mamy? S³owa maszyny, która nigdy jeszcze nie k³ama³a. I s³owa cz³owieka, który stworzy³ tajne towarzystwo, ukrad³ obu imperiom i wszystkim korporacjom i dosta³ w rêce technologiê obiecuj¹c¹ ogromny fortunê. Ach, i on te¿ zyskuje czas, podczas gdy jego flota zbli¿a siê do naszej lokalizacji.
+#L_D3_ans110			= (Nastêpne)
+#L_D3_msg120			= Nie mogê siê bardziej zgodziæ.
+#L_D3_ans120			= Nastêpnie

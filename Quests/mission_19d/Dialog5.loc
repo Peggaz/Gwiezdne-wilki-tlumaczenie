@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m9b_Fry
-#L_D5_msg00=I guess rumors of your combat abilities are grossly exaggerated. I'm sorry, but I must leave.
-#L_D5_ans00=What about that Kane of yours?
-#L_D5_msg10=If you couldn't protect the transports, you would hardly overcome Kane. And I'm not going to take part in an operation that is bound to fail. Good luck, you will need it.
-#L_D5_ans10=(Dalej)
-#L_D5_msg20=So much for corporators' help...
-#L_D5_ans20=(Dalej)
-#L_D5_msg30=Let him leave, we'll manage.
-#L_D5_ans30=(Dalej)
+#L_D5_msg00=Dok¹d teraz, partnerze?
+#L_D5_ans00=Nastêpnie
+#L_D5_msg10=To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10=Nastêpnie
+#L_D5_msg20=Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20=Nastêpnie
+#L_D5_msg30=Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30=Nastêpnie

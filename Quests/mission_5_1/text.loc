@@ -8,122 +8,121 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_5_01a=Return to Alex's station.
-#L_Quest_5_01b=A former pirate base is a nice thing to have, all the more so it's probably not on the wanted list anymore. But equipping it will require lots of money, so you should return to Placid Docks in Aurora. Alex must have a few serious and well-paying contracts.
-#L_Quest_5_1_01a=Meet with USS representatives.
-#L_Quest_5_1_01b=USS representatives will await you at Taihon Station in Corrino. Since employees of this very corporation are badly punctual, you shouldn't be late.
-#L_Quest_5_1_02a=Wait for USS representatives.
-#L_Quest_5_1_02b=This isn't typical for USS, but corporation representatives are late. You'd better wait for them by Taihon Station.
-#L_Quest_5_1_03a=Follow the USS ships.
-#L_Quest_5_1_03b=Follow the USS ships to the Debris 1 portal.
-#L_Quest_5_1_04a=Jump into the portal.
-#L_Quest_5_1_04b=Jump into the Debris 1 portal.
-#L_Quest_5_1_05a=Follow the USS ships.
-#L_Quest_5_1_05b=Follow the USS ships to the station.
-#L_Quest_5_1_06a=Reach the station.
-#L_Quest_5_1_06b=Reach the station where the USS ships are waiting.
-#L_Quest_5_1_07a=Dock to the station.
-#L_Quest_5_1_07b=Dock to the station to pick up the cargo.
-#L_Quest_5_1_08a=Reach the portal.
-#L_Quest_5_1_08b=Reach the designated portal.
-#L_Quest_5_1_09a=Reach the station.
-#L_Quest_5_1_09b=Reach the designated station.
-#L_Quest_5_1_10a=Reach the portal.
-#L_Quest_5_1_10b=Reach the Debris 4 portal.
-#L_Quest_5_1_11a=Reach the skirmish site.
-#L_Quest_5_1_11b=Reach the place where false USS agents fought.
-#L_Quest_5_1_12a=Find a pirate station.
-#L_Quest_5_1_12b=There's a pirate station somewhere in this system. You have to find it, or forget about money.
-#L_Quest_5_1_13a=Pick up the cargo.
-#L_Quest_5_1_13b=You must pick up the cargo from the neutral station.
-#L_Quest_5_1_14a=Deliver the cargo.
-#L_Quest_5_1_14b=The customer - USS Corporation - is expecting its cargo in Debris 4.
-#L_Quest_5_1_15a=Reach the pirate station.
-#L_Quest_5_1_15b=Reach the pirate station where the false USS agents and the cargo are located.
-#L_Quest_6M_a=Reach Beta Lethera 1.
-#L_Quest_6M_b=The last signal from the convoy came from Beta Lethera 1. It was a mayday. The ships were most likely destroyed, cargo stolen. But there's still a chance that some of the pilots have survived. Besides, an examination of the wreck site can shed light on what's happened.
-#L_Quest_6_01a=Meet Ternie's friend.
-#L_Quest_6_01b=A friend of Ternie who lives in New Jerusalem 3 might have heard something about the missing convoy.
+#L_Quest_5_01a			= Wróæ do stacji Alex.
+#L_Quest_5_01b			= By³a baza piratów to fajna rzecz, tym bardziej ¿e prawdopodobnie nie jest ju¿ na liœcie poszukiwanych. Ale jej wyposa¿enie bêdzie wymaga³o sporej iloœci pieniêdzy, wiêc powinieneœ wróciæ do Placid Docks w Aurorze. Alex musi mieæ kilka powa¿nych i dobrze p³atnych kontraktów.
+#L_Quest_5_1_01a			= Spotkaj siê z przedstawicielami USS.
+#L_Quest_5_1_01b			= Przedstawiciele USS bêd¹ na Ciebie czekaæ na Stacji Taihon w Corrino. Poniewa¿ pracownicy tej korporacji s¹ bardzo niepunktualni, nie powinieneœ siê spóŸniæ.
+#L_Quest_5_1_02a			= Poczekaj na przedstawicieli USS.
+#L_Quest_5_1_02b			= To nie jest typowe dla USS, ale przedstawiciele korporacji spóŸniaj¹ siê. Lepiej poczekaj na nich przy Stacji Taihon.
+#L_Quest_5_1_03a			= Pod¹¿aj za statkami USS.
+#L_Quest_5_1_03b			= Pod¹¿aj za statkami USS do portala w Debris 1.
+#L_Quest_5_1_04a			= Skocz przez portal.
+#L_Quest_5_1_04b			= Skocz przez portal w Debris 1.
+#L_Quest_5_1_05a			= Pod¹¿aj za statkami USS.
+#L_Quest_5_1_05b			= Pod¹¿aj za statkami USS do stacji.
+#L_Quest_5_1_06a			= Dotrzyj do stacji.
+#L_Quest_5_1_06b			= Dotrzyj do stacji, na której czekaj¹ statki USS.
+#L_Quest_5_1_07a			= Dokuj do stacji.
+#L_Quest_5_1_07b			= Dokuj do stacji, aby odebraæ ³adunek.
+#L_Quest_5_1_08a			= Dotrzyj do portala.
+#L_Quest_5_1_08b			= Dotrzyj do wyznaczonego portala.
+#L_Quest_5_1_09a			= Dotrzyj do stacji.
+#L_Quest_5_1_09b			= Dotrzyj do wyznaczonej stacji.
+#L_Quest_5_1_10a			= Dotrzyj do portala.
+#L_Quest_5_1_10b			= Dotrzyj do portala w Debris 4.
+#L_Quest_5_1_11a			= Dotrzyj do miejsca potyczki.
+#L_Quest_5_1_11b			= Dotrzyj do miejsca, gdzie walczyli fa³szywi agenci USS.
+#L_Quest_5_1_12a			= ZnajdŸ stacjê piratów.
+#L_Quest_5_1_12b			= Jakaœ stacja piratów znajduje siê w tym systemie. Musisz j¹ znaleŸæ, albo zapomnij o pieni¹dzach.
+#L_Quest_5_1_13a			= Odbierz ³adunek.
+#L_Quest_5_1_13b			= Musisz odebraæ ³adunek ze stacji neutralnej.
+#L_Quest_5_1_14a			= Dostarcz ³adunek.
+#L_Quest_5_1_14b			= Klient - Korporacja USS - oczekuje swojego ³adunku w Debris 4.
+#L_Quest_5_1_15a			= Dotrzyj do stacji piratów.
+#L_Quest_5_1_15b			= Dotrzyj do stacji piratów, gdzie znajduj¹ siê fa³szywi agenci USS i ³adunek.
+#L_Quest_6M_a			= Dotrzyj do Beta Lethera 1.
+#L_Quest_6M_b			= Ostatni sygna³ z konwoju pochodzi³ z Beta Lethera 1. To by³ mayday. Statki najprawdopodobniej zosta³y zniszczone, ³adunek skradziony. Ale jest jeszcze szansa, ¿e niektórzy piloci prze¿yli. Poza tym, zbadanie miejsca wraków mo¿e rzuciæ œwiat³o na to, co siê sta³o.
+#L_Quest_6_01a			= Spotkaj siê z przyjacielem Ternie.
+#L_Quest_6_01b			= Przyjaciel Ternie, który mieszka w Nowym Jerozolimie 3, móg³ us³yszeæ coœ o zaginionym konwoju.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=Scanning patrol frequencies, seems quiet. I wouldn't wander off trade routes.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
 
-#L_uss_01=Keep up! Let's stay away from trade routes. We don't want to encounter the MSF.
-#L_Hero_01=What about pirates?
-#L_uss_02=You better watch your own clunker and leave pirates to us.
+#L_uss_01			= Trzymaj siê! Trzymajmy siê z dala od szlaków handlowych. Nie chcemy spotkaæ MSF.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_uss_02>Lepiej pilnuj swojego wracka i zostaw piratów nam.
+#L_uss_03			= Okej, skacz pierwszy, my przykryjemy. I nie próbuj niczego g³upiego!
 
-#L_uss_03=Ok, jump first, we'll cover. And don't try anything stupid!
+#L_merc_01			= Witamy œmia³ków. Mo¿e potrzebujesz ochrony lub czegoœ innego? Mamy doskona³¹ reputacjê, niskie stawki i wykonujemy kontrakty szybko, skutecznie i profesjonalnie!
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_uss_04			= Hej, dlaczego mówisz?! Czy nie wyrazi³em siê jasno w sprawie utrzymania ciszy radiowej?
+#L_merc_02			= Hej, uspokój siê, kolego, tylko oferowaliœmy nasze us³ugi.
+#L_uss_05			= Niepotrzebne. Teraz z drogi! Handlarzu, jeœli nie pod¹¿asz za nami, zostaniesz ukarany. Jasne?
+#L_Hero_03			= O, ju¿.
 
-#L_merc_01=Daredevils welcome you. Perhaps, you're in need of protection or something else? We have a fine reputation, low rates and execute contracts quickly, effectively and professionally!
-#L_Hero_02=Thanks, but I don't think we need any help.
-#L_uss_04=Hey, why are you talking?! Didn't I make myself clear about keeping radio silence?
-#L_merc_02=Hey, calm down, pal, we were just offering our services.
-#L_uss_05=Not needed. Now get the hell out of the way! Trader, if you don't follow us, you'll be penalized. Got it?
-#L_Hero_03=Oh, I did.
+#L_vks_01			= Uwaga, konwoju handlowym, stañ i przygotuj siê do sprawdzenia.
+#L_uss_06			= Do licha, grube czaszki!
+#L_kfni_01			= Mi³o Ciê poznaæ! Nadal rabowaæ handlarzy, co? Poczu³em smród i oto jesteœcie.
+#L_vks_02			= Jesteœmy w przestrzeni neutralnej, wiêc powinieneœ zaj¹æ siê swoimi sprawami gdzie indziej. Ci handlarze podlegaj¹ sprawdzeniu.
+#L_kfni_02			= Jak tylko kana³ komunikacyjny bêdzie aktywny, porozmawiasz z szefem bezpieczeñstwa. Nie k³am, Corsair wyczuje to z mila distância.
+#L_uss_07			= Uciekajmy! Szybko!
 
-#L_vks_01=Attention, trade convoy, heave aback and prepare for examination.
-#L_uss_06=Damn it, thick skulls!
-#L_kfni_01=Nice to meet you! Still robbing traders, aren't you, vultures? I felt a stench and here you are.
-#L_vks_02=We're in the neutral space, so you should mind your own business elsewhere. These traders are to be examined.
-#L_kfni_02=You have a nice sense of humor. Attack!
-#L_uss_07=Let's scram! Quickly!
+#L_uss_08			= Lepiej siê rozdzieliæ tutaj. W ten sposób nie wzbudzimy podejrzeñ i bêdziemy mniej nara¿eni. Oto wspó³rzêdne stacji, do której musisz dotrzeæ. I nie zwlekaj!
 
-#L_uss_08=We'd better split up here. This way we'll arouse no suspicion and be less vulnerable. Here are the coordinates of a station you need to reach. And don't delay!
+#L_uss_09			= Idziesz? Ruszamy!
 
-#L_uss_09=Are you coming? We're moving out!
+#L_uss_10			= Wskoczymy pierwszy i zobaczymy, czy wszystko jest w porz¹dku. Ty pod¹¿aj za nami. Mam nadziejê, ¿e potrafisz wykonaæ te proste kroki bez wpadki.
+#L_merc_03			= Szefu, jesteœmy za Tob¹, wszystko w porz¹dku.
+#L_Lastochka_02			= Wiêc, ruszamy?
 
-#L_uss_10=We'll jump in first and see if everything's all right. You follow. I hope you can do these simple steps without a flop.
-#L_merc_03=Boss, we're behind you, everything's all right.
-#L_Lastochka_02=So, should we move out?
+#L_uss_11			= Co tak d³ugo? Czas ucieka! Udajmy siê do nastêpnego punktu nawigacyjnego. Oto wspó³rzêdne.
 
-#L_uss_11=What's taking you so long? Time is running out! Let's head for the next waypoint. Here are the coordinates.
+#L_merc_04			= To by³o fajne, szefu! Co dalej?
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
+#L_merc_05			= Jak mówisz. Przykryjemy Ciê.
 
-#L_merc_04=That was fun, boss! What next?
-#L_Hero_04=Next we'll head for that USS station in Debris 4. I'd like to find out what's going on.
-#L_merc_05=As you say. We'll cover you.
+#L_merc_06			= Szefu, Ty skacz pierwszy, my pod¹¿amy. I staraj siê nie wpaœæ w k³opoty.
 
-#L_merc_06=Boss, you jump first, we'll follow. And try to stay out of trouble.
+#L_uss_12			= O mój, on jest prawdziwym g³¹bielem. Myœlê, ¿e powinniœmy go wyeliminowaæ, co s¹dzisz?
+#L_pir_01			= Masz racjê. Powinniœmy zrobiæ przys³ugê ludzkiemu genowi.
 
-#L_uss_12=My, he's a real lamebrain. I think we should whack him, how do you think?
-#L_pir_01=You're right. We should do humanity's gene pool a favor.
+#L_Lastochka_03			= Partnerze, czy straci³eœ rozum?! Do licha, 100 tysiêcy w b³oto!
 
-#L_Lastochka_03=What now?
+#L_Hero_05			= Dlaczego nie pomog³eœ, gdy grozili mi? Myœla³em, ¿e pracujemy razem.
+#L_merc_07			= Rozumiem, szefu!
 
-#L_Hero_05=Calling Daredevils! Your turn!
-#L_merc_07=Got it, boss!
+#L_Lastochka_04			= Jakaœ to by³a walka! Co dalej, partnerze?
 
-#L_Lastochka_04=Some fight that was! What next, partner?
+#L_Lastochka_05			= Jest portal intrasystemowy, sugerujê go u¿yæ. W przeciwnym razie bêdzie to d³ugi lot.
+#L_Hero_06			= Uwa¿aæ! Za tob¹!
 
-#L_Lastochka_05=There's an intrasystem portal, I suggest we use it. Otherwise it'll be a long flight.
-#L_Hero_06=Fine, let's go there.
+#L_merc_08			= Co teraz, szefu?
+#L_Lastochka_06			= Ojej, ledwo uciekliœmy. Co teraz, partnerze?
+#L_Hero_07			= Udajmy siê do portalu w Debris 4. Teraz mam jeszcze wiêcej pytañ do USS.
 
-#L_merc_08=What now, boss?
-#L_Lastochka_06=Jeez, we barely made it. What next, partner?
-#L_Hero_07=Let's proceed to the Debris 4 portal. Now I have even more questions to ask USS.
+#L_uss_13			= Wygl¹da na to, ¿e jesteœcie tymi, których oczekujemy. Mam nadziejê, ¿e ³adunek jest w ca³oœci.
+#L_Hero_08			= £adunek jest bezpieczny, ale wpad³em w k³opoty w drodze tutaj.
+#L_Hero_09			= Nie mam ³adunku, wpad³em w k³opoty w drodze tutaj.
 
-#L_uss_13=You seem to be the ones we're expecting. I hope the cargo is safe and sound.
-#L_Hero_08=The cargo is safe, but I got into trouble on the way here.
-#L_Hero_09=I don't have the cargo, I got into trouble on the way here.
+#L_uss_14			= Przypuszczam, ¿e mo¿emy teraz udaæ siê do wyznaczonych wspó³rzêdnych.
+#L_Hero_10			= Tak, wszystko w porz¹dku. Ruszamy.
 
-#L_uss_14=I suppose we are now good to go to the designated coordinates.
-#L_Hero_10=Yeah, it's all right now. Let's go.
+#L_uss_15			= Wiedzia³em, ¿e nasi ludzie s¹ niewinni! Wszystkie zespo³y, atakuj natychmiast!
 
-#L_uss_15=I knew our men were innocent! All teams, attack immediately!
+#L_Lastochka_07			= Tak typowe dla korporatorów. Najpierw prosz¹ Ciê, abyœ coœ dla nich zdoby³, a potem robisz ca³¹ brudn¹ robotê. Gdzie powinniœmy szukaæ?
+#L_Hero_11			= Nie wiem. Ale skoro przy portalu intrasystemowym byli piraci, stacja powinna byæ w pobli¿u. Piraci nie wlecieliby z nami przez ca³y system, ryzykuj¹c spotkanie z patrolem.
+#L_Hero_12			= Nie wiem. Stacja powinna byæ w pobli¿u. Piraci nie wlecieliby z nami przez ca³y system, ryzykuj¹c spotkanie z patrolem.
+#L_Lastochka_08			= Partnerze, widzê coœ. Tak, to na pewno stacja piratów. Czy wezwaæ posi³ki?
 
-#L_Lastochka_07=So typical of corporators. First they ask you to get something for them, next you're doing all the dirty work. Where should we search?
-#L_Hero_11=No idea. But since there were pirates by the intrasystem portal, the station should be nearby. Pirates wouldn't drag us across the entire system, risking to encounter a patrol.
-#L_Hero_12=No idea. The station should be nearby. Pirates wouldn't drag us across the entire system, risking to encounter a patrol.
-#L_Lastochka_08=Partner, I see something. Yes, that's definitely a pirate station. Should we call in the cavalry?
+#L_uss_16			= Œwietnie! Ju¿ zrobione. Zostaniesz zap³acony, gdy ³adunek zostanie roz³adowany na naszej stacji. Przydzielê esortê, aby nikt nie przeszkadza³ Ci w drodze. Powodzenia!
+#L_Hero_13			= Dziêkujê, nawzajem.
+#L_Hero_14			= Poczekaj! Prawie zapomnia³em. Nie odebraliœmy ³adunku!
+#L_uss_17			= O, masz racjê! Ha, by³oby fajnie. No có¿, bêdziesz musia³ pokazaæ ³adunek na stacji, aby otrzymaæ nagrodê. Nasi ludzie dopilnuj¹, abyœ odebra³ osmyk i bezpiecznie dotar³ do Debris 4.
 
-#L_uss_16=Great! It's been done. You will be paid when the cargo has been unloaded at our station. I'll assign an escort, so no one bothers you on the way. Good luck!
-#L_Hero_13=Thanks, same to you.
-#L_Hero_14=Wait! I nearly forgot. We haven't picked up the cargo!
-#L_uss_17=Oh, you're right! Hah, it would be fun. Well, you'll have to show the cargo at the station to get the reward. Our men will see to it that you pick up the osmium and reach Debris 4 safely.
+#L_uss_18			= Œwietnie! Ju¿ zrobione, co przypomina mi. Ryzykuj¹c ¿ycie, ochroni³eœ mienie USS przed piratami. Uzyska³eœ wspó³rzêdne guarana piratów, który wielokrotnie s³u¿y³ do atakowania statków korporacji. Poprosi³em mened¿erów i zgodzili siê podwoiæ Twoj¹ wyp³atê.
+#L_Hero_15			= Dziêki!
+#L_uss_19			= Nasza korporacja dba o swoich przyjació³. Zostaniesz zap³acony, gdy ³adunek zostanie roz³adowany na naszej stacji. Przydzielê esortê, aby nikt nie przeszkadza³ Ci w drodze. Powodzenia!
 
-#L_uss_18=Great! It's been done, which reminds me. Risking your lives, you have protected USS property from pirates. You have obtained the coordinates of a pirates' den they have repeatedly used to attack corporation vessels. I asked the managers and they agreed to double your pay.
-#L_Hero_15=Thanks!
-#L_uss_19=Our corporation cares about its friends. You will be paid when the cargo has been unloaded at our station. I'll assign an escort, so no one bothers you on the way. Good luck!
-
-#L_uss_20=So that was a trap! Get your guns ready!
+#L_uss_20			= To by³a pu³apka! Broñ do boju!

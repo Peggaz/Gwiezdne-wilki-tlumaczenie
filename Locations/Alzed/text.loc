@@ -4,6 +4,6 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_trade=Stacja Handlowa "Amman"
-#L_fact=Wytwórnia "Allepo"
-#L_cargo=Magazyny "Jordan"
+#L_trade			= Stacja "Wyspa Skarbów"
+#L_fact			= Wytwórnia "Allepo"
+#L_cargo			= Magazyny "Jordan"

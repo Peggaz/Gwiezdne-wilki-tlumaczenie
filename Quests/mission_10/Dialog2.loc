@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Hero
-#L_D2_msg00=Keep your eyes open, everyone.
-#L_D2_ans00=(Dalej)
-#L_D2_msg10=For real? And I, much as I regret it, wanted to snatch a nap. Listen, boss, I don't know about you, but I've been bathing in adrenaline since that skirmish with Berserks. By Great Space, we've taken such pains, lost so many good boys - all to eliminate those freaking tins. But here they are again, right at the wrong time. If this plague breaks loose, consider the humanity extinct.
-#L_D2_ans10=Such things happened many times, but we're still alive and kicking.
-#L_D2_msg20=You don't understand! When me and the boys were whacking those vermin, we-
-#L_D2_ans20=Please, Greyhair, let's deal with this later. We can't stop all the Berserks anyway. But we can warn people.
-#L_D2_msg30=No one will believe. All right, boss, I get it: no big hunt is going to happen. Ah, what the hell, I'd be the first to dissuade you from it. If time permits, I'll give you a description of those clunkers later.
-#L_D2_ans30=Be my guest. And now let's focus on our goals.
+#L_D2_msg00=Dok¹d teraz, partnerze?
+#L_D2_ans00=Nastêpnie
+#L_D2_msg10=Na serio? A ja, szkoda mi tego, chcia³em siê zdrzemn¹æ. S³uchaj, szefie, nie wiem jak wy, ale od tej potyczki z Bersekami k¹piê siê w adrynalinie. Przez Wielk¹ Przestrzeñ, wziêliœmy siê tak naprzyk³ad, straciliœmy tak wielu dobrych ch³opów - wszystko po to, by wyeliminowaæ te przeklête blachy. A tu s¹ znowu, w najgorszym mo¿liwym momencie. Jeœli ta zaraza wybuchnie, ludzkoœæ mo¿na uznaæ za wymar³¹.
+#L_D2_ans10=Takie rzeczy zdarza³y siê wiele razy, a my wci¹¿ ¿yjemy i mamy siê dobrze.
+#L_D2_msg20=Nie rozumiesz! Kiedy my z ch³opakami wycinaliœmy te szkodniki, my-
+#L_D2_ans20=Proszê, Siwow³osy, zajmijmy siê tym póŸniej. Nie powstrzymamy wszystkich Berseków. Ale mo¿emy ostrzec ludzi.
+#L_D2_msg30=Nikt nie uwierzy. Dobra, szefie, rozumiem: ¿adna wielka polowanie nie bêdzie. Ach, co tam, i ja by³bym pierwszym, by ciê zniechêciæ. Jeœli czas pozwoli, póŸniej podam opis tych kie³bas.
+#L_D2_ans30=Proszê bardzo. A teraz skupmy siê na naszych celach.

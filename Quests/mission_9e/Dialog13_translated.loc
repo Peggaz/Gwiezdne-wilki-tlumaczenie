@@ -1,0 +1,63 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Uel
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10			= Twoje dane biometryczne s¹ identyczne z danymi zespo³u, który zaatakowa³ stacjê Triady w XT-45.
+#L_D13_ans10			= (Nastêpne)
+#L_D13_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D13_ans20			= (Nastêpne)
+#L_D13_msg30			= OdpowiedŸ nie rozpoznana. Stacja Hapha nie odpowiada na nasze wezwania. Nie mogê zlokalizowaæ mobilnych si³ bezpieczeñstwa korporacji. ¯¹dam wiêcej danych.
+#L_D13_ans30			= Jeœli to by³o pytanie, mogê powiedzieæ, ¿e twoja stacja zosta³a rozebrana. Rzecz¹ istotn¹ jest to, ¿e to dok³adnie-
+#L_D13_msg40			= Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D13_ans40			= (Nastêpne)
+#L_D13_msg50			= Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D13_ans50			= (Nastêpne)
+#L_D13_msg60			= Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D13_ans60			= (Nastêpne)
+#L_D13_msg70			= Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D13_ans70			= (Nastêpne)
+#L_D13_msg80			= To porównanie nie ma sensu. Co sta³o siê ze stacj¹ i mobilnymi si³ami bezpieczeñstwa korporacji?
+#L_D13_ans80			= Kiedy weszliœmy do systemu, nie by³o mobilnych si³. A twoja stacja by³a rozbierana przez MSF.
+#L_D13_msg90			= Przyczyny?
+#L_D13_ans90			= Sk¹d ja mam wiedzieæ?!
+#L_D13_msg100			= Niewystarczaj¹ce dane.
+#L_D13_ans100			= Nastêpnie
+#L_D13_msg110			= Hej! Co robisz, partnerze? Ledwo prze¿yliœmy z grubymi czaszkami tam z ty³u, a ty wyzion¹æ to wszystko do puszki tak po prostu?
+#L_D13_ans110			= (Nastêpne)
+#L_D13_msg120			= Zbyt wiele idiomów. Proszê sformu³owaæ bardziej precyzyjne zapytanie.
+#L_D13_ans120			= (Nastêpne)
+#L_D13_msg130			= Oh, I'll arrange it in orderly symmetrical pigeonholes, just you wait. Need information? Buy it! Pay us 250,000 credits and we'll let you talk to the witness.
+#L_D13_ans130			= (Nastêpne)
+#L_D13_msg140			= Jak¹ treœæ informacyjn¹ ma twój œwiadek?
+#L_D13_ans140			= (Nastêpne)
+#L_D13_msg150			= Ona jest jedyn¹ ocala³¹ spoœród ca³ego personelu stacji. Jano, czy masz jakieœ kody, sygnaturê elektroniczn¹ lub cokolwiek, czego u¿ywasz jako identyfikator?
+#L_D13_ans150			= (Nastêpne)
+#L_D13_msg160			= O, pewnie, oto masz...
+#L_D13_ans160			= (Nastêpne)
+#L_D13_msg170			= ID potwierdzone. Koszty uznane za rozs¹dne, kredyty transferred. Oczekujemy na informacje.
+#L_D13_ans170			= (Nastêpne)
+#L_D13_msg180			= Hej, puszko, na pewno nie targujesz siê. Podoba mi siê to!
+#L_D13_ans180			= (Nastêpne)
+#L_D13_msg190			= Mi³o mi pomóc. Oczekujemy na informacje.
+#L_D13_ans190			= (Nastêpne)
+#L_D13_msg200			= Nie wiem wiele. Zosta³em przeniesiony na stacjê szeœæ miesiêcy temu jako m³odszy technik. Nied³ugo przed atakiem otrzymaliœmy rozkaz przygotowaæ ca³y sprzêt do transportu. Potem przyby³y statki, aby zabraæ wszystkich wy¿szych rang¹ i sprzêt. A nas zostawili... Zostawili do œmierci!
+#L_D13_ans200			= (Nastêpne)
+#L_D13_msg210			= Kto wyda³ rozkaz? Dok¹d zabrano starszych pracowników i sprzêt? Proszê podaæ wiêcej danych.
+#L_D13_ans210			= (Nastêpne)
+#L_D13_msg220			= Nie wiem! Czy myœlisz, ¿e ktoœ do mnie doniós³ czy coœ?! Po prostu zabrali ich i nas zostawili!
+#L_D13_ans220			= (Nastêpne)
+#L_D13_msg230			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku.
+#L_D13_ans230			= Wait, SAM, you mean you had no idea about the events at the station? You didn't know the employees of your corporation were left defenseless?
+#L_D13_msg240			= Ewakuacja stacji nie by³a autoryzowana. Strata m³odszego personelu nie jest czêœci¹ zasad efektywnego zarz¹dzania.
+#L_D13_ans240			= Kurwa, ale kto móg³ to wszystko urz¹dziæ?
+#L_D13_msg250			= Informacje wymagaj¹ analizy. Brak wystarczaj¹cych danych wejœciowych dla dok³adnego wniosku.
+#L_D13_ans250			= (Nastêpne)
+#L_D13_msg260			= Dobra, SAM, czuj siê swobodnie, analizuj i tak dalej, i bêdziemy w drodze. Powiedzieliœmy ci wszystko, co wiemy, i ju¿ nas nie potrzebujesz, prawda?
+#L_D13_ans260			= (Nastêpne)
+#L_D13_msg270			= Koniecznoœæ waszej osobistej obecnoœci jest obecnie minimalna. Jesteœcie wolni, aby odejœæ. Mo¿ecie byæ skontaktowani w przysz³oœci, przepustki do przestrzeni InoCo pozostan¹ wa¿ne.
+#L_D13_ans270			= (Nastêpne)

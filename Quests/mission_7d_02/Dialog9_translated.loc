@@ -1,0 +1,15 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D9_msg00			= Partnerze, dosta³em wiadomoœæ od twojego przyjaciela.
+#L_D9_ans00			= (Nastêpne)
+#L_D9_msg10			= S³uchaj, jeœli nie potrzebujesz tej pracy, mo¿esz po prostu mi powiedzieæ. Ale uciekanie w ten sposób, maj¹c nadziejê, ¿e nie zostaniesz zauwa¿ony... To niepowa¿ne. Ale wzi¹³em podpowiedŸ, dziêkujê. Dam sobie radê sam. Do widzenia.
+#L_D9_ans10			= (Nastêpne)
+#L_D9_msg20			= Wygl¹da na to, ¿e sp³ukaliœmy kontrakt w kanale. Przepraszam za to, szefu.
+#L_D9_ans20			= No có¿, to nie pierwsze i nie ostatnie. Ruszajmy dalej.
+#L_D9_msg30			= Dok¹d, partnerze?
+#L_D9_ans30			= Obecnie martwi mnie wrak tego szarego myœliwca, ktory znaleŸliœmy. By³oby rozs¹dnie find something out at the Mercenary Market in Cassily.

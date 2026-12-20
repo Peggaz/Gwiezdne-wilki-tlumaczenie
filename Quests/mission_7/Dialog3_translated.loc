@@ -1,0 +1,22 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D3_msg00			= Dok¹d teraz, partnerze?
+#L_D3_ans00			= Nastêpnie
+#L_D3_msg10			= Major, mamy ma³y problem. £adownia transportu jest pusta.
+#L_D3_ans10			= Nastêpnie
+#L_D3_ans11			= Sprobujmy siê czegoœ dowiedzieæ o tych szcz¹tkach myœliwcow, ktore znaleŸliœmy. Siwy, wspomnia³eœ o Mercenary Market. Is it in Cassily? We're going there.
+#L_D3_msg20			= Co znaczy pusta? Hej, transporcie! Coœcie zrobili z ³adunkiem, korporackie ³ajdach?! Odpowiedz szybko i jasno, zanim stracê panowanie nad sob¹!
+#L_D3_ans20			= Nastêpnie
+#L_D3_msg30			= Co robi³eœ wœród myœliwców Triady?
+#L_D3_ans30			= Nastêpnie
+#L_D3_msg40			= Gdzie pod¹¿aæ? Dlaczego?
+#L_D3_ans40			= Nastêpnie
+#L_D3_ans41			= Wtedy rozumiemy siê. Do roboty.
+#L_D3_ans42			= Nastêpnie
+#L_D3_msg21			= Brzmi logicznie. Dam znaæ Savay.
+#L_D3_ans21			= (Nastêpne)

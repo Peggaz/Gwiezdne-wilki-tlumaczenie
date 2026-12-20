@@ -8,21 +8,21 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_7a_a=Reach the MSF headquarters.
-#L_Quest_7a_b=MSF Security has to know everything about what happened in Beta Lethera 1. You just have to reach New Jerusalem 2 and find someone who would be willing to share this information.
-#L_Quest_7b_a=Reach Triada headquarters.
-#L_Quest_7b_b=Triada has to know everything about what happened in Beta Lethera 1. You just have to reach their main headquarters in Candela and find someone who would be willing to share this information.
-#L_Quest_7d_a=Meet with Alex.
-#L_Quest_7d_b=Alex needs help in escorting a convoy, and his client is willing to pay good money. Alex will be waiting in XT-54. There's some free time to spend, but not much.
+#L_Quest_7a_a			= Dotrzyj do siedziby MSF.
+#L_Quest_7a_b			= Bezpieczeñstwo MSF musi wiedzieæ wszystko, co sta³o siê w Beta Lethera 1. Musisz tylko dotrzeæ do New Jerusalem 2 and find someone who would be willing to share this information.
+#L_Quest_7b_a			= Dotrzyj do siedziby Triady.
+#L_Quest_7b_b			= Triada musi wiedzieæ wszystko, co sta³o siê w Beta Lethera 1. Musisz tylko dotrzeæ do ich main headquarters in Candela and find someone who would be willing to share this information.
+#L_Quest_7d_a			= Spotkaj siê z Alexem.
+#L_Quest_7d_b			= Alex potrzebuje pomocy w eskolcie konwoju, a jego klient jest sk³onny zap³aciæ dobr¹ gotowkê. Alex bêdzie czekting in XT-54. There's some free time to spend, but not much.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=I knew it would be a mess! Partner, we should have attacked the thick skulls. Then they'd have a reason to hate us at least! Why hate us now?
-#L_Hero_01=For not assisting in accordance with their moronic manifest. They have our license plates, which means we're in trouble. All right, we'll come up with something.
+#L_Lastochka_01			= Wiedzia³em, ¿e to bêdzie mess! Partnerze, powinniœmy zaatakowaæ grube czaszki. To daliby im powód, by nas nienawidziæ przynajmniej! Why hate us now?
+#L_Hero_01			= Za niepomaganie zgodnie z ich g³upim manifestem. Maj¹ nasze tablice rejestracyjne, co oznacza, ¿e jesteœmy w k³opocie. All right, we'll come up with something.
 
-#L_Lastochka_02=Partner, we should have checked that stash.
-#L_Hero_02=It's probably just a ruse to keep us from firing. We'd just wasted time I bet. Anyway, the coordinates we have now make up for the spent time scot and lot.
+#L_Lastochka_02			= Partnerze, powinniœmy byli sprawdziæ ten skrytek.
+#L_Hero_02			= Prawdopodobnie to tylko podszytek, aby nas powstrzymaæ od strzelania. Prawdopodobnie tylko zmarnowaliœmy czas. W ka¿dym razie, wspó³rzêdne, które mamy teraz, sprawiaj¹ ¿eup for the spent time scot and lot.
 
-#L_Lastochka_03=I can't believe it. Now we have to stick to the outskirts or fight all the way through.
-#L_Hero_03=We'll think of something. It's not that bad.
+#L_Lastochka_03			= Nie mogê uwierzyæ. Teraz musimy trzymaæ siê obrze¿y lub walczyæ przez ca³¹ drogê.
+#L_Hero_03			= Wymyœlimy coœ. To nie jest takie z³e.

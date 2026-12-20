@@ -1,0 +1,13 @@
+;*****************************
+;Dialog23.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSBiuror
+#L_D23_msg00			= Hej, co ty w ogóle robisz? Jakie by³y twoje rozkazy?!
+#L_D23_ans00			= Pomyœla³em, ¿e mo¿e pokazanie ³adunku na stacji sprawi, ¿e Triada bêdzie bardziej sk³onna do wspó³pracy.
+#L_D23_msg10			= Ktoœ, zrób ludzkoœci przys³ugê. Zabij tego idiota.
+#L_D23_ans10			= (Nastêpne)
+#L_D23_msg20			= Œwietnie! Oto kody dostêpu do statku i wspó³rzêdne stacji. W tym czasie ja bêdê dryftowaæ w twoim wrakach. Ale uwa¿aj, g³osy nios¹ siê, ¿e grasuje tu banda szalonych brutalów. Kilku handlarzy ju¿ zaginê³o. Trzymaj siê trasy i postaraj siê dotrzeæ do stacji naukowej jak najszybciej. Nie zwlekaj, jeœli przegapimy kolejny termin, jego prawnicy nas rozszarpi¹.
+#L_D23_ans20			= (Nastêpne)

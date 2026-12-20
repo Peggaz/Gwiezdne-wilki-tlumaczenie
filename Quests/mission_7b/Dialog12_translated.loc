@@ -1,0 +1,10 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D12_msg00			= InoCo nie pozwala zwyk³ym œmiertelnikom na swoj¹ przestrzeñ. Szefu, stoi za tym wszystkim coœ naprawdê wielkiegoss.
+#L_D12_ans00			= Masz racjê. Chcia³bym te¿ wiedzieæ, czego InoCo od nas chce. PojedŸmy do Lidau.
+#L_D12_ans01			= InoCo poczeka. Skoro nie uda³o nam siê nic uzyskaæ od Triady, sprobujmy szczêœcia z MSF. We should visit their HQ in New Jerusalem 2.

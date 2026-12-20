@@ -1,0 +1,13 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D1_msg00			= Jak skoñczy siê ta awantura, komuœ ³omot nabije.
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Oj, przepraszam, co ja zrobi³em? Mieliœmy zero wywiadu na temat lokalnych si³. Co moglibyœmy straciæ? Tylko czas.
+#L_D1_ans10			= Co jest na szczycie naszej listy zadañ?
+#L_D1_msg20			= Wyzwol portal. W przeciwnym razie Ksi¹dz i jego ³ajdacy nawet nie przyjd¹ tutaj. Nataly mo¿e wci¹¿ zaatakowaæ, ale nie chcê ryzykowaæ ich ¿yæ na darmo.
+#L_D1_ans20			= (Nastêpne)

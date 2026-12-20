@@ -4,6 +4,6 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_main=Stacja "Kapitol"
-#L_First=Stacja "Z³ote Berety"
-#L_second=Stacja "Kosmiczne Tygrysy"
+#L_main			= Stacja "Kapitol"
+#L_First			= Stacja "Z³ote Berety"
+#L_second			= Stacja "Kosmiczne Tygrysy"

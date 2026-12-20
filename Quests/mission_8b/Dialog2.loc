@@ -5,11 +5,11 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m7b_InocoAgent
-#L_D2_msg00=I beg your pardon, but it happens so that I'm aware of your problem. The party I represent here is willing to assist you completely in solving it.
-#L_D2_ans00=What party might that be?
-#L_D2_msg10=InoCo Corporation.
-#L_D2_ans10=(Dalej)
-#L_D2_msg20=We should check our scanners for more corporators lurking around.
-#L_D2_ans20=I can't understand how InoCo is involved in this.
-#L_D2_msg30=Unfortunately, I do not know any details. My task is to pass the offer of my higher-ups on to you. If you visit the InoCo Headquarters in Lidau, I'm sure you will be provided with detailed answers to many questions. Now please excuse me. I need to arrange you a free passage into corporation systems.
-#L_D2_ans30=(Dalej)
+#L_D2_msg00=Dok¹d teraz, partnerze?
+#L_D2_ans00=(Nastêpne)
+#L_D2_msg10=Nie zrozumia³eœ? Ka¿ê ci pod¹¿aæ za nami. Nie martw siê, bêdziesz bezpieczny, jeœli zrobisz to, co mówimy. Mo¿esz nawet dostaæ nagrodê.
+#L_D2_ans10=Nastêpnie
+#L_D2_msg20=Chroni go tarcza energetyczna. Nie mo¿emy przez ni¹ skoczyæ.
+#L_D2_ans20=(Nastêpne)
+#L_D2_msg30=Przyjaciele?! Ci bastardy mnie uprowadzili i narkotyzowali w jakimœ dziurze! Ci "przyjaciele" s¹ tak nie ¿ywi!
+#L_D2_ans30=Nastêpnie

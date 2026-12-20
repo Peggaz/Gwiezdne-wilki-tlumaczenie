@@ -1,0 +1,10 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D11_msg00			= InoCo nie pozwala zwyk³ym œmiertelnikom na swoj¹ przestrzeñ. Szefu, stoi za tym wszystkim coœ naprawdê wielkiegoss.
+#L_D11_ans00			= Masz racjê. Chcia³bym te¿ wiedzieæ, czego InoCo od nas chce. PojedŸmy do Lidau.
+#L_D11_ans02			= Moj przyjaciel poprosi³ mnie o pomoc w eskolcie konwoju. OdwiedŸmy go w XT-54 i zarobmy trochê gotowki.

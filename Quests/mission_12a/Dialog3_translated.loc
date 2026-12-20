@@ -1,0 +1,17 @@
+;*****************************
+;Dialog3.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PatrolBiuror
+#L_D3_msg00			= Uwaga, statki cywilne, próbujecie dostaæ siê do zamkniêtego systemu.
+#L_D3_ans00			= Potrzebujecie rozkazu od admira³a Trumpa.
+#L_D3_msg10			= Ha! Ja tu ustalam zasady! Oto umowa: zap³aæcie nam standardow¹ op³atê 20 000 za transport i mo¿ecie iœæ dok¹d chcecie.
+#L_D3_ans10			= (Nastêpne)
+#L_D3_msg20			= Po³ó¿my kres temu interesowi, faceci.
+#L_D3_ans20			= (Nastêpne)
+#L_D3_msg30			= Oups! Wyrywajmy st¹d!
+#L_D3_ans30			= (Nastêpne)
+#L_D3_msg40			= Dok¹d wy myœlicie, ¿e idziecie?! Zatrzymaæ zdrajców!
+#L_D3_ans40			= (Nastêpne)

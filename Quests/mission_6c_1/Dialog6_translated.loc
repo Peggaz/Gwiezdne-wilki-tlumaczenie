@@ -1,0 +1,13 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D6_msg00			= Korporatorzy? Dziêkujê za pomoc, nie spodziewa³em siê tego.
+#L_D6_ans00			= (Nastêpne)
+#L_D6_msg10			= Cieszê siê, ¿e mog³em pomóc.
+#L_D6_ans10			= (Nastêpne)
+#L_D6_msg20			= Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20			= Dobrze, damy radê sami teraz. By³ zaszczyt walczyæ u Waszego boku. Transporty, ustalcie kurs.

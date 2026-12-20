@@ -1,0 +1,51 @@
+;*****************************
+;Dialog13.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m10_Hunter
+#L_D13_msg00			= Hej, po co taki poœpiech?
+#L_D13_ans00			= S³uchaj, zaczepiasz nie tego faceta. Jestem na misji dla Triady.
+#L_D13_msg10			= Wiêc masz protekcjê, eh? W ka¿dym razie jesteœ w mojej czêœci przestrzeni i nie obchodzi mnie, w czyim imieniu jesteœ na misji. Wiêc wyk³ap 500 kredytów, albo wy³uskujemy ci dodatkowe dziury w ciele.
+#L_D13_ans10			= Kim ty jesteœ, ¿eby mi g³upcze opowiadaæ o czêœciach przestrzeni?
+#L_D13_msg20			= Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D13_ans20			= Nie chcesz poznaæ prawdy?
+#L_D13_msg30			= Mnie to nie obchodzi. Ten œwiat i tak jest doœæ brzydki, a nie chcia³bym straciæ ostatnich iluzji, jakie mam na jego temat. ChodŸ, nie b¹dŸ smutny. Zarobiliœmy trochê gotówki i mo¿emy teraz odwiedziæ mojego przyjaciela w New Jerusalem 3. Mo¿e on wie coœ o Twoim konwoju.
+#L_D13_ans30			= Nastêpnie
+#L_D13_msg40			= Rozebranie stacji nie by³o autoryzowane. Kto to wykona³?
+#L_D13_ans40			= (Nastêpne)
+#L_D13_msg50			= Przez Przestrzeñ, o co chodzi w tych bredniach? Kim jesteœ?
+#L_D13_ans50			= (Nastêpne)
+#L_D13_msg60			= Jestem supervisor korporacji InoCo. Sztuczna inteligencja trzeciej generacji, Superior Artificial Mind. Mo¿esz mnie nazywaæ SAM dla uproszczenia. Zosta³ mi powierzony nadzór nad funkcjami administracyjnymi i zarz¹dczymi, rozwojem i wdra¿aniem doktryny ekonomicznej, wojskowej i politycznej korporacji.
+#L_D13_ans60			= (Nastêpne)
+#L_D13_msg70			= Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D13_ans70			= (Nastêpne)
+#L_D13_msg80			= To porównanie nie ma sensu. Co sta³o siê ze stacj¹ i mobilnymi si³ami bezpieczeñstwa korporacji?
+#L_D13_ans80			= (Nastêpne)
+#L_D13_msg90			= Sheesh, spare me your threats. The data is in my PDA, encrypted. I'll have to crack the cipher to pull it out. And my brain doesn't work well under pressure.
+#L_D13_ans90			= (Nastêpne)
+#L_D13_msg100			= Niewystarczaj¹ce dane.
+#L_D13_ans100			= (Nastêpne)
+#L_D13_msg110			= Hej! Co robisz, partnerze? Ledwo prze¿yliœmy z grubymi czaszkami tam z ty³u, a ty wyzion¹æ to wszystko do puszki tak po prostu?
+#L_D13_ans110			= (Nastêpne)
+#L_D13_msg120			= Zbyt wiele idiomów. Proszê sformu³owaæ bardziej precyzyjne zapytanie.
+#L_D13_ans120			= (Nastêpne)
+#L_D13_msg130			= Poczekaj! Don't whack me, I'll tell you everything! The ships you asked about left to XT-24. I can show you the logs.
+#L_D13_ans130			= (Nastêpne)
+#L_D13_msg140			= Jak¹ treœæ informacyjn¹ ma twój œwiadek?
+#L_D13_ans140			= Nastêpnie
+#L_D13_msg150			= Ona jest jedyn¹ ocala³¹ spoœród ca³ego personelu stacji. Jano, czy masz jakieœ kody, sygnaturê elektroniczn¹ lub cokolwiek, czego u¿ywasz jako identyfikator?
+#L_D13_ans150			= (Nastêpne)
+#L_D13_msg160			= Ch³opie, masz na pewno problemy psychiczne. Nie jesteœ warty wyrzucenia przez wyrzutniê powietrzn¹, ale terapia prac¹ heal you in no time. Dismantling wrecked tincans will make a real philosopher out of you.
+#L_D13_ans160			= (Nastêpne)
+#L_D13_msg170			= ID potwierdzone. Koszty uznane za rozs¹dne, kredyty transferred. Oczekujemy na informacje.
+#L_D13_ans170			= (Nastêpne)
+#L_D13_msg180			= Hej, puszko, na pewno nie targujesz siê. Podoba mi siê to!
+#L_D13_ans180			= (Nastêpne)
+#L_D13_msg190			= Mi³o mi pomóc. Oczekujemy na informacje.
+#L_D13_ans190			= (Nastêpne)
+#L_D13_msg200			= Nie wiem wiele. Zosta³em przeniesiony na stacjê szeœæ miesiêcy temu jako m³odszy technik. Nied³ugo przed atakiem otrzymaliœmy rozkaz przygotowaæ ca³y sprzêt do transportu. Potem przyby³y statki, aby zabraæ wszystkich wy¿szych rang¹ i sprzêt. A nas zostawili... Zostawili do œmierci!
+#L_D13_ans200			= (Nastêpne)
+#L_D13_msg210			= Kto wyda³ rozkaz? Dok¹d zabrano starszych pracowników i sprzêt? Proszê podaæ wiêcej danych.
+#L_D13_ans210			= Nastêpnie

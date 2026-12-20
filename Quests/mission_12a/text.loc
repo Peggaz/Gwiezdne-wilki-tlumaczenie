@@ -8,75 +8,74 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_12a_01a=Meet with Admiral Trump.
-#L_Quest_12a_01b=Admiral Trump might know something that will help us locate Ternie's kidnappers. Right now the admiral is in Al-Trabon.
-#L_Quest_12a_02a=Follow the patrol.
-#L_Quest_12a_02b=Admiral's HQ is located on the well-defended cruiser Moscow. It would be wise to follow the patrol and don't do anything that might be considered hostile.
-#L_Quest_12a_03a=Reach the Al-Zed system.
-#L_Quest_12a_03b=The MSF plans to storm the Al-Zed system, but there may be civilian casualties. To minimize them, the admiral needs complete information about Al-Zed defenders.
-#L_Quest_12a_04a=Follow the patrol.
-#L_Quest_12a_04b=The local defending forces are rather wary about any foreigners. The wisest thing to do is to follow the patrol to the station and don't do anything that might be considered hostile.
-#L_Quest_12a_05a=Recon the system.
-#L_Quest_12a_05b=You must very carefully gather information about rebel forces and patrol locations in the system.
-#L_Quest_12a_06a=Gather the refugees.
-#L_Quest_12a_06b=Visit all system stations so all the refugees can board your transport.
-#L_Quest_12a_07a=Leave the system.
-#L_Quest_12a_07b=You must leave the system.
-#L_Quest_12a_08a=Meet with Admiral Trump.
-#L_Quest_12a_08b=Kishimov says that the admiral has found some information about grey ships. You need to meet with Trump.
-#L_Quest_12a_09a=Wait for Admiral Trump.
-#L_Quest_12a_09b=Wait for Admiral Trump ships to arrive.
-#L_Quest_12a_10a=Distract portal guards.
-#L_Quest_12a_10b=Sneak into Al-Zed and distract portal guards. Try to neutralize patrols.
-#L_Quest_12a_11a=Eliminate attack fighters.
-#L_Quest_12a_11b=You must eliminate attack fighters before they fire nuclear missiles.
+#L_Quest_12a_01a			= Spotkaj siê z admira³em Trumpem.
+#L_Quest_12a_01b			= Admira³ Trump mo¿e wiedzieæ coœ, co pomo¿e nam namierzyæ porywaczy Ternie. Aktualnie admira³ jest w Al-Trabon.
+#L_Quest_12a_02a			= IdŸ za patrolami.
+#L_Quest_12a_02b			= Kwatera g³ówna admira³a znajduje siê na dobrze bronionym kr¹¿owniku Moscow. By³oby m¹drze pod¹¿aæ za patrolami i nie robiæ niczego, co mog³oby zostaæ uznane za wrogie.
+#L_Quest_12a_03a			= Dotrzyj do systemu Al-Zed.
+#L_Quest_12a_03b			= MSF planuje szturmowaæ system Al-Zed, ale mog¹ byæ ofiary cywilne. Aby je zminimalizowaæ, admira³ potrzebuje kompletnych informacji o obroncach Al-Zed.
+#L_Quest_12a_04a			= IdŸ za patrolami.
+#L_Quest_12a_04b			= Lokalne si³y obronne s¹ raczej nieufne wobec obcych. Najm¹drzejsz¹ rzecz¹ jest pod¹¿aæ za patrolami do stacji i nie robiæ niczego, co mog³oby zostaæ uznane za wrogie.
+#L_Quest_12a_05a			= Rozwiñ zwiad systemu.
+#L_Quest_12a_05b			= Musisz bardzo ostro¿nie zbieraæ informacje o si³ach rebeliantów i lokalizacjach patrolów w systemie.
+#L_Quest_12a_06a			= Zebrali uchodŸców.
+#L_Quest_12a_06b			= OdwiedŸ wszystkie stacje w systemie, aby wszyscy uchodŸcy mogli wejœæ na twój transport.
+#L_Quest_12a_07a			= Opuœæ system.
+#L_Quest_12a_07b			= Musisz opuœciæ system.
+#L_Quest_12a_08a			= Spotkaj siê z admira³em Trumpem.
+#L_Quest_12a_08b			= Kishimov mówi, ¿e admira³ znalaz³ jakieœ informacje o szarych statkach. Musisz spotkaæ siê z Trumpem.
+#L_Quest_12a_09a			= Czekaj na admira³a Trumpa.
+#L_Quest_12a_09b			= Czekaj na przyjazd statków admira³a Trumpa.
+#L_Quest_12a_10a			= Odci¹gnij stra¿ników portalu.
+#L_Quest_12a_10b			= Wdrap siê do Al-Zed i odci¹gnij stra¿ników portalu. Spróbuj neutralizowaæ patrole.
+#L_Quest_12a_11a			= Wyeliminuj myœliwce atakuj¹ce.
+#L_Quest_12a_11b			= Musisz wyeliminowaæ myœliwce atakuj¹ce, zanim oddadz¹ pociski nuklearne.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_vks_01=That's a provocation! Attention, everyone! Detain the spies impersonating Security agents!
+#L_vks_01			= To prowokacja! Uwaga, wszystkich! Zatrzymaæ szpiegów podszywaj¹cych siê pod agentów bezpieczeñstwa!
 
-#L_Kishimov_01=Gentlemen, I'm Captain Kishimov, Tigers special squad. We have admiral's orders to take you to the portal. Just in case, we'll be cloaked. When you get through the portal, we'll patrol on this side to cover your retreat, if anything goes wrong.
+#L_Kishimov_01			= Panowie, jestem kapitan Kishimov, oddzia³ specjalny Tigers. Mamy rozkazy admira³a, by zaprowadziæ was do portalu. Na wszelki wypadek, bêdziemy w maskowaniu. Gdy przejdziecie przez portal, bêdziemy patrolowaæ po tej stronie, by przykryæ wasz odwrót, jeœli coœ pójdzie nie tak.
 
-#L_Kishimov_02=Fine, this gap is closed. My, I haven't expected this very team to be corrupted. They had excellent reputation, won a few fights by the portal.
-#L_Hero_01=The enemy has probably refused to pay.
-#L_Kishimov_03=We'll see. You need to get going. Good luck.
+#L_Kishimov_02			= Dobra, ta luka zamkniêta. O, nie spodziewa³em siê, ¿e w³aœnie ta dru¿yna jest zepsuta. Mieli doskona³¹ reputacjê, wygrali kilka walk przy portalu.
+#L_Hero_01			= Wróg prawdopodobnie odmówi³ zap³aty.
+#L_Kishimov_03			= Zobaczymy. Musicie siê udaæ. Powodzenia.
 
-#L_rebel_01=Attention, everyone! The spy has been sighted. I repeat, the spy has been sighted. Fire for effect!
-#L_Sedoy_01=Boss, time to hit it!
-#L_Hero_02=Let's cover our retreat. Calling in Tigers. We have a problem!
-#L_Kishimov_04=Got you, we're on our way. But make haste, we can't protect you for long.
+#L_rebel_01			= Uwaga, wszystkich! Zauwa¿ono szpiega. Powtarzam, zauwa¿ono szpiega. Otwieraæ ogieñ na skutek!
+#L_Sedoy_01			= Szefie, czas uderzyæ!
+#L_Hero_02			= Przykryjmy nasz odwrót. Wzywamy Tigers. Mamy problem!
+#L_Kishimov_04			= £apiemy was, jesteœmy w drodze. Ale poœpieszajcie siê, nie mo¿emy chroniæ was d³ugo.
 
-#L_liner_01=We had a deal to take everyone!
+#L_liner_01			= Mieliœmy umowê, by zabraæ wszystkich!
+#L_Validol_01			= Kapitanie, wykryto sygnatury wielu statków.
+#L_Hero_03			= O, ju¿.
+#L_liner_02			= O, nie martw siê, to nasz komitet powitalny. Jeœli imperiale tu dojd¹, dostan¹ niespodzianê z pociskami prosto w kad³ub! Ha, niespodzianê nuklearn¹, powiedzia³bym.
+#L_Hero_04			= To im powodzenia. Czas opuœciæ ten s³odki dom. Skocz przez portal.
 
-#L_Validol_01=Captain, multiple ship signatures detected.
-#L_Hero_03=Pirates?
-#L_liner_02=Oh, don't worry, that's our welcoming committee. If imperials get here, they'll have a missile surprise right up their hulls! Hah, a nuclear surprise, I'd say.
-#L_Hero_04=Then good luck to them. It's time to leave the sweet home. Jump through the portal.
+#L_rebel_02			= Ceniæ je jak oczko w g³owie! Tam jest te¿ moja rodzina!
 
-#L_rebel_02=Cherish them as the apple of your eye! There's my family, too!
+#L_Hero_05			= Kishimov? Wyœlij admira³owi prezent. I powiedz mu, ¿e wróg ma broñ nuklearn¹, jego pilot siê wygada³. Przesy³am wszystkie dane teraz.
 
-#L_Hero_05=Kishimov? Send the admiral a present. And tell him that the enemy has nuclear weaponry, their pilot blabbed it out. Transmitting all data now.
+#L_Kishimov_05			= Czy wszystko w porz¹dku?
+#L_Hero_06			= Zrobiliœmy, co mogliœmy.
+#L_Kishimov_06			= Rozumiem. Admira³ prosi³, by poczekaæ na niego tutaj.
 
-#L_Kishimov_05=Is everything all right?
-#L_Hero_06=We did what we could.
-#L_Kishimov_06=I see. The admiral asked to wait for him here.
+#L_rebel_03			= Hej, co do licha robisz tutaj?!
+#L_Hero_07			= Chcia³em tylko zapytaæ...
 
-#L_rebel_03=Hey, what the hell are you doing here?!
-#L_Hero_07=I just wanted to ask...
+#L_Sedoy_02			= Szefie, odbieram dziwne sygna³y z jednego klastra statków. Wydaje siê... wydaje siê, ¿e maj¹ broñ nuklearn¹.
+#L_Hero_08			= Rzeczy sta³y siê znacznie bardziej interesuj¹ce. Musimy je zneutralizowaæ. Siwow³osy, oznacz to na mapie.
 
-#L_Sedoy_02=Boss, I'm picking up strange signals from one ship cluster. It seems... seems like they have nuclear weapons.
-#L_Hero_08=Things have just become far more interesting. We need to neutralize them. Greyhair, mark it on the map.
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
+#L_Sedoy_03			= Szefie, jeœli ci faceci dotr¹ do Moskvy, zanim my do nich dotrzemy, spodziewajcie siê k³opotów.
 
-#L_Tramp_01=All teams, protect Moscow while we're burning out this nest out.
-#L_Sedoy_03=Boss, if those guys reach Moscow before we reach them, expect trouble.
+#L_Samir_01			= Nie strzelaæ, poddajemy siê! Poddajemy siê!
+#L_Tramp_02			= Zespo³y do aborda¿u, zabezpieczyæ kluczowe punkty stacji, wyl¹dowaæ i zatrzymaæ wrogie statki.
 
-#L_Samir_01=Don't shoot, we surrender! We surrender!
-#L_Tramp_02=Boarding teams, secure station key spots, land and detain enemy ships.
+#L_Kishimov_07			= To zaszczyt walczyæ u waszego boku.
+#L_Hero_09			= Mi³o to us³yszeæ, chocia¿ nie zgadzaliœmy siê wzi¹æ udzia³ w tej operacji...
+#L_Kishimov_08			= Admira³ powiedzia³, ¿e poczeka na was na pok³adzie Moscow. Powiedzia³ te¿, ¿e dosta³ informacje dotycz¹ce waszej sprawy.
 
-#L_Kishimov_07=It's an honor to fight alongside you.
-#L_Hero_09=This is nice to hear, though we haven't agreed to take part in this operation...
-#L_Kishimov_08=The admiral said he would wait for you onboard Moscow. He also said he got information regarding your case.
-
-#L_sys_01=Mission failed. Game over.
-#L_sys_02=Your retreat was considered fleeing. Mission failed. Game over.
+#L_sys_01			= G³ówny bohater nie ¿yje.
+#L_sys_02			= Twój odwrót zosta³ uznany za ucieczkê. Misja nieudana. Koniec gry.

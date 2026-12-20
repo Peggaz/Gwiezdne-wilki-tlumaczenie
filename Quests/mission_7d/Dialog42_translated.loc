@@ -1,0 +1,9 @@
+;*****************************
+;Dialog42.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D42_msg00			= Dok¹d teraz, szefu?
+#L_D42_ans00			= Triada musi wiedzieæ coœ o ca³ym tym zamieszaniu. PojedŸmy do Candeli.

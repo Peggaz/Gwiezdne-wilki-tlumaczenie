@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alex
-#L_D19_msg00=You're late. I've already started worrying if something bad happened. No trouble getting here?
-#L_D19_ans00=Getting here was such fun that I haven't completely recovered yet.
-#L_D19_msg10=That's something I do believe. All right, dock. We'll wet our whistles and hear your story.
-#L_D19_ans10=(Dalej)
+#L_D19_msg00=SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
+#L_D19_ans00=Dojazd by³ tak¹ frajd¹, ¿e jeszcze nie doœæ doszed³em do siebie.
+#L_D19_msg10=W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_D19_ans10=Nastêpnie

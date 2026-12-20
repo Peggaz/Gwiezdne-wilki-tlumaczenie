@@ -8,79 +8,79 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_7a_a=Reach the MSF headquarters.
-#L_Quest_7a_b=MSF Security has to know everything about what happened in Beta Lethera 1. You just have to reach New Jerusalem 2 and find someone who would be willing to share this information.
-#L_Quest_7b_a=Reach Triada headquarters.
-#L_Quest_7b_b=Triada has to know everything about what happened in Beta Lethera 1. You just have to reach their main headquarters in Candela and find someone who would be willing to share this information.
-#L_Quest_7c_a=Reach the Mercenary Market.
-#L_Quest_7c_b=The debris of a ship, lacking any imperial or corporate labels, most likely belongs to a mercenary team. The Mercenary Market in Cassily has the biggest database on free fighters, but they won't share it remotely.
-#L_Quest_7d_a=Meet with Alex.
-#L_Quest_7d_b=Alex needs help in escorting a convoy, and his client is willing to pay good money. Alex will be waiting in XT-54. There's some free time to spend, but not much.
-#L_Quest_7d_01a=Reach the load station.
-#L_Quest_7d_01b=Take Alex's transports to the load station and dock with it.
-#L_Quest_7d_02a=Escort the convoy.
-#L_Quest_7d_02b=You must escort Alex's convoy along the route to XT-41, not losing a single transport.
-#L_Quest_7d_03a=Follow the convoy route.
-#L_Quest_7d_03b=Follow the convoy route to XT-52.
-#L_Quest_7d_04a=Eliminate the pirates.
-#L_Quest_7d_04b=Eliminate the pirates before their reinforcements arrive.
-#L_Quest_7d_05a=Wait for the convoy.
-#L_Quest_7d_05b=Wait for Alex's convoy to arrive.
-#L_Quest_7d_06a=Help the transport under attack.
-#L_Quest_7d_06b=Find the transport attacked by pirates and help it.
-#L_Quest_7d_07a=Check the ambush location out.
-#L_Quest_7d_07b=Check for pirates at the ambush location.
-#L_Quest_7d_08a=Get to the portal.
-#L_Quest_7d_08b=Get to the XT-41 portal.
+#L_Quest_7a_a			= Dotrzyj do siedziby MSF.
+#L_Quest_7a_b			= Bezpieczeñstwo MSF musi wiedzieæ wszystko, co sta³o siê w Beta Lethera 1. Musisz tylko dotrzeæ do Nowego Jerozolimy 2 i znaleŸæ kogoœ, kto by³by sk³onny podzieliæ siê t¹ informacj¹.
+#L_Quest_7b_a			= Dotrzyj do siedziby Triady.
+#L_Quest_7b_b			= Triada musi wiedzieæ wszystko, co sta³o siê w Beta Lethera 1. Musisz tylko dotrzeæ do ich g³ównej siedziby w Candeli i znaleŸæ kogoœ, kto by³by sk³onny podzieliæ siê t¹ informacj¹.
+#L_Quest_7c_a			= Dotrzyj do Rynku Najemników.
+#L_Quest_7c_b			= Wrak statku, nie posiadaj¹cy ¿adnych imperialnych ani korporacyjnych oznaczeñ, najprawdopodobniej nale¿y do zespo³u najemników. Rynek Najemników w Cassily ma najwiêksz¹ bazê danych na wolnych myœliwcach, ale nie udostêpni¹ jej zdalnie.
+#L_Quest_7d_a			= Spotkaj siê z Alexem.
+#L_Quest_7d_b			= Alex potrzebuje pomocy w eskorcie konwoju, a jego klient jest sk³onny zap³aciæ dobr¹ gotówkê. Alex bêdzie czeka³ w XT-54. Jest trochê wolnego czasu, ale nie du¿o.
+#L_Quest_7d_01a			= Dotrzyj do stacji za³adunkowej.
+#L_Quest_7d_01b			= Zabierz transportery Alex do stacji za³adunkowej i dokuj siê z ni¹.
+#L_Quest_7d_02a			= Esortuj konwój.
+#L_Quest_7d_02b			= Musisz esortowaæ konwój Alexa wzd³u¿ trasy do XT-41, nie trac¹c ani jednego transportera.
+#L_Quest_7d_03a			= Pod¹¿aj tras¹ konwoju.
+#L_Quest_7d_03b			= Pod¹¿aj tras¹ konwoju do XT-52.
+#L_Quest_7d_04a			= Wyeliminuj piratów.
+#L_Quest_7d_04b			= Wyeliminuj piratów przed chegada ich posi³ków.
+#L_Quest_7d_05a			= Poczekaj na konwój.
+#L_Quest_7d_05b			= Poczekaj na arrival konwoju Alexa.
+#L_Quest_7d_06a			= Pomó¿ transporterowi pod atakiem.
+#L_Quest_7d_06b			= ZnajdŸ transporter zaatakowany przez piratów i pomó¿ mu.
+#L_Quest_7d_07a			= SprawdŸ lokalizacjê zastawki.
+#L_Quest_7d_07b			= SprawdŸ, czy s¹ piraci w lokalizacji zastawki.
+#L_Quest_7d_08a			= Dotrzyj do portala.
+#L_Quest_7d_08b			= Dotrzyj do portala w XT-41.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Alex_01=What, was the piracy more profitable? And I thought you were a friend.
-#L_trad_01=You bastards! You will pay for this!
+#L_Alex_01			= Co, piractwo by³o bardziej zyskowne? A myœla³em, ¿e jesteœ moim przyjacielem.
+#L_trad_01			= Ba³wany! Zap³acicie za to!
 
-#L_Sys_01=Mission failed. You've lost at least one transport.
+#L_Sys_01			= Misja nieudana. Straci³eœ przynajmniej jeden transporter.
 
-#L_Hero_01=Now let's follow the convoy route to the XT-52 portal. Be very cautious!
-#L_Sedoy_01=Nothing gets past this scanner unnoticed, boss!
+#L_Hero_01			= Teraz pod¹¿ajmy tras¹ konwoju do portala XT-52. B¹dŸcie bardzo ostro¿ni!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_Alex_09=We're under attack! I repeat, we're under attack! Escort, where are you, dammit?! Get here quickly, we won't hold out for lo...
+#L_Alex_09			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Esorta, gdzie jesteœcie, do licha?! Szybko tutaj, nie wytrzymamy d³ugo...
 
-#L_pir_01=Is it the escort we have to deal with?! Man, what's a poor show. All right, boys, let's whack the rookies and take the convoy with bare hands!
-#L_Sedoy_02=Boss! Hit the corvette from behind!
+#L_pir_01			= Czy to esorta, z któr¹ musimy sobie poradziæ?! Ch³opie, co za s³aby pokaz. Dobra, ch³opcy, wybijmy debili i weŸmy konwój go³ymi rêkami!
+#L_Sedoy_02			= Szefu! Uderz korwetê od ty³u!
 
-#L_Hero_02=Don't bother hiding. We were told you would be expecting us here.
-#L_pir_02=Are you that support Franco has promised?
-#L_Sedoy_03=We are. But no one told us what would we have to support.
-#L_pir_03=Oh, it's easy as pie. We need to rob imperial transports. They are poorly guarded, so we'll capture them with bare hands.
+#L_Hero_02			= Nie zamawaj siê. Widziano, ¿e bêdziecie nas tutaj oczekiwaæ.
+#L_pir_02			= Czy to esorta, któr¹ Franco obieca³?
+#L_Sedoy_03			= Jesteœmy. Ale nikt nie powiedzia³ nam, co bêdziemy musieli wesprzeæ.
+#L_pir_03			= O, to jest proste jak bu³ka z mas³em. Musimy rabowaæ imperialne transporty. S¹ s³abo strze¿one, wiêc przechwycimy je go³ymi rêkami.
 
-#L_pir_04=Franco sent us... Hey! They told us you would have a Butcher!
-#L_Sedoy_04=The Butcher was replaced by Trouble at the last minute.
-#L_pir_05=What the hell is that?
-#L_Sedoy_05=Let me explain.
+#L_pir_04			= Franco nas wys³a³... Hej! Powiedzieli nam, ¿e bêdziecie mieli RzeŸnika!
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
+#L_pir_05			= Co to do licha jest?
+#L_Sedoy_05			= Pozwól mi wyjaœniæ.
 
-#L_Hero_03=Alex has already left with the convoy, so I believe we need to move on too. This place is clear, now we need to check the portal out.
+#L_Hero_03			= Alex ju¿ odjecha³ z konwojem, wiêc s¹dzê, ¿e i my musimy siê ruszyæ. To miejsce jest czyste, teraz musimy sprawdziæ portal.
 
-#L_Alex_02=Great job.
-#L_Hero_04=It's too early to rest yet. All right, we'll move on, you follow.
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_Hero_04			= Jeszcze zbyt wczeœnie na odpoczynek. Dobra, ruszamy dalej, wy pod¹¿ajcie.
 
-#L_Sedoy_06=Damn! We're too late.
+#L_Sedoy_06			= Do licha! Jesteœmy za póŸno.
 
-#L_Lastochka_01=It's so nice to see it's still the good old space. Scavengers have failed to cut the melon yet again.
-#L_Sedoy_07=I suggest we watch the show from here. I have some popcorn.
+#L_Lastochka_01			= Jeszcze mi³o widzieæ, ¿e to wci¹¿ stara dobra przestrzeñ. Z³omiarze znów nie poradzili sobie z melonem.
+#L_Sedoy_07			= Sugerujê, ¿ebyœmy ogl¹dali pokaz st¹d. Mam trochê popcornu.
 
-#L_Alex_03=We're under attack! I repeat, we're under attack! Calling the escort, where are you...
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...
 
-#L_Lastochka_02=Partner, I received a message from your friend. Sharing now.
-#L_Alex_04=Friends, thank you so much for the escort, we'd never make it without you. It was strange that you didn't wait for me at the portal. And I was even more surprised that you weren't in XT-41. Where did you go? Well, you probably had matters to attend to. Anyway, you've performed the contract in full, and I'll transfer the money. I have some other business right now, but I will contact you soon. Good luck.
-#L_Alex_05=What's going on here? MSF ships, cease fire immediately. We're delivering an imperial cargo and that's our escort! Transmitting IDs now.
-#L_vks_01=Damn, I have to apologize. We got to know about pirates attacking transports in this system and accidentally mistook your guards for criminals. I'm really sorry, this happens. Move on, they are waiting for the cargo.
-#L_Alex_08=MSF ships, we're delivering an imperial cargo and that's our escort! Transmitting IDs now.
-#L_vks_02=Move on, they are waiting for the cargo.
-#L_Hero_05=Some welcoming party that was! I had lots fun, I don't think.
-#L_Lastochka_03=What should we do now, partner?
-#L_Hero_06=Let's wait for Alex at the portal. Considering our encounter with thick skulls, there might be another welcoming committee on the other side.
+#L_Lastochka_02			= Partnerze, dosta³em wiadomoœæ od Twojego przyjaciela. Udostêpniam j¹ teraz.
+#L_Alex_04			= Przyjaciele, bardzo dziêkujê za esortê, nigdy byœmy nie dali rady bez Was. By³o dziwne, ¿e nie poczekaliœcie na mnie przy portalu. A by³em jeszcze bardziej zaskoczony, ¿e nie by³o Was w XT-41. Dok¹d poszliœcie? No, pewnie mieliœcie jakieœ sprawy do za³atwienia. W ka¿dym razie, spe³niliœcie kontrakt w pe³ni, i przelejê pieni¹dze. Mam teraz inne interesy, ale skontaktujê siê z Wami wkrótce. Powodzenia.
+#L_Alex_05			= Co tu siê dzieje? Statki MSF, natychmiast przestañcie ognia. Dostarczamy imperialny ³adunek i to nasza esorta! Przesy³amy identyfikatory.
+#L_vks_01			= Kurwa, muszê przeprosiæ. Dowiedzieliœmy siê o piratach atakuj¹cych transporty w tym systemie i pomy³kowo uznaliœmy Waszych stra¿ników za przestêpców. Bardzo przepraszam, to siê zdarza. IdŸcie dalej, czekaj¹ na ³adunek.
+#L_Alex_08			= Statki MSF, dostarczamy imperialny ³adunek i to nasza esorta! Przesy³amy identyfikatory.
+#L_vks_02			= IdŸcie dalej, czekaj¹ na ³adunek.
+#L_Hero_05			= Jakieœ powitanie to by³o! Dobrze siê bawi³em, myœlê.
+#L_Lastochka_03			= Co powinniœmy zrobiæ teraz, partnerze?
+#L_Hero_06			= Poczekajmy na Alex przy portalu. Bior¹c pod uwagê nasze spotkanie z grubymi czaszkami, mo¿e byæ kolejna komisja powitalna po drugiej stronie.
 
-#L_Alex_06=Is everything all right?
-#L_Hero_07=More or less.
-#L_Alex_07=Fine. Then let's head for the final destination - XT-41.
+#L_Alex_06			= Czy wszystko w porz¹dku?
+#L_Hero_07			= W miarê.
+#L_Alex_07			= Dobra. Wtedy udajmy siê do docelowego celu - XT-41.

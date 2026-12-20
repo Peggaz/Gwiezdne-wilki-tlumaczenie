@@ -1,0 +1,15 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D5_msg00			= To ich nora. Ci bastardowie maj¹ powa¿ne obrony... ¯ebyœmy mieli wiêcej ludzi!
+#L_D5_ans00			= Nic wiêcej nie ma.
+#L_D5_msg10			= Mo¿emy wróciæ do XT-23 i poszukaæ najemników.
+#L_D5_ans10			= Nie mamy czasu na gadanie. Spróbujemy podejœæ bli¿ej do najskuteczniejszego zasiêgu ognia niezauwa¿eni.
+#L_D5_msg20			= Uwaga, wykryto statki wroga! Przesy³am dane!
+#L_D5_ans20			= (Nastêpne)
+#L_D5_msg30			= To wszystko. Nie mamy ju¿ wyboru.
+#L_D5_ans30			= (Nastêpne)

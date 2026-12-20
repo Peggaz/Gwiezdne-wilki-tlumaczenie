@@ -12,29 +12,29 @@ FILETYPE MODDING
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Cleric_01=I tuned the hyperengine! Attaboy! In a few minutes we'll be able to jump wherever we want.
-#L_Alex_01=There's still a small piece of this jigsaw lacking, so I'd rather stay alert.
+#L_Cleric_01			= Dostroi³em hipersilnik! Brawo! Za kilka minut bêdziemy mogli skakaæ dok¹d chcemy.
+#L_Alex_01			= SpóŸni³eœ siê. Ju¿ zacz¹³em siê martwiæ, czy coœ z³ego siê sta³o. Nie by³o problemów z dojazdem?
 
-#L_Alex_02=Get ready to fight!
-#L_Cleric_02=Damn! I can't hack them all!
-#L_Alex_03=Hold on, the help is on its way!
+#L_Alex_02			= W coœ takiego wierzê. Dobra, cumuj. Wypijemy coœ na Gard³o i us³yszymy twoj¹ historiê.
+#L_Cleric_02			= Cholera! Nie dam rady ich wszystkich zhackowaæ!
+#L_Alex_03			= Jesteœmy zaatakowani! Powtarzam, jesteœmy zaatakowani! Wzywamy esortê, gdzie jesteœcie...
 
-#L_Gray_01=Dammit! They've killed Cayer!
-#L_Alex_04=Resistance is futile!
+#L_Gray_01			= Do licha! Zabili Cayera!
+#L_Alex_04			= Przyjaciele, bardzo dziêkujê za esortê, nigdy byœmy nie dali rady bez Was. By³o dziwne, ¿e nie poczekaliœcie na mnie przy portalu. A by³em jeszcze bardziej zaskoczony, ¿e nie by³o Was w XT-41. Dok¹d poszliœcie? No, pewnie mieliœcie jakieœ sprawy do za³atwienia. W ka¿dym razie, spe³niliœcie kontrakt w pe³ni, i przelejê pieni¹dze. Mam teraz inne interesy, ale skontaktujê siê z Wami wkrótce. Powodzenia.
 
-#L_Kair_01=Curses! Don't dawdle over that huckster, you lame dogs! Whack him already!
+#L_Kair_01			= Przeklêcia! Nie oci¹gaj siê z tym oszustem, chamy! Zbij go ju¿!
 
-#L_Kair_02=Idiots! Can't you handle a bunch of surface rats?! I'm calling in backup!
-#L_Sedoy_01=Now we're done for, boss.
+#L_Kair_02			= Idioci! Nie poradzicie sobie z garœci¹ szczurów powierzchni?! Wzywam posi³ki!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
 
-#L_unknown_01=Mission accomplished. Alex, are you all right?
-#L_Alex_05=Sure, you can return to the HQ.
-#L_unknown_02=Got you. Bye.
-#L_Sedoy_03=Boss, if I ever talk much before starting a fight, do stop me, all right? That's a typical cliche that always ends bad for the talker.
-#L_Lastochka_01=Another cliche is to hang around a battlefield, being a nice target for more grey lamebrains.
-#L_Hero_01=Now I think is the right time to hear explanations you, Alex, were refusing to say on the way here.
-#L_Alex_06=Yes, I guess it is. But let's leave this place first. I have no idea how many men Cayer had. They could be approaching our location right now. I'll explain everything along the way.
+#L_unknown_01			= Misja zakoñczona. Alex, wszystko w porz¹dku?
+#L_Alex_05			= Co tu siê dzieje? Statki MSF, natychmiast przestañcie ognia. Dostarczamy imperialny ³adunek i to nasza esorta! Przesy³amy identyfikatory.
+#L_unknown_02			= Got you. Bye.
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Alex_06			= Czy wszystko w porz¹dku?
 
-#L_Cleric_03=That's it. I've finished digging the databases. But let me fill you in along the way, I wouldn't want the previous owner of the base to arrive here with an army of goons. Get ready to jump.
+#L_Cleric_03			= To ju¿. Skoñczy³em przeszukiwaæ bazy danych. Ale powiem Ci wszystko po drodze, nie chcia³bym, aby poprzedni w³aœciciel bazy pojawi³ siê tutaj z armi¹ ³ajdaków. Gotuj siê do skoku.
 
-#L_sys_01=That was your biggest mistake. Whatever happens next, you won't be a part of it.
+#L_sys_01			= To by³ twoj najwiêkszy b³¹d. Niezale¿nie od tego, co siê dalej stanie, nie bêdziesz czêœci¹ tego.

@@ -1,0 +1,10 @@
+;*****************************
+;Dialog2.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D2_msg00			= Oho! That was quite impressive! It's a pity we can't buy at InoCo stations anymore. Dok¹d teraz, szefu?
+#L_D2_ans00			= Sprobujmy siê czegoœ dowiedzieæ o tych szcz¹tkach myœliwcow, ktore znaleŸliœmy. Siwy, wspomnia³eœ o Mercenary Market. Is it in Cassily? We're going there.
+#L_D2_ans01			= No có¿, na pewno nic nie uzyskaliœmy od MSF. Myœlê, ¿e musimy siê dowiedzieæ o tych szcz¹tkach, na które trafiliœmy. Udajmy siê na Rynek Najemników w Cassily.

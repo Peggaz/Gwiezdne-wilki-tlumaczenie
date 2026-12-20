@@ -4,18 +4,18 @@
 LOCALE_FILE
 FILETYPE STANDART
 
-#UI_MotherShipDestroyed = Statek-matka zniszczony!
-#UI_GameOverCaption = Koniec gry
+#UI_MotherShipDestroyed			= Statek-matka zniszczony!
+#UI_GameOverCaption			= Koniec gry
 
-#UI_NotInitialized		= N/A
+#UI_NotInitialized			= N/A
 #UI_Return			= -Powrót-
-#UI_NotImplemented		= Niedostêpne
+#UI_NotImplemented			= Niedostêpne
 
-#UI_OK				= -OK-
+#UI_OK			= -OK-
 #UI_CloseHint			= Zamknij okno
 #UI_ApplyHint			= Zastosuj zmiany
 #UI_YesHint			= PotwierdŸ
-#UI_SelectTreeHint		= Wybierz specjalnoœæ
+#UI_SelectTreeHint			= Wybierz specjalnoœæ
 
 #UI_SysMenuHint			= System menu
 
@@ -23,7 +23,7 @@ FILETYPE STANDART
 #UI_CancelHint			= Cofnij akcji
 #UI_NoHint			= Odrzuæ
 #UI_Continue			= Kontynuuj
-#UI_CloseMap		= Zamknij
+#UI_CloseMapa			= Zamknij
 
 #UI_Default			= -Domyœlne-
 #UI_DefaultHint			= Przywrócenie ustawieñ domyœlnych
@@ -34,23 +34,23 @@ FILETYPE STANDART
 #UI_Back			= -Powrót-
 #UI_BackHint			= Powrót do poprzedniego okna
 
-#UI_DialogRetToWindows		= Powrót do windows?
-#UI_DialogRetToMainMenu		= Wyjœcie do menu g³ównego?
+#UI_DialogRetToWindows			= Powrót do windows?
+#UI_DialogRetToMainMenu			= Wyjœcie do menu g³ównego?
 
 #UI_Description			= -Opis-
 #UI_Account			= Konto
 #UI_Count			= Kwota
-#UI_StackCost		= Cena partii:
+#UI_StackCost			= Cena partii:
 
-#UI_Max				= -Max-
+#UI_Max			= -Max-
 #UI_MaxHint			= Maksymalna kwota
 #UI_MinHint			= Minimalna kwota
 
-#UI_Autosave			= Autosave
-#UI_AutoSaveStarted		= Zapisywanie autosave...
-#UI_ExperienceRecieved		= Doœwiadczenie przyznane
-#UI_LoaddialogError		= B³¹d ³adowania
-#UI_Quicksave			= Quicksave
+#UI_Autosave			= Autozapis
+#UI_AutoSaveStarted			= Zapisywanie autosave...
+#UI_ExperienceRecieved			= Doœwiadczenie przyznane
+#UI_LoaddialogError			= B³¹d ³adowania
+#UI_Quicksave			= Szybki zapis
 #UI_GameSavedStart			= Zapisywanie...
 #UI_GameSaved			= Gra zapisana
 #UI_Loading			= £adowanie...

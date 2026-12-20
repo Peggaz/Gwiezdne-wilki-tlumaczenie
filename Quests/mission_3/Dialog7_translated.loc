@@ -1,0 +1,21 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;PirateTough
+#L_D7_msg00			= Oho, pi³ka wpada do gracza!
+#L_D7_ans00			= Jestem jak¹œ pi³k¹ z pust¹ ³adowni¹ i pustymi kieszeniami. Ale mam do zaoferowania korzystn¹ dla obu stron propozycjê.
+#L_D7_msg10			= Hmm, jesteœmy zaintrygowani... Nie wystrzelê ciê na razie, wiêc mów!
+#L_D7_ans10			= Mogê pomóc wam pozbyæ siê Dzika Psa.
+#L_D7_msg20			= Przeklinaæ ich twardym katarem? Próbowaliœmy ich wy³apaæ, ale ich alarmy s¹ zbyt dobre. Poza tym, zawsze dzia³aj¹ w ma³ych grupach.
+#L_D7_ans20			= Mogê rozwi¹zaæ oba problemy - zgromadziæ ca³y klan i unieruchomiæ ich zwiad. Wy bêdziecie musieli tylko przygotowaæ zasadzkê.
+#L_D7_msg30			= Do licha, wola³bym ciê zabiæ, ale niech szef zdecyduje. £¹czê ciê z nim.
+#L_D7_ans30			= (Nastêpne)
+#L_D7_msg40			= Jesteœ naprawdê odwa¿ny. Polecieæ tutaj samemu i z³o¿yæ tak¹ ofertê... Dlaczego chcesz, ¿eby Psy nie ¿y³y?
+#L_D7_ans40			= (Nastêpne)
+#L_D7_msg50			= Zemsta jest dobra, ale nie darmowa. Nasza pomoc bêdzie kosztowaæ 5000 kredytów. 3000 teraz, 2000 - po ukoñczeniu misji.
+#L_D7_ans50			= Nie mam tyle. Ale mo¿ecie mieæ wszystkie trofea i mój transport.
+#L_D7_msg60			= Transport, mówisz? Dobra, tym razem ci ufam. Ale zrób cokolwiek g³upiego, a bêdziesz prosi³ mnie, abym ciê zabi³.
+#L_D7_ans60			= Umowa. Skontaktujê siê z tob¹ i przeœlê wspó³rzêdne miejsca zbiórki.

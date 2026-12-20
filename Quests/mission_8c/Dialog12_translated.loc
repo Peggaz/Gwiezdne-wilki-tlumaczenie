@@ -1,0 +1,9 @@
+;*****************************
+;Dialog12.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D12_msg00			= Dok¹d teraz, partnerze?
+#L_D12_ans00			= Jestem pewien, ¿e Triada musi mieæ informacje, których potrzebujemy. Pojedziemy do Candeli.

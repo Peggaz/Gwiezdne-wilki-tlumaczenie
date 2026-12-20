@@ -1,0 +1,10 @@
+;*****************************
+;Dialog7.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D7_msg00			= Zespó³, it is done.
+#L_D7_ans00			= Sprobujmy uzyskaæ jakieœ informacje od MSF. Udajmy siê do Nowego Jerozolimy 2.
+#L_D7_ans01			= Moj przyjaciel poprosi³ mnie o pomoc w eskolcie konwoju. OdwiedŸmy go w XT-54 i zarobmy trochê gotowki.

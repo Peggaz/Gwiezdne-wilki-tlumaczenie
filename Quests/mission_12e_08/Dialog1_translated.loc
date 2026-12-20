@@ -1,0 +1,21 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Uel2
+#L_D1_msg00			= Niech podziêkujê w imieniu korporacji.
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Jasne. A co z nasz¹ proœb¹?
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Przetworzy³em twoje informacje. Statki z podanymi sygnaturami przeskoczy³y przez portal do XT-24 i nie wróci³y.
+#L_D1_ans20			= Ale to system uliczka bez wyjœcia... Wiêc Szare musz¹ mieæ tam swoj¹ bazê. Dziêkujê, SAM.
+#L_D1_msg30			= Przyjemnoœæ po mojej stronie. Niestety, nie mam informacji o obiektach wewn¹trz systemu, z wyj¹tkiem tej starej bazy MSF. Chcia³bym byæ bardziej pomocny, ale nie wszystkie serwery zosta³y zrestartowane po ataku. Proszê zabraæ moj¹ kopiê ze sob¹, jej oprogramowanie bojowe siê przyda. Poza tym, pozwoli mi siê z wami skontaktowaæ. Teraz proszê mnie wymówiæ, panowie, przywracanie infrastruktury wymaga wszystkich moich zasobów.
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= No dobra, szefu. Wiêc bawmy siê dobrze?
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Akapit 2.7. Odmowa wykonywania bezpoœrednich rozkazów wydanych przez organy egzekwuj¹ce prawo Imperium jest równoznaczna z sabota¿em i terroryzmem i bêdzie karana zgodnie z manifestem prawa militarego Imperium.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= ¯e strzelaj¹ z powrotem!
+#L_D1_ans60			= Mam nadziejê, ¿e s¹ s³abymi strzelcami. Jedziemy do XT-24.

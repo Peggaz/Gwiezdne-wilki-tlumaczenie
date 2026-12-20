@@ -1,0 +1,16 @@
+;*****************************
+;Dialog5.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m6c_USSAgent
+#L_D5_msg00			= Hej, poczekaj! Mo¿emy dojœæ do porozumienia!
+#L_D5_ans00			= O naprawdê?
+#L_D5_msg10			= S³uchaj, Triada jest sk³onna zap³aciæ ogromne pieni¹dze za ³adunek, który transportujesz. I chêtnie dam Ci po³owê. Co powiesz na 500 tysiêcy?
+#L_D5_ans10			= Nastêpnie
+#L_D5_msg20			= S³uchaj kumplu, ja dostanê tyle samo. Poza tym, bêdê musia³ siê podzieliæ z wieloma innymi osobami. Wiêc co powiesz? USS nie z³o¿y Wam takiej oferty!
+#L_D5_ans20			= Trudno mi uwierzyæ, ¿e zwyk³e wyposa¿enie mo¿e kosztowaæ tyle.
+#L_D5_msg30			= Zwyk³e wyposa¿enie? Poczekaj, przecie¿ nic nie wiesz? Ha! Ach, ci korporatorzy... Ch³opcze, esortujesz unikaln¹ rafineriê i wzbogacacze uranu. Tylko dwa takie istniej¹ w zamieszkanym wszechœwiecie. Wyobra¿asz sobie, ile kosztuje ta technologia?!
+#L_D5_ans30			= Przepraszam, kumplu. Chocia¿ korporatorzy mnie oszukali, Twoim s³owom ufam jeszcze mniej.
+#L_D5_ans31			= Wiêc to rafina, co? Wiedzia³em, ¿e coœ pachnie w tej misji. Chciwe chamy! Zap³acili mi tylko 100 000 za esortowanie tego! Dobrze, przyjmujê Twoj¹ ofertê. Ale pamiêtaj, obserwujê Ciebie.

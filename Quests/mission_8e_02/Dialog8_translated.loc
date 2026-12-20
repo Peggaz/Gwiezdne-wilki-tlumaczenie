@@ -1,0 +1,11 @@
+;*****************************
+;Dialog8.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Lastochka
+#L_D8_msg00			= Byæ mo¿e powinniœmy zostaæ, partnerze. Spêdziliœmy tyle czasu na poszukiwaniu tego przeklêtego ³adunku. To's such a pity.
+#L_D8_ans00			= Zbyt wiele mglistoœci i zbyt wiele sekretow ze strony InoCo.
+#L_D8_msg10			= Zgadzam siê, szefu. Nie lubiê skakaæ w ciemno. Co teraz?
+#L_D8_ans10			= Alex wys³a³ mi wiadomoœæ. Mówi, ¿e znalaz³ kogoœ, kto wie coœ o zaginionych konwojach. Wiêc jedziemy do Aurory.

@@ -1,0 +1,15 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;m12_Rebel
+#L_D4_msg00			= Heh, mamy goœci! No to wy³¹czcie silniki, koniec lotu.
+#L_D4_ans00			= Nie mogê siê bardziej zgodziæ. Turn back.
+#L_D4_msg10			= Wy jesteœcie problemem. Nie rozœcielamy czerwonych dywanów dla imperialnych œledczych.
+#L_D4_ans10			= (Nastêpne)
+#L_D4_msg20			= ChodŸ, przyjacielu, jesteœmy handlarzami. Uwa¿aj!
+#L_D4_ans20			= Przywozimy zapasy i leki. Dowiedzieliœmy siê, ¿e macie deficyt obu, a ja potrzebowa³em kontraktu, by zarobiæ trochê pieniêdzy.
+#L_D4_msg30			= No, no, bêdziecie mieli okazjê dokoñczyæ swoj¹ historiê. Teraz chodŸcie za mn¹ i nie próbujcie niczego g³upiego.
+#L_D4_ans30			= (Nastêpne)

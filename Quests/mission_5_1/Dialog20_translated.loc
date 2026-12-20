@@ -1,0 +1,11 @@
+;*****************************
+;Dialog20.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;USSBiuror
+#L_D20_msg00			= Hej, stacji. Przyjmujê dostawê dla Triady.
+#L_D20_ans00			= Nastêpnie
+#L_D20_msg10			= Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Jeœli kiedykolwiek bêdziesz potrzebowa³ korporackiej pracy, daj znaæ. Cz³owiek o twoim talencie i lojalnoœci wobec klientów ma zapewniony sukces w Triadzie.
+#L_D20_ans10			= Dziêki za pieni¹dze. Co do reszty, czas poka¿e.

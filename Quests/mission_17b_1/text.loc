@@ -8,47 +8,47 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_17b_06a=Find SAM.
-#L_Quest_17b_06b=You must find SAM who is controlling Berserks as soon as possible.
-#L_Quest_17b_07a=Keep Ternie close to the portal.
-#L_Quest_17b_07b=Ternie needs time to make reliable contact with Precursors' Great Machine. Keep her by the portal for some time.
-#L_Quest_17b_08a=Destroy SAM.
-#L_Quest_17b_08b=SAM must not survive.
-#L_Quest_17b_09a=Finish off the Berserks.
-#L_Quest_17b_09b=Kill all the remaining Berserks.
+#L_Quest_17b_06a			= Find SAM.
+#L_Quest_17b_06b			= You must find SAM who is controlling Berserks as soon as possible.
+#L_Quest_17b_07a			= Trzymaj Ternie blisko portalu.
+#L_Quest_17b_07b			= Ternie potrzebuje czasu, aby nawi¹zaæ niezawodny kontakt z Wielk¹ Maszyn¹ Prekursorów. Trzymaj j¹ przy portalu przez jakiœ czas.
+#L_Quest_17b_08a			= Zniszcz SAM.
+#L_Quest_17b_08b			= SAM must not survive.
+#L_Quest_17b_09a			= Wykoñcz Berserków.
+#L_Quest_17b_09b			= Zabij wszystkich pozosta³ych Berserków.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Aia_01=We made it!
-#L_Alisa_01=There's an army of metal dummies on our tails. We must hurry.
+#L_Aia_01			= Nie trzeba nikogo szukaæ. Wiêc Alice, co robisz tutaj?
+#L_Alisa_01			= Oznaczy³em bazê, w której mo¿emy znaleŸæ Ajê, na mapie.
 
-#L_Sedoy_01=So far so good. Kalem, can you tweak the scanner to locate that tincan general?
-#L_Kalem_01=I would've done it already, if I could. There's a lot of junk and noise here.
-#L_Sedoy_02=Yet our arrival was detected. Boss, we must move, if we want to get the job done!
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Kalem_01			= To bêdzie trudne do ogarniêcia.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
 
-#L_Lastochka_01=Give me some time, I must contact the Great Machine.
-#L_Hero_01=This won't be easy.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_Lastochka_02=That is our help.
-#L_Aia_02=By Space! How did you do this?
-#L_Lastochka_03=Not me, the Great Machine. I had to wait until it could reactivate the fleet.
-#L_Sedoy_02_2=Boss, time to dismantle the main tincan!
+#L_Lastochka_02			= Wiêc, ruszamy?
+#L_Aia_02			= Savay, Tan próbuje uciec. Przechwyæ j¹!
+#L_Lastochka_03			= Partnerze, czy straci³eœ rozum?! Do licha, 100 tysiêcy w b³oto!
+#L_Sedoy_02_2			= Szefie, czas rozebraæ g³ówn¹ puszke!
 
-#L_Sedoy_03=Boss, we might lose it!
-#L_Aia_03=We haven't come here to let that metal bastard escape!
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_Aia_03			= Damy radê! Tylko niech ten ³ajdak nie ucieknie!
 
-#L_Aia_04=Damn, it got away! It was all in vain...
-#L_Sedoy_04=In vain? We've killed a freaking lot of tincans!
-#L_Aia_05=So what? It'll make new ones.
-#L_Hero_02=But that will take time. Let's hope we'll find it before that. Now we must get back to humans. I'm tired of this fight.
+#L_Aia_04			= Nie powinieneœ tego mówiæ, bastardzie! Imu jest mój!
+#L_Sedoy_04			= RzeŸnika zast¹pi³ Trouble w ostatniej chwili.
+#L_Aia_05			= Jasne! Tylko tam idŸ najpierw i rozpal ogieñ!
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
 
-#L_Sedoy_05=Boss, the conductor is off the stage and the orchestra has shut up. Time to put an end to this!
+#L_Sedoy_05			= To wszystko, czego nam potrzeba. Przygotuj torpedy. Jeœli szybko nie zniszczymy fregaty, jesteœmy skazani!
 
-#L_Alisa_02=I still can't believe we've made it!
-#L_Aia_06=Me too. Me too... But we did great, didn't we?
-#L_Kalem_02=I think the word "great" can't reflect what we did.
-#L_Sedoy_06=You're all psychos! But I like you! So, boss, shall we return?
-#L_Aia_07=Not just return, but do it as heroes!
+#L_Alisa_02			= Jakby nam brakuowa³o!
+#L_Aia_06			= Do diab³a, ilu ich tu jest?!
+#L_Kalem_02			= Masz racjê. By³oby g³upim wierzyæ, ¿e ktoœ tu zapewnia przejœcia do alternatywnych fabu³.
+#L_Sedoy_06			= Nie blefowa³bym z tymi facetami, szefie.
+#L_Aia_07			= Not just return, but do it as heroes!
 
-#L_sys_01=You fled from combat. Mission failed.
+#L_sys_01			= Uciek³eœ z walki. Misja nieudana.

@@ -5,14 +5,14 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m1_AttasheTriada
-#L_D15_msg00=Our corporation is in your debt. Please accept these 2,000 credits as a token of our gratitude. Triada appreciates friends. Rest assured, no pirate in this system will ever touch you.
-#L_D15_ans00=Glad to hear that. What I heard today was mostly threats.
-#L_D15_msg10=May I expect another good turn from you? The MSF shot our transport and its cargo - certain corporation documents - is adrift in space, but we have no other transport ship to pick it up. If you agree to do that for us and deliver the cargo here, we'll pay you handsomely. And, as I've said, you won't have to worry about pirates.
-#L_D15_ans10=Hmm, let me think...
-#L_D15_msg20=Let me remind you that we value friends, but also remember enemies. Your refusal may be considered a sign of unfriendliness. So what will your sensible friendly answer be?
-#L_D15_ans20=I see your point, but I still have to refuse.
-#L_D15_ans21=All right, I'll take this mission.
-#L_D15_msg30=Well, you shouldn't have. You'll see why soon enough. Over and out.
-#L_D15_ans30=(Dalej)
-#L_D15_msg31=I'm glad we've come to an understanding. Now hurry, every minute counts.
-#L_D15_ans31=(Dalej)
+#L_D15_msg00=Naszuk corporation jest w twoim d³ugu. Proszê, przyjmij te 2000 kredytów jako znak naszej wdziêcznoœci. Triada ceni przyjació³. Mo¿esz byæ pewien, ¿e ¿aden pirat w tym systemie nigdy ciê nie dotknie.
+#L_D15_ans00=Cieszê siê, ¿e to s³yszê. To, co s³ysza³em dzisiaj, to g³ównie groŸby.
+#L_D15_msg10=Czy mogê liczyæ na kolejn¹ przys³ugê od ciebie? MSF zestrza³o nasz transport, a jego ³adunek — niektóre dokumenty korporacyjne — dryfuje w kosmosie, ale nie mamy innego statku transportowego, by go odebraæ. Jeœli zgodzisz siê to zrobiæ i dostarczyæ ³adunek tutaj, zap³acimy ci hojnie. I, jak mówi³em, nie bêdziesz musia³ martwiæ siê o piratów.
+#L_D15_ans10=Hmm, pomyœlê...
+#L_D15_msg20=Przypomnê ci, ¿e ceniemy przyjació³, ale pamiêtamy te¿ o wrogach. Twoja odmowa mo¿e zostaæ uznana za znak nieprzyjaŸni. Wiêc jaka bêdzie twoja rozs¹dna, przyjazna odpowiedŸ?
+#L_D15_ans20=Rozumiem twoje zdanie, ale wci¹¿ muszê odmówiæ.
+#L_D15_ans21=Dobra, podejmê tê misjê.
+#L_D15_msg30=No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D15_ans30=Nastêpnie
+#L_D15_msg31=Cieszê siê, ¿e dojdziemy do porozumienia. Teraz spiesz siê, ka¿da minuta siê liczy.
+#L_D15_ans31=Nastêpnie

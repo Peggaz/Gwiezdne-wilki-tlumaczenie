@@ -4,12 +4,12 @@
 LOCALE_FILE
 FILETYPE MODDING
 
-;VksOfficer
-#L_D6_msg00=This is Special-Purpose Patrol Team Theta. Civilian ships, you are prohibited to be here. Leave or I'll have to resort to radical measures!
-#L_D6_ans00=(Dalej)
-#L_D6_msg10=Calm down, boy, and no one gets hurt.
-#L_D6_ans10=(Dalej)
-#L_D6_msg20=You bastard, this is Captain Elm Easter speaking! Surrender immediately and pray that I spare your petty lives!
-#L_D6_ans20=Jeez! Greyhair, Che, why the hell are we wasting time on these clowns? We've got things to do! Whack them and let's jump!
-#L_D6_msg30=General alert, guards are under attack! Team, withdraw!
-#L_D6_ans30=(Dalej)
+;VksBiuror
+#L_D6_msg00=This is Special-Purpose Patrol Zespó³ Theta. Civilian ships, you are prohibited to be here. Leave or I'll have to resort to radical measures!
+#L_D6_ans00=Nastêpnie
+#L_D6_msg10=Powtarzam, Imperium dziêkuje ci za wyraz lojalnoœci. Eskortujemy ciê teraz do siedziby g³ównej. Rozkazy majora. I aby zachowaæ ciszê radiow¹. Ruszajmy.
+#L_D6_ans10=Nastêpnie
+#L_D6_msg20=Ok, skoñczy³o siê, co jest dobre. Ruszajmy dalej.
+#L_D6_ans20=(Nastêpne)
+#L_D6_msg30=General alert, guards are under attack! Zespó³, withdraw!
+#L_D6_ans30=Nastêpnie

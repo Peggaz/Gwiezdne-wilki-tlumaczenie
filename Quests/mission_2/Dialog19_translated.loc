@@ -1,0 +1,11 @@
+;*****************************
+;Dialog19.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D19_msg00			= Uwaga, transporcie. Zatrzymaj siê natychmiast!
+#L_D19_ans00			= Ja zwyk³y wolny handlarz.
+#L_D19_msg10			= Powtarzam, wy³¹cz silniki lub otworzymy ogieñ.
+#L_D19_ans10			= (Nastêpne)

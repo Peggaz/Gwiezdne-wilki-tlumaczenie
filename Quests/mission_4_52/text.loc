@@ -8,25 +8,25 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_4_5_01a=Reach the Grid Station in Elio.
-#L_Quest_4_5_01b=A friend of Ternie, who resides at the Grid Station in Elio, can fix pirate mothership's license plates. If it's not done, any patrol or military force will consider it an honor to disintegrate you.
-#L_Quest_4_5_05a=Find Matt Hander.
-#L_Quest_4_5_05b=Carl Hander asked you to find his son Matt who hadn't arrived to the Hope Mine on time.
-#L_Quest_4_5_06a=Pick up the escape pod.
-#L_Quest_4_5_06b=Pick up the escape pod at the wreck site and deliver it to the Grid Station.
-#L_Quest_4_5_07a=Dock to the station.
-#L_Quest_4_5_07b=Dock to the Grid Station so Carl Hander can do everything necessary.
-#L_Quest_5_01a=Return to Alex's station.
-#L_Quest_5_01b=A former pirate base is a nice thing to have, all the more so it's probably not on the wanted list anymore. But equipping it will require lots of money, so you should return to Placid Docks in Aurora. Alex must have a few serious and well-paying contracts.
+#L_Quest_4_5_01a			= Dotrzyj do Stacji Grid w Elio.
+#L_Quest_4_5_01b			= Przyjaciel Ternie, który mieszka na Stacji Grid w Elio, mo¿e naprawiæ tablice rejestracyjne pirackiej matki statku. Jeœli nie zostanie to zrobione, ka¿dy patrol lub si³a wojskowa uzna za zaszczyt Ciê unicestwiæ.
+#L_Quest_4_5_05a			= ZnajdŸ Matta Handera.
+#L_Quest_4_5_05b			= Carl Hander poprosi³ Ciê o znalezienie swojego syna Matta, który nie przyby³ na czas do Kopalni Hope.
+#L_Quest_4_5_06a			= Odbierz kapsu³ê ratunkow¹.
+#L_Quest_4_5_06b			= Odbierz kapsu³ê ratunkow¹ na miejscu wraku i dostarcz j¹ do Stacji Grid.
+#L_Quest_4_5_07a			= Dokuj do stacji.
+#L_Quest_4_5_07b			= Dokuj do Stacji Grid, aby Carl Hander móg³ zrobiæ wszystko potrzebne.
+#L_Quest_5_01a			= Wróæ do stacji Alex.
+#L_Quest_5_01b			= By³a baza piratów to fajna rzecz, tym bardziej ¿e prawdopodobnie nie jest ju¿ na liœcie poszukiwanych. But equipping it will require lots of money, so you should return to Placid Docks in Aurora. Alex must have a few serious and well-paying contracts.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Hero_01=Whoever that was, let's scram before someone else arrives.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
 
-#L_Lastochka_01=Carl, we found someone, but he's in a bad shape. He needs a doctor, right now.
-#L_Karl_01=Unload the pod. It's Matt! Thanks be, he's alive! Wait a second!
-#L_disp_01=You did great.
-#L_Hero_02=Who is that Curtis?
-#L_disp_02=Some bandit. First, he tried to take over our stations by threatening us, then he started attacking trade ships. But Carl and Matt Hander are not easily frightened, so the boy decided to lead the convoy himself. I hope he lives.
-#L_Karl_02=Matt is in resuscitation now. The doctor says he'll be all right. I'm forever in your debt! You said something about fixing mothership IDs? I'll get down to it right away. Thank you again for saving my son!
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Karl_01			= Ternie, to Ty?! Matt napisa³ do mnie, ¿ebym "spotka³ starych przyjació³", ale nie powiedzia³, jakich dok³adnie przyjació³. Wyrwê mu dupê, tylko po to, ¿eby pamiêta³ dobre stare czasy! Dokiuj, jesteœ mile widziany na ka¿dej stacji w Elio!
+#L_disp_01			= Wys³ano wsparcie, utrzymuj pozycjê.
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
+#L_disp_02			= Major, mamy problem! Pani zastêpczyni uciek³a ze stacji po w³amaniu siê do twojego biura!
+#L_Karl_02			= Robi³em. Teraz mam ma³y, ale legalny biznes. Ale wspomnê o swoich starych umiejêtnoœciach dla Ciebie.

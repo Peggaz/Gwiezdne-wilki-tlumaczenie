@@ -1,0 +1,27 @@
+;*****************************
+;Dialog25.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;VksBiuror
+#L_D25_msg00			= Wreszcie! Co tak d³ugo trwa³o? Przygotowujê siê do roz³adunku.
+#L_D25_ans00			= (Nastêpne)
+#L_D25_msg10			= Wys³a³a ciê Nataly?
+#L_D25_ans10			= (Nastêpne)
+#L_D25_msg20			= Huh? Nie jesteœ z systemu Kruger z ³adunkiem proszku mlecznego?
+#L_D25_ans20			= (Nastêpne)
+#L_D25_msg30			= Ojej, przepraszam, moja pomy³ka. Pozwól, ¿e to naprawiê. Chwileczkê... Oj, cholera!
+#L_D25_ans30			= (Nastêpne)
+#L_D25_msg40			= Zosta³ przypadkowo skierowany do s¹siedniego terminala. I nie widzê ¿adnych zapisów, do którego bloku zosta³ roz³adowany. Ale nie martw siê, zostanie znaleziony. Wiesz co, jestem teraz bastante zajêty. Z³ó¿ skargê do naszego kierownika stacji, a on rozstrzygnie tê sprawê tak szybko, jak to mo¿liwe. I, dziêkujê za wspó³pracê.
+#L_D25_ans40			= (Nastêpne)
+#L_D25_msg50			= I knew that. On behalf of the MSF I'd like to thank you for helping against pirates and saving our men, even if they are dolts like these. We have a special fund for such occasions, and I guess 75,000 credits won't hurt.
+#L_D25_ans50			= They sure won't.
+#L_D25_msg60			= But sir!
+#L_D25_ans60			= (Nastêpne)
+#L_D25_msg70			= And you, lieutenant, will head straight for the officer in charge and tell him you're in for triple extra duty. Until you learn how to carry out orders precisely without getting into trouble you, Elm Easter, will be cleaning latrines with a toothbrush.
+#L_D25_ans70			= (Nastêpne)
+#L_D25_msg80			= Yes, sir...
+#L_D25_ans80			= (Nastêpne)
+#L_D25_msg90			= Gentlemen, you may leave. Thanks again.
+#L_D25_ans90			= (Nastêpne)

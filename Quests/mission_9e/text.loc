@@ -8,50 +8,50 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_9e_01a=Reach the Hapha system.
-#L_Quest_9e_01b=A friend of Greyhair, who is a vessel engine expert, works at a maintenance station in Hapha. Tuning plasma invertor power units requires the highest standards of knowledge and nearly doubles the speed and maneuverability of large-capacity vessels.
-#L_Quest_9e_02a=Reach the maintenance station.
-#L_Quest_9e_02b=You must reach the maintenance station.
-#L_Quest_9e_03a=Get into Ashelon.
-#L_Quest_9e_03b=Somebody among InoCo employees garrisoned in Ashelon is bound to know what happened in Hapha.
-#L_Quest_9e_04a=Get into New Jerusalem 2.
-#L_Quest_9e_04b=Considering that the MSF attacked InoCo, it would be wise to leave corporation systems immediately.
-#L_Quest_9e_05a=Meet with Meier.
-#L_Quest_9e_05b=Claus Meier awaits either his cargo or news about it by the New Jerusalem 2 portal.
+#L_Quest_9e_01a			= Dotrzyj do systemu Hapha.
+#L_Quest_9e_01b			= Przyjaciel Siwow³osego, który jest ekspertem od silników statków, pracuje na stacji konserwacyjnej w Hapha. Dostrajanie jednostek zasilania odwracacza plazmy wymaga najwy¿szego standards of knowledge and nearly doubles the speed and maneuverability of large-capacity vessels.
+#L_Quest_9e_02a			= Dotrzyj do stacji konserwacyjnej.
+#L_Quest_9e_02b			= You must reach the maintenance station.
+#L_Quest_9e_03a			= Get into Ashelon.
+#L_Quest_9e_03b			= Ktoœ spoœród pracowników InoCo stacjonuj¹cych w Ashelon na pewno wie, co sta³o siê w Hapha.
+#L_Quest_9e_04a			= Get into New Jerusalem 2.
+#L_Quest_9e_04b			= Bior¹c pod uwagê, ¿e MSF zaatakowa³o InoCo, by³oby m¹drze opuœciæ systemy korporacji natychmiast.
+#L_Quest_9e_05a			= Spotkaj siê z Meier.
+#L_Quest_9e_05b			= Claus Meier czeka na swój ³adunek lub wieœci o nim przy portalu Nowa Jerozolima 2.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Lastochka_01=You shouldn't have agreed, partner. A real hassle for such a meager reward.
-#L_Hero_01=Come on. I know what it feels like to invest everything into cargo only to see it getting stuck somewhere.
-#L_Lastochka_02=You have to have brains to provide for both purchase and transportation.
-#L_Hero_02=And he has brains all right. He offered us money - surely enough for this kind of transportation. Let's focus on scanners. He said something about an MSF team. I have no idea what they are doing here and like not finding out.
+#L_Lastochka_01			= Skanujê czêstotliwoœci patrolów, wygl¹da na cicho. Nie powinienem zbaczaæ ze szlaków handlowych.
+#L_Hero_01			= Ojej, to jeden piekielny system, jakiego macie tutaj. Inne s¹ takie same?
+#L_Lastochka_02			= Wiêc, ruszamy?
+#L_Hero_02			= Dziêkujê, ale nie myœlê, ¿e potrzebujemy jakiejkolwiek pomocy.
 
-#L_Sedoy_01=25 grands sure sounds nicer. Boss, we should pick that box up. It's easy as pie and the cash is good.
-#L_Hero_03=We'll see about that. Let's focus on scanners. He said something about an MSF team. I have no idea what they are doing here and like not finding out.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Hero_03			= O, ju¿.
 
-#L_Meier_01=Hey, what are you doing?! Spare me, I beg you!
-#L_Lastochka_03=Partner, why the hell did you do that? That Meier was sure nervous and bothersome, but not to this extent.
-#L_Hero_04=I... You know... Damn, I have no explanation. Yes, it was stupid and irrational. But, Ternie, I'm so tired of making decisions, honoring requests, extricating, thinking non-stop... Can't I afford a stupid irrational action once in a while? One unexplainable by logic?
-#L_Sedoy_02=Well, you probably can, boss. We live in a free universe. But I wouldn't like it to become your habit.
-#L_Hero_05=Come on, take it easy. That Meier guy is now having a rest in our cargo bay. And we had some fun. Let's focus on scanners. He said something about an MSF team. I have no idea what they are doing here and like not finding out.
+#L_Meier_01			= Hey, what are you doing?! Spare me, I beg you!
+#L_Lastochka_03			= Partnerze, czy straci³eœ rozum?! Do licha, 100 tysiêcy w b³oto!
+#L_Hero_04			= Nastêpnie udamy siê do tej stacji USS w Debris 4. Chcia³bym siê dowiedzieæ, co siê dzieje.
+#L_Sedoy_02			= Lubiê adrenalinê, ale nie w takich iloœciach.
+#L_Hero_05			= Dlaczego nie pomog³eœ, gdy grozili mi? Myœla³em, ¿e pracujemy razem.
 
-#L_Sedoy_03=That's it, boss. My engine expert friend is now spread across a bulkhead at best.
-#L_vks_01=New targets acquired!
-#L_vks_02=Affirmative. Fire at will.
-#L_Lastochka_04=So much for tuning our engines...
+#L_Sedoy_03			= Nigdy nie by³em bardziej gotowy.
+#L_vks_01			= Uwaga, konwoju handlowym, stañ i przygotuj siê do sprawdzenia.
+#L_vks_02			= Jesteœmy w przestrzeni neutralnej, wiêc powinieneœ zaj¹æ siê swoimi sprawami gdzie indziej. Ci handlarze podlegaj¹ sprawdzeniu.
+#L_Lastochka_04			= Jakaœ to by³a walka! Co dalej, partnerze?
 
-#L_vks_03=Teams Bravo and Charlie! We're in trouble, requesting backup!
+#L_vks_03			= Zespó³s Bravo and Charlie! We're in trouble, requesting backup!
 
-#L_Meier_02=So, did you get my cargo?
-#L_Hero_06=Sorry, pal, but the MSF blasted your box across the system. But we have a few questions to ask you.
-#L_Meier_03=Curses! Those bloody thick skulls reached the station first. Now I'll have to explain myself...
-#L_Hero_07=Huh?
-#L_Meier_04=Nevermind. Boys, you know the drill, no witnesses.
+#L_Meier_02			= So, did you get my cargo?
+#L_Hero_06			= Uwa¿aæ! Za tob¹!
+#L_Meier_03			= Przeklêcie! Te cholerne grube czaszki dotar³y do stacji jako pierwsze. Teraz bêdê musia³ siê t³umaczyæ...
+#L_Hero_07			= Udajmy siê do portalu w Debris 4. Teraz mam jeszcze wiêcej pytañ do USS.
+#L_Meier_04			= Nevermind. Boys, you know the drill, no witnesses.
 
-#L_Lastochka_05=Partner, we have backup!
-#L_Hero_08=High time.
+#L_Lastochka_05			= Jest portal intrasystemowy, sugerujê go u¿yæ. W przeciwnym razie bêdzie to d³ugi lot.
+#L_Hero_08			= £adunek jest bezpieczny, ale wpad³em w k³opoty w drodze tutaj.
 
-#L_ino_01=Attention, ships, stop your engine and prepare to surrender!
-#L_Hero_09=Hey, slow down. We have a valid pass to the corporation space. Transmitting now.
-#L_ino_02=Hmm... Your pass is sure valid. Just a second. Got it... Yes, sir. Attention, ships, stop your engines. There's someone willing to talk to you. I repeat, don't try to move or it'll be considered as resistance.
+#L_ino_01			= Uwaga, statki, zatrzymajcie silniki i przygotujcie siê do poddania!
+#L_Hero_09			= Nie mam ³adunku, wpad³em w k³opoty w drodze tutaj.
+#L_ino_02			= Hmm... Twoja przepustka jest pewnie wa¿na. Jeden moment. Uda³o siê... Tak, panie. Uwaga, statki, zatrzymajcie silniki. Jest ktoœ willing to talk to you. I repeat, don't try to move or it'll be considered as resistance.

@@ -1,0 +1,61 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alisa
+#L_D1_msg00			= Aja? Jak bardzo mi³o ciê widzieæ, kochanie!
+#L_D1_ans00			= (Nastêpne)
+#L_D1_msg10			= Szkoda, ¿e nie mogê powiedzieæ tego samego.
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Przepraszam, pewnie coœ przeoczy³am. Jaki jest z tob¹ problem? Czy ciê skrzywdzi³am?
+#L_D1_ans20			= (Nastêpne)
+#L_D1_msg30			= Zrobisz karierê, Alice. Tylko trochê wiêcej œwiêtej niewinnoœci i twoi przyjaciele z USS oddadz¹ ci korporacjê na tacy.
+#L_D1_ans30			= (Nastêpne)
+#L_D1_msg40			= Kurczê, mo¿esz mówiæ jak normalny cz³owiek?! Co zrobi³am Ÿle?
+#L_D1_ans40			= (Nastêpne)
+#L_D1_msg50			= Nic. Nie zrobi³eœ absolutnie nic dla mnie ani dla mojego ojca. Ale móg³by siê postaraæ i pomóc, kiedy go potrzebowa³. Co, udajesz, ¿e nie dosta³eœ wiadomoœci od ojca, w której prosi³, aby dotrzeæ do Debris 1 i przechwyciæ Star Wolves z archiwami InoCo? Mo¿e nagle zapomnia³eœ alfabetu i nie móg³ przeczytaæ "Alice, prosimy przydziel kogoœ z twojej korporacji, aby mnie strzeg³. Bojê siê, ¿e nie mogê ufaæ wy¿szym szczeblom Triady?" Jak widaæ, znam te s³owa na pamiêæ! ChodŸ, Alice, zagraj kolejny akt b³ogos³awionego niezrozumienia.
+#L_D1_ans50			= (Nastêpne)
+#L_D1_msg60			= Widzê teraz... Nie zamierzam nic udawaæ. Tak, dosta³em wiadomoœæ od Kima, ale mog³em j¹ przeczytaæ dopiero trzy miesi¹ce póŸniej.
+#L_D1_ans60			= (Nastêpne)
+#L_D1_msg70			= Co, za du¿o pracy? Dlaczego, to biznes, rozumiem.
+#L_D1_ans70			= (Nastêpne)
+#L_D1_msg80			= Przestañ pluæ jadem w mnie. Dzieñ przed œmierci¹ Kima, piraci zaatakowali statek, na którym by³a moja córka. Zapomnia³em o wszystkim innym i wyruszy³em w poszukiwaniu Mariki! Nie spa³em przez dni, zbieraj¹c drobne kawa³ki informacji, jakieœ wskazówki dotycz¹ce losów mojej dziewczyny. Przepraszam, ¿e nie mia³em czasu sprawdziæ swojej korporacyjnej skrzynki pocztowej!
+#L_D1_ans80			= (Nastêpne)
+#L_D1_msg90			= Nie mia³em pojêcia...
+#L_D1_ans90			= (Nastêpne)
+#L_D1_msg100			= Tak jak nie mia³em pojêcia o Kimie. Znalaz³em jego wiadomoœæ dopiero, gdy wróci³em do biura...
+#L_D1_ans100			= (Nastêpne)
+#L_D1_msg120			= Znalaz³eœ Marikê?
+#L_D1_ans120			= (Nastêpne)
+#L_D1_msg130			= Nie... Aja, przykro mi za twoj¹ stratê, ale przynajmniej wiesz, co siê sta³o z twoim ojcem. Odda³bym wszystko, by wiedzieæ, czy moja dziewczyna ¿yje, czy nie... Wszystko!
+#L_D1_ans130			= (Nastêpne)
+#L_D1_msg140			= Przepraszam ciê bardzo, Alice. Wiesz, ¿e kocha³em Marikê.
+#L_D1_ans140			= (Nastêpne)
+#L_D1_msg150			= I co mo¿e kosztowaæ ¿ycie tak wielu ludzi?
+#L_D1_ans150			= (Nastêpne)
+#L_D1_msg160			= Muszê o tym pomyœleæ. Ja... Kurczê, wierzê ci, ale wci¹¿ jestem z³y. Kiedy ciê ujrza³em, chcia³em ciê doszczêtnie rozszarpaæ, widzieæ ciê pal¹cego siê, s³yszeæ twoje krzyki!
+#L_D1_ans160			= (Nastêpne)
+#L_D1_msg170			= Rozumiem. Ale niestety nie mo¿emy czekaæ. Moi przyjaciele potrzebuj¹ twojej pomocy teraz. To w³aœnie jest powodem, dla którego jesteœmy tutaj.
+#L_D1_ans170			= (Nastêpne)
+#L_D1_msg180			= Pomóc w czym?
+#L_D1_ans180			= Mojego partnera porwano. Nie mam pojêcia, przez kogo ani dlaczego. Nie mamy wskazówek, tylko to: porywacze mieli myœliwce w kolorze szarym.
+#L_D1_msg190			= Gdzie to siê sta³o?
+#L_D1_ans190			= Nastêpnie
+#L_D1_msg200			= No, na pewno poszli daleko od swojej nory.
+#L_D1_ans200			= Znasz lokalizacjê ich bazy?!
+#L_D1_msg210			= Oczywiœcie, ¿e tak, przecie¿ kierujê specjalnym dzia³em bezpieczeñstwa. I choæ "specjalny" dla niektórych wysokich szefów oznacza "wtr¹caj¹cy siê", to i tak jestem pierwszym, który dostaje najciekawsze wieœci. A ci Szare s¹ naprawdê ciekawi.
+#L_D1_ans210			= Gdzie s¹?!
+#L_D1_msg220			= Nie tak szybko. Ta informacja ma cenê - przys³ugê, któr¹ mi oddasz. I zrobisz to teraz, jeœli czas gra rolê. Chcê zabiæ Lee Imu.
+#L_D1_ans220			= (Nastêpne)
+#L_D1_msg230			= Syn Min Imu, przewodnicz¹cego Tryumwiratu? Jesteœ szalony!
+#L_D1_ans230			= (Nastêpne)
+#L_D1_msg240			= Uwa¿aj, Alice, moje powody s¹ dobrze przemyœlane. Klan Imu zmieni³ Triadê w syndykat przestêpczy, zniszczy³ osi¹gniêcia mojego ojca, który marzy³ o uratowaniu korporacji przed wstydliw¹ reputacj¹ piratów rzeŸwi. By³a tylko jedna rzecz, której mój ojciec nie móg³ zrobiæ - wyeliminowaæ Imusów. Ale zda³ sobie sprawê, ¿e bêdzie to trzeba zrobiæ. Niestety, nie mia³ czasu... Pod kontrol¹ Imu Triada zmieni³a siê w organizacjê przestêpcz¹, która nie tylko wynajmowa³a piratów do jednorazowych kontraktów, ale kontrolowa³a ich i stawia³a przeciw s³abo chronionym œwiatom. Jeœli zale¿y ci na stronie moralnej, nie martw siê, Imu jest mój. Wystarczy, ¿e wyczyœcisz drogê do XT-45, gdzie Lee i banda jego zabójców mieszkaj¹ teraz.
+#L_D1_ans240			= (Nastêpne)
+#L_D1_msg250			= Trudno bêdzie zniszczyæ w³adzê Imu w Triadzie, zabijaj¹c jego syna.
+#L_D1_ans250			= (Nastêpne)
+#L_D1_msg260			= Och, Lee Imu to tylko pierwszy krok. Pewnego dnia rozprawiê siê ze statkiem Mina w drobny mak. Ale najpierw musi cierpieæ... Co o tym mówisz? Na razie czas gra na twoj¹ korzyœæ.
+#L_D1_ans260			= Jeœli to jedyny sposób, by uzyskaæ informacje o Ternie, zgadzam siê.
+#L_D1_msg270			= M¹dry wybór. Pamiêtaj, ¿e bêdziesz musia³ odci¹gn¹æ stra¿ników stacji. Nie obchodzi mnie, jak to zrobisz, potrzebujê wyniku. Œmia³o wywo³aj ma³¹ wojnê lub u¿yj piratów. Po drodze jest odpowiednia banda w XT-45. Spotkam siê z tob¹ na stacji i do³¹czê, jak tylko stra¿nicy odejd¹. Powodzenia.
+#L_D1_ans270			= (Nastêpne)

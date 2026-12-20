@@ -1,0 +1,17 @@
+;*****************************
+;Dialog1.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D1_msg00			= Co tu cholernie siê sta³o?!
+#L_D1_ans00			= Bêdziemy szukaæ Ternie.
+#L_D1_msg10			= Jasne, ale dok³adnie gdzie?
+#L_D1_ans10			= (Nastêpne)
+#L_D1_msg20			= Na ile wiem, po jakimœ czasie porywacze zazwyczaj informuj¹, dlaczego to zrobili, czego potrzebuj¹ i jak odzyskaæ porwan¹ osobê.
+#L_D1_ans20			= A jak czêsto porywacze dotrzymuj¹ s³owa?
+#L_D1_msg30			= Rzadko. To zale¿y.
+#L_D1_ans30			= Wiêc tak. W¹tpiê, ¿eby Szare uwolni³y Ternie sama z siebie. Wiêc musimy j¹ znaleŸæ jak najszybciej. Samodzielnie! W drodze tutaj wys³a³em wiadomoœæ do Vipera. Myœla³em, ¿e mog³aby pomóc. Odpowiedzia³a szybko, ale nie mog³a powiedzieæ wiele o naszym problemie. Mimo to poleci³a skontaktowaæ siê z innym cz³owiekiem, admira³em Trumpem z MSF. Jest teraz w Al-Trabon.
+#L_D1_msg40			= Ten Trump, czy interesuje siê Szarymi?
+#L_D1_ans40			= Nie, ale jest odpowiedzialny za obronê systemów granicznych. I Viper mówi³a, ¿e móg³by coœ wiedzieæ. Wiêc naszym nastêpnym przystankiem jest Al-Trabon.

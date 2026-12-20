@@ -5,26 +5,26 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Alex
-#L_D5_msg00=Fine, we'll start loading. Feel free to visit a local store. But we don't have much trade going on here.
-#L_D5_ans00=I see. Ternie, Greyhair, your thoughts on what we should do next?
-#L_D5_msg10=I would prefer to start before the convoy and recon the way. Or clear it, if needed.
-#L_D5_ans10=There are just three of us, if you haven't noticed. I doubt we'll do much against a serious enemy.
-#L_D5_msg20=Partner, Greyhair is right. We need to leave first, we're not getting more people anyway. If anything goes wrong, we'll have time to escape and warn the convoy. It would be harder to retreat with transports in the rearguard.
-#L_D5_ans20=All right. I'll contact Alex and tell him our plan.
-#L_D5_msg30=Hey, on those ships, it's the station calling. Are you mercenaries by any chance?
-#L_D5_ans30=Sorry, pal, we're busy and not accepting new contracts.
-#L_D5_msg40=Forget the contracts. I'd like to offer you a first-class deal - an advanced scanner. It's unique, you're not going to find one anywhere else. Reinforced power circuitry, additional signal filters, expanded processor cache. A real masterpiece. You can have it for mere 200,000 credits.
-#L_D5_ans40=Is that what you call "mere"? I'll be having nightmares for the next year, if I buy it! Thanks, but we'll find something cheaper.
-#L_D5_msg50=You won't find anything like that anywhere. It's a pre-war technology, only one unit exists. It's a prototype. No other scanner will offer you the same range and precision.
-#L_D5_ans50=So hang it on the wall or something. Paying such money for a piece of metal is just immoral.
-#L_D5_msg60=Hey, buddy, don't refuse just like that. Damn, I need money badly. All right, I'll cut 50 grands off, but that's final.
-#L_D5_ans60=If you knocked 50,000 credits off so easily, you might as well knock off another fifty. No, I can buy myself a new fighter for this money.
-#L_D5_msg70=Man, it's cutting me own throat! All right, have it your way, 120,000 credits. This won't even cover parts cost price!
-#L_D5_ans70=Jeez, buddy, you still don't get it. Your price is insane! I'd buy it for 20 grands, but not for 120!
+#L_D5_msg00=Dok¹d teraz, partnerze?
+#L_D5_ans00=Nastêpnie
+#L_D5_msg10=To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10=Nastêpnie
+#L_D5_msg20=Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20=Nastêpnie
+#L_D5_msg30=Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30=Nastêpnie
+#L_D5_msg40=Co siê zmieni, Aja? Twoi ludzie nagle stan¹ siê grzecznymi ch³opcami?
+#L_D5_ans40=Nastêpnie
+#L_D5_msg50=Mój ojciec przygotowa³ pu³apkê dla Imu, ale nie mia³ czasu go z³apaæ. Przysiêgam, ¿e jeœli pomog¹ ci uporaæ siê z tym ba³wanem, ka¿dy pirat Triady, którego zobaczysz, bêdzie jak martwy!
+#L_D5_ans50=Nastêpnie
+#L_D5_msg60=S³ysza³em o Kim Shumovie i celach, jakie stara³ siê osi¹gn¹æ. FTU nie ma nic przeciwko takiemu podejœciu Triady. Jeœli korporacja mo¿e tak postêpowaæ, oczywiœcie.
+#L_D5_ans60=Nastêpnie
+#L_D5_msg70=Jestem w waszym d³ugu: wyci¹gnêliœcie mnie z mojej nory i z powrotem do ¿ycia. Przetrz¹snê wszystkie systemy tego sektora, ka¿dy kamieñ. Jeœli te szare bastardy s¹ tutaj, je znajdê i dam znaæ.
+#L_D5_ans70=Nastêpnie
 #L_D5_ans72=All right. I hope it'll come in handy at all.
-#L_D5_msg80=It's a pity. I thought you were businessmen, but turns out you're just penniless riffraff. What a waste of time.
-#L_D5_ans80=The space is full of morons that think everyone else is an idiot. 120 grands, hah! That clown really delayed us. Let's move out immediately. Loading the route coordinates.
-#L_D5_msg61=For real? Great! I knew you were businessmen, not some penniless riffraf. Let me transfer you the scanner along with the manual. It's a great device I swear! You won't be disappointed!
-#L_D5_ans61=(Dalej)
-#L_D5_msg71=Hmm, I have to admit it's really nice!
+#L_D5_msg80=To samo co zawsze. Przeniesiemy nasz¹ flotê bojow¹ na patrole systemowe i wycofaæ naszych ludzi z waszych struktur zarz¹dczych. FTU bêdzie nadal dzia³aæ jako organizacja, dzia³aj¹c w ramach prawa.
+#L_D5_ans80=Nastêpnie
+#L_D5_msg61=For real? Œwietnie! I knew you were businessmen, not some penniless riffraf. Let me transfer you the scanner along with the manual. It's a great device I swear! You won't be disappointed!
+#L_D5_ans61=Nastêpnie
+#L_D5_msg71=Hmm, muszê przyznaæ, ¿e jest naprawdê mi³e!
 #L_D5_ans71=Let's admire it later. Install it and let's go on a recon.

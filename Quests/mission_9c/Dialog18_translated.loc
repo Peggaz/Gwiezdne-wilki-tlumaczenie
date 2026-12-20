@@ -1,0 +1,23 @@
+;*****************************
+;Dialog18.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Alexandra
+#L_D18_msg00			= Statku transportowym, natychmiast wy³¹cz silniki i leñ do bocie. Zostajesz aresztowany.
+#L_D18_ans00			= Wydaje siê, ¿e mened¿er nas ok³ama³.
+#L_D18_msg10			= Próba przemytu.
+#L_D18_ans10			= Jaki przemyt? Mój ³adowniczek jest pusty!
+#L_D18_msg20			= Widzia³em, jak próbowa³eœ wyrzuciæ ³adunek! Cokolwiek to by³o, by³o to bardzo, bardzo nielegalne. Mog³y to byæ narkotyki! Wiesz, kiedy szefowie wstrzymuj¹ trzy-miesiêczne wyp³aty, wzrok patrolantów staje siê naprawdê ostry! Wiêc umiarkowana kara, powiedzmy 500 kredytów, pozwoli nam utrzymaæ prawo i zrekompensuje szkody, jakie wyrz¹dzi³eœ spo³eczeñstwu. I unikniesz k³opotów. Rozumiesz moje znaczenie?
+#L_D18_ans20			= Hmm, tak. Oto 500 kredytów. Cieszê siê, ¿e mog³em byæ, eee, pomocny i tym podobne.
+#L_D18_msg30			= Dobra. I mam nadziejê, ¿e szczerze skruchowa³eœ siê za swój czyn i nie spróbujesz ju¿ wiêcej przemytu. Powodzenia.
+#L_D18_ans30			= Nastêpnie
+#L_D18_msg40			= Do licha! Mia³em nadziejê, ¿e wys³uchasz logicznych argumentów. Mo¿esz mnie nazywaæ Heretyk. Jestem tutaj, aby dopilnowaæ, ¿e piraci nie dostan¹ ¿adnej potê¿nej broni. S³uchaj, mój bud¿et jest ograniczony, ale jestem gotów zap³aciæ ci 25000 kredytów za twój ³adunek.
+#L_D18_ans40			= Nastêpnie
+#L_D18_msg50			= Gdybym by³ piratem, dawno by ciê rozp³ata³. Albo s¹dzisz, ¿e silniki to wszystko, co mogê wy³¹czyæ? Jeœli chodzi o cenê, twoja s³uszna decyzja uratuje tysi¹ce istnieñ i przywróci prawo i porz¹dek w systemach zagruntowanych piratami i innymi odpadkami.
+#L_D18_ans50			= (Nastêpne)
+#L_D18_msg60			= Mam transport w pobli¿u, zaznaczê jego wspó³rzêdne na mapie.
+#L_D18_ans60			= Nastêpnie
+#L_D18_msg70			= Nie wiele, ale wystarczaj¹co, by zaskoczyæ ca³e Bezpieczeñstwo Nowego Imperium. Wydaje siê, ¿e MSF i korporacje nie s¹ najgorszymi wrogami we're going to zaanga¿owa³ siê. I described the investigation results in a message. Read it in your spare time. Now please excuse me, but I need to make sure the InoCo's cargo makes it to the destination. See you soon. Good luck.
+#L_D18_ans70			= (Nastêpne)

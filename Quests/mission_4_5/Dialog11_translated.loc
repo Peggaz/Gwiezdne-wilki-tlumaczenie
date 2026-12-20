@@ -1,0 +1,24 @@
+;*****************************
+;Dialog11.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Karl
+#L_D11_msg00			= Dok¹d teraz, partnerze?
+#L_D11_ans00			= Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D11_msg10			= Proszê chwileczkê.
+#L_D11_ans10			= (Nastêpne)
+#L_D11_msg20			= Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20			= Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D11_msg30			= S³ucham.
+#L_D11_ans30			= Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.
+#L_D11_msg40			= Czy ³adunek jest nadal tam?
+#L_D11_ans40			= Nie wiem, nie sprawdza³em.
+#L_D11_msg50			= Wiêc bêdziesz musia³. I dostarczyæ go tutaj. Wtedy uznamy twój d³ug wobec Triady za sp³acony w pe³ni.
+#L_D11_ans50			= Ma³e utrudnienie. Potrzebujê ochrony. £adunek znajduje siê w niebezpiecznym kwadrancie, a mój statek nie wytrzyma sekundy nawet przy lekkiem ogniu. Oczywiœcie, mo¿esz odebraæ ³adunek sam.
+#L_D11_msg60			= Dobra, przydzielê ci niezawodn¹ eskortê. Poza tym, mogê zagwarantowaæ, ¿e ¿aden pirat ciê nie dotknie. Coœ jeszcze?
+#L_D11_ans60			= Nie. Dostarczê ³adunek.
+#L_D11_msg70			= Jeez, kolejna puszka. Ci korporatorzy na pewno chc¹ zaprowadziæ nas ponownie do grobów.
+#L_D11_ans70			= Nastêpnie
+#L_D11_ans71			= Nastêpnie

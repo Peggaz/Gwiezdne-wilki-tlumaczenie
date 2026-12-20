@@ -1,0 +1,22 @@
+;*****************************
+;Dialog4.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D4_msg00			= Dzieñ dobry lub dobry wieczór, panowie. Jesteœcie tu w interesach czy ¿eby zobaczyæ, co oferuje lokalna kuchnia?
+#L_D4_ans00			= (Nastêpne)
+#L_D4_msg10			= Nawzajem, dobry cz³owieku. Mo¿emy wam pomóc?
+#L_D4_ans10			= Mam nadziejê, ¿e tak. Potrzebujê ogieñniejszej si³y ognia dla pewnego interesu w XT-24.
+#L_D4_msg20			= Mówisz XT-24? Fuj, ten system jest tak z³y jak ludzie, którzy go zamieszkuj¹. Co ciê, uczciwy cz³owieku, mo¿e tam sprowadzaæ?
+#L_D4_ans20			= (Nastêpne)
+#L_D4_msg30			= Próbujemy uwolniæ dobrego cz³owieka, bracie.
+#L_D4_ans30			= (Nastêpne)
+#L_D4_msg40			= Rozumiem. Wiêc prosisz mnie, ¿ebym ryzykowa³ moimi ludŸmi, by uwolniæ jednego z waszych. Myœlê, ¿e 100 000 kredytów wyrówna rachunki. Co o tym s¹dzisz?
+#L_D4_ans40			= Jakie stawki masz! Jakbym mia³ szturmowaæ pa³ac cesarza samego.
+#L_D4_ans41			= (Nastêpne)
+#L_D4_msg50			= Zale¿y od ciebie, szefu. Nie ryzykujemy za grosze.
+#L_D4_ans50			= (Nastêpne)
+#L_D4_msg51			= Dobra. Teraz s³uchaj uwa¿nie, lojalny. Za³adujemy ciê w kapsu³ach ratunkowych, w których ocala³y korporatowiec. Dostarczysz je do lokalnej siedziby MSF. Po przyjeŸdzie zg³oœ siê do dy¿urnego oficera, ¿e masz ³adunek od majora Vipera. Jeden skrêt w z³¹ stronê i obiorê ciê ze skóry. I mówiê powa¿nie. Ruszaj.
+#L_D4_ans51			= (Nastêpne)

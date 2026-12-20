@@ -5,7 +5,7 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Lastochka
-#L_D3_msg00=Partner, why are they firing at unarmed transports instead of us?
-#L_D3_ans00=Let's think about this later.
-#L_D3_msg10=I have to admit it's strange.
-#L_D3_ans10=Let's hit it, we're losing time.
+#L_D3_msg00=Partnerze, czemu strzelaj¹ w nieuzbrojone transporty zamiast w nas?
+#L_D3_ans00=Pomyœlimy o tym póŸniej.
+#L_D3_msg10=Muszê przyznaæ, ¿e to dziwne.
+#L_D3_ans10=Nastêpnie

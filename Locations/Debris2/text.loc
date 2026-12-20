@@ -4,9 +4,9 @@ FILETYPE MODDING
 ;*****************************
 ;NavPoints
 ;*****************************
-#L_nav_01=Portal do Debris (Strefa 1)
-#L_nav_05=Uniwersalny portal Debris
-#L_nav_06=Zasadzka
-#L_nav_02=Stacja wydobywcza uranu Triady
-#L_nav_04=Stacja wydobywcza uranu
-#L_nav_03=Kwatera g³ówna Patrolu, Sektor Aquarius
+#L_nav_01			= Konwój Aleksa
+#L_nav_05			= Si³y uderzeniowe MSF
+#L_nav_06			= Magazyn piratów
+#L_nav_02			= Zniszczona stacja piratów
+#L_nav_04			= Mg³awica
+#L_nav_03			= Kwatera g³ówna Patrolu, Sektor Aquarius

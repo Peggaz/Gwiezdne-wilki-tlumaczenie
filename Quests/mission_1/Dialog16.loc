@@ -5,22 +5,22 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m1_DispTriada
-#L_D16_msg00=Taihon station. Can I help you?
-#L_D16_ans00=I need to contact a Triada representative.
-#L_D16_msg10=One moment please.
-#L_D16_ans10=(Dalej)
-#L_D16_msg20=Whoa, you're impudent and stupid to throw yourself in Triada's way after handing over our men to the imperial butchers.
-#L_D16_ans20=Wait, I'm sorry about that, but I had no choice. The MSF wouldn't let me out of their sight. But I need no problems with Triada, so I'm willing to make up for my wrongdoing. I have vital information from your pilots. And I hope the imperials don't know about it yet.
-#L_D16_msg30=I'm listening.
-#L_D16_ans30=Before we were attacked, your pilots told me about the lost cargo vessel and transmitted the coordinates of its contents.
-#L_D16_msg40=Is the cargo still there?
-#L_D16_ans40=I have no idea, I haven't checked.
-#L_D16_msg50=Then you'll have to. And deliver it here. Then we'll consider your debt to Triada paid in full.
-#L_D16_ans50=Don't get me wrong, but I've already made up for it by telling you about the cargo. Besides, my ship isn't suited for roaming the outskirts. Any ill-tempered pirate or patrol will chew me up and spit me out.
-#L_D16_msg60=You've probably got me wrong. Without a doubt, your information is valuable and rest assured that our little issue has been settled. But you see, we don't have a spare transport at the moment. As for pirates, don't worry they won't touch you. Triada seldom asks free traders for services, but every good turn is rewarded.
-#L_D16_ans60=I do believe you, but still have to refuse.
-#L_D16_ans61=You should have said this before instead of threatening me. All right, I'll deliver the cargo.
-#L_D16_msg70=Well, you shouldn't have. You'll see why soon enough. Over and out.
-#L_D16_ans70=(Dalej)
-#L_D16_msg71=I'm glad we've come to an understanding. But I'm surprised to hear about threats, those never crossed my mind. Let's consider this a misunderstanding that won't spoil our friendship. But please hurry, every minute counts.
-#L_D16_ans71=(Dalej)
+#L_D16_msg00=Stacja Taihon. Mogê ci pomóc?
+#L_D16_ans00=Muszê skontaktowaæ siê z przedstawicielem Triady.
+#L_D16_msg10=Proszê chwileczkê.
+#L_D16_ans10=Nastêpnie
+#L_D16_msg20=Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D16_ans20=Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D16_msg30=S³ucham.
+#L_D16_ans30=Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.
+#L_D16_msg40=Czy ³adunek jest nadal tam?
+#L_D16_ans40=Nie wiem, nie sprawdza³em.
+#L_D16_msg50=Wiêc bêdziesz musia³. I dostarczyæ go tutaj. Wtedy uznamy twój d³ug wobec Triady za sp³acony w pe³ni.
+#L_D16_ans50=Nie Ÿle mnie rozumiesz, ale ju¿ to zrekompensowa³em, mówi¹c ci o ³adunku. Poza tym, mój statek nie nadaje siê do wêdrowania po obrze¿ach. Ka¿dy z³oœliwy pirat czy patrol porwie mnie i wypluje.
+#L_D16_msg60=Prawdopodobnie mnie Ÿle zrozumia³eœ. Bez w¹tpienia twoje informacje s¹ cenne i mo¿esz byæ pewien, ¿e nasza ma³a sprawa zosta³a uregulowana. Ale widzisz, w tej chwili nie mamy wolnego transportu. Jeœli chodzi o piratów, nie martw siê, nie dotkn¹ ciê. Triada rzadko prosi wolnych handlarzy o us³ugi, ale ka¿da dobra czynnoœæ jest nagradzana.
+#L_D16_ans60=Wierzê ci, ale wci¹¿ muszê odmówiæ.
+#L_D16_ans61=Powinieneœ to powiedzieæ wczeœniej zamiast mnie groziæ. Dobra, dostarczê ³adunek.
+#L_D16_msg70=No, nie powinieneœ byl. Przekonasz siê o tym wkrótce. Koñczê ³¹cznoœæ.
+#L_D16_ans70=Nastêpnie
+#L_D16_msg71=Cieszê siê, ¿e dojdziemy do porozumienia. Ale jestem zaskoczony s³ysz¹c o groŸbach, te nigdy nie przesz³y mi przez g³owê. Niechajto bêdzie nieporozumieniem, które nie zepsuje naszej przyjaŸni. Ale proszê, spiesz siê, ka¿da minuta siê liczy.
+#L_D16_ans71=Nastêpnie

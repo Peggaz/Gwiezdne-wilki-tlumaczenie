@@ -5,15 +5,15 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;DispetcherVKS
-#L_D5_msg00=Attention, all posts, we have visitors. Identified as enemy ships! General alert!
-#L_D5_ans00=(Dalej)
-#L_D5_msg10=Moscow has confirmed the general alert. Moving out to position. Central, fire up additional scanners, we must not lose the target.
-#L_D5_ans10=(Dalej)
-#L_D5_msg20=Activating scanners.
-#L_D5_ans20=(Dalej)
-#L_D5_msg30=Now we can't avoid a fight.
-#L_D5_ans30=(Dalej)
-#L_D5_msg40=Which means our primary goal is to smash this place into smithereens. Just a second... Oh, they have a hyper catapult at the station. We can use it later.
-#L_D5_ans40=(Dalej)
-#L_D5_msg50=Yeah, that and an invulnerability cheat!
-#L_D5_ans50=(Dalej)
+#L_D5_msg00=Dok¹d teraz, partnerze?
+#L_D5_ans00=Nastêpnie
+#L_D5_msg10=To zale¿y od nas. Zróbmy to na ³atw¹: oddaj pilotów z swojej ³adowni Triadzie i podzielcie siê nagrod¹ po Hälfte. MSF nie bêdzie takie hojne.
+#L_D5_ans10=Nastêpnie
+#L_D5_msg20=Triada po prostu nie chce, ¿eby MSF dosta³ pilotów, ¿ywych czy nie¿ywych. Przepraszam, nic osobistego.
+#L_D5_ans20=Nastêpnie
+#L_D5_msg30=Wiêc, udajemy siê do Al-Ariash?
+#L_D5_ans30=Nastêpnie
+#L_D5_msg40=Co siê zmieni, Aja? Twoi ludzie nagle stan¹ siê grzecznymi ch³opcami?
+#L_D5_ans40=Nastêpnie
+#L_D5_msg50=Mój ojciec przygotowa³ pu³apkê dla Imu, ale nie mia³ czasu go z³apaæ. Przysiêgam, ¿e jeœli pomog¹ ci uporaæ siê z tym ba³wanem, ka¿dy pirat Triady, którego zobaczysz, bêdzie jak martwy!
+#L_D5_ans50=Nastêpnie

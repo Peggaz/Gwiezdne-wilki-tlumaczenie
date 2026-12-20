@@ -12,7 +12,7 @@ FILETYPE MODDING
 ;*****************************
 ;Speeches
 ;*****************************
-#L_Sedoy_01=Those guys didn't waste time.
-#L_Tramp_01=Kishmov warned us these systems were as good as lost for the MSF. I'm glad the lieutenant gave us a pass, otherwise we'd have a hard time.
+#L_Sedoy_01			= Hej, sk¹d siê wziê³y?
+#L_Tramp_01			= Wszystkie zespo³y, chroniæ Moscow, gdy wypalamy to gniazdo.
 
-#L_Tramp_02=I thought we had a different plan.
+#L_Tramp_02			= Zespo³y do aborda¿u, zabezpieczyæ kluczowe punkty stacji, wyl¹dowaæ i zatrzymaæ wrogie statki.

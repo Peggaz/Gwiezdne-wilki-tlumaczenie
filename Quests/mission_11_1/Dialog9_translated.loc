@@ -1,0 +1,31 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Hero
+#L_D9_msg00			= Dok¹d teraz, partnerze?
+#L_D9_ans00			= (Nastêpne)
+#L_D9_msg10			= O, proszê wybaczyæ im. Jesteœmy w stanie wojny, wiesz. Wszyscy s¹ bardzo napiêci. Ale nie daj siê zwieœæ celowemu chamstwu graugrów. W odró¿nieniu od separzystów, Imperium ceni cywili nadewszystko! I ja, jako oficer ds. stosunków publicznych, chcê podkreœliæ, ¿e bez pomocy dobrych ludzi takich jak ty, nasi œmiali ¿o³nierze mieliby trudny czas na froncie. Poczekaj chwilê. Oj! Masz wiadomoœæ od samej majora Vipera. Co za zaszczyt! Przesy³am przez bezpieczny kana³.||"Obywatelu, twoje informacje okaza³y siê prawdziwe. Wyrusz natychmiast pod podany cel. Otrzymasz wiêcej instrukcji w punkcie zbiórki. A 'natychmiast' oznacza zaraz! Major Viper, Bezpieczeñstwo Imperium".
+#L_D9_ans10			= (Nastêpne)
+#L_D9_msg20			= Skanowanie... Skanowanie... Przepraszam, ¿adnych znaków.
+#L_D9_ans20			= Przez Wielk¹ Przestrzeñ! To jak mamy j¹ znaleŸæ?
+#L_D9_msg30			= Ktoœ mo¿e mi powiedzieæ, co tu siê dzieje? Co to by³y za szare statki?
+#L_D9_ans30			= (Nastêpne)
+#L_D9_msg40			= Gdybyœmy wiedzieli!
+#L_D9_ans40			= (Nastêpne)
+#L_D9_msg50			= Widzia³em, jak zabrali kapsu³ê. Oznacza to, ¿e potrzebuj¹ naszego przyjaciela przy ¿yciu. Skontaktowa³em siê ju¿ z facetami przy portalu, by powstrzymaæ wszystkie statki. Ale bior¹c pod uwagê ich ukryte podejœcie, nic nie stoi na przeszkodzie, by odeszli t¹ sam¹ drog¹.
+#L_D9_ans50			= Albo ukrywaj¹ siê gdzieœ w pobli¿u.
+#L_D9_msg60			= Jeœli tak, to ich znajdziemy.
+#L_D9_ans60			= (Nastêpne)
+#L_D9_msg70			= Bardzo przepraszam za to, co siê sta³o. Za wci¹gniêcie was w tê ekspedycjê. Za ten niefortunny wynik.
+#L_D9_ans70			= To nie twoja wina, profesorze. Spotkanie ze Szarymi by³o tylko kwesti¹ czasu.
+#L_D9_msg80			= Mam pewne koneksje w rz¹dzie Nowego Imperium. Jeœli kiedykolwiek dowiem siê coœ o Szarych lub waszym przyjacielu, skontaktujê siê z wami natychmiast.
+#L_D9_ans80			= Dziêki, profesorze.
+#L_D9_msg90			= To s³aba pociecha, ale mam jeszcze trochê œrodków z ekspedycji. Proszê, przyjmij je.
+#L_D9_ans90			= Phantom, nie powinieneœ...
+#L_D9_msg100			= Powinienem. Kup porz¹dne bronie, zap³aæ informatorom i porz¹dnie daæ po ³apach porywaczom.
+#L_D9_ans100			= (Nastêpne)
+#L_D9_msg110			= Bêdê te¿ informowa³. Pozwól, ¿e odprowadzê was do portalu. Kto wie, te Szare mog¹ jeszcze tu grasowaæ. Musimy prze¿yæ, by j¹ znaleŸæ.
+#L_D9_ans110			= (Nastêpne)

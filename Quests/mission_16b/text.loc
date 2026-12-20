@@ -8,18 +8,18 @@ FILETYPE MODDING
 ;*****************************
 ;QuestLog
 ;*****************************
-#L_Quest_16b_01a=Meet with Aja.
-#L_Quest_16b_01b=Aja planned an attack on Min Imu, but she will only share it, if you meet her in person. Aja will await at the Dan Triada Station.
-#L_Quest_16b_02a=Head for Deosis.
-#L_Quest_16b_02b=Thanks to its location, Deosis is a perfect place to plan an attack on Imu's convoy. You must hurry there or he might escape.
-#L_Quest_16b_03a=Fly to Dalled.
-#L_Quest_16b_03b=Chances are that Min Imu's convoy will pass through the Dalled system. Go there and find a good spot for attack.
-#L_Quest_16b_04a=Head for Cadenoa.
-#L_Quest_16b_04b=Chances are that Min Imu's convoy will pass through the Cadenoa system. Go there and find a good spot for attack.
-#L_Quest_16b_05a=Wait for a message from Fry.
-#L_Quest_16b_05b=Stay in this system and wait for a message from Ethan Fry on Imu's Ôğàÿ î ìàğøğóòå ñëåäîâàíèÿ Ìèíà Èìó. Íå òåğÿéòå áäèòåëüíîñòè. Âîçìîæíî âû ñìîæåòå íàéòè êàğàâàí ğàíüøå.
+#L_Quest_16b_01a			= Spotkaj siê z Aj¹.
+#L_Quest_16b_01b			= Aja zaplanowa³a atak na Min Imu, ale podzieli siê nim tylko, jeœli spotkasz siê z ni¹ osobiœcie. Aja bêdzie czekaæ na Stacji Dan Triada.
+#L_Quest_16b_02a			= Udaæ siê do Deosis.
+#L_Quest_16b_02b			= Dziêki swojemu po³o¿eniu, Deosis jest idealnym miejscem do zaplanowania ataku na konwój Imu. Musisz siê tam poœpieszyæ, bo mo¿e uciec.
+#L_Quest_16b_03a			= Poleæ do Dalled.
+#L_Quest_16b_03b			= Prawdopodobne, ¿e konwój Min Imu przejdzie przez system Dalled. Udaj siê tam i znajdŸ dobre miejsce na atak.
+#L_Quest_16b_04a			= Udaæ siê do Cadenoa.
+#L_Quest_16b_04b			= Prawdopodobne, ¿e konwój Min Imu przejdzie przez system Cadenoa. Udaj siê tam i znajdŸ dobre miejsce na atak.
+#L_Quest_16b_05a			= Poczekaj na wiadomoœæ od Fry'a.
+#L_Quest_16b_05b			= Zostañ w tym systemie i poczekaj na wiadomoœæ od Ethana Fry'ego dotycz¹c¹ trasy Min Imu. Trzymaj oczy otwarte, mo¿esz spotkaæ konwój wczeœniej.
 
 ;*****************************
 ;Speeches
 ;*****************************
-#L_sys_01=Min Imu reached the destination. Mission failed.
+#L_sys_01			= Min Imu dotar³ do celu. Misja nieudana.

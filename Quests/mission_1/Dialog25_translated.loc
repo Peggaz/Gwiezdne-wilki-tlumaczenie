@@ -1,0 +1,17 @@
+;*****************************
+;Dialog25.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Dispetcher
+#L_D25_msg00			= Wreszcie! Co tak d³ugo trwa³o? Przygotowujê siê do roz³adunku.
+#L_D25_ans00			= Nastêpnie
+#L_D25_msg10			= Wys³a³a ciê Nataly?
+#L_D25_ans10			= Co w ogóle siê dzieje?! Nie prosi³em o roz³adunek!
+#L_D25_msg20			= Huh? Nie jesteœ z systemu Kruger z ³adunkiem proszku mlecznego?
+#L_D25_ans20			= Jakiego mleka?! Zwariowa³eœ?
+#L_D25_msg30			= Ojej, przepraszam, moja pomy³ka. Pozwól, ¿e to naprawiê. Chwileczkê... Oj, cholera!
+#L_D25_ans30			= Co teraz? Gdzie jest mój ³adunek?
+#L_D25_msg40			= Zosta³ przypadkowo skierowany do s¹siedniego terminala. I nie widzê ¿adnych zapisów, do którego bloku zosta³ roz³adowany. Ale nie martw siê, zostanie znaleziony. Wiesz co, jestem teraz bastante zajêty. Z³ó¿ skargê do naszego kierownika stacji, a on rozstrzygnie tê sprawê tak szybko, jak to mo¿liwe. I, dziêkujê za wspó³pracê.
+#L_D25_ans40			= (Nastêpne)

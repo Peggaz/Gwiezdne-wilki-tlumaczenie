@@ -5,22 +5,22 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;m1_DispTriada
-#L_D11_msg00=Taihon station. Can I help you?
-#L_D11_ans00=I need to contact a Triada representative.
-#L_D11_msg10=One moment please.
-#L_D11_ans10=(Dalej)
-#L_D11_msg20=Whoa, you're impudent and stupid to throw yourself in Triada's way after handing over our men to the imperial butchers.
-#L_D11_ans20=Wait, I'm sorry about that, but I had no choice. The MSF wouldn't let me out of their sight. But I need no problems with Triada, so I'm willing to make up for my wrongdoing. I have vital information from your pilots. And I hope the imperials don't know about it yet.
-#L_D11_msg30=I'm listening.
-#L_D11_ans30=Before we were attacked, your pilots told me about the lost cargo vessel and transmitted the coordinates of its contents.
-#L_D11_msg40=Is the cargo still there?
-#L_D11_ans40=I have no idea, I haven't checked.
-#L_D11_msg50=Then you'll have to. And deliver it here. Then we'll consider your debt to Triada paid in full.
-#L_D11_ans50=There's a little problem. I need protection. The cargo is in a dangerous quadrant, and my ship won't last a second even under light fire. Of course, you may pick up your cargo yourself.
-#L_D11_ans51=There's a little problem. The MSF is still on me. They've set up an ambush and I'm the bait.
-#L_D11_msg60=All right, I'll assign you a reliable escort. Besides, I can guarantee no pirate will touch you. Anything else?
-#L_D11_ans60=Nope. I'll deliver the cargo.
-#L_D11_msg61=That's a very interesting revelation.
-#L_D11_ans61=I've told you I'd like to stand well with your corporation.
-#L_D11_msg71=That's sensible of you. Well, I have an idea. I've transmitted instructions over a secure channel. You can go pick up the cargo now. Signal if anything happens, our ships will be nearby.
-#L_D11_ans71=(Dalej)
+#L_D11_msg00=Stacja Taihon. Mogê ci pomóc?
+#L_D11_ans00=Muszê skontaktowaæ siê z przedstawicielem Triady.
+#L_D11_msg10=Proszê chwileczkê.
+#L_D11_ans10=Nastêpnie
+#L_D11_msg20=Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20=Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D11_msg30=S³ucham.
+#L_D11_ans30=Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.
+#L_D11_msg40=Czy ³adunek jest nadal tam?
+#L_D11_ans40=Nie wiem, nie sprawdza³em.
+#L_D11_msg50=Wiêc bêdziesz musia³. I dostarczyæ go tutaj. Wtedy uznamy twój d³ug wobec Triady za sp³acony w pe³ni.
+#L_D11_ans50=Ma³e utrudnienie. Potrzebujê ochrony. £adunek znajduje siê w niebezpiecznym kwadrancie, a mój statek nie wytrzyma sekundy nawet przy lekkiem ogniu. Oczywiœcie, mo¿esz odebraæ ³adunek sam.
+#L_D11_ans51=Ma³e utrudnienie. MSF wci¹¿ mnie œciga. Ustawili zastawkê, a ja jestem przynêt¹.
+#L_D11_msg60=Dobra, przydzielê ci niezawodn¹ eskortê. Poza tym, mogê zagwarantowaæ, ¿e ¿aden pirat ciê nie dotknie. Coœ jeszcze?
+#L_D11_ans60=Nie. Dostarczê ³adunek.
+#L_D11_msg61=To bardzo ciekawe odkrycie.
+#L_D11_ans61=Powiedzia³em ci, ¿e chcê cieszyæ siê dobrym imieniem waszej korporacji.
+#L_D11_msg71=To rozs¹dne z twojej strony. No có¿, mam pomys³. Przes³a³em instrukcje przez bezpieczny kana³. Mo¿esz teraz poci¹æ siê po ³adunek. Daj znak, jeœli coœ siê stanie, nasze statki bêd¹ w pobli¿u.
+#L_D11_ans71=Nastêpnie

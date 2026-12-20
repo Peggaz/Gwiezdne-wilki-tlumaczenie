@@ -1,0 +1,13 @@
+;*****************************
+;Dialog9.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Sedoy
+#L_D9_msg00			= Koniec, szefu. Nie mamy ju¿ bazy, co oznacza, ¿e nie mo¿emy przykryæ ty³ów. Sugerujê, ¿ebyœmy wrócili do XT-23 i poszukali pomocy.
+#L_D9_ans00			= Nie myœlê, ¿e znajdziemy jakiekolwiek inne zespo³y. To nie Gie³da Kassilijska. Zaatakujmy ich tym, co mamy.
+#L_D9_msg10			= Uwaga, wykryto statki wroga! Przesy³am dane!
+#L_D9_ans10			= (Nastêpne)
+#L_D9_msg20			= To wszystko. Nie mamy ju¿ wyboru.
+#L_D9_ans20			= (Nastêpne)

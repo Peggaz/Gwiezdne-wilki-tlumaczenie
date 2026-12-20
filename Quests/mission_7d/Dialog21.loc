@@ -5,13 +5,13 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;Sedoy
-#L_D21_msg00=Excuse me, boss, but this is, like, no comments. All words that are coming to my mind right now are pretty foul.
-#L_D21_ans00=We couldn't do anything...
-#L_D21_msg10=We could forget about excursions, given we had a clear task.
-#L_D21_ans10=(Dalej)
-#L_D21_msg20=Shut up, Greyhair. We're all sick at hearts now.
-#L_D21_ans20=(Dalej)
-#L_D21_msg30=Sure, sure... Where to now, boss?
-#L_D21_ans30=No idea. Somewhere. Away. Far away.
-#L_D21_msg40=Partner, don't grieve about it. It's not going to help. Come to your senses. Let's just leave the system for now.
-#L_D21_ans40=Yeah, you're right...
+#L_D21_msg00=Hej, stacji. Przyjmujê dostawê dla Triady.
+#L_D21_ans00=Nastêpnie
+#L_D21_msg10=Œwietna robota! Przyjmij te skromne 2000 kredytów jako znak naszej wdziêcznoœci. Mam nadziejê, ¿e nasza wspó³praca bêdzie siê rozwijaæ w przysz³oœci.
+#L_D21_ans10=Nastêpnie
+#L_D21_msg20=Nie. S³uchaj, czego siê spodziewa³eœ? ¯e ka¿dy nieznajomy siê przed Tob¹ otworzy? Najwa¿niejsze, partnerze, to ¿e na koniec mamy swój zysk.
+#L_D21_ans20=Nastêpnie
+#L_D21_msg30=Sure, sure... Dok¹d teraz, szefu?
+#L_D21_ans30=Nastêpnie
+#L_D21_msg40=Widzisz, zaoferowali mi piln¹ umowê, ale mia³em ten wypadek zaledwie kilka dni temu. Nie zabezpieczy³em niektórych skrzyñ w ³adowni i jedna spad³a mi prosto na kark. Lekarz za³o¿y³ mi gorset i powiedzia³, ¿e muszê spêdziæ miesi¹c w niewa¿koœci, aby nie przeci¹¿aæ pleców. Zlekciewa³em jego receptê, ale mogê poruszaæ tylko rêkami i nogami, nie wspominaj¹c o lataniu statkiem. Mo¿esz mi pomóc? Zabierz mój statek na Stacjê Copernicus, to nie daleko. Zap³acê ci 20000 teraz i kolejne 20 tysiêcy, gdy oddasz statek.
+#L_D21_ans40=Ale nie jesteœmy ¿o³nierzami, jesteœmy handlarzami!

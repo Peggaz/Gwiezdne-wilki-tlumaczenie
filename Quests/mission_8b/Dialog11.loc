@@ -5,22 +5,22 @@ LOCALE_FILE
 FILETYPE MODDING
 
 ;InocoEnforcer
-#L_D11_msg00=Attention, ships, stop your engines.
-#L_D11_ans00=Is there a problem?
-#L_D11_msg10=What are you doing in this part of the system?
-#L_D11_ans10=Looking for work. Who's asking?
-#L_D11_msg20=No offers on the local labor market. I insist that you leave XT-54 immediately.
-#L_D11_ans20=Hey, guys, what's the problem? Just who are you?
-#L_D11_msg30=I repeat: leave the system now or face the consequences.
-#L_D11_ans30=I see. You must be the problem Triada has mentioned. I knew those sly bastards would try to set us up. Listen, we have information that will interest your higher-ups.
+#L_D11_msg00=Dok¹d teraz, partnerze?
+#L_D11_ans00=Myœlê, ¿e powinniœmy sprawdziæ, czego InoCo od nas chcia³o. Pojedziemy do Lidau.
+#L_D11_msg10=Proszê chwileczkê.
+#L_D11_ans10=Nastêpnie
+#L_D11_msg20=Oho, jesteœ niezwykle bezczelny i g³upi, ¿e wpadasz na drogê Triady po oddaniu naszych ludzi imperialnym rzeŸnikom.
+#L_D11_ans20=Poczekaj, przepraszam za to, ale nie mia³em wyjœcia. MSF nie pozwoli³o mi wyjœæ z ich wzroku. Ale nie chcê problemów z Triad¹, wiêc chcê zrekompensowaæ moje wykroczenie. Mam wa¿ne informacje od waszych pilotów. I mam nadziejê, ¿e imperiali o nich nie wiedz¹.
+#L_D11_msg30=S³ucham.
+#L_D11_ans30=Zanim zostaliœmy zaatakowani, wasi piloci powiedzieli mi o utraconym statku towarowym i przes³ali wspó³rzêdne jego zawartoœci.
 #L_D11_ans31=I get it, I get it. Please don't be angry, we're leaving already. There's no work here anyway. Let's head for the portal then?
-#L_D11_msg40=Triada? Settle on the course we'll provide. And don't try anything stupid, you're in our sights.
-#L_D11_ans40=Just what are you doing here, guys? InoCo systems are far away.
-#L_D11_msg41=Yeah, sure. Thanks for being nice. Hah!
-#L_D11_ans41=(Dalej)
+#L_D11_msg40=Czy ³adunek jest nadal tam?
+#L_D11_ans40=Nie wiem, nie sprawdza³em.
+#L_D11_msg41=Tak, oczywiœcie. Dziêki za mi³oœæ. Ha!
+#L_D11_ans41=Nastêpnie
 #L_D11_msg51=As you say, boss! Laying a course to the portal. We're about to get rich, I'm telling you! Course laid, permission to settle on?
-#L_D11_ans51=(Dalej)
-#L_D11_msg50=Says who?
-#L_D11_ans50=My fortune-teller.
-#L_D11_msg60=Forget her and shut up. Our brass will fill you in on the details, when we get there.
-#L_D11_ans60=(Dalej)
+#L_D11_ans51=Nastêpnie
+#L_D11_msg50=Wiêc bêdziesz musia³. I dostarczyæ go tutaj. Wtedy uznamy twój d³ug wobec Triady za sp³acony w pe³ni.
+#L_D11_ans50=Ma³e utrudnienie. Potrzebujê ochrony. £adunek znajduje siê w niebezpiecznym kwadrancie, a mój statek nie wytrzyma sekundy nawet przy lekkiem ogniu. Oczywiœcie, mo¿esz odebraæ ³adunek sam.
+#L_D11_msg60=Dobra, przydzielê ci niezawodn¹ eskortê. Poza tym, mogê zagwarantowaæ, ¿e ¿aden pirat ciê nie dotknie. Coœ jeszcze?
+#L_D11_ans60=Nastêpnie

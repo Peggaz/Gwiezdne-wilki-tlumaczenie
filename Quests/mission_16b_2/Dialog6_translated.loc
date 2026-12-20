@@ -1,0 +1,15 @@
+;*****************************
+;Dialog6.xml
+;*****************************
+LOCALE_FILE
+FILETYPE MODDING
+
+;Blade
+#L_D6_msg00			= Wiêc wojna z klanem Imu siê skoñczy³a? Czujê siê bardzo dziwnie...
+#L_D6_ans00			= (Nastêpne)
+#L_D6_msg10			= Nigdy siê nie skoñczy, wiêc trzymaj oczy otwarte. A teraz ty, Blade. Chcê, ¿ebyœ spotka³ siê z Savay i pojecha³ z nim do Dosis. ZgromadŸ wszystkich starszych klanu i og³oœ, ¿e Imu ju¿ nie jest przywódc¹. Powiedz im, ¿e Triada wchodzi w now¹ erê, ¿e kontrolujemy wszystkie finanse i interesy korporacji. Niech siê z tym pogodz¹, ¿e teraz bêdziemy ¿yæ wed³ug starego kodeksu honoru, za który walczy³ mój ojciec. Jestem pewien, ¿e Savay bêdzie wiedzieæ, jak przekazaæ tê wiadomoœæ starszym. I obserwuj ich reakcjê. Jeœli ktoœ sprzeciwi siê, wyrzuæ go przez bramê powietrzn¹. Nie mamy Imu's spongers na ty³ach. Ogólnie rzecz bior¹c, zale¿y to od ciebie, rób co uwa¿asz za konieczne.
+#L_D6_ans10			= (Nastêpne)
+#L_D6_msg20			= Ach, stara dobra Aja jest z powrotem. Zacz¹³em myœleæ, ¿e sta³aœ siê zbyt miêkka. Dobra, bêdzie zrobione. Gdzie bêdziesz?
+#L_D6_ans20			= (Nastêpne)
+#L_D6_msg30			= Mam pomys³. Jeœli siê powiedzie, nasza korporacja bêdzie tak chwalona, ¿e nikt nigdy nie odwa¿y siê przypomnieæ nam grzechów przesz³oœci.
+#L_D6_ans30			= (Nastêpne)
